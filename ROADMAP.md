@@ -2,6 +2,10 @@
 
 [Research question](RESEARCH.md) · [Protocol](METHODOLOGY.md) · [Evidence](experiments/PZ-001.md)
 
+## R9 · Application-defined logic
+
+[Native runtime v1](r9/README.md) supports CLI and GTK payloads under one Linux x86-64 ABI. Next test a persistent multi-window workload with frozen hashes, record repairs and compare equally reusable C helpers. [Experiment](research/R9.md)
+
 ## R8 · Static components and local tools
 
 [R8-A through R8-H](research/R8.md) have a bounded board-family prototype. Next freeze the runtime, evaluate a new workload, compare equally reusable components and verify live desktop clients. [R7 dictionary evidence](framework/dictionary/README.md) remains available.

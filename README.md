@@ -9,6 +9,12 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**R9 · One runtime, four applications** [Try the native packer](r9/README.md) · [AI instructions](r9/AUTHORING.md) · [Study](research/R9.md)
+
+| [Ink · text counter](r9/ink.png) | [Thermo · temperature converter](r9/thermo.png) |
+|---|---|
+| ![Two lines in Ink](r9/ink.png) | ![Room temperature in Thermo](r9/thermo.png) |
+
 **PZ-004 · Tasks** [Run locally](r8/README.md) · [R8 paper](research/R8.md) · [Read the byte map](r8/ABI.md)
 
 [![PZ-004 showing task priorities, dates and completion controls](r8/dark.png)](experiments/PZ-004.md)
@@ -114,6 +120,7 @@ The command-line checks use the same installed libraries as the GUI.
 | [R6](#r6) | Can existing AI systems use a shared protocol? | A local bridge and native inspection CLI exist. Integration work continues. |
 | [R7](#r7) | Does a learned byte dictionary transfer? | Exact reconstruction, mixed text costs. |
 | [R8](#r8) | Can an existing AI reuse native components? | Two board variants, local SDK test and three-way comparison. |
+| [R9](#r9) | Can the runtime leave the board behind? | Two CLI and two GTK applications share a 4 KiB core. |
 
 R1 and R2 are navigation labels for the original PZ-001 and PZ-002 studies. **PZ3 is an application. R3 is the benchmark engine.** No general hosted-model speed or cost advantage has been demonstrated.
 
@@ -459,6 +466,24 @@ flowchart LR
 The template came from the finished application and supplies almost all logic. The 158-token description is specific to this board family. It is not a measure of model usage. Exports and raw bytes matched exactly. The SDK connected locally. Live desktop client testing is open.
 
 [ABI](r8/ABI.md) · [Native output](r8/todo) · [Timing CSV](r8/timings.csv) · [R8-A through R8-H](research/R8.md)
+
+</details>
+
+## R9
+
+[Study](research/R9.md) · [Native runtime](r9/) · [ABI](r9/ABI.md) · [Test log](r9/results.txt)
+
+| App | App bytes | Linux ELF bytes | Test |
+|---|---:|---:|---|
+| Hello | 70 | 4,166 | Greeting |
+| Count | 320 | 4,416 | Binary stream and LF count |
+| Ink | 4,096 | 8,192 | Live text changes and clear |
+| Thermo | 4,096 | 8,192 | Four temperature points |
+
+<details>
+<summary>How much is shared?</summary>
+
+The 8 KiB native packer includes the 4 KiB runtime. Only the two ELF length words change in the prefix. Each app supplies its own x86-64 instructions. GTK 3 and libc are system dependencies excluded from the sizes. The CLI apps need these libraries but no display. A model must supply valid native bytes. The runtime has no natural-language interpreter.
 
 </details>
 

@@ -1,5 +1,11 @@
 # Research profile
 
+## R9 · Native application runtime
+
+[Study](research/R9.md) · [Byte contract](r9/ABI.md) · [Measured results](r9/results.txt)
+
+Four applications preserve a common 4 KiB core except for two ELF length fields. The applications own their logic, UI and callbacks. We tested file identity, terminal output, GTK interactions and rejection paths. General AI reliability remains unmeasured.
+
 ## R8 · Native component reuse
 
 [Full paper and experiments](research/R8.md) · [PZ-004](experiments/PZ-004.md)

@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added [R9](r9/README.md), the direct-byte PZ9A runtime and packer with raw and hex inputs, four standalone examples, [authoring instructions](r9/AUTHORING.md), integrity checks, screenshots and [research results](research/R9.md).
+
 - Published [PZ-004](experiments/PZ-004.md) with a 24 KiB direct GTK application, native exporter, second board, local MCP adapter, update and repair checks, [R8 paper](research/R8.md), screenshots and C comparison.
 - Preserved the [R7 dictionary lab](framework/dictionary/README.md) with its source lock and positive and negative measurements.
 
