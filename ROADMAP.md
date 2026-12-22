@@ -8,6 +8,7 @@
 - [x] Show a native GTK 3 window and share the parser with terminal mode.
 - [x] Verify byte identity, 127 terminal cases and Add, Clear and invalid input on a virtual display.
 - [x] Publish a reproducible byte writer, open research materials and license map.
+- [x] Implement R3 automated paired benchmark engine, isolation, attempt records and reports.
 - [ ] Freeze the model, settings, budget and host configuration before comparative runs.
 - [ ] Collect 30 paired trials including failures, publish sanitized traces and reproduce the summary independently.
 

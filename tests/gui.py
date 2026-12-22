@@ -1,10 +1,11 @@
 """Drive GTK through accessibility in a dedicated desktop session."""
 import subprocess
+import sys
 import time
 from pathlib import Path
 import pyatspi as at
 
-exe = Path(__file__).resolve().parents[1] / "pz001/calculator"
+exe = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else Path(__file__).resolve().parents[1] / "pz001/calculator"
 app = subprocess.Popen([exe])
 
 

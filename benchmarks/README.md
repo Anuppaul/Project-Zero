@@ -18,3 +18,53 @@ pair,arm,tokens,ai_ms,elapsed_ms,passed
 Use source or binary for arm, 1 or 0 for passed. Sum provider total input and output tokens across all attempts including corrections and tool feedback. Count reasoning once if already included in output. Record cache usage separately. Measure AI request time cumulatively and wall time from first request through validation or exhaustion, including build or serialization. Use a monotonic clock. Run `python3 benchmarks/report.py trials.csv`.
 
 Report total resources spent divided by successful builds for each arm. The primary metric is percentage token reduction relative to source. Secondary ratios divide source time by binary time, separately for AI and end-to-end time. Inspect pass rates alongside these estimates. A lower pass rate weakens any claim of equivalence. No trial results are bundled.
+
+## Automated R3 engine
+
+The engine runs the prospective experiment with OpenAI's [Responses API](https://platform.openai.com/docs/api-reference/responses) and a frozen Linux x86-64 Docker evaluator. No API credentials or reference artifacts are supplied to the model. The binary arm only decodes literal bytes. The source arm compiles the returned C file using GCC, `-std=c17 -O2 -Wall -Wextra` and the GTK 3 pkg-config flags.
+
+### Setup and preflight
+
+Run from an isolated, disposable Linux x86-64 VM with Docker and Python 3.10+. No Python packages are needed on the host.
+
+```sh
+python3 benchmarks/run.py build-image
+python3 benchmarks/run.py preflight
+python3 tests/test_benchmark.py
+```
+
+Preflight uses the existing reference calculator and a trusted C fixture to confirm both evaluator paths. A new study automatically runs this check before contacting the model. It makes no model requests and generates no research measurements.
+
+### Run prospective trials
+
+Set OPENAI_API_KEY securely in your environment. Choose a model snapshot available to your account. Use the same exact returned model ID for both arms. If the requested identifier differs from the ID returned by the API, declare the latter with `--expected-model`. Freeze a compatible reasoning effort and/or temperature if the model supports those settings. The example caps below are study design choices, not measured results.
+
+```sh
+python3 benchmarks/run.py run --dir runs/pz001-study \
+  --model "$PZ_MODEL_SNAPSHOT" --pairs 30 --attempts 3 \
+  --tokens 60000 --output-tokens 12000 --seconds 600
+```
+
+This command makes paid API requests. Each arm starts fresh. Odd-numbered pairs run source first and even pairs run binary first. The provider returns actual input and output usage, with cached input and reasoning subsets when available. The total-token cap is enforced against observed usage. The output limit is sent to the API, but the full input token count is only known after the response, so total usage may exceed the cap on the last request. That usage is retained and the arm fails. A transport timeout may be billed without returned usage and is marked incomplete. AI time measures request wall latency including network, not accelerator compute time.
+
+The engine stores each exact request, response, candidate artifact, measurement, evaluation and final arm status. The model receives bounded diagnostic text and the previous response for a correction attempt. No automatic code or machine instruction repair is performed. The evaluator image ID, environment, prompts, code fingerprints and caps are recorded in plan.json. Build image resolution is frozen for that study; save the image separately if long-term reproduction requires it.
+
+Resume with the same command and directory. Completed arms are skipped. An interrupted arm stays incomplete because the outstanding request may have consumed unknown tokens. A configuration change requires a new study directory. Reports are created even when interrupted normally with Ctrl+C; recompute after a crash.
+
+### Reports
+
+```sh
+python3 benchmarks/run.py report --dir runs/pz001-study
+python3 benchmarks/report.py runs/pz001-study/trials.csv
+```
+
+- report.md — human-readable comparison.
+- summary.json — complete and excluded pairs, token/time totals, correction usage, cache and reasoning subsets, pass rates, ratios, paired differences and reproducible bootstrap intervals when defined.
+- trials.csv — complete pairs in the original reporter's format.
+- pair-NNN/{source,binary}/attempt-NN — raw evidence. Each pair is independently archived.
+
+Failures in fully measured pairs count toward resources spent per successful build. Missing measurements, model drift, evaluator infrastructure errors and interrupted arms exclude the whole pair and are reported explicitly. No numerical comparison is possible for a method with zero successes.
+
+The container runs non-root with read-only root and input, temporary writable filesystems, no network, dropped capabilities, no new privileges, and memory, CPU, process and file-size limits. It receives only a candidate file. Containers share the host kernel and do not prove malicious code safe. Run on a disposable VM without sensitive data. Acceptance tests verify the task's observable behavior, not arbitrary adversarial correctness. Raw records are private by default and runs/ is ignored by Git. Review before publishing.
+
+CI uses synthetic provider fixtures to exercise both paths, including a failed first attempt and repair. Synthetic usage counters are tests of accounting, not research findings.

@@ -9,7 +9,7 @@
 
 Can the same AI deliver a working desktop app with fewer tokens and in less time by writing executable bytes directly?
 
-**PZ-001** is a 2,560-byte Linux x86-64 addition calculator. It opens a GTK 3 window and supports a terminal check. [The first CI run](https://github.com/Anuppaul/Project-Zero/actions/runs/50976837604) passed 127 terminal cases and a GUI smoke test. **Token savings and generation speed remain unmeasured.**
+**PZ-001** is a 2,560-byte Linux x86-64 addition calculator. It opens a GTK 3 window and supports a terminal check. [The first CI run](https://github.com/Anuppaul/Project-Zero/actions/runs/50976837604) passed 127 terminal cases and a GUI smoke test. **Token savings and generation speed remain unmeasured.** The [R3 automated benchmark engine](benchmarks/README.md#automated-r3-engine) is implemented for prospective paired trials.
 
 ## Roadmap
 
@@ -68,7 +68,7 @@ Inspect the sectionless file with `readelf -l -d pz001/calculator` and `objdump 
 | [architecture](architecture/) · [ui](ui/) | ELF layout, memory map and interaction contract |
 | [research](research/) · [prompts](prompts/) · [experiments](experiments/) | Publication policy, prospective tasks and recorded findings |
 | [verification](verification/) · [tests](tests/) | Literal byte decoder, integrity and functional checks |
-| [benchmarks](benchmarks/) · [methodology](METHODOLOGY.md) | Paired trial design, [CSV template](benchmarks/data/template.csv) and reporter |
+| [benchmarks](benchmarks/) · [methodology](METHODOLOGY.md) | Automated R3 benchmark engine, paired trial protocol, [CSV template](benchmarks/data/template.csv) and reports |
 | [history](history/) · [changelog](CHANGELOG.md) | Binary revisions and project changes |
 | [brand](brand/) · [licenses](licenses/) | Logo, usage policy and full license texts |
 

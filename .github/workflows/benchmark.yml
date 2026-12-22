@@ -1,0 +1,15 @@
+name: R3 benchmark engine
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 tests/test_benchmark.py
+      - run: python3 benchmarks/run.py build-image
+      - run: python3 tests/benchmark_integration.py project-zero-bench:local
