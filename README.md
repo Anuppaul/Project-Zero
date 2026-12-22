@@ -1,12 +1,29 @@
-# Project Zero
+<p align="center">
+  <img src="brand/project-zero.png" width="144" alt="Project Zero logo">
+</p>
+<h1 align="center">Project Zero</h1>
+<p align="center"><strong>Direct AI generation of native executables</strong></p>
+<p align="center">
+  <a href="ROADMAP.md">Roadmap</a> · <a href="RESEARCH.md">Research</a> · <a href="REPRODUCIBILITY.md">Reproduce</a> · <a href="licenses/README.md">Licenses</a> · <a href="CITATION.cff">Cite</a>
+</p>
 
-Can the same AI produce a working native application with fewer tokens and less time by emitting executable bytes directly? **PZ-001** is the first experiment, a two-input addition calculator for Linux x86-64.
+Can the same AI deliver a working desktop app with fewer tokens and in less time by writing executable bytes directly?
 
-| Measurement | Status |
-| --- | --- |
-| Direct executable | 2,560 bytes, dynamically linked |
-| Tokens per working application | No paired trials yet |
-| Time to working application | No paired trials yet |
+**PZ-001** is a 2,560-byte Linux x86-64 addition calculator. It opens a GTK 3 window and supports a terminal check. [The first CI run](https://github.com/Anuppaul/Project-Zero/actions/runs/50976837604) passed 127 terminal cases and a GUI smoke test. **Token savings and generation speed remain unmeasured.**
+
+## Roadmap
+
+| Stage | Research milestone | Status |
+| --- | --- | --- |
+| PZ-001 | Addition calculator | Working prototype · paired study pending |
+| PZ-002 | Four-operation calculator | Planned |
+| PZ-003 | Native text editor | Planned |
+| PZ-004 | Reusable UI components | Planned |
+| PZ-005 | Direct binary maintenance | Planned |
+| PZ-006 | Larger application | Planned |
+| PZ-007 | Automated generation and repair | Planned |
+
+See the [full roadmap](ROADMAP.md) for completion criteria and the [experiment record](experiments/PZ-001.md) for limitations.
 
 ## Run PZ-001
 
@@ -43,8 +60,20 @@ Linux loads the existing system libraries at runtime. GTK draws the widgets. The
 
 Inspect the sectionless file with `readelf -l -d pz001/calculator` and `objdump -D -b binary -m i386:x86-64 --start-address=0x300 --stop-address=0x47d pz001/calculator`. Restart disassembly at each routine boundary to skip padding.
 
-## Research
+## Repository guide
 
-Read the [paired trial protocol](benchmarks/README.md) before recording results. This development session included revisions and has no complete token or timing trace. It is excluded from the comparison. Executable size alone cannot establish token savings.
+| Area | Contents |
+| --- | --- |
+| [binary](binary/pz001) · [machine-code](machine-code/pz001.hex) · [pz001](pz001/) | Executable, editable byte image and original paths checked for parity |
+| [architecture](architecture/) · [ui](ui/) | ELF layout, memory map and interaction contract |
+| [research](research/) · [prompts](prompts/) · [experiments](experiments/) | Publication policy, prospective tasks and recorded findings |
+| [verification](verification/) · [tests](tests/) | Literal byte decoder, integrity and functional checks |
+| [benchmarks](benchmarks/) · [methodology](METHODOLOGY.md) | Paired trial design, [CSV template](benchmarks/data/template.csv) and reporter |
+| [history](history/) · [changelog](CHANGELOG.md) | Binary revisions and project changes |
+| [brand](brand/) · [licenses](licenses/) | Logo, usage policy and full license texts |
 
-The repository includes the editable bytes, executable, verification tools and measurement protocol. Publish failures alongside successful trials and remove credentials and private data from records. System libraries and model weights are external. See [LICENSE](LICENSE) for Apache-2.0 terms covering the original project material.
+## Licensing and participation
+
+[Apache-2.0](LICENSE) covers software. [CC BY 4.0](licenses/CC-BY-4.0.txt) covers new research documents and prompts. [CC0 1.0](licenses/CC0-1.0.txt) applies to designated original data. Read the [license map](licenses/README.md) for prior material, exceptions and branding. No measured dataset is included.
+
+[How to contribute](CONTRIBUTING.md) · [Security](SECURITY.md) · [Notice](NOTICE) · [Citation](CITATION.cff)

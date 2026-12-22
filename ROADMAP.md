@@ -1,0 +1,27 @@
+# Roadmap
+
+[Research question](RESEARCH.md) · [Protocol](METHODOLOGY.md) · [Evidence](experiments/PZ-001.md)
+
+## PZ-001 · Addition calculator — working prototype
+
+- [x] Emit an x86-64 ELF directly as literal bytes.
+- [x] Show a native GTK 3 window and share the parser with terminal mode.
+- [x] Verify byte identity, 127 terminal cases and Add, Clear and invalid input on a virtual display.
+- [x] Publish a reproducible byte writer, open research materials and license map.
+- [ ] Freeze the model, settings, budget and host configuration before comparative runs.
+- [ ] Collect 30 paired trials including failures, publish sanitized traces and reproduce the summary independently.
+
+The current build establishes feasibility on one platform. The comparative study is still open. Publish a negative result if either method loses.
+
+## Planned experiments
+
+| ID | Deliverable | Evidence needed to finish |
+| --- | --- | --- |
+| PZ-002 | Four-operation calculator | Test signed results, division by zero, rounding rules and overflow. Repeat the comparison with the larger task. |
+| PZ-003 | Native text editor | Open, edit and save UTF-8 fixtures. Verify byte round trips, cancelled writes and recovery from invalid paths. |
+| PZ-004 | Reusable native UI components | Reuse controls across two applications. Report the cost of creating and reusing each component separately. |
+| PZ-005 | Direct binary maintenance | Fix a recorded defect and add a feature through byte edits. Publish before and after hashes, diffs, regressions and repair costs. |
+| PZ-006 | Larger application | Freeze a multi-window workload with persistent state and compare correctness, resource use and generation costs across sizes. |
+| PZ-007 | Automated generation and repair | Evaluate bounded generate, verify and repair cycles on held-out tasks in isolated environments. Record every attempt and require review before release. |
+
+The identifiers describe research scope. They carry no release dates. Each stage needs a written task, functional tests, a byte provenance record and a public account of limitations.
