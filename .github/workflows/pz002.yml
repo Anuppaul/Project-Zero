@@ -1,0 +1,25 @@
+name: PZ-002 acceptance
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  calculator:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          sudo apt-get update
+          sudo apt-get install -y libgtk-3-0t64 python3-pyatspi at-spi2-core xvfb xauth dbus-x11 xdotool
+      - name: Verify research artifacts
+        run: |
+          sha256sum -c SHA256SUMS
+          python3 verification/decode.py machine-code/pz002.hex "$RUNNER_TEMP/pz002"
+          cmp "$RUNNER_TEMP/pz002" binary/pz002
+          cmp binary/pz002 pz002/calculator
+          cmp machine-code/pz002.hex pz002/calculator.hex
+          cmp LICENSE licenses/Apache-2.0.txt
+      - run: python3 tests/pz002.py
+      - run: xvfb-run -a dbus-run-session -- env GTK_MODULES=gail:atk-bridge NO_AT_BRIDGE=0 /usr/bin/python3 tests/pz002_gui.py
