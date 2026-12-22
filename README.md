@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="brand/project-zero.png" width="144" alt="Project Zero logo">
+  <img src="brand/project-zero.png" width="192" alt="Project Zero — fire-red Z inside an angular zero">
 </p>
 <h1 align="center">Project Zero</h1>
 <p align="center"><strong>Direct AI generation of native executables</strong></p>
