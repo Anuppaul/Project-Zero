@@ -28,6 +28,12 @@ The PZ-002 [Ubuntu 26.04 desktop test](experiments/PZ-002.md#ubuntu-2604-desktop
 
 ![PZ-002 on Ubuntu 26.04 showing 1073 × 99 before equals, above the 20-button keypad](experiments/screenshots/pz-002-ubuntu-26.04.webp)
 
+## Executable size as a secondary outcome
+
+The [PZ-002 size experiment](experiments/PZ-002.md#executable-size-comparison) compared a 6,144-byte direct executable against [one C implementation](benchmarks/pz002-size/calculator.c) built four ways on Debian 13 x86-64. GCC 14.2.0 produced 18,040 bytes at `-O2` and 8,576 bytes with the compact profile. The observed reductions were 65.94% and 28.36%, respectively. All five executables passed 430 terminal cases each.
+
+The [benchmark](benchmarks/pz002-size/compare.sh) measures on-disk file length excluding shared libraries. ELF layout, symbol resolution and compiler flags affect this result. The C implementation used the existing calculator as a reference, so these [observations](benchmarks/pz002-size/results.csv) contribute no paired trials or evidence about token consumption or generation speed.
+
 ## Scope and limitations
 
 The direct arm supplies all file bytes including loader metadata. The operating system and existing libraries provide loading and widgets. An independent verifier may inspect bytes and run tests. An instruction generator, address fixer or prebuilt executable template changes the experiment and must be evaluated separately.

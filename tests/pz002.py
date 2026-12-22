@@ -2,9 +2,11 @@
 from pathlib import Path
 import random
 import subprocess
+import sys
 
 root = Path(__file__).resolve().parents[1]
-exe = root / "pz002/calculator"
+exe = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else root / "pz002/calculator"
+timeout = int(sys.argv[2]) if len(sys.argv) > 2 else 3
 overflow = "999999999999*" * 25 + "999999999999="
 cases = {
     "": "0", "25+15=": "40", "4-9=": "-5", "12*9=": "108",
@@ -24,7 +26,7 @@ for _ in range(100):
     for op, value in zip("+-*/", (a+b, a-b, a*b, a/b)):
         cases[f"{a}{op}{b}="] = format(value, ".12g")
 for keys, expected in cases.items():
-    result = subprocess.check_output([exe, keys], text=True, timeout=3)
+    result = subprocess.check_output([exe, keys], text=True, timeout=timeout)
     if result != expected + "\n":
         raise SystemExit(f"{keys!r} gave {result!r}, expected {expected!r}")
 print(f"{len(cases)} PZ-002 keypad sequences passed")

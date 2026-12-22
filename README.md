@@ -31,6 +31,12 @@ Press Enter for equals, Backspace to correct an entry or Escape to clear. Operat
 
 The GTK window opened on the tester’s desktop. All eight repository checksums matched and **430 of 430 PZ-002 terminal sequences passed**. See the [desktop test record](experiments/PZ-002.md#ubuntu-2604-desktop-test) for the transcript.
 
+## PZ-002 vs C · Executable size
+
+PZ-002 measured **6,144 bytes** on Linux x86-64. It was **65.94% smaller** than the standard GCC build (18,040 bytes) and **28.36% smaller** than the smallest of four C builds (8,576 bytes). All five executables passed the same 430 terminal sequences. These figures exclude shared libraries.
+
+[Results and build settings](experiments/PZ-002.md#executable-size-comparison) · [C source](benchmarks/pz002-size/calculator.c) · [Benchmark script](benchmarks/pz002-size/compare.sh) · [CSV](benchmarks/pz002-size/results.csv)
+
 ## PZ-001 on Ubuntu 26.04
 
 ![PZ-001 on Ubuntu 26.04 with two empty inputs, Add and Clear buttons, and the initial result label](experiments/screenshots/pz-001-ubuntu-26.04.webp)
@@ -101,6 +107,6 @@ Inspect the sectionless file with `readelf -l -d pz001/calculator` and `objdump 
 
 ## Licensing and participation
 
-[Apache-2.0](LICENSE) covers software. [CC BY 4.0](licenses/CC-BY-4.0.txt) covers new research documents and prompts. [CC0 1.0](licenses/CC0-1.0.txt) applies to designated original data. Read the [license map](licenses/README.md) for prior material, exceptions and branding. No measured dataset is included.
+[Apache-2.0](LICENSE) covers software. [CC BY 4.0](licenses/CC-BY-4.0.txt) covers new research documents and prompts. [CC0 1.0](licenses/CC0-1.0.txt) applies to designated original data. Read the [license map](licenses/README.md) for prior material, exceptions and branding. The paired generation study has no measured dataset yet.
 
 [How to contribute](CONTRIBUTING.md) · [Security](SECURITY.md) · [Notice](NOTICE) · [Citation](CITATION.cff)

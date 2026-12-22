@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Published the [PZ-002 executable size comparison](experiments/PZ-002.md#executable-size-comparison) on 22 December 2026 with [C source](benchmarks/pz002-size/calculator.c), a [benchmark script](benchmarks/pz002-size/compare.sh) and [CSV results](benchmarks/pz002-size/results.csv). PZ-002 measured 6,144 bytes against 18,040 for standard C and 8,576 for the smallest tested C build. All five executables passed 430 terminal sequences each.
+
 - Recorded the PZ-002 [Ubuntu 26.04 desktop test](experiments/PZ-002.md#ubuntu-2604-desktop-test) on 22 December 2026. The GTK window opened, all eight repository checksums matched and all 430 PZ-002 terminal sequences passed. [View screenshot](experiments/screenshots/pz-002-ubuntu-26.04.webp).
 
 - Added [PZ-002](experiments/PZ-002.md) on 22 December 2026. The 6,144-byte calculator supports four arithmetic operations, decimals, sign changes, percent, backspace and clear. [Ubuntu CI](https://github.com/Anuppaul/Project-Zero/actions/runs/50986934735) passed 430 terminal sequences and GTK keypad and keyboard checks.
