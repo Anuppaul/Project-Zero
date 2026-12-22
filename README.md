@@ -19,6 +19,18 @@ Two calculators, a three-tab editor and a task board run on Linux x86-64. The ap
 
 Measured on Debian 13 under Xvfb. [Apps](r11/evidence/groups.png) · [Processor](r11/evidence/overview.png) · [Process table](r11/evidence/processes.png) · [All screenshots](r11/evidence/)
 
+#### [Ubuntu Resources vs R11 · paired benchmark](benchmarks/r11-resources/)
+
+| Apps view · six pairs | Ubuntu Resources 1.10.2-0ubuntu3.1 | R11 |
+|---|---:|---:|
+| Main executable (decimal MB) | 4.820480 | 0.067144 |
+| Median PSS (MiB) | 81.46 | 32.33 |
+| Median summed RSS (MiB) | 91.79 | 32.90 |
+| Median CPU (% of one core) | 1.94% | 5.75% |
+| Median launch to visible window | 1,691 ms | 1,088 ms |
+
+Same Debian 13 Xvfb session with Ubuntu 26.04 binaries and a mixed library environment. Ubuntu's sidebar remained empty. R11 showed more groups and used more CPU in all six pairs. Native Ubuntu desktop verification remains open. [Samples and screenshots](benchmarks/r11-resources/README.md#what-was-actually-running)
+
 **R10 · AI Native Application SDK** [Run locally](r10/README.md) · [Authoring contract](r10/contract.txt) · [Results](research/R10.md)
 
 [![Tally session counter](r10/tally.png)](r10/tally.z)

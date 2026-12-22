@@ -2,7 +2,7 @@
 
 A desktop resource monitor and a terminal report built from the [same native components](lib/README.md). The SDK resolves literal x86-64 bytes and labels locally. Both outputs run independently of the SDK.
 
-[Research and measurements](../research/R11.md) · [Test results](results.txt) · [Desktop run](desktop.txt) · [All screenshots](evidence/) · [Authoring format](contract.txt)
+[Ubuntu package comparison](../benchmarks/r11-resources/) · [Research and measurements](../research/R11.md) · [Test results](results.txt) · [Desktop run](desktop.txt) · [All screenshots](evidence/) · [Authoring format](contract.txt)
 
 ![Resources Apps page](evidence/groups.png)
 
