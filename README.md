@@ -7,23 +7,33 @@
   <a href="#applications">Applications</a> · <a href="#run">Run locally</a> · <a href="#studies">Research map</a> · <a href="research/evidence/README.md">Evidence archive</a> · <a href="ROADMAP.md">Roadmap</a> · <a href="CITATION.cff">Cite</a>
 </p>
 
-Two calculators and a three-tab editor run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
+Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
+
+**PZ-004 · Tasks** [Run locally](r8/README.md) · [R8 paper](research/R8.md) · [Read the byte map](r8/ABI.md)
+
+[![PZ-004 showing task priorities, dates and completion controls](r8/dark.png)](experiments/PZ-004.md)
+
+<details>
+<summary>PZ3 · Ubuntu desktop evidence</summary>
 
 [![PZ3 editing Bengali and English on Ubuntu 26.04](experiments/screenshots/pz3-ubuntu-26.04.webp)](experiments/PZ-003.md#ubuntu-2604-desktop)
 
 **PZ3 on Ubuntu 26.04** · 14 files verified · Bilingual document opened · [View the terminal record](experiments/pz3-ubuntu-26.04.txt)
 
+</details>
+
 ## Applications
 
-![ELF sizes in KiB for PZ-001, PZ-002 and PZ3 are 2.5, 6 and 32](research/figures/apps.svg)
+![ELF sizes in KiB for PZ-001, PZ-002, PZ3 and PZ-004 are 2.5, 6, 32 and 24](research/figures/apps.svg)
 
 | Application | ELF bytes | What has been verified |
 |---|---:|---|
 | [PZ-001 · Addition](experiments/PZ-001.md) | 2,560 | 127 terminal cases and desktop addition |
 | [PZ-002 · Calculator](experiments/PZ-002.md) | 6,144 | 430 keypad sequences, GTK controls and keyboard input |
 | [PZ3 · Text editor](pz3/README.md) | 32,768 | 20 GUI checks under Debian Xvfb, plus Ubuntu installation and launch |
+| [PZ-004 · Tasks](experiments/PZ-004.md) | 24,576 | Eight GUI groups per method and a second board with a different filter |
 
-File sizes exclude shared libraries. The three programs do different work. A smaller executable alone says little about the time or tokens needed to generate it.
+File sizes exclude shared libraries. The programs do different work. A smaller executable alone says little about the time or tokens needed to generate it.
 
 <details>
 <summary><strong>PZ3</strong> · Explore the editor, dependency footprint and recovery tests</summary>
@@ -63,6 +73,7 @@ Use an isolated Linux x86-64 test desktop with GTK 3 and glibc 2.34+. Review exp
 sha256sum -c SHA256SUMS
 ./pz001/calculator
 ./pz002/calculator
+(cd r8 && sha256sum -c SHA256SUMS && ./todo)
 (cd pz3 && sha256sum -c SHA256SUMS && ./pz3 field-notes.txt)
 ```
 
@@ -101,6 +112,8 @@ The command-line checks use the same installed libraries as the GUI.
 | [R4](#r4) | Which representation costs fewer tokens? | Results vary by encoding, task and model. |
 | [R5](#r5) | Can a neural model emit complete programs? | It succeeded on a bounded task. Training is paused. |
 | [R6](#r6) | Can existing AI systems use a shared protocol? | A local bridge and native inspection CLI exist. Integration work continues. |
+| [R7](#r7) | Does a learned byte dictionary transfer? | Exact reconstruction, mixed text costs. |
+| [R8](#r8) | Can an existing AI reuse native components? | Two board variants, local SDK test and three-way comparison. |
 
 R1 and R2 are navigation labels for the original PZ-001 and PZ-002 studies. **PZ3 is an application. R3 is the benchmark engine.** No general hosted-model speed or cost advantage has been demonstrated.
 
@@ -392,11 +405,68 @@ The CLI reads files without executing them. Header recognition alone cannot esta
 
 </details>
 
+## R7
+
+### Automatic byte dictionary
+
+[Dictionary lab](framework/dictionary/README.md) · [Source lock](framework/dictionary/sources.json) · [Five measurements](framework/dictionary/results.csv)
+
+```mermaid
+flowchart LR
+    A["Approved ELF samples"] --> B["Shared byte windows"]
+    B --> C["256 local entries"]
+    C --> D["Lookup and expand"]
+    D --> E["Compare every byte"]
+```
+
+| Held-out sample | Plain records | With dictionary | Difference in text tokens |
+|---|---:|---:|---:|
+| PZ3 | 17,759 | 17,636 | −123 |
+| External ELF | 6,247 | 6,283 | +36 |
+
+<details>
+<summary>What the dictionary measures</summary>
+
+Five files round-tripped. The table compares compact saved manifests under o200k_base, including the dictionary digest and excluding lookup traffic. The training corpus comprised two calculators and the CLI. Shared byte strings include data as well as instructions. The Python reference decoder and MCP tests are separate from R8.
+
+[Results and constraints](framework/dictionary/README.md) · [Checks](framework/dictionary/checks.txt)
+
+</details>
+
+## R8
+
+### Reusing a board runtime
+
+[Research paper](research/R8.md) · [Desktop guide](r8/README.md) · [Three-way test log](r8/gui-results.txt) · [Reading list](r8/books.png)
+
+```mermaid
+flowchart LR
+    A["Board JSON"] --> B["333-byte object"]
+    B --> C["768-byte native writer"]
+    D["24 KiB static core"] --> C
+    C --> E["24 KiB standalone ELF"]
+```
+
+| Preparation from saved inputs | Median over 30 runs | Output ELF |
+|---|---:|---:|
+| GCC with C control | 932.46 ms | 18,848 B plus 4,947 B in UI assets |
+| Restore complete hex | 3.66 ms | 24,576 B |
+| Apply packed board object | 1.49 ms | 24,576 B |
+
+<details>
+<summary>How much work does the local core already contain?</summary>
+
+The template came from the finished application and supplies almost all logic. The 158-token description is specific to this board family. It is not a measure of model usage. Exports and raw bytes matched exactly. The SDK connected locally. Live desktop client testing is open.
+
+[ABI](r8/ABI.md) · [Native output](r8/todo) · [Timing CSV](r8/timings.csv) · [R8-A through R8-H](research/R8.md)
+
+</details>
+
 ## Next experiments
 
 | Milestone | What would count as progress? |
 |---|---|
-| PZ-004 · Reusable UI components | Use the same controls in two programs and measure creation and reuse separately. |
+| PZ-004 · Follow-up | Freeze the runtime and compare reuse against an equally prepared C library on an independent workload. |
 | PZ-005 · Maintenance | Publish before-and-after bytes for a repair and a feature, including regression tests. |
 | PZ-006 · Larger application | Verify persistent state across multiple windows. |
 | PZ-007 · Generation and repair | Record every attempt and require review before release. |

@@ -2,7 +2,11 @@
 
 [Research question](RESEARCH.md) · [Protocol](METHODOLOGY.md) · [Evidence](experiments/PZ-001.md)
 
-## Active research direction — R6
+## R8 · Static components and local tools
+
+[R8-A through R8-H](research/R8.md) have a bounded board-family prototype. Next freeze the runtime, evaluate a new workload, compare equally reusable components and verify live desktop clients. [R7 dictionary evidence](framework/dictionary/README.md) remains available.
+
+## R6 · Host integration
 
 [Universal Binary Generation Framework roadmap](framework/README.md). R5 neural training is paused, not withdrawn; [all historical evidence](research/evidence/README.md) is retained. [R6-A local MCP and JSON bridge](framework/CONNECT.md) passed SDK tests. Verify both desktop clients before claiming support. Native encoding, generation and fair existing-model comparisons remain open. Previous PZ application milestones remain valid workloads.
 
@@ -33,7 +37,7 @@ The current build establishes feasibility on one platform. The comparative study
 | ID | Deliverable | Evidence needed to finish |
 | --- | --- | --- |
 | PZ-003 | [PZ3 native text editor](pz3/README.md) | [20 checks passed](pz3/TESTS.md) under Xvfb. [Ubuntu 26.04 launch verified](experiments/PZ-003.md#ubuntu-2604-desktop). Next test editing and recovery on Ubuntu and record the display protocol. |
-| PZ-004 | Reusable native UI components | Reuse controls across two applications. Report the cost of creating and reusing each component separately. |
+| PZ-004 | Reusable native UI components | [Tasks and Reading List](experiments/PZ-004.md) reuse one board. Independent applications and first-build labor remain open. |
 | PZ-005 | Direct binary maintenance | Fix a recorded defect and add a feature through byte edits. Publish before and after hashes, diffs, regressions and repair costs. |
 | PZ-006 | Larger application | Freeze a multi-window workload with persistent state and compare correctness, resource use and generation costs across sizes. |
 | PZ-007 | Automated generation and repair | Evaluate bounded generate, verify and repair cycles on held-out tasks in isolated environments. Record every attempt and require review before release. |

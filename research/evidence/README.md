@@ -6,6 +6,8 @@ All measurements, including failures, interrupted runs, limited-domain successes
 |---|---|---|
 | PZ-001 | 127/127 terminal cases; Ubuntu 26.04 user desktop validation | [Experiment](../../experiments/PZ-001.md) |
 | PZ-002 | 430/430 terminal cases; working GTK calculator on Ubuntu 26.04 | [Experiment](../../experiments/PZ-002.md) |
+| R7 | Five exact reconstructions, mixed token results | [Lab](../../framework/dictionary/README.md) |
+| R8 | Static GTK board reuse, SDK and GUI tests | [Paper](../R8.md) · [Timing CSV](../../r8/timings.csv) |
 | R3 | Automated paired benchmark infrastructure, not proof of savings | [Benchmark](../../benchmarks/README.md) |
 | PZ-002 size | 6,144 B vs 18,040 B standard C, 8,576 B smallest tested C | [Archive](archives/PZ-002-size-comparison.zip) |
 | R4-A | Offline hex 4,711 vs C 1,949 o200k tokens | [Results](../../benchmarks/r4a/README.md) |

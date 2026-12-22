@@ -1,0 +1,29 @@
+<interface>
+<object class="GtkWindow" id="win"><property name="title">PZ-004 · Tasks</property><property name="default-width">890</property><property name="default-height">570</property><property name="window-position">center</property>
+<child><object class="GtkBox"><property name="orientation">vertical</property><property name="margin">24</property><property name="spacing">16</property>
+<child><object class="GtkBox"><property name="spacing">8</property>
+<child><object class="GtkLabel" id="heading"><property name="label">My tasks</property><property name="xalign">0</property><property name="hexpand">True</property><attributes><attribute name="weight" value="bold"/><attribute name="scale" value="1.7"/></attributes></object></child>
+<child><object class="GtkToggleButton" id="compact"><property name="label">Compact</property><accelerator key="m" signal="clicked" modifiers="GDK_CONTROL_MASK"/></object></child>
+<child><object class="GtkToggleButton" id="dark"><property name="label">Dark</property><accelerator key="d" signal="clicked" modifiers="GDK_CONTROL_MASK"/></object></child>
+<child><object class="GtkButton" id="save"><property name="label">Save</property><accelerator key="s" signal="clicked" modifiers="GDK_CONTROL_MASK"/></object></child>
+</object></child>
+<child><object class="GtkBox"><property name="spacing">8</property>
+<child><object class="GtkEntry" id="input"><property name="placeholder-text">Add a task and press Enter</property><property name="max-length">110</property><property name="hexpand">True</property></object></child>
+<child><object class="GtkButton" id="add"><property name="label">＋  Add task</property><style><class name="suggested-action"/></style></object></child>
+</object></child>
+<child><object class="GtkBox"><property name="spacing">8</property>
+<child><object class="GtkSearchEntry" id="search"><property name="placeholder-text">Search titles</property><property name="hexpand">True</property></object></child>
+<child><object class="GtkComboBoxText" id="filter"><items><item>All tasks</item><item>Open</item><item>Completed</item><item>High priority</item></items><property name="active">0</property></object></child>
+</object></child>
+<child><object class="GtkScrolledWindow"><property name="vexpand">True</property><property name="hscrollbar-policy">never</property>
+<child><object class="GtkBox"><property name="orientation">vertical</property>
+<child><object class="GtkLabel" id="empty"><property name="label">No tasks here. Add a task or change your search.</property><property name="margin">42</property><style><class name="dim-label"/></style></object></child>
+<child><object class="GtkBox" id="list"><property name="orientation">vertical</property><property name="spacing">6</property></object></child>
+</object></child></object></child>
+<child><object class="GtkBox">
+<child><object class="GtkLabel" id="status"><property name="hexpand">True</property><property name="xalign">0</property></object></child>
+<child><object class="GtkButton" id="focus"><property name="label">Search   Ctrl F</property><property name="relief">none</property><accelerator key="f" signal="clicked" modifiers="GDK_CONTROL_MASK"/></object></child>
+<child><object class="GtkButton" id="new"><property name="label">New   Ctrl N</property><property name="relief">none</property><accelerator key="n" signal="clicked" modifiers="GDK_CONTROL_MASK"/></object></child>
+<child><object class="GtkButton" id="quit"><property name="label">Save &amp; close</property><accelerator key="q" signal="clicked" modifiers="GDK_CONTROL_MASK"/></object></child>
+</object></child>
+</object></child></object></interface>

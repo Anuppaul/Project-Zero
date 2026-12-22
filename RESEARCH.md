@@ -1,5 +1,15 @@
 # Research profile
 
+## R8 · Native component reuse
+
+[Full paper and experiments](research/R8.md) · [PZ-004](experiments/PZ-004.md)
+
+Two related task boards reuse the same static component runtime. A 333-byte object reproduced the complete 24 KiB application. This is an incremental representation with a known template. No fresh model-speed or provider-cost claim follows.
+
+## R7 · Learned byte sequences
+
+The [local dictionary study](framework/dictionary/README.md) reconstructed all five images exactly. On the two held-out inputs, stored text costs moved in opposite directions. [Raw measurements](framework/dictionary/results.csv).
+
 ## Current priority · Application complexity
 
 [PZ3](experiments/PZ-003.md) extends direct machine-byte development to a stateful desktop editor. The primary questions concern working behavior, data integrity and recovery as application complexity increases. Token efficiency and generation time remain secondary. The earlier comparison protocol and evidence remain available below.

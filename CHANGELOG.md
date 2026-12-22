@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Published [PZ-004](experiments/PZ-004.md) with a 24 KiB direct GTK application, native exporter, second board, local MCP adapter, update and repair checks, [R8 paper](research/R8.md), screenshots and C comparison.
+- Preserved the [R7 dictionary lab](framework/dictionary/README.md) with its source lock and positive and negative measurements.
+
 - Recorded [PZ3 on Ubuntu 26.04](experiments/PZ-003.md#ubuntu-2604-desktop) with a [desktop screenshot](experiments/screenshots/pz3-ubuntu-26.04.webp), 14 matching checksums and bilingual rendering. Separated the 32 KiB ELF from the 813 kB download and 4,974 kB additional dependency space. Added a verification diagram, expandable steps and an executable size chart to the README.
 
 - Added [PZ3](pz3/README.md), a direct-byte GTK editor with three tabs, undo/redo, search and replacement, appearance controls and recoverable drafts. Replaced the prototype's native chooser with a focused path dialog. Added 20 [GUI checks](pz3/TESTS.md), screenshots and a reproducible hex image.

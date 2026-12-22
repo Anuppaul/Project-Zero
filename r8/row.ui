@@ -1,0 +1,7 @@
+<interface><object class="GtkBox" id="row"><property name="spacing">8</property><style><class name="taskrow"/></style>
+<child><object class="GtkCheckButton" id="done"><property name="tooltip-text">Mark complete</property></object></child>
+<child><object class="GtkEntry" id="task"><property name="max-length">110</property><property name="hexpand">True</property><property name="placeholder-text">Edit title</property></object></child>
+<child><object class="GtkEntry" id="due"><property name="max-length">10</property><property name="width-chars">11</property><property name="placeholder-text">YYYY-MM-DD</property></object></child>
+<child><object class="GtkComboBoxText" id="priority"><items><item>Normal</item><item>High</item><item>Low</item></items><property name="active">0</property></object></child>
+<child><object class="GtkButton" id="del"><property name="label">Delete</property><property name="tooltip-text">Remove this task</property></object></child>
+</object></interface>
