@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added experimental [R14](r14/) with native timer cancellation, coalesced dispatch, on-demand search models, icon cache invalidation, a short procfs reader and [two paired series](research/R14.md). R13 remains available. The final series showed higher median CPU and startup latency.
+
 - Added [R13](r13/), a direct-byte Resources build with one-time secondary page construction. [Paired results](research/R13.md) show a 444.79 ms median visible window and 2.937% median CPU. Included separate timing probes, layout checks and shortcut tests.
 
 - Added [R12](r12/), a direct-byte Resources build with persistent GTK rows, change checks for metrics and progress bars, fewer sensor probes and deferred history initialization. [Six pairs](research/R12.md) show lower median CPU and slower median startup. R11 remains unchanged.

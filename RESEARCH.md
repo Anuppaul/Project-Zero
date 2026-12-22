@@ -1,5 +1,11 @@
 # Research profile
 
+## R14 · Native event-driven runtime
+
+[Study](research/R14.md) · [Implementation](r14/) · [CPU trials](r14/run/summary.csv) · [Refresh and pause trace](r14/run/events.csv)
+
+The native dispatcher separates search from process scans and preserved a one-second refresh in the trace. Active Apps CPU reached a median of 1.937% versus 1.438% for R13 in the same session. This experiment missed the 1% target.
+
 ## R13 · Native startup optimization
 
 [Report](research/R13.md) · [Implementation](r13/) · [Production series](r13/run/summary.csv) · [Phase measurements](r13/run/phases.csv)

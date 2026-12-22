@@ -9,6 +9,18 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**R14 · Native event-driven runtime** [Experimental build](r14/) · [Study](research/R14.md) · [Event trace](r14/run/events.csv)
+
+| Active Apps · six pairs | R13 | R14 |
+|---|---:|---:|
+| Median CPU (one core) | 1.438% | 1.937% |
+| Median visible window | 373.54 ms | 496.86 ms |
+| Median PSS | 22.21 MiB | 22.23 MiB |
+| Median RSS | 23.69 MiB | 23.71 MiB |
+| Executable | 72,688 B | 74,660 B |
+
+R14 median CPU was 34.8% higher and median startup time was 33.0% higher than the paired R13 baseline. R14 opened in under 500 ms in 3/6 launches. No launch met both limits together. The 1% CPU target remains open. The one-second sampler stops during pause. Search filters the frozen list without a fresh process scan. These measurements use a fresh Debian/Xvfb session.
+
 **R13 · Native startup optimization** [Run R13](r13/) · [Study](research/R13.md) · [Raw measurements](r13/run/samples.csv)
 
 | Apps · six measured pairs | R12 | R13 | R13 result |
