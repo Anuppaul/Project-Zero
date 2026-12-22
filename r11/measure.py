@@ -32,7 +32,7 @@ with tempfile.TemporaryDirectory() as tmp, open('timings.csv','w') as file:
                 if exe=='resources' and n==4:
                     proc=Path('/proc')/str(p.pid)
                     xd('windowfocus',w)
-                    for page,y in [('overview',125),('processes',185),('paused',125)]:
+                    for page,y in [('apps',85),('processes',130),('processor',190),('paused',190)]:
                         xd('mousemove','--window',w,'70',str(y),'click','1')
                         if page=='paused': xd('key','F6')
                         time.sleep(2)

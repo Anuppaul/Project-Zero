@@ -4,7 +4,9 @@ A desktop resource monitor and a terminal report built from the [same native com
 
 [Research and measurements](../research/R11.md) · [Test results](results.txt) · [Desktop run](desktop.txt) · [All screenshots](evidence/) · [Authoring format](contract.txt)
 
-![Resources showing CPU and memory history, disk and network rates](evidence/dark.png)
+![Resources Apps page](evidence/groups.png)
+
+This revision follows the [Resources layout](https://apps.gnome.org/Resources/) with a split header, a live sidebar and a separate page for each metric. It uses the Project Zero GTK 3 runtime. Desktop decoration, fonts and icons depend on the local theme.
 
 ## Run on Ubuntu x86-64
 
@@ -21,14 +23,17 @@ The lab used Debian 13 and Xvfb. Ubuntu 26.04 desktop validation is still open. 
 
 | View | Controls and readings |
 |---|---|
-| [Overview](evidence/overview.png) | CPU and memory charts with up to 60 samples, logical CPU count, swap, uptime, root space and aggregate rates |
-| [Processes](evidence/processes.png) | Click column headings to sort by name, PID, RSS, threads, state or CPU. [Search](evidence/search.png) matches a process name substring |
-| [Storage](evidence/storage.png) | Cumulative MiB read and written by device and partition, omitting rows below 1 MiB in both directions |
-| [Network](evidence/network.png) | Cumulative receive and transmit MiB by interface, including loopback |
-| [Hardware](evidence/hardware.png) | NVIDIA device 0 via optional NVML, otherwise first readable DRM busy counter. First battery capacity and thermal zone reading, when available |
-| [Snapshots](evidence/snapshots.png) | Save aggregate readings, view latest 100, export CSV and reload after restart |
-| [CPU cores](evidence/cores.png) | Active time by Linux logical processor ID |
-| [App groups](evidence/groups.png) | Process names grouped with task counts, summed RSS, threads and CPU |
+| [Apps](evidence/groups.png) | Grouped process names, memory and CPU. App icons use the available theme. GPU attribution is unavailable and marked with a dash |
+| [Processes](evidence/processes.png) | Sort by name, PID, user, memory, processor, threads or state. The header search button or Ctrl+F opens [search](evidence/search.png) on both tables |
+| [Processor](evidence/overview.png) | CPU model, load history and uptime. The Logical CPUs switch opens [per-core readings](evidence/cores.png) |
+| [Memory](evidence/memory.png) | RAM utilization history, used memory and swap |
+| [GPU](evidence/hardware.png) | Optional NVIDIA device 0 via NVML or first DRM busy sensor and available thermal readings |
+| [Drive](evidence/storage.png) | Aggregate throughput, filesystem capacity and device totals. The sidebar bar shows root usage |
+| [Network](evidence/network.png) | Receive and send rates, combined rate history and per-interface totals, including loopback |
+| [Battery](evidence/battery.png) | First supported Linux battery capacity if available |
+| [Snapshots](evidence/snapshots.png) | Save readings through the header menu. Export up to 100 samples to CSV |
+
+Compared with Ubuntu Resources, the monitor groups tasks by process name and combines devices by category. End actions are disabled. GPU load is device-level only. The app refreshes rows each second, so pause before inspecting a selection. Charts use up to sixty samples. The Drive and Network plots normalize combined activity to the peak in that window. Use the figures for absolute rates.
 
 | Key | Action |
 |---|---|
@@ -71,9 +76,9 @@ xvfb-run -a -s '-screen 0 1200x850x24' python3 measure.py
 Tests need Bash, GNU coreutils, awk, grep, Xvfb, xauth, xdotool and ImageMagick import. The external observer uses Python 3 and the standard library. A US keyboard and default GTK sizing are assumed for the desktop test. The lab launched Xvfb directly with a TCP display. Timing includes display and observer overhead.
 
 <details>
-<summary>Light theme and process table</summary>
+<summary>Dark theme and process table</summary>
 
-![Light theme](evidence/overview.png)
+![Dark theme](evidence/dark.png)
 ![Processes sorted by resident memory](evidence/processes.png)
 
 </details>

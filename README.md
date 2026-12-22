@@ -11,13 +11,13 @@ Two calculators, a three-tab editor and a task board run on Linux x86-64. The ap
 
 **R11 · Resources for Linux** [Run the monitor](r11/README.md) · [Component library](r11/lib/README.md) · [Performance study](research/R11.md)
 
-[![R11 CPU and memory charts in dark mode](r11/evidence/dark.png)](r11/README.md)
+[![R11 Resources with the Apps table and live sidebar](r11/evidence/dark.png)](r11/README.md)
 
-| Desktop ELF | Terminal ELF | Overview median RSS | Processes CPU |
+| Desktop ELF | Terminal ELF | Apps median RSS | Processes CPU |
 |---:|---:|---:|---:|
-| 37,718 bytes | 7,861 bytes | 48.01 MiB | 12.51% of one core |
+| 67,144 bytes | 7,861 bytes | 53.39 MiB | 6.10% of one core |
 
-Measured on Debian 13 under Xvfb. [Light theme](r11/evidence/overview.png) · [Process table](r11/evidence/processes.png) · [All screenshots](r11/evidence/)
+Measured on Debian 13 under Xvfb. [Apps](r11/evidence/groups.png) · [Processor](r11/evidence/overview.png) · [Process table](r11/evidence/processes.png) · [All screenshots](r11/evidence/)
 
 **R10 · AI Native Application SDK** [Run locally](r10/README.md) · [Authoring contract](r10/contract.txt) · [Results](research/R10.md)
 
@@ -136,7 +136,7 @@ The command-line checks use the same installed libraries as the GUI.
 | [R8](#r8) | Can an existing AI reuse native components? | Two board variants, local SDK test and three-way comparison. |
 | [R9](#r9) | Can the runtime leave the board behind? | Two CLI and two GTK applications share a 4 KiB core. |
 | [R10](#r10) | Can local address resolution shorten AI output? | Three byte-identical comparisons with 5.0–72.4% fewer stored tokens. |
-| [R11](#r11) | How much does a live native GUI cost? | Shared components, eight views, SQLite persistence and measured CPU and RAM. |
+| [R11](#r11) | How much does a live native GUI cost? | Shared components, nine views, SQLite persistence and measured CPU and RAM. |
 
 R1 and R2 are navigation labels for the original PZ-001 and PZ-002 studies. **PZ3 is an application. R3 is the benchmark engine.** No general hosted-model speed or cost advantage has been demonstrated.
 
@@ -526,12 +526,13 @@ Offline o200k_base counts cover saved input text only. The SDK resolves names, b
 
 | View | CPU, one core | Median RSS KiB | Median PSS KiB |
 |---|---:|---:|---:|
-| Overview | 4.71% | 49,164 | 28,202 |
-| Processes | 12.51% | 54,552 | 33,568 |
-| Paused | 0.39% | 54,584 | 33,600 |
+| Apps | 4.01% | 54,672 | 33,666 |
+| Processes | 6.10% | 54,720 | 33,704 |
+| Processor | 3.98% | 54,772 | 33,746 |
+| Paused on Processor | 0.64% | 54,836 | 33,808 |
 
 <details>
-<summary>What is outside the 37,718-byte file?</summary>
+<summary>What is outside the 67,144-byte file?</summary>
 
 GTK 3, SQLite and libc are shared dependencies. The lab resolved 64 library and loader paths totaling 33,176,216 bytes on disk. Hardware sensors were unavailable in the test container. Physical Ubuntu validation remains open.
 

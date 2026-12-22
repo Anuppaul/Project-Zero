@@ -22,19 +22,27 @@ shot(){
 tab(){ xdotool mousemove --window "$w" 70 "$1" click 1 mousemove --window "$w" 998 61; }
 start
 sleep 4
-tab 185
-xdotool mousemove --window "$w" 660 199 click 1
+shot groups
+tab 130
+xdotool mousemove --window "$w" 704 72 click 1
 shot processes
-xdotool mousemove --window "$w" 820 104 click 1 type 'resources'
+xdotool key ctrl+f
+sleep .6
+xdotool type resources
 shot search
-xdotool key ctrl+a BackSpace
-tab 245; shot storage
-tab 310; shot network
-tab 370; shot hardware
-tab 495; shot cores
-tab 555; shot groups
-tab 125; shot overview
-xdotool key F7; shot dark
+xdotool key ctrl+f
+tab 254; shot memory
+tab 328; shot hardware
+tab 397; shot storage
+tab 462; shot network
+tab 532; shot battery
+tab 188; shot overview
+xdotool mousemove --window "$w" 1026 456 click 1
+shot cores
+xdotool mousemove --window "$w" 1026 456 click 1
+xdotool key F7
+sleep 4
+tab 85; shot dark
 xdotool key F6
 sleep 1
 xdotool key F9

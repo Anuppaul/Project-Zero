@@ -2,7 +2,9 @@
 
 ## Unreleased
 
-- Added [R11](r11/README.md), a native component library, desktop resources monitor, CLI report, extended byte resolver, SQLite snapshots, CSV export, [ten screenshots](r11/evidence/) and [resource measurements](research/R11.md).
+- Redesigned [Resources](r11/README.md) around Apps and Processes with a split header, live sidebar, per-metric views, Ctrl+F and [refreshed measurements](research/R11.md). The earlier dashboard and timings remain in [the original revision](https://github.com/Anuppaul/Project-Zero/tree/8222fb3b4f12bed1c86f47a3cd70d4bde83f56e3/r11).
+
+- Added [R11](r11/README.md), a native component library, desktop resources monitor, CLI report, extended byte resolver, SQLite snapshots, CSV export, [screenshots](r11/evidence/) and [resource measurements](research/R11.md).
 
 - Published [R10](r10/README.md) with a direct-byte SDK, three applications, [Tally screenshot](r10/tally.png), malformed input checks and [paired measurements](research/R10.md).
 

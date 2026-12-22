@@ -12,9 +12,9 @@ Use `../zero --contract` from this directory. A dot and two ASCII letters select
 | [system](system.z) | SY updates state and shifts CPU and memory histories. Requires base |
 | [io](io.z) | IO with EDI 0 for disk or 1 for network returns a GString and updates rates after SY. Requires base |
 | [cpu](cpu.z) | CP returns a GString for logical processors. PU takes PID in EDI and returns per-process CPU. Uses base and system symbols |
-| [plot](plot.z) | PG is a GTK draw callback. Tag 0 selects CPU and tag 1 selects memory. Uses Cairo paths and the two histories |
-| [process](process.z) | PS takes a GtkListStore and a search string. Reads visible /proc entries and updates the table and groups. Use GA before and GD after |
-| [groups](groups.z) | GA creates a name index, GB adds one row, GD writes aggregates to a GtkTextBuffer and releases the index |
+| [plot](plot.z) | PG is a GTK draw callback. Tags 0–3 select CPU, memory, aggregate disk and aggregate network. Rates scale to the largest value in their sample history |
+| [process](process.z) | PS takes a GtkListStore and a search string. Reads visible /proc entries and updates the table and groups. Use GA before and GD after. The GUI supplies UA for owner names and IC for icon selection |
+| [groups](groups.z) | GA creates a name index, GB adds one row, GD writes aggregates to the Apps GtkListStore and releases the index |
 | [sensors](sensors.z) | SE accepts a trusted format string with one integer index. Probes indices 0 through 15 and returns allocated text or Unavailable |
 | [gpu](gpu.z) | NV resolves NVML dynamically on first use and returns a formatted utilization reading or invokes SE |
 | [store](store.z) | DB opens the app database, DS saves the current sample, DL returns a GString of CSV rows. Handle lifetime is the process lifetime |
@@ -25,8 +25,8 @@ All entries use System V AMD64. The table and plot helpers are coupled to this d
 |---|---|
 | A | 64-bit fields in order: CPU %, memory %, root %, RAM used and total MiB, swap used and total MiB, root used and total MiB, RX, TX, read and write KiB/s, processor count, uptime seconds, sample number |
 | B | Previous counters and monotonic microseconds |
-| C–G | Parsing scratch and file buffers |
-| H, I | 60 unsigned 32-bit CPU and memory percentages |
+| C–G | CPU identification, parsing scratch and file buffers |
+| H, I, J, K | 60 unsigned 32-bit CPU and memory percentages |
 | L, M | Optional NVML pointers and transient group index |
 | O, P, Q, R | Current CPU ID, PID, process name and state |
 | T, U | Database path and handle |

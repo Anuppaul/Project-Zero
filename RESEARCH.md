@@ -4,7 +4,7 @@
 
 [Study](research/R11.md) · [Component map](r11/lib/README.md) · [Screenshots](r11/evidence/) · [Timing trace](r11/timings.csv)
 
-Two executables reuse four native component bodies. The desktop program occupies 37,718 bytes and used a median 49,164 KiB RSS on Overview in the Debian Xvfb lab. Processes consumed the most CPU in this run. Ubuntu hardware validation remains open.
+Two executables reuse four native component bodies. The desktop program occupies 67,144 bytes and used a median 54,672 KiB RSS on Apps in the Debian Xvfb lab. Ubuntu hardware validation remains open.
 
 ## R10 · Local address resolution
 

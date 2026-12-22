@@ -1,16 +1,25 @@
-:.cc "window#main {font-family: Sans; font-size: 14px;} 
-#top {padding: 16px 24px; border-bottom: 1px solid alpha(currentColor,0.12);}
-#cols {font: bold 14px monospace; padding-left:16px; color:#337af0;}
-#brand {font-weight: 800; font-size: 20px; letter-spacing: -0.5px;}
-#kicker {color:#3880ed; font-weight:800; font-size:12px; letter-spacing:1px;}
-#muted {opacity:0.74; font-size:13px;}
-notebook {border:none;} notebook > header {background:alpha(currentColor,0.03); border:none; padding:18px 10px;}
-notebook > header > tabs > tab {padding:13px 17px; margin:3px; border-radius:9px; min-width:122px; box-shadow:none;}
-notebook > header > tabs > tab:checked {background:#285ecc; color:white; font-weight:bold;}
-#card {background:alpha(currentColor,0.035); border:1px solid alpha(currentColor,0.13); border-radius:16px; padding:19px;}
-#title {font-size:24px; font-weight:800;}
-#metric {font-size:35px; font-weight:800;}
-#small {font-size:18px; font-weight:700;}
-#blue {color:#337af0; font-weight:800;} #green {color:#149974; font-weight:800;}
-button {padding:7px 13px; border-radius:8px;} #save {background:#285ecc; color:white; border:none; text-shadow:none;}
-treeview {padding:6px;} textview {font:14px monospace;}"00
+:.cc "window#main {font:14px Sans;}
+#head, headerbar {background-image:none; border:none; box-shadow:none; min-height:46px; padding:0 8px;}
+#head {padding:0; border-bottom:1px solid alpha(currentColor,0.13);}
+#sidebar, notebook > header {background:shade(@theme_bg_color,0.963); border-right:1px solid alpha(currentColor,0.13);}
+#bar, #actions {background:@theme_bg_color;}
+#heading, .title {font-weight:bold; font-size:15px;}
+notebook {border:none;}
+notebook > header {padding:5px 6px;}
+notebook > header > tabs > tab {min-width:209px; margin:1px 0; padding:3px 15px; border-radius:10px; box-shadow:none; color:@theme_fg_color; border:0;}
+notebook > header > tabs > tab:checked {background:alpha(currentColor,0.11);}
+notebook > header > tabs > tab:hover {background:alpha(currentColor,0.07);}
+#sub {font-size:12px; opacity:0.76;}
+progressbar trough,progressbar progress {min-height:5px; border:none; border-radius:4px; background-image:none;} progressbar trough {background:alpha(currentColor,0.13);}
+#procbar progress {background:#3584e4;} #membar progress {background:#d6467e;} #drivebar progress {background:#e59024;} #netbar progress {background:#23864c;}
+#actions {padding:8px 12px;border-top:1px solid alpha(currentColor,0.13);}
+button {border-radius:9px; padding:7px 12px; box-shadow:none; border:none; background:alpha(currentColor,0.07);}
+button.flat,headerbar button {background:transparent;} button:hover {background:alpha(currentColor,0.13);}
+headerbar button.titlebutton {background:alpha(currentColor,0.09); border-radius:50%; min-width:23px; min-height:23px; padding:0;}
+treeview {background:@theme_base_color; color:@theme_text_color; }
+treeview header button {border-radius:0; background:@theme_bg_color; border-right:1px solid alpha(currentColor,0.1); padding:5px 10px; font-size:13px; font-weight:bold; color:alpha(currentColor,0.72);}
+treeview:selected {background:@theme_selected_bg_color; color:@theme_selected_fg_color;}
+#stat {padding:14px 16px;} #section {font-size:16px; font-weight:bold;}
+#card {background:@theme_base_color; border-radius:14px; border:1px solid alpha(currentColor,0.1); padding:8px;}
+#cols,textview {font:14px monospace;} #cols {padding-left:16px;} #value,#muted {opacity:0.72;}
+"00
