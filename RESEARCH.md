@@ -1,5 +1,11 @@
 # Research profile
 
+## R11 · Native components and live telemetry
+
+[Study](research/R11.md) · [Component map](r11/lib/README.md) · [Screenshots](r11/evidence/) · [Timing trace](r11/timings.csv)
+
+Two executables reuse four native component bodies. The desktop program occupies 37,718 bytes and used a median 49,164 KiB RSS on Overview in the Debian Xvfb lab. Processes consumed the most CPU in this run. Ubuntu hardware validation remains open.
+
 ## R10 · Local address resolution
 
 [Study](research/R10.md) · [Contract](r10/contract.txt) · [Reproduction](r10/README.md)

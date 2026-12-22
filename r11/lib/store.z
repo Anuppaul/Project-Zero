@@ -1,0 +1,15 @@
+:.DB 53 >.ud 4889C7 BE@.Da 31D2 31C0 >.uf 4889C3 4889C7 BEC0010000 >.ue
+4889DF BE@.Db 31D2 31C0 >.uf 48890425&T 4889DF >.fr 488B3C25&T BE&U >.ua 85C0 0F85%.Dd BF@.Dc /.DX
+:.Dd 5B C3
+:.DX 4889FE 488B3C25&U 4885FF 0F84%.De 31D2 31C9 4531C0 FF2425@.ub
+:.De B801000000 C3
+:.DS 53 BB&A BF@.Df 488B33 488B5308 488B4B10 4C8B4348 4C8B4B50 31C0 >.pr 4889C3 4889C7 /.DX 50 50 4889DF >.fr 58 58 5B C3
+:.DL 53 BF@.Dk >.sg 4889C3 488B3C25&U 4885FF 0F84%.Dh BE@.Dg BA@.Di 4889D9 4531C0 >.ub
+:.Dh 4889D8 5B C3
+:.Di 4883EC08 FF7228 FF7220 4C8B4210 4C8B4A18 488B4A08 488B12 BE@.Dj 31C0 >.ap 4883C418 31C0 C3
+:.Da "project-zero"00 :.Db "resources.db"00
+:.Dc "CREATE TABLE IF NOT EXISTS samples(t INTEGER,cpu INTEGER,ram INTEGER,disk INTEGER,rx INTEGER,tx INTEGER)"00
+:.Df "INSERT INTO samples VALUES(strftime('%%s','now'),%lu,%lu,%lu,%lu,%lu)"00
+:.Dg "SELECT datetime(t,'unixepoch','localtime'),cpu,ram,disk,rx,tx FROM samples ORDER BY rowid DESC LIMIT 100"00
+:.Dj "%s,%s,%s,%s,%s,%s"0A00
+:.Dk "time_local,cpu_pct,ram_pct,root_pct,rx_KiB_s,tx_KiB_s"0A00

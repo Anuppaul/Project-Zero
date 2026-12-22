@@ -1,0 +1,29 @@
+Project Zero R11 | Linux x86-64 | zero <app.z >app
+Return one plain UTF-8 .z file, no Markdown, no comments. Trusted bytes only.
+Names are case-sensitive ASCII letters or a dot followed by two ASCII letters (.Ab). Separate tokens with whitespace
+or concatenate. Use these sections in order:
++Pdprintf;     import P (up to 47 printable non-space ASCII bytes)
+-Wwindow;      GTK object W (first must be root window)
+!BC5clicked;   object B, callback C, tag 5, signal clicked (35 bytes max)
+:E             define entry (required CLI, optional GTK)
+:A             define label A at current byte, forward references allowed
+31C0C3         literal x86-64 bytes, adjacent hex digits per byte
+"Text" 0A00    literal string, no escapes, add NUL explicitly
+@A             absolute u32 address of label or import/object slot
+%A             rel32 displacement to label from end of field
+&S             state address, 4096-byte page per letter, independent namespace
+>P             indirect call through import P
+$W             load object pointer W into RDI
+/C             direct call to native label C
+|<interface>   remaining bytes are GtkBuilder XML, SDK appends NUL
+No UI records in CLI. Max 256 records, 1 MiB input. Follow R9 ABI.md.
+CLI entry(argc,argv,state,imports) returns exit status in EAX.
+GTK entry(objects,imports,state,payload) returns zero to show the UI.
+System V AMD64. Align stack before calls. Never execute unreviewed output.
+Example CLI returning zero:
+:E 31C0 C3
+R11 adds .Ab extended names in all reference positions except state pages.
+Use :E for entry and &A through &Z or &a through &z for state.
+Order all imports before all objects, all events, then all native fragments.
+End with one | and literal GTK 3 XML for a graphical app. Only include one :E.
+R11 outputs require GTK 3, SQLite 3 and glibc 2.34+. See lib/README.md.

@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added [R11](r11/README.md), a native component library, desktop resources monitor, CLI report, extended byte resolver, SQLite snapshots, CSV export, [ten screenshots](r11/evidence/) and [resource measurements](research/R11.md).
+
 - Published [R10](r10/README.md) with a direct-byte SDK, three applications, [Tally screenshot](r10/tally.png), malformed input checks and [paired measurements](research/R10.md).
 
 - Added [R9](r9/README.md), the direct-byte PZ9A runtime and packer with raw and hex inputs, four standalone examples, [authoring instructions](r9/AUTHORING.md), integrity checks, screenshots and [research results](research/R9.md).

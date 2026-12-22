@@ -9,6 +9,16 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**R11 · Resources for Linux** [Run the monitor](r11/README.md) · [Component library](r11/lib/README.md) · [Performance study](research/R11.md)
+
+[![R11 CPU and memory charts in dark mode](r11/evidence/dark.png)](r11/README.md)
+
+| Desktop ELF | Terminal ELF | Overview median RSS | Processes CPU |
+|---:|---:|---:|---:|
+| 37,718 bytes | 7,861 bytes | 48.01 MiB | 12.51% of one core |
+
+Measured on Debian 13 under Xvfb. [Light theme](r11/evidence/overview.png) · [Process table](r11/evidence/processes.png) · [All screenshots](r11/evidence/)
+
 **R10 · AI Native Application SDK** [Run locally](r10/README.md) · [Authoring contract](r10/contract.txt) · [Results](research/R10.md)
 
 [![Tally session counter](r10/tally.png)](r10/tally.z)
@@ -126,6 +136,7 @@ The command-line checks use the same installed libraries as the GUI.
 | [R8](#r8) | Can an existing AI reuse native components? | Two board variants, local SDK test and three-way comparison. |
 | [R9](#r9) | Can the runtime leave the board behind? | Two CLI and two GTK applications share a 4 KiB core. |
 | [R10](#r10) | Can local address resolution shorten AI output? | Three byte-identical comparisons with 5.0–72.4% fewer stored tokens. |
+| [R11](#r11) | How much does a live native GUI cost? | Shared components, eight views, SQLite persistence and measured CPU and RAM. |
 
 R1 and R2 are navigation labels for the original PZ-001 and PZ-002 studies. **PZ3 is an application. R3 is the benchmark engine.** No general hosted-model speed or cost advantage has been demonstrated.
 
@@ -506,6 +517,25 @@ The 8 KiB native packer includes the 4 KiB runtime. Only the two ELF length word
 <summary>What did the experiment measure?</summary>
 
 Offline o200k_base counts cover saved input text only. The SDK resolves names, branches and event records. [90 paired packaging measurements](r10/times.csv) include process startup and output collection. They do not measure model generation. Two of three R10 medians were slower than R9.
+
+</details>
+
+## R11
+
+[Resources](r11/) · [Study](research/R11.md) · [Raw samples](r11/timings.csv) · [Rebuild checks](r11/results.txt)
+
+| View | CPU, one core | Median RSS KiB | Median PSS KiB |
+|---|---:|---:|---:|
+| Overview | 4.71% | 49,164 | 28,202 |
+| Processes | 12.51% | 54,552 | 33,568 |
+| Paused | 0.39% | 54,584 | 33,600 |
+
+<details>
+<summary>What is outside the 37,718-byte file?</summary>
+
+GTK 3, SQLite and libc are shared dependencies. The lab resolved 64 library and loader paths totaling 33,176,216 bytes on disk. Hardware sensors were unavailable in the test container. Physical Ubuntu validation remains open.
+
+![Live process list](r11/evidence/processes.png)
 
 </details>
 
