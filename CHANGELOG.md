@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Recorded the [PZ-001 Ubuntu 26.04 desktop test](experiments/PZ-001.md#ubuntu-2604-desktop-test) on 22 December 2026. The tester confirmed GUI operation, all four checksums matched and all 127 terminal cases passed. [View screenshot](experiments/screenshots/pz-001-ubuntu-26.04.webp).
+
 - Implemented R3 automated paired trials with provider usage, correction logs, isolated GUI validation, resumable records and comparative reports. Live trials remain pending.
 
 - Published the seven-stage roadmap, research design, prospective prompts and experiment record.

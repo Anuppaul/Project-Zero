@@ -12,6 +12,14 @@ Project Zero studies the cost of producing software. The first specimen is a nat
 
 Report improvements separately. Faster generation with more tokens is a trade-off. A lower pass rate requires explicit qualification. The size of an ELF file gives no measurement of model usage.
 
+## Desktop validation
+
+The [Ubuntu 26.04 desktop test](experiments/PZ-001.md#ubuntu-2604-desktop-test) reproduced the calculator's behavior outside the Ubuntu 24.04 CI environment. The tester confirmed GUI operation manually. The automated check verified byte identity and passed all 127 terminal cases.
+
+![PZ-001 on Ubuntu 26.04 with two empty inputs, Add and Clear buttons, and the initial result label](experiments/screenshots/pz-001-ubuntu-26.04.webp)
+
+The screenshot shows the initial window. The terminal transcript records the sum of 25 and 15. This run evaluated an existing executable, so it contributes no observations to the R4 comparison of generation time and token consumption.
+
 ## Scope and limitations
 
 The direct arm supplies all file bytes including loader metadata. The operating system and existing libraries provide loading and widgets. An independent verifier may inspect bytes and run tests. An instruction generator, address fixer or prebuilt executable template changes the experiment and must be evaluated separately.

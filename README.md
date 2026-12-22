@@ -11,6 +11,12 @@ Can the same AI deliver a working desktop app with fewer tokens and in less time
 
 **PZ-001** is a 2,560-byte Linux x86-64 addition calculator. It opens a GTK 3 window and supports a terminal check. [The first CI run](https://github.com/Anuppaul/Project-Zero/actions/runs/50976837604) passed 127 terminal cases and a GUI smoke test. **Token savings and generation speed remain unmeasured.** The [R3 automated benchmark engine](benchmarks/README.md#automated-r3-engine) is implemented for prospective paired trials.
 
+## PZ-001 on Ubuntu 26.04
+
+![PZ-001 on Ubuntu 26.04 with two empty inputs, Add and Clear buttons, and the initial result label](experiments/screenshots/pz-001-ubuntu-26.04.webp)
+
+A desktop tester confirmed that the GTK window opened and addition worked. The terminal returned `Result: 40` for `25 15`. All four checksums matched and **127 of 127 terminal cases passed**. [View the desktop test record](experiments/PZ-001.md#ubuntu-2604-desktop-test).
+
 ## Roadmap
 
 | Stage | Research milestone | Status |
