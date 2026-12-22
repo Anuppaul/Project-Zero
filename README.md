@@ -9,7 +9,7 @@
 
 Can the same AI deliver a working desktop app with fewer tokens and in less time by writing executable bytes directly?
 
-**PZ-001** is a 2,560-byte Linux x86-64 addition calculator. It opens a GTK 3 window and supports a terminal check. [The first CI run](https://github.com/Anuppaul/Project-Zero/actions/runs/50976837604) passed 127 terminal cases and a GUI smoke test. **Token savings and generation speed remain unmeasured.** The [R3 automated benchmark engine](benchmarks/README.md#automated-r3-engine) is implemented for prospective paired trials.
+**PZ-001** is a 2,560-byte Linux x86-64 addition calculator. It opens a GTK 3 window and supports a terminal check. [The first CI run](https://github.com/Anuppaul/Project-Zero/actions/runs/50976837604) passed 127 terminal cases and a GUI smoke test. **A general hosted-model token and speed advantage remains unproven.** The [R3 automated benchmark engine](benchmarks/README.md#automated-r3-engine) is implemented for prospective paired trials.
 
 ## Run PZ-002 · Four-operation calculator
 
@@ -54,6 +54,22 @@ These IDs are specific to PZN1. Sending the packed copy stream as Base64 still c
 ![PZ-001 on Ubuntu 26.04 with two empty inputs, Add and Clear buttons, and the initial result label](experiments/screenshots/pz-001-ubuntu-26.04.webp)
 
 A desktop tester confirmed that the GTK window opened and addition worked. The terminal returned `Result: 40` for `25 15`. All four checksums matched and **127 of 127 terminal cases passed**. [View the desktop test record](experiments/PZ-001.md#ubuntu-2604-desktop-test).
+
+## Active direction — Universal Binary Generation Framework
+
+Neural model training is paused, not canceled. [R1–R5 historical evidence](research/evidence/README.md) remains available, including negative and inconclusive results. The next phase will attach a portable binary-generation protocol to existing AI systems (ChatGPT, Codex, Claude, or suitable APIs); the model must supply complete native machine-code bytes, not conventional application source. No R6 host integration is claimed yet.
+
+| Selected research evidence | C | Direct binary |
+|---|---:|---:|
+| PZ-002 executable size | 18,040 B | 6,144 B |
+| R4-A offline o200k tokens | 1,949 | 4,711 (hex) |
+| R4-H known-target reproduction tokens | 1,382 | 1,135 |
+| R4-J distinct successful apps | 6/7 | 6/7 |
+| R5 bounded held-out app success | 6/12 | 12/12 |
+| R5 matched successful payload + EOS | 432 | 426 |
+| R5 matched median inference | 0.7130 ms | 0.5969 ms |
+
+The rows measure different experiments and are not interchangeable. [Full evidence and limitations](research/evidence/README.md) · [New framework direction](framework/README.md).
 
 ## Roadmap
 
@@ -119,6 +135,6 @@ Inspect the sectionless file with `readelf -l -d pz001/calculator` and `objdump 
 
 ## Licensing and participation
 
-[Apache-2.0](LICENSE) covers software. [CC BY 4.0](licenses/CC-BY-4.0.txt) covers new research documents and prompts. [CC0 1.0](licenses/CC0-1.0.txt) applies to designated original data. Read the [license map](licenses/README.md) for prior material, exceptions and branding. The paired generation study has no measured dataset yet.
+[Apache-2.0](LICENSE) covers software. [CC BY 4.0](licenses/CC-BY-4.0.txt) covers new research documents and prompts. [CC0 1.0](licenses/CC0-1.0.txt) applies to designated original data. Read the [license map](licenses/README.md) for prior material, exceptions and branding. Historical experiments and their measured data are preserved in the research evidence index; a complete hosted-model matched study remains open.
 
 [How to contribute](CONTRIBUTING.md) · [Security](SECURITY.md) · [Notice](NOTICE) · [Citation](CITATION.cff)

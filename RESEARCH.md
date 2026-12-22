@@ -53,3 +53,8 @@ The direct arm supplies all file bytes including loader metadata. The operating 
 [PZ-001](experiments/PZ-001.md) demonstrates a working artifact. Its development was exploratory. There is no complete token trace, comparative result, claim of priority or evidence of generalization to other models or platforms.
 
 [Study design](METHODOLOGY.md) · [Publication policy](research/README.md) · [Roadmap](ROADMAP.md)
+
+
+## Active research decision — 2026-12-22
+
+Pause new neural model training (R5); retain all checkpoints, data, successes and failures. R6 will test a [universal binary generation framework](framework/README.md) attached to existing model hosts. [Historical evidence index](research/evidence/README.md) documents what each study can and cannot establish. General-purpose model capability and hosted token/speed advantages remain unproven.

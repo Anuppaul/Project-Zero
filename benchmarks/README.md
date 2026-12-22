@@ -104,3 +104,8 @@ this export. The public repository's workflow artifacts may be downloadable
 by readers. Enable the optional raw upload only when disclosure of the public
 calculator task and generated responses is intended; otherwise run locally to
 retain the complete private evidence.
+
+
+## Historical R4–R5 benchmarks and next direction
+
+See the [evidence index](../research/evidence/README.md) for frozen original archives and raw measurements. Different tasks, models and token formats are not interchangeable. The [R6 framework](../framework/README.md) will measure existing AI provider usage separately from representation IDs.

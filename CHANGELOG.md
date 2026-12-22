@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Archived R4-B through R5 original reproduction bundles, reports, raw CSVs, GUI evidence, cloud pilot and superseded R4-J run, with checksums. Preserved existing early-stage evidence.
+- Paused new neural model training without canceling the research; adopted the R6 Universal Binary Generation Framework design (implementation pending).
+
 - Added the [PZN1 binary-native tokenizer](benchmarks/native/README.md), reversible CLI, benchmark snapshots and restored calculator tests on 22 December 2026. PZ-002 used 1,761 static IDs or 1,248 copy IDs. Base64 transport of the packed copy stream used 2,468 o200k_base tokens.
 
 - Published [R4-A offline counts](benchmarks/r4a/README.md) on 22 December 2026 with a [counter](benchmarks/r4a/count.py), [CSV snapshot](benchmarks/r4a/results.csv) and regression tests. PZ-002 editable hex used 4,711 o200k_base tokens against 1,949 for C source plus header.

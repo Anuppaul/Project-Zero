@@ -1,0 +1,16 @@
+app,ops,c_tokens,c_canonical,c_ms,c_passed,pzn1_tokens,pzn1_canonical,pzn1_ms,pzn1_passed,pzn1_faster
+slug,lower untab dash emit,77,77,1.886752,32,88,80,2.149289,32,16
+public-log,drop_cr mask_digits upper emit,75,75,2.206586,32,88,80,2.090002,32,12
+initials,capitals lower emit,63,63,1.42687,32,83,73,2.135778,32,8
+compact-id,drop_space drop_dash upper emit,73,73,1.541605,32,88,76,1.963896,32,9
+hide-letters,upper mask_caps emit,64,64,1.398692,32,83,76,1.954845,32,11
+clean-text,untab printable lower emit,76,76,1.523721,32,88,80,2.15839,32,12
+digit-count,digits count,55,55,1.556984,32,94,87,2.317028,32,8
+letter-count,letters count,64,64,1.537276,32,97,90,2.266319,32,5
+non-space-bytes,untab drop_space count,67,67,1.64607,32,99,92,2.356683,32,9
+printable-count,printable count,55,55,1.257072,32,94,87,2.171436,32,4
+numeric-byte-sum,digits sum,57,57,1.358156,32,94,87,2.286001,32,6
+casefold-letter-sum,letters lower sum,79,79,2.079693,32,102,97,2.551899,32,8
+unix-byte-sum,drop_cr sum,56,56,1.179787,32,94,87,2.015398,32,5
+compact-sum,untab drop_space drop_lf sum,80,80,2.010585,32,104,95,2.703858,32,10
+capitals-sum,capitals sum,57,57,1.099216,32,94,87,1.972919,32,3

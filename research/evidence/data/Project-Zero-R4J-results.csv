@@ -1,0 +1,15 @@
+task,arm,output_ids,grammar_nodes,native_packet_tokens,candidates,median_generation_ns,median_search_ns,median_emit_ns,median_decode_ns,compiler_ns,file_bytes,passed,total,status
+gray_encode,c,71,4,,1371,8685763.0,8327802.0,133900.5,23339.0,172477739,14480,144,144,pass
+gray_encode,native,70,4,4,1371,8537535.5,7192889.0,842800.0,40616.5,,230,144,144,pass
+isolate_lowest_set_bit,c,70,4,,1366,10538964.0,10407898.5,136351.0,24105.5,143369299,14480,144,144,pass
+isolate_lowest_set_bit,native,70,4,4,1366,10779861.5,9363363.5,1100438.5,43401.0,,230,144,144,pass
+clear_lowest_set_bit,c,71,5,,9746,75994111.0,75848393.0,169082.0,23609.5,67880885,14480,144,144,pass
+clear_lowest_set_bit,native,71,5,5,9746,76639175.5,75416282.5,1095519.0,45415.0,,234,144,144,pass
+bitwise_difference,c,70,4,,1408,8250491.5,7940716.0,145072.0,22787.5,90201506,14480,144,144,pass
+bitwise_difference,native,70,4,4,1408,8988861.0,7951651.5,1033096.5,41312.0,,230,144,144,pass
+wrapped_half_sum,c,70,4,,1231,6919767.0,6790700.0,138730.5,23153.5,132915855,14480,144,144,pass
+wrapped_half_sum,native,70,4,4,1231,7657876.0,6580180.0,940708.5,41873.5,,230,144,144,pass
+mask_mismatching_high_bytes,c,71,4,,1251,11090370.5,10961133.5,141651.0,22978.0,100237799,14480,144,144,pass
+mask_mismatching_high_bytes,native,70,4,4,1251,12180383.0,10502918.0,1305222.0,44047.5,,231,144,144,pass
+integer_remainder_7,c,,,,18682,169943001.5,169943001.5,0.0,0.0,,,0,144,budget_exhausted
+integer_remainder_7,native,,,,18682,158214841.0,158214841.0,0.0,0.0,,,0,144,budget_exhausted

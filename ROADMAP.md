@@ -2,6 +2,10 @@
 
 [Research question](RESEARCH.md) · [Protocol](METHODOLOGY.md) · [Evidence](experiments/PZ-001.md)
 
+## Active research direction — R6
+
+[Universal Binary Generation Framework roadmap](framework/README.md). R5 neural training is paused, not withdrawn; [all historical evidence](research/evidence/README.md) is retained. R6-A protocol design/attachment is next, followed by native encoding, generation, validation, and fair existing-model comparisons. Previous PZ application milestones remain valid workloads.
+
 ## PZ-001 · Addition calculator — working prototype
 
 - [x] Emit an x86-64 ELF directly as literal bytes.
