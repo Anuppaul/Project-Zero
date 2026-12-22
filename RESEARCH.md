@@ -4,6 +4,18 @@
 
 [PZ3](experiments/PZ-003.md) extends direct machine-byte development to a stateful desktop editor. The primary questions concern working behavior, data integrity and recovery as application complexity increases. Token efficiency and generation time remain secondary. The earlier comparison protocol and evidence remain available below.
 
+### PZ3 on Ubuntu 26.04
+
+[Desktop evidence](experiments/PZ-003.md#ubuntu-2604-desktop) from 22 December 2026 verifies 14 file checksums, application launch and bilingual rendering. The [screenshot](experiments/screenshots/pz3-ubuntu-26.04.webp) documents the visible UI. The separate 20-check functional suite ran under Debian 13 with Xvfb.
+
+| Resource | Measurement |
+|---|---:|
+| Executable file alone | 32,768 bytes (32 KiB) |
+| Dependency download | 813 kB |
+| Incremental dependency disk space estimated by APT | 4,974 kB |
+
+Report these independently. The installed footprint depends on the starting system. This run measured neither the full library set nor resident memory.
+
 ## Earlier research question
 
 **Can an AI model deliver the same working desktop application with fewer total tokens and in less time by writing executable bytes directly?**

@@ -18,15 +18,68 @@ How far can AI take a desktop application by writing native executable bytes dir
 | Executable | 32,768 bytes, Linux x86-64, dynamically linked to GtkSourceView 4 and libc |
 | Editing | Three tabs, UTF-8, undo/redo, find and replace, font and zoom controls, line numbers, dark and light themes |
 | File handling | Direct path Open and Save As, overwrite checks, separate recovery drafts |
-| Evidence | 20 passing GUI checks on Debian 13 under Xvfb. Ubuntu verification pending. |
+| Ubuntu desktop | 14/14 checksums matched. PZ3 opened a bilingual document on Ubuntu 26.04. |
+| Automated tests | [20 GUI checks](pz3/results.txt) passed on Debian 13 with Xvfb. |
 
-![PZ3 editing Bengali and English](pz3/preview.png)
+![Ubuntu 26.04 desktop with field-notes.txt open in PZ3, showing Bengali and English in dark mode](experiments/screenshots/pz3-ubuntu-26.04.webp)
+
+### What took up space?
+
+| Measurement | Size | Scope |
+|---|---:|---|
+| PZ3 executable | **32 KiB** | 32,768 bytes for the ELF file alone |
+| Dependency download | 813 kB | Compressed packages fetched by APT |
+| Additional dependency disk space | **4,974 kB** | APT estimate for two newly installed GtkSourceView packages |
+
+The download and disk figures describe the same packages at different stages. Already installed libraries are excluded. [See the Ubuntu evidence](experiments/PZ-003.md#ubuntu-2604-desktop).
+
+### How the desktop run was verified
+
+```mermaid
+flowchart LR
+    A["Install GtkSourceView 4"] --> B["Verify 14 files"]
+    B --> C["Launch PZ3"]
+    C --> D["Inspect Bengali and English text"]
+```
+
+<details>
+<summary>Run the same check on Ubuntu and inspect the evidence</summary>
+
+From the project root, install the runtime if needed and open the fixture.
 
 ```sh
+sudo apt install libgtksourceview-4-0
 cd pz3
 sha256sum -c SHA256SUMS
 ./pz3 field-notes.txt
 ```
+
+[Terminal excerpt](experiments/pz3-ubuntu-26.04.txt) · [Full screenshot](experiments/screenshots/pz3-ubuntu-26.04.webp) · [Debian test procedure](pz3/TESTS.md)
+
+The Ubuntu run establishes installation, integrity and rendering. Save As, undo/redo, replacement and crash recovery still need Ubuntu functional tests.
+
+</details>
+
+<details>
+<summary>Compare executable sizes across all three applications</summary>
+
+```mermaid
+xychart-beta
+    title "Linux x86-64 executable size"
+    x-axis ["PZ-001", "PZ-002", "PZ3"]
+    y-axis "KiB" 0 --> 32
+    bar [2.5, 6, 32]
+```
+
+| Application | Bytes | KiB |
+|---|---:|---:|
+| [Addition calculator](experiments/PZ-001.md) | 2,560 | 2.5 |
+| [Four-operation calculator](experiments/PZ-002.md) | 6,144 | 6 |
+| [PZ3 editor](experiments/PZ-003.md) | 32,768 | 32 |
+
+All three measurements exclude shared libraries. The applications have different features, so this chart compares file sizes only.
+
+</details>
 
 ## Earlier applications
 
@@ -104,7 +157,7 @@ The rows measure different experiments and are not interchangeable. [Full eviden
 | --- | --- | --- |
 | PZ-001 | Addition calculator | Working prototype · paired study pending |
 | PZ-002 | Four-operation calculator | Working prototype · paired study pending |
-| PZ-003 | [PZ3 native text editor](pz3/README.md) | Experimental build tested under Xvfb |
+| PZ-003 | [PZ3 native text editor](pz3/README.md) | Ubuntu 26.04 launch verified · 20 Debian GUI checks |
 | PZ-004 | Reusable UI components | Planned |
 | PZ-005 | Direct binary maintenance | Planned |
 | PZ-006 | Larger application | Planned |

@@ -32,7 +32,7 @@ The current build establishes feasibility on one platform. The comparative study
 
 | ID | Deliverable | Evidence needed to finish |
 | --- | --- | --- |
-| PZ-003 | [PZ3 native text editor](pz3/README.md) | [20 checks passed](pz3/TESTS.md) under Xvfb. Next verify Ubuntu 26.04 and Wayland behavior. |
+| PZ-003 | [PZ3 native text editor](pz3/README.md) | [20 checks passed](pz3/TESTS.md) under Xvfb. [Ubuntu 26.04 launch verified](experiments/PZ-003.md#ubuntu-2604-desktop). Next test editing and recovery on Ubuntu and record the display protocol. |
 | PZ-004 | Reusable native UI components | Reuse controls across two applications. Report the cost of creating and reusing each component separately. |
 | PZ-005 | Direct binary maintenance | Fix a recorded defect and add a feature through byte edits. Publish before and after hashes, diffs, regressions and repair costs. |
 | PZ-006 | Larger application | Freeze a multi-window workload with persistent state and compare correctness, resource use and generation costs across sizes. |

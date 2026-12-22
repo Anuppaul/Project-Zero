@@ -1,6 +1,6 @@
 # PZ3 desktop verification · 2026-12-22
 
-Debian 13 x86-64, GTK 3, GtkSourceView 4, Xvfb at 1200×850, xdotool, memory GSettings backend and a temporary home. Both test processes exited successfully. [Raw output](results.txt) contains 20 passing checks. Ubuntu 26.04 and a physical Wayland session remain unverified.
+Debian 13 x86-64, GTK 3, GtkSourceView 4, Xvfb at 1200×850, xdotool, memory GSettings backend and a temporary home. Both test processes exited successfully. [Raw output](results.txt) contains 20 passing checks. A separate [Ubuntu 26.04 desktop run](../experiments/PZ-003.md#ubuntu-2604-desktop) verified installation, 14 checksums, launch and bilingual rendering. The full suite and Wayland behavior remain unverified on Ubuntu.
 
 | Scenario | Observed result |
 |---|---|
