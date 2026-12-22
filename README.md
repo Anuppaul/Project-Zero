@@ -11,6 +11,20 @@ Can the same AI deliver a working desktop app with fewer tokens and in less time
 
 **PZ-001** is a 2,560-byte Linux x86-64 addition calculator. It opens a GTK 3 window and supports a terminal check. [The first CI run](https://github.com/Anuppaul/Project-Zero/actions/runs/50976837604) passed 127 terminal cases and a GUI smoke test. **Token savings and generation speed remain unmeasured.** The [R3 automated benchmark engine](benchmarks/README.md#automated-r3-engine) is implemented for prospective paired trials.
 
+## Run PZ-002 · Four-operation calculator
+
+**PZ-002** is a 6,144-byte Linux x86-64 executable with a 20-button GTK 3 keypad, a pending operation line and keyboard input. It handles addition, subtraction, multiplication, division, decimals, sign changes and percentages.
+
+Use a test desktop with GTK 3 and glibc 2.34+ installed. From the repository root run
+
+```sh
+sha256sum -c SHA256SUMS && ./pz002/calculator
+```
+
+Press Enter for equals, Backspace to correct an entry or Escape to clear. Operations run left to right. To replay keys without a display, run `./pz002/calculator '7/2='` for `3.5`.
+
+[Ubuntu 24.04 CI](https://github.com/Anuppaul/Project-Zero/actions/runs/50986934735) passed 430 terminal sequences and GTK button, error recovery and keyboard checks under Xvfb. See the [PZ-002 experiment](experiments/PZ-002.md) for rounding, limitations and the [editable bytes](pz002/calculator.hex).
+
 ## PZ-001 on Ubuntu 26.04
 
 ![PZ-001 on Ubuntu 26.04 with two empty inputs, Add and Clear buttons, and the initial result label](experiments/screenshots/pz-001-ubuntu-26.04.webp)
@@ -22,7 +36,7 @@ A desktop tester confirmed that the GTK window opened and addition worked. The t
 | Stage | Research milestone | Status |
 | --- | --- | --- |
 | PZ-001 | Addition calculator | Working prototype · paired study pending |
-| PZ-002 | Four-operation calculator | Planned |
+| PZ-002 | Four-operation calculator | Working prototype · paired study pending |
 | PZ-003 | Native text editor | Planned |
 | PZ-004 | Reusable UI components | Planned |
 | PZ-005 | Direct binary maintenance | Planned |
@@ -49,7 +63,7 @@ For a display-free check, pass exactly two arguments. This uses the same parser 
 python3 tests/check.py
 ```
 
-## How the executable was made
+## How the PZ-001 executable was made
 
 [calculator.hex](pz001/calculator.hex) is the editable byte image. Each line gives a hexadecimal file offset and literal bytes. Gaps are zero bytes. The ELF header, program headers, relocation, instructions, branch offsets and data addresses were specified directly. A byte writer copied the bytes, and a hex dump utility encoded API names. Disassembly and test runs informed manual byte corrections. No application source, assembler, compiler or build-time linker was used for this artifact.
 
@@ -70,6 +84,7 @@ Inspect the sectionless file with `readelf -l -d pz001/calculator` and `objdump 
 
 | Area | Contents |
 | --- | --- |
+| [PZ-002 binary](binary/pz002) · [machine code](machine-code/pz002.hex) · [pz002](pz002/) | Four-operation calculator and editable byte image |
 | [binary](binary/pz001) · [machine-code](machine-code/pz001.hex) · [pz001](pz001/) | Executable, editable byte image and original paths checked for parity |
 | [architecture](architecture/) · [ui](ui/) | ELF layout, memory map and interaction contract |
 | [research](research/) · [prompts](prompts/) · [experiments](experiments/) | Publication policy, prospective tasks and recorded findings |

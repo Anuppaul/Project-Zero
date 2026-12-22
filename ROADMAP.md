@@ -14,11 +14,16 @@
 
 The current build establishes feasibility on one platform. The comparative study is still open. Publish a negative result if either method loses.
 
+## PZ-002 · Four-operation calculator — working prototype
+
+- [x] Implement a [native calculator](experiments/PZ-002.md) with a keypad and keyboard input.
+- [x] Verify signed results, zero division, rounding, overflow and recovery in [CI](https://github.com/Anuppaul/Project-Zero/actions/runs/50986934735).
+- [ ] Freeze a matching source-generation task and repeat the paired comparison.
+
 ## Planned experiments
 
 | ID | Deliverable | Evidence needed to finish |
 | --- | --- | --- |
-| PZ-002 | Four-operation calculator | Test signed results, division by zero, rounding rules and overflow. Repeat the comparison with the larger task. |
 | PZ-003 | Native text editor | Open, edit and save UTF-8 fixtures. Verify byte round trips, cancelled writes and recovery from invalid paths. |
 | PZ-004 | Reusable native UI components | Reuse controls across two applications. Report the cost of creating and reusing each component separately. |
 | PZ-005 | Direct binary maintenance | Fix a recorded defect and add a feature through byte edits. Publish before and after hashes, diffs, regressions and repair costs. |

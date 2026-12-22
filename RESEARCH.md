@@ -20,6 +20,10 @@ The [Ubuntu 26.04 desktop test](experiments/PZ-001.md#ubuntu-2604-desktop-test) 
 
 The screenshot shows the initial window. The terminal transcript records the sum of 25 and 15. This run evaluated an existing executable, so it contributes no observations to the R4 comparison of generation time and token consumption.
 
+## Four-operation calculator
+
+[PZ-002](experiments/PZ-002.md) extends the first prototype with a stateful keypad and binary64 arithmetic. [Ubuntu 24.04 CI](https://github.com/Anuppaul/Project-Zero/actions/runs/50986934735) verified 430 terminal sequences and exercised the GTK interface under Xvfb. PZ-002 reused PZ-001 loader work. Both artifacts remain outside the prospective paired trials.
+
 ## Scope and limitations
 
 The direct arm supplies all file bytes including loader metadata. The operating system and existing libraries provide loading and widgets. An independent verifier may inspect bytes and run tests. An instruction generator, address fixer or prebuilt executable template changes the experiment and must be evaluated separately.
