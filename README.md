@@ -1,189 +1,135 @@
 <p align="center">
-  <img src="brand/readme-logo.png" width="192" alt="Project Zero — black slashed zero">
+  <img src="brand/readme-logo.png" width="126" alt="Project Zero slashed zero">
 </p>
 <h1 align="center">Project Zero</h1>
-<p align="center"><strong>Direct AI generation of native executables</strong></p>
+<p align="center"><strong>How far can AI go by writing executable bytes directly?</strong></p>
 <p align="center">
-  <a href="ROADMAP.md">Roadmap</a> · <a href="RESEARCH.md">Research</a> · <a href="REPRODUCIBILITY.md">Reproduce</a> · <a href="licenses/README.md">Licenses</a> · <a href="CITATION.cff">Cite</a>
+  <a href="#applications">Applications</a> · <a href="#run">Run locally</a> · <a href="#studies">Research map</a> · <a href="research/evidence/README.md">Evidence archive</a> · <a href="ROADMAP.md">Roadmap</a> · <a href="CITATION.cff">Cite</a>
 </p>
 
-How far can AI take a desktop application by writing native executable bytes directly? Generation time and token cost are secondary measurements.
+Two calculators and a three-tab editor run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
-## PZ3 · Native text editor
+[![PZ3 editing Bengali and English on Ubuntu 26.04](experiments/screenshots/pz3-ubuntu-26.04.webp)](experiments/PZ-003.md#ubuntu-2604-desktop)
 
-[Run PZ3](pz3/README.md) · [Test report](pz3/TESTS.md) · [Experiment](experiments/PZ-003.md)
+**PZ3 on Ubuntu 26.04** · 14 files verified · Bilingual document opened · [View the terminal record](experiments/pz3-ubuntu-26.04.txt)
 
-| Item | Result |
-|---|---|
-| Executable | 32,768 bytes, Linux x86-64, dynamically linked to GtkSourceView 4 and libc |
-| Editing | Three tabs, UTF-8, undo/redo, find and replace, font and zoom controls, line numbers, dark and light themes |
-| File handling | Direct path Open and Save As, overwrite checks, separate recovery drafts |
-| Ubuntu desktop | 14/14 checksums matched. PZ3 opened a bilingual document on Ubuntu 26.04. |
-| Automated tests | [20 GUI checks](pz3/results.txt) passed on Debian 13 with Xvfb. |
+## Applications
 
-![Ubuntu 26.04 desktop with field-notes.txt open in PZ3, showing Bengali and English in dark mode](experiments/screenshots/pz3-ubuntu-26.04.webp)
+![ELF sizes in KiB for PZ-001, PZ-002 and PZ3 are 2.5, 6 and 32](research/figures/apps.svg)
 
-### What took up space?
-
-| Measurement | Size | Scope |
+| Application | ELF bytes | What has been verified |
 |---|---:|---|
-| PZ3 executable | **32 KiB** | 32,768 bytes for the ELF file alone |
-| Dependency download | 813 kB | Compressed packages fetched by APT |
-| Additional dependency disk space | **4,974 kB** | APT estimate for two newly installed GtkSourceView packages |
+| [PZ-001 · Addition](experiments/PZ-001.md) | 2,560 | 127 terminal cases and desktop addition |
+| [PZ-002 · Calculator](experiments/PZ-002.md) | 6,144 | 430 keypad sequences, GTK controls and keyboard input |
+| [PZ3 · Text editor](pz3/README.md) | 32,768 | 20 GUI checks under Debian Xvfb, plus Ubuntu installation and launch |
 
-The download and disk figures describe the same packages at different stages. Already installed libraries are excluded. [See the Ubuntu evidence](experiments/PZ-003.md#ubuntu-2604-desktop).
+File sizes exclude shared libraries. The three programs do different work. A smaller executable alone says little about the time or tokens needed to generate it.
 
-### How the desktop run was verified
+<details>
+<summary><strong>PZ3</strong> · Explore the editor, dependency footprint and recovery tests</summary>
+
+| [Light theme](pz3/light.png) | [Save As](pz3/save-as.png) |
+|---|---|
+| ![Light theme](pz3/light.png) | ![Path dialog](pz3/save-as.png) |
+
+Each tab has its own document and edit history. The editor supports search, replacement, undo, redo, fonts, zoom and line numbers. Changed text is cached as plaintext drafts every three seconds when recovery is enabled. Use copies of non-sensitive files.
+
+| Ubuntu measurement | Size | What was measured |
+|---|---:|---|
+| Editor | **32 KiB** | Executable alone |
+| Download | 813 kB | Two GtkSourceView packages |
+| Additional dependency space | **4,974 kB** | APT estimate for installing those packages |
+
+Download and installed sizes describe the same packages at different stages. Existing libraries were excluded. Total runtime footprint remains unknown.
 
 ```mermaid
 flowchart LR
     A["Install GtkSourceView 4"] --> B["Verify 14 files"]
-    B --> C["Launch PZ3"]
-    C --> D["Inspect Bengali and English text"]
+    B --> C["Open field-notes.txt"]
+    C --> D["Check bilingual rendering"]
 ```
 
-<details>
-<summary>Run the same check on Ubuntu and inspect the evidence</summary>
+On Debian, all three drafts survived two forced exits. Ubuntu testing has yet to cover recovery, Save As, replacement and undo/redo. The Ubuntu display protocol was unrecorded.
 
-From the project root, install the runtime if needed and open the fixture.
+[Ubuntu experiment](experiments/PZ-003.md) · [Debian procedure](pz3/TESTS.md) · [20 checks](pz3/results.txt) · [Dark theme](pz3/preview.png) · [Editor bytes](pz3/pz3.hex)
+
+</details>
+
+## Run
+
+Use an isolated Linux x86-64 test desktop with GTK 3 and glibc 2.34+. Review experimental binaries before running them as an ordinary user. From the repository root, verify the files and choose one application.
 
 ```sh
+sha256sum -c SHA256SUMS
+./pz001/calculator
+./pz002/calculator
+(cd pz3 && sha256sum -c SHA256SUMS && ./pz3 field-notes.txt)
+```
+
+If the editor needs GtkSourceView 4, install it on Ubuntu and retry from the repository root.
+
+```sh
+# Ubuntu, if GtkSourceView 4 is missing
 sudo apt install libgtksourceview-4-0
 cd pz3
-sha256sum -c SHA256SUMS
-./pz3 field-notes.txt
+sha256sum -c SHA256SUMS && ./pz3 field-notes.txt
 ```
-
-[Terminal excerpt](experiments/pz3-ubuntu-26.04.txt) · [Full screenshot](experiments/screenshots/pz3-ubuntu-26.04.webp) · [Debian test procedure](pz3/TESTS.md)
-
-The Ubuntu run establishes installation, integrity and rendering. Save As, undo/redo, replacement and crash recovery still need Ubuntu functional tests.
-
-</details>
 
 <details>
-<summary>Compare executable sizes across all three applications</summary>
+<summary>Calculator controls and terminal checks</summary>
 
-```mermaid
-xychart-beta
-    title "Linux x86-64 executable size"
-    x-axis ["PZ-001", "PZ-002", "PZ3"]
-    y-axis "KiB" 0 --> 32
-    bar [2.5, 6, 32]
+PZ-001 accepts one to nine unsigned decimal digits per field. Clear resets both fields. PZ-002 handles decimals, sign changes, percentages and four arithmetic operations from left to right. Use Enter for equals, Backspace to correct and Escape to clear.
+
+```sh
+./pz001/calculator 25 15     # Result: 40
+./pz002/calculator '7/2='    # 3.5
+python3 tests/check.py
+python3 tests/pz002.py
 ```
 
-| Application | Bytes | KiB |
-|---|---:|---:|
-| [Addition calculator](experiments/PZ-001.md) | 2,560 | 2.5 |
-| [Four-operation calculator](experiments/PZ-002.md) | 6,144 | 6 |
-| [PZ3 editor](experiments/PZ-003.md) | 32,768 | 32 |
-
-All three measurements exclude shared libraries. The applications have different features, so this chart compares file sizes only.
+The command-line checks use the same installed libraries as the GUI.
 
 </details>
 
-## Earlier applications
+## Studies
 
-**PZ-001** is a 2,560-byte Linux x86-64 addition calculator. It opens a GTK 3 window and supports a terminal check. [The first CI run](https://github.com/Anuppaul/Project-Zero/actions/runs/50976837604) passed 127 terminal cases and a GUI smoke test. **A general hosted-model token and speed advantage remains unproven.** The [R3 automated benchmark engine](benchmarks/README.md#automated-r3-engine) is implemented for prospective paired trials.
+| Stage | Question | Short answer |
+|---|---|---|
+| [R1](#r1) | Can literal bytes drive a desktop GUI? | Addition works through GTK and the terminal. |
+| [R2](#r2) | How does a larger calculator compare with C? | The ELF was smaller than four tested C builds. |
+| [R3](#r3) | How should generation be measured? | A paired engine is ready. The hosted study is open. |
+| [R4](#r4) | Which representation costs fewer tokens? | Results vary by encoding, task and model. |
+| [R5](#r5) | Can a neural model emit complete programs? | It succeeded on a bounded task. Training is paused. |
+| [R6](#r6) | Can existing AI systems use a shared protocol? | A local bridge and native inspection CLI exist. Integration work continues. |
 
-## Run PZ-002 · Four-operation calculator
+R1 and R2 are navigation labels for the original PZ-001 and PZ-002 studies. **PZ3 is an application. R3 is the benchmark engine.** No general hosted-model speed or cost advantage has been demonstrated.
 
-**PZ-002** is a 6,144-byte Linux x86-64 executable with a 20-button GTK 3 keypad, a pending operation line and keyboard input. It handles addition, subtraction, multiplication, division, decimals, sign changes and percentages.
+## R1
 
-Use a test desktop with GTK 3 and glibc 2.34+ installed. From the repository root run
+### A desktop application from literal bytes
 
-```sh
-sha256sum -c SHA256SUMS && ./pz002/calculator
+The addition calculator uses one parser and arithmetic routine for two ways of entering numbers. The chart counts bytes in each file region, including padding.
+
+![PZ-001 byte map. Loader metadata and API names with UI text each occupy 768 bytes](research/figures/r1.svg)
+
+```mermaid
+flowchart LR
+    A["ELF entry"] --> B["GTK fields"]
+    A --> C["Two arguments"]
+    B --> D["Validate digits and add"]
+    C --> D
+    D --> E["GUI label or stdout"]
 ```
 
-Press Enter for equals, Backspace to correct an entry or Escape to clear. Operations run left to right. To replay keys without a display, run `./pz002/calculator '7/2='` for `3.5`.
+| Interface | Input | Evidence |
+|---|---|---|
+| Desktop | Two fields, Add and Clear | Ubuntu addition confirmed. Virtual display also tested invalid input. |
+| Terminal | Two arguments | 127/127 cases passed. Entering 25 and 15 returned 40. |
 
-[Ubuntu 24.04 CI](https://github.com/Anuppaul/Project-Zero/actions/runs/50986934735) passed 430 terminal sequences and GTK button, error recovery and keyboard checks under Xvfb. See the [PZ-002 experiment](experiments/PZ-002.md) for rounding, limitations and the [editable bytes](pz002/calculator.hex).
+<details>
+<summary>Inspect the Ubuntu screenshot, byte layout and verification tools</summary>
 
-## PZ-002 on Ubuntu 26.04
-
-![PZ-002 on Ubuntu 26.04 showing 1073 × 99 before equals, above the 20-button keypad](experiments/screenshots/pz-002-ubuntu-26.04.webp)
-
-The GTK window opened on the tester’s desktop. All eight repository checksums matched and **430 of 430 PZ-002 terminal sequences passed**. See the [desktop test record](experiments/PZ-002.md#ubuntu-2604-desktop-test) for the transcript.
-
-## PZ-002 vs C · Executable size
-
-PZ-002 measured **6,144 bytes** on Linux x86-64. It was **65.94% smaller** than the standard GCC build (18,040 bytes) and **28.36% smaller** than the smallest of four C builds (8,576 bytes). All five executables passed the same 430 terminal sequences. These figures exclude shared libraries.
-
-[Results and build settings](experiments/PZ-002.md#executable-size-comparison) · [C source](benchmarks/pz002-size/calculator.c) · [Benchmark script](benchmarks/pz002-size/compare.sh) · [CSV](benchmarks/pz002-size/results.csv)
-
-## R4-A · Offline token comparison
-
-The smaller executable took more tokens to express as editable hex. With `o200k_base`, the PZ-002 hex used **4,711 tokens** versus **1,949** for C source plus header. Base64 used **3,389**. The same ordering held under `cl100k_base`. These counts describe the saved text. Historical generation usage and speed remain unknown.
-
-[Full results and offline instructions](benchmarks/r4a/README.md) · [Counter](benchmarks/r4a/count.py) · [CSV](benchmarks/r4a/results.csv)
-
-## Binary-native tokenization
-
-The [PZN1 tokenizer](benchmarks/native/README.md) encoded the unchanged PZ-002 ELF in **1,761 fixed-vocabulary IDs** or **1,248 IDs with backward references**. Both restored the exact executable. The C source plus header used 1,616 IDs with the same backward-reference profile.
-
-These IDs are specific to PZN1. Sending the packed copy stream as Base64 still costs **2,468 o200k_base tokens**, above the 1,949-token C baseline. [Native measurements](benchmarks/native/results.csv) · [Text transport control](benchmarks/native/transport.csv)
-
-## PZ-001 on Ubuntu 26.04
-
-![PZ-001 on Ubuntu 26.04 with two empty inputs, Add and Clear buttons, and the initial result label](experiments/screenshots/pz-001-ubuntu-26.04.webp)
-
-A desktop tester confirmed that the GTK window opened and addition worked. The terminal returned `Result: 40` for `25 15`. All four checksums matched and **127 of 127 terminal cases passed**. [View the desktop test record](experiments/PZ-001.md#ubuntu-2604-desktop-test).
-
-## R6-A.1 · Native command line
-
-[Download the Linux x86-64 CLI](framework/native/project-zero) · [Usage and byte map](framework/native/README.md) · [41 checks](framework/native/results.tsv)
-
-The standalone 4,096-byte CLI supports byte comparison, hex export, size, header identification and protocol discovery. It runs independently of the Python MCP adapter. Native manifest decoding and MCP support remain planned.
-
-## Active direction — Universal Binary Generation Framework
-
-Neural model training is paused, not canceled. [R1–R5 historical evidence](research/evidence/README.md) remains available, including negative and inconclusive results. The next phase will attach a portable binary-generation protocol to existing AI systems (ChatGPT, Codex, Claude, or suitable APIs); the model must supply complete native machine-code bytes, not conventional application source. [Connect Codex, Claude Desktop or another host](framework/CONNECT.md). R6-A includes local MCP stdio and JSON tools. Desktop UI validation is pending.
-
-| Selected research evidence | C | Direct binary |
-|---|---:|---:|
-| PZ-002 executable size | 18,040 B | 6,144 B |
-| R4-A offline o200k tokens | 1,949 | 4,711 (hex) |
-| R4-H known-target reproduction tokens | 1,382 | 1,135 |
-| R4-J distinct successful apps | 6/7 | 6/7 |
-| R5 bounded held-out app success | 6/12 | 12/12 |
-| R5 matched successful payload + EOS | 432 | 426 |
-| R5 matched median inference | 0.7130 ms | 0.5969 ms |
-
-The rows measure different experiments and are not interchangeable. [Full evidence and limitations](research/evidence/README.md) · [New framework direction](framework/README.md).
-
-## Roadmap
-
-| Stage | Research milestone | Status |
-| --- | --- | --- |
-| PZ-001 | Addition calculator | Working prototype · paired study pending |
-| PZ-002 | Four-operation calculator | Working prototype · paired study pending |
-| PZ-003 | [PZ3 native text editor](pz3/README.md) | Ubuntu 26.04 launch verified · 20 Debian GUI checks |
-| PZ-004 | Reusable UI components | Planned |
-| PZ-005 | Direct binary maintenance | Planned |
-| PZ-006 | Larger application | Planned |
-| PZ-007 | Automated generation and repair | Planned |
-
-See the [full roadmap](ROADMAP.md) for completion criteria and the [experiment record](experiments/PZ-001.md) for limitations.
-
-## Run PZ-001
-
-Use a Linux x86-64 desktop with glibc 2.34+ and GTK 3. On Ubuntu 24.04 the GTK runtime package is `libgtk-3-0t64`. Review the bytes before running experimental software. From the repository root run as an ordinary user in a disposable test environment.
-
-```sh
-sha256sum -c SHA256SUMS && ./pz001/calculator
-```
-
-Enter one to nine decimal digits per field. **Add +** displays the sum. **Clear** resets both entries and the result. Negative numbers, spaces, decimals and empty fields are invalid. The largest sum is 1,999,999,998.
-
-For a display-free check, pass exactly two arguments. This uses the same parser and addition routine as the window. GTK still needs to be installed.
-
-```sh
-./pz001/calculator 25 15
-# Result: 40
-python3 tests/check.py
-```
-
-## How the PZ-001 executable was made
+![PZ-001 on Ubuntu 26.04](experiments/screenshots/pz-001-ubuntu-26.04.webp)
 
 [calculator.hex](pz001/calculator.hex) is the editable byte image. Each line gives a hexadecimal file offset and literal bytes. Gaps are zero bytes. The ELF header, program headers, relocation, instructions, branch offsets and data addresses were specified directly. A byte writer copied the bytes, and a hex dump utility encoded API names. Disassembly and test runs informed manual byte corrections. No application source, assembler, compiler or build-time linker was used for this artifact.
 
@@ -200,10 +146,269 @@ Linux loads the existing system libraries at runtime. GTK draws the widgets. The
 
 Inspect the sectionless file with `readelf -l -d pz001/calculator` and `objdump -D -b binary -m i386:x86-64 --start-address=0x300 --stop-address=0x47d pz001/calculator`. Restart disassembly at each routine boundary to skip padding.
 
-## Repository guide
+[Experiment](experiments/PZ-001.md) · [Terminal tests](tests/check.py) · [GUI tests](tests/gui.py) · [Desktop record](experiments/PZ-001.md#ubuntu-2604-desktop-test)
+
+</details>
+
+## R2
+
+### A four-operation calculator against C
+
+All five builds passed the same 430 terminal sequences. The direct ELF was **65.94% smaller** than the standard build and **28.36% smaller** than the smallest C build tested.
+
+![PZ-002 direct ELF is 6,144 bytes. C builds range from 8,576 to 18,928 bytes](research/figures/r2.svg)
+
+```mermaid
+flowchart LR
+    A["Calculator behavior"] --> B["Literal ELF bytes"]
+    A --> C["C source and header"]
+    C --> D["Four GCC builds"]
+    B --> E["Same 430 sequences"]
+    D --> E
+    E --> F["Compare file sizes"]
+```
+
+| Build | ELF bytes | Direct ELF reduction |
+|---|---:|---:|
+| Direct | 6,144 | Reference |
+| Compact C | 8,576 | 28.36% |
+| Stripped C | 14,800 | 58.49% |
+| Standard C | 18,040 | 65.94% |
+| Small profile C | 18,928 | 67.54% |
+
+<details>
+<summary>View the calculator, build settings, source and size measurements</summary>
+
+![PZ-002 on Ubuntu 26.04 showing the keypad and pending multiplication](experiments/screenshots/pz-002-ubuntu-26.04.webp)
+
+Eight repository checksums matched at the time of this Ubuntu run. The size comparison excludes GTK and other shared libraries. Each C build uses its own settings, so the baseline matters.
+
+[Desktop record](experiments/PZ-002.md#ubuntu-2604-desktop-test) · [Build settings](experiments/PZ-002.md#executable-size-comparison) · [C source](benchmarks/pz002-size/calculator.c) · [Script](benchmarks/pz002-size/compare.sh) · [Size CSV](benchmarks/pz002-size/results.csv) · [Machine bytes](pz002/calculator.hex)
+
+</details>
+
+## R3
+
+### A fair test of generation cost
+
+**Planned budget per method.** Each of 30 pairs starts with one C attempt and one direct attempt. Two optional retries per method per pair give a ceiling of 90 attempts per method. These are protocol limits. No completed hosted trial count is implied.
+
+![Per method, 30 initial attempts plus up to 60 retries give a maximum of 90](research/figures/r3.svg)
+
+```mermaid
+flowchart TD
+    A["Freeze model, host, task and budgets"] --> B["Alternate order across pairs"]
+    B --> C["C source to compiler"]
+    B --> D["Literal hex to byte writer"]
+    C --> E["Isolated terminal and GUI tests"]
+    D --> E
+    E --> F["Record usage, time and failures"]
+```
+
+| Control | C method | Direct method |
+|---|---|---|
+| Output | C source | Complete offset-addressed ELF bytes |
+| Preparation | Host compiler | Write bytes and fill gaps |
+| Workload | PZ-001, fresh context | Same task, fresh context |
+| Acceptance | All functional tests | Same tests |
+| Attempt cap | 3 per pair | 3 per pair |
+
+<details>
+<summary>How failures, missing records and time enter the calculation</summary>
+
+Divide all observed token spending for a method by its successful builds. Include retries and failed runs. If no build passes, cost per success is undefined. Report missing usage separately. Keep provider request time separate from elapsed time through preparation and validation.
+
+[Method](METHODOLOGY.md) · [Engine](benchmarks/README.md#automated-r3-engine) · [Runner](benchmarks/run.py) · [CSV template](benchmarks/data/template.csv) · [Report code](benchmarks/report.py)
+
+</details>
+
+## R4
+
+### When does binary representation help?
+
+PZ-002 was smaller on disk, yet expressing its bytes in editable hex took **4,711 text tokens** against **1,949** for C and its header. Even the compressed copy stream took 2,468 tokens after Base64 transport.
+
+![Offline o200k_base counts for C, Base64 copy stream, Base64 ELF and editable hex](research/figures/r4.svg)
+
+```mermaid
+flowchart LR
+    A["PZ-002 ELF"] --> B["Hex or Base64"]
+    A --> C["PZN1 copy IDs"]
+    C --> D["Pack and encode as Base64"]
+    B --> E["Count text tokens"]
+    D --> E
+    F["C and header"] --> E
+    C --> G["Restore and compare bytes"]
+```
+
+| Same calculator, different units | C and header | Direct representation |
+|---|---:|---:|
+| Saved text, o200k_base | 1,949 | 4,711 in hex |
+| Saved text, o200k_base | 1,949 | 3,389 in Base64 |
+| PZN1 copy profile, native IDs | 1,616 | 1,248 |
+| Text transport, o200k_base | 1,949 plain | 2,468 packed copy as Base64 |
+
+A native ID is one entry in a custom vocabulary. A text model can spend several tokens spelling that ID. These offline counts cannot reconstruct historical API usage.
+
+<details>
+<summary><strong>R4-A to R4-D</strong> · Saved representations, drafting and learned recall</summary>
+
+| Study | Measurement | C | Direct | Interpretation |
+|---|---|---:|---:|---|
+| [A](benchmarks/r4a/README.md) | Saved text tokens | 1,949 | 4,711 | Same o200k_base tokenizer, editable hex |
+| [B](research/evidence/reports/PZ-002-R4B.md) | First draft tokens | 1,382 | 2,859 | One pair, C first. Draft intervals were 31.499 and 62.466 seconds. |
+| [C](research/evidence/reports/PZ-002-R4C.md) | Final text tokens | 1,382 | 4,790 | Reference-assisted reproduction. The 1,569 IDs were typed as text. |
+| [D](research/evidence/reports/PZ-002-R4D.md) | Model payload tokens or IDs | 1,382 | 1,150 | Known target. Median generation was 104.68 and 88.54 ms. |
+
+The fixed native vocabulary used 1,761 IDs for PZ-002. Backward references reduced that to 1,248 while preserving all bytes. The later recall studies use a separate calculator build.
+
+[Offline CSV](benchmarks/r4a/results.csv) · [Counter](benchmarks/r4a/count.py) · [Native tokenizer](benchmarks/native/README.md) · [Native results](benchmarks/native/results.csv) · [Transport CSV](benchmarks/native/transport.csv)
+
+</details>
+
+<details>
+<summary><strong>R4-E to R4-J</strong> · Unseen combinations, shared runtimes and standalone generation</summary>
+
+Each row compares C tokens with native IDs for its own workload. Times are median generation times. The rows use different tasks and generators.
+
+| Study | Workload | C | Native | C / native median |
+|---|---|---:|---:|---|
+| [E](research/evidence/reports/Project-Zero-R4E.md) | 15 held-out compositions | 998 | 1,390 | 1.556 / 2.217 ms |
+| [F](research/evidence/reports/Project-Zero-R4F.md) | 15 compact utilities with shared runtime | 204 | 140 | 0.2438 / 0.1806 ms |
+| [G](research/evidence/reports/Project-Zero-R4G.md) | Six GUI apps with shared runtime | 108 | 172 | 0.2476 / 0.4650 ms |
+| [H](research/evidence/reports/Project-Zero-R4H.md) | Known standalone calculator, full C | 1,382 | 1,135 | 141.720 / 100.892 ms |
+| [I](research/evidence/reports/Project-Zero-R4I.md) | 12 held-out standalone compositions | 492 | 624 | 3.557 / 4.148 µs |
+| [J](research/evidence/reports/Project-Zero-R4J.md) | Six successful example-driven programs | 423 | 421 | 9.8575 / 10.2877 ms |
+
+- F and G generate only the part outside the shared runtime. G passed 647 GUI checks per method.
+- H reproduced a known 5,888-byte ELF. Compact C took 1,232 tokens and 106.673 ms.
+- J used symbolic search. Both methods solved 6 of 7 tasks. One exceeded the budget. The superseded run is excluded.
+
+[Raw tables](research/evidence/data/) · [GUI capture](research/evidence/archives/Project-Zero-R4G-GUI.png) · [Archives and superseded run](research/evidence/README.md)
+
+</details>
+
+<details>
+<summary>Negative result · Qwen3 0.6B streaming pilot</summary>
+
+Neither request produced a working calculator. The C request used 1,112 tokens and the ELF request used 947, but the latter returned C text. There was no successful application against which to measure cost. [Pilot report](research/evidence/reports/PZ-002-Qwen3-Cloud.md)
+
+</details>
+
+## R5
+
+### Can a trained network emit an entire executable?
+
+**Training paused.** Two networks saw structured sequences of known operations. The native model generated correct executables for all 12 held-out combinations. The C model succeeded on six. The input order favored native generation, and the model received the algorithm steps explicitly.
+
+![Native model solved 12 of 12 held-out tasks and the C model solved 6](research/figures/r5.svg)
+
+```mermaid
+flowchart TD
+    A["Structured sequence of 1 to 7 operations"] --> B["Native network"]
+    A --> C["C network"]
+    B --> D["Complete ELF tokens and structural checks"]
+    C --> E["Source tokens, grammar check and GCC"]
+    D --> F["144 cases per runnable program"]
+    E --> F
+```
+
+| Measure | C model | Native model |
+|---|---:|---:|
+| Correct programs, all tasks | 6/12 | 12/12 |
+| Rejected before execution | 5 | 0 |
+| Payload plus end markers, six matched successes | 432 | 426 |
+| Median inference, matched successes | 0.7130 ms | 0.5969 ms |
+| Mean inference, matched successes | 1.0220 ms | 1.0370 ms |
+
+The native median was lower while the mean was slightly higher. These small models predict positions in parallel. The measurements do not establish a speed advantage for hosted language models.
+
+<details>
+<summary>Training split, correctness checks and reproducibility files</summary>
+
+| Design | Recorded setting |
+|---|---|
+| Dataset | 6,618 training, 368 validation, 12 held-out specifications |
+| Architecture | Two 192-unit ReLU layers per model with position-specific outputs |
+| Training | 40 epochs each. Validation selected epoch 39 for C and 21 for native. |
+| Evaluation | 30 paired forward passes per algorithm. Repeated passes measure timing on the same tasks. |
+| Failure accounting | Five C outputs failed structural checks. One runnable C program passed only 11 of 144 cases. |
+
+The matched comparison includes only the six tasks where both methods succeeded. Each passed 864 checks on that subset. Generating arbitrary GUI programs from everyday language remains an open question.
+
+[Full report](research/evidence/reports/Project-Zero-R5.md) · [Results](research/evidence/data/Project-Zero-R5-results.csv) · [Trials](research/evidence/data/Project-Zero-R5-trials.csv) · [Original bundle](research/evidence/archives/Project-Zero-R5.zip)
+
+</details>
+
+## R6
+
+### Connecting existing AI systems to native tools
+
+The active framework has two working parts. A Python reference bridge exposes local tools over MCP or JSON. A separate **4,096-byte native CLI** inspects files using Linux system calls. Neither component alone demonstrates end-to-end AI application generation.
+
+![All 41 CLI checks passed. Expected exit codes 0, 1, 2 and 3 occurred 24, 4, 6 and 7 times](research/figures/r6.svg)
+
+The chart groups tests by **expected exit code**. All 17 nonzero responses were intentional, including unequal files, unsupported headers, invalid arguments and I/O errors.
+
+```mermaid
+flowchart TD
+    A["MCP or JSON client"] --> B["Python reference bridge"]
+    B --> C["Protocol tools"]
+    D["Local file"] --> E["Native Linux CLI"]
+    E --> F["Inspect, size, compare or export hex"]
+    C -.-> G["Planned native decoder and validator"]
+    G -.-> H["Planned isolated application tests"]
+```
+
+| Capability | Reference bridge | Native CLI |
+|---|---|---|
+| Runtime | Python 3.11+ | Linux x86-64 syscalls |
+| Entry point | MCP stdio or JSON | Shell command |
+| Evidence | Four SDK/transport test groups passed | 41/41 CLI checks |
+| Remaining work | Desktop client acceptance | Byte records, full ELF validation and native MCP |
+
+<details>
+<summary>Run the CLI, inspect test exits and follow the integration plan</summary>
+
+```sh
+cd framework/native
+sha256sum -c SHA256SUMS
+./project-zero doctor
+./project-zero contract
+./project-zero inspect ../../pz002/calculator
+./project-zero compare ../../binary/pz002 ../../pz002/calculator
+```
+
+| Expected exit | Meaning | Passed |
+|---|---|---:|
+| 0 | Successful operation | 24 |
+| 1 | Different files or unsupported header | 4 |
+| 2 | Usage error | 6 |
+| 3 | File or I/O error | 7 |
+
+The CLI reads files without executing them. Header recognition alone cannot establish that an executable is safe or structurally complete. The local bridge does not require a rented server. The SDK replayed the existing 6,144-byte calculator and emitted a settings warning. Codex and Claude Desktop acceptance remains pending.
+
+[CLI](framework/native/project-zero) · [Byte map](framework/native/README.md) · [41 test records](framework/native/results.tsv) · [Connect a host](framework/CONNECT.md) · [Protocol](framework/PROTOCOL.md) · [Framework roadmap](framework/README.md)
+
+</details>
+
+## Next experiments
+
+| Milestone | What would count as progress? |
+|---|---|
+| PZ-004 · Reusable UI components | Use the same controls in two programs and measure creation and reuse separately. |
+| PZ-005 · Maintenance | Publish before-and-after bytes for a repair and a feature, including regression tests. |
+| PZ-006 · Larger application | Verify persistent state across multiple windows. |
+| PZ-007 · Generation and repair | Record every attempt and require review before release. |
+
+[Completion criteria](ROADMAP.md) · [Research profile](RESEARCH.md) · [Historical evidence](research/evidence/README.md) · [Reproduction guide](REPRODUCIBILITY.md)
+
+<details>
+<summary>Repository guide</summary>
 
 | Area | Contents |
 | --- | --- |
+| [PZ3](pz3/) · [framework](framework/) | Editor, local bridge and standalone CLI |
 | [PZ-002 binary](binary/pz002) · [machine code](machine-code/pz002.hex) · [pz002](pz002/) | Four-operation calculator and editable byte image |
 | [binary](binary/pz001) · [machine-code](machine-code/pz001.hex) · [pz001](pz001/) | Executable, editable byte image and original paths checked for parity |
 | [architecture](architecture/) · [ui](ui/) | ELF layout, memory map and interaction contract |
@@ -213,8 +418,10 @@ Inspect the sectionless file with `readelf -l -d pz001/calculator` and `objdump 
 | [history](history/) · [changelog](CHANGELOG.md) | Binary revisions and project changes |
 | [brand](brand/) · [licenses](licenses/) | Logo, usage policy and full license texts |
 
+</details>
+
 ## Licensing and participation
 
-[Apache-2.0](LICENSE) covers software. [CC BY 4.0](licenses/CC-BY-4.0.txt) covers new research documents and prompts. [CC0 1.0](licenses/CC0-1.0.txt) applies to designated original data. Read the [license map](licenses/README.md) for prior material, exceptions and branding. Historical experiments and their measured data are preserved in the research evidence index; a complete hosted-model matched study remains open.
+[Apache-2.0](LICENSE) covers software. [CC BY 4.0](licenses/CC-BY-4.0.txt) covers new research documents and prompts. [CC0 1.0](licenses/CC0-1.0.txt) applies to designated original data. Read the [license map](licenses/README.md) for prior material, exceptions and branding. [Archived studies](research/evidence/README.md) preserve negative and inconclusive results alongside successful runs.
 
 [How to contribute](CONTRIBUTING.md) · [Security](SECURITY.md) · [Notice](NOTICE) · [Citation](CITATION.cff)
