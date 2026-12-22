@@ -2,6 +2,10 @@
 
 [Research question](RESEARCH.md) · [Protocol](METHODOLOGY.md) · [Evidence](experiments/PZ-001.md)
 
+## R10 · Native SDK
+
+[Local relocation](r10/README.md) now covers labels, imports, state, GTK objects and callbacks. Next freeze the SDK and measure first-pass correctness and repairs on independently specified applications.
+
 ## R9 · Application-defined logic
 
 [Native runtime v1](r9/README.md) supports CLI and GTK payloads under one Linux x86-64 ABI. Next test a persistent multi-window workload with frozen hashes, record repairs and compare equally reusable C helpers. [Experiment](research/R9.md)

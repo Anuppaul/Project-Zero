@@ -1,5 +1,11 @@
 # Research profile
 
+## R10 · Local address resolution
+
+[Study](research/R10.md) · [Contract](r10/contract.txt) · [Reproduction](r10/README.md)
+
+The 16 KiB SDK resolves symbolic references to native bytes. Three comparisons preserved each target ELF, with offline token reductions ranging from 5.0% to 72.4%. Packaging speed varied by example.
+
 ## R9 · Native application runtime
 
 [Study](research/R9.md) · [Byte contract](r9/ABI.md) · [Measured results](r9/results.txt)

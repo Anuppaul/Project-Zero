@@ -1,0 +1,36 @@
++Pg_strdup_printf; +Lgtk_label_set_text; +Tgtk_window_set_title; +Fg_free;
+-Wwindow; -Nnumber; -Aadd; -Bfive; -Dminus; -Rreset;
+!AI1clicked; !BI5clicked; !DJ0clicked; !RK0clicked;
+:I 013425&S E9%U
+:J 832C25&S 01 E9%U
+:K C70425&S 00000000
+:E :U 53 8B3425&S 31C0 85F6 0F48F0 B8E7030000 39C6 0F4FF0 893425&S
+BF@M 31C0 >P 4889C3
+$N 4889DE >L
+$W 4889DE >T
+4889DF >F 31C0 5B C3
+:M "Tally   /   %03d" 00
+|<interface>
+<object class="GtkWindow" id="window">
+<property name="default-width">420</property>
+<child><object class="GtkBox">
+<property name="orientation">vertical</property>
+<property name="margin">28</property>
+<property name="spacing">20</property>
+<child><object class="GtkLabel">
+<property name="label">SESSION COUNTER</property>
+<attributes><attribute name="weight" value="bold"/><attribute name="foreground" value="#12685b"/></attributes>
+</object></child>
+<child><object class="GtkLabel" id="number">
+<attributes><attribute name="scale" value="2.3"/><attribute name="weight" value="bold"/></attributes>
+</object></child>
+<child><object class="GtkBox">
+<property name="homogeneous">True</property>
+<property name="spacing">8</property>
+<child><object class="GtkButton" id="minus"><property name="label">−1</property><accelerator key="F1" signal="clicked"/></object></child>
+<child><object class="GtkButton" id="add"><property name="label">+1</property><accelerator key="F2" signal="clicked"/></object></child>
+<child><object class="GtkButton" id="five"><property name="label">+5</property><accelerator key="F3" signal="clicked"/></object></child>
+<child><object class="GtkButton" id="reset"><property name="label">Reset</property><accelerator key="F4" signal="clicked"/></object></child>
+</object></child>
+</object></child>
+</object></interface>

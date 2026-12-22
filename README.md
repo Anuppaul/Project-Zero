@@ -9,6 +9,10 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**R10 · AI Native Application SDK** [Run locally](r10/README.md) · [Authoring contract](r10/contract.txt) · [Results](research/R10.md)
+
+[![Tally session counter](r10/tally.png)](r10/tally.z)
+
 **R9 · One runtime, four applications** [Try the native packer](r9/README.md) · [AI instructions](r9/AUTHORING.md) · [Study](research/R9.md)
 
 | [Ink · text counter](r9/ink.png) | [Thermo · temperature converter](r9/thermo.png) |
@@ -121,6 +125,7 @@ The command-line checks use the same installed libraries as the GUI.
 | [R7](#r7) | Does a learned byte dictionary transfer? | Exact reconstruction, mixed text costs. |
 | [R8](#r8) | Can an existing AI reuse native components? | Two board variants, local SDK test and three-way comparison. |
 | [R9](#r9) | Can the runtime leave the board behind? | Two CLI and two GTK applications share a 4 KiB core. |
+| [R10](#r10) | Can local address resolution shorten AI output? | Three byte-identical comparisons with 5.0–72.4% fewer stored tokens. |
 
 R1 and R2 are navigation labels for the original PZ-001 and PZ-002 studies. **PZ3 is an application. R3 is the benchmark engine.** No general hosted-model speed or cost advantage has been demonstrated.
 
@@ -484,6 +489,23 @@ The template came from the finished application and supplies almost all logic. T
 <summary>How much is shared?</summary>
 
 The 8 KiB native packer includes the 4 KiB runtime. Only the two ELF length words change in the prefix. Each app supplies its own x86-64 instructions. GTK 3 and libc are system dependencies excluded from the sizes. The CLI apps need these libraries but no display. A model must supply valid native bytes. The runtime has no natural-language interpreter.
+
+</details>
+
+## R10
+
+[Native SDK](r10/README.md) · [Research](research/R10.md) · [Test log](r10/results.txt)
+
+| Same executable | R9 hex tokens | R10 tokens | Local SDK time, median |
+|---|---:|---:|---:|
+| Hello | 62 | 38 | 0.602 ms |
+| Count | 200 | 190 | 0.499 ms |
+| Tally | 2,043 | 564 | 0.879 ms |
+
+<details>
+<summary>What did the experiment measure?</summary>
+
+Offline o200k_base counts cover saved input text only. The SDK resolves names, branches and event records. [90 paired packaging measurements](r10/times.csv) include process startup and output collection. They do not measure model generation. Two of three R10 medians were slower than R9.
 
 </details>
 
