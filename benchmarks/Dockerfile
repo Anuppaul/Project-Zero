@@ -5,7 +5,8 @@ RUN apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-ins
 COPY tests/cases.py tests/gui.py /opt/pz/tests/
 COPY verification/decode.py /opt/pz/verification/
 COPY benchmarks/engine/evaluate.py /opt/pz/evaluate.py
-RUN mkdir -p /work /input && chmod 755 /opt/pz /opt/pz/tests /opt/pz/verification
+RUN groupadd --gid 10001 pzrunner && useradd --uid 10001 --gid 10001 --no-create-home --home-dir /tmp --shell /usr/sbin/nologin pzrunner && \
+    mkdir -p /work /input && chmod 755 /opt/pz /opt/pz/tests /opt/pz/verification
 ENV HOME=/tmp XDG_CACHE_HOME=/tmp/cache XDG_CONFIG_HOME=/tmp/config LANG=C.UTF-8
 USER 10001:10001
 WORKDIR /work
