@@ -25,6 +25,12 @@ Press Enter for equals, Backspace to correct an entry or Escape to clear. Operat
 
 [Ubuntu 24.04 CI](https://github.com/Anuppaul/Project-Zero/actions/runs/50986934735) passed 430 terminal sequences and GTK button, error recovery and keyboard checks under Xvfb. See the [PZ-002 experiment](experiments/PZ-002.md) for rounding, limitations and the [editable bytes](pz002/calculator.hex).
 
+## PZ-002 on Ubuntu 26.04
+
+![PZ-002 on Ubuntu 26.04 showing 1073 × 99 before equals, above the 20-button keypad](experiments/screenshots/pz-002-ubuntu-26.04.webp)
+
+The GTK window opened on the tester’s desktop. All eight repository checksums matched and **430 of 430 PZ-002 terminal sequences passed**. See the [desktop test record](experiments/PZ-002.md#ubuntu-2604-desktop-test) for the transcript.
+
 ## PZ-001 on Ubuntu 26.04
 
 ![PZ-001 on Ubuntu 26.04 with two empty inputs, Add and Clear buttons, and the initial result label](experiments/screenshots/pz-001-ubuntu-26.04.webp)
