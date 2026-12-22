@@ -1,9 +1,6 @@
 name: PZ-002 Ollama CPU pilot
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ['.github/workflows/ollama.yml']
 permissions:
   contents: read
 jobs:

@@ -58,6 +58,20 @@ class PilotTests(unittest.TestCase):
             with self.assertRaises(FileExistsError):
                 pilot.run("test:1", path, api=self.api)
 
+    def test_interrupt_saves_no_invented_usage(self):
+        def interrupted(path, body=None):
+            if path == "generate" and self.calls:
+                raise KeyboardInterrupt
+            return self.api(path, body)
+
+        with tempfile.TemporaryDirectory() as tmp, redirect_stdout(io.StringIO()):
+            dest = Path(tmp) / "run"
+            with self.assertRaises(KeyboardInterrupt):
+                pilot.run("test:1", dest, api=interrupted)
+            row = json.loads((dest/"results.json").read_text())["rows"][0]
+            self.assertEqual(row["status"], "interrupted")
+            self.assertNotIn("total_tokens", row)
+
     def test_reject_model_change(self):
         self.reply["model"] = "different"
         with self.assertRaises(ValueError):

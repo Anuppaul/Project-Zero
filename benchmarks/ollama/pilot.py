@@ -11,6 +11,8 @@ from pathlib import Path
 import platform
 import sys
 import time
+import threading
+from contextlib import contextmanager
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "benchmarks"))
@@ -86,6 +88,25 @@ def request(model, prompt, probe=False):
             "options": dict(OPTIONS, num_predict=1 if probe else 8192)}
 
 
+@contextmanager
+def progress(label):
+    finished = threading.Event()
+    start = time.monotonic()
+
+    def heartbeat():
+        while not finished.wait(15):
+            print(f"  {label} · {time.monotonic()-start:.0f}s elapsed · waiting for Ollama",
+                  flush=True)
+
+    worker = threading.Thread(target=heartbeat, daemon=True)
+    worker.start()
+    try:
+        yield
+    finally:
+        finished.set()
+        worker.join()
+
+
 def measure(req, api):
     start = time.monotonic()
     reply = api("generate", req)
@@ -152,7 +173,8 @@ def run(model, folder, api=local, image=None, binary_first=False):
     # Keep all reference material out of the two fresh generation requests.
     warm = request(model, "Reply OK.")
     warm["options"]["num_predict"] = 1
-    api("generate", warm)
+    with progress("Warm-up"):
+        api("generate", warm)
     jobs = [("generate", arm, TASK+"\n"+FORMATS[arm]) for arm in FORMATS]
     if binary_first:
         jobs.reverse()
@@ -164,7 +186,8 @@ def run(model, folder, api=local, image=None, binary_first=False):
         save(folder / f"{i}-request.json", req)
         row = dict(kind=kind, name=name, status="unavailable")
         try:
-            metrics, output = measure(req, api)
+            with progress(name):
+                metrics, output = measure(req, api)
             row.update(metrics)
             if kind == "generate":
                 raw = output.encode()
@@ -177,6 +200,10 @@ def run(model, folder, api=local, image=None, binary_first=False):
                 row["validation"] = result
                 row["functional"] = ("unavailable" if "infrastructure_error" in result else
                                      "passed" if result["passed"] else "failed")
+        except KeyboardInterrupt:
+            row["status"] = "interrupted"
+            report(folder, meta, rows + [row])
+            raise
         except (OSError, ValueError, KeyError, http.client.HTTPException) as exc:
             row.update(status="unavailable", diagnostic=str(exc)[:400])
             print("Unavailable:", row["diagnostic"], flush=True)
@@ -198,6 +225,9 @@ def main():
     try:
         image = runner.image_id(args.image) if args.image else None
         rows = run(args.model, args.dir, image=image, binary_first=args.binary_first)
+    except KeyboardInterrupt:
+        print(f"\nStopped. Incomplete pair excluded. Records saved so far: {args.dir}", file=sys.stderr)
+        return 130
     except (OSError, ValueError, KeyError, RuntimeError, http.client.HTTPException) as exc:
         parser.error(f"{exc}. Check ollama list and the local service on 127.0.0.1:11434.")
     return int(any(r["status"] not in ("complete", "probe") or

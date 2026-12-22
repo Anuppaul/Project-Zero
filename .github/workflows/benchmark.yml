@@ -10,6 +10,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+      - run: python3 tests/ollama_pilot.py -v
       - run: python3 tests/test_benchmark.py
       - run: python3 benchmarks/run.py build-image
       - run: python3 tests/benchmark_integration.py project-zero-bench:local
