@@ -1,5 +1,11 @@
 # Research profile
 
+## R12 · Native CPU optimization
+
+[Study](research/R12.md) · [Executable and byte fragments](r12/) · [Measurements](r12/run/samples.csv)
+
+R12 median CPU was 52.9% lower and median startup time was 21.5% higher than the paired R11 baseline. R12 was below 2% CPU in 3/6 launches and below 500 ms in 1/6. Both limits were met together in 0/6. The CPU median is effectively at the measurement boundary.
+
 ## R11 · Native components and live telemetry
 
 [Study](research/R11.md) · [Component map](r11/lib/README.md) · [Screenshots](r11/evidence/) · [Timing trace](r11/timings.csv)

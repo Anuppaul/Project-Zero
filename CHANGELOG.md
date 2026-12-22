@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added [R12](r12/), a direct-byte Resources build with persistent GTK rows, change checks for metrics and progress bars, fewer sensor probes and deferred history initialization. [Six pairs](research/R12.md) show lower median CPU and slower median startup. R11 remains unchanged.
+
 - Published [six paired Apps runs](benchmarks/r11-resources/) with Ubuntu Resources and R11 on Debian/Xvfb, including helper-aware RAM and CPU, window timings, ELF and library inventories, screenshots and raw samples.
 
 - Redesigned [Resources](r11/README.md) around Apps and Processes with a split header, live sidebar, per-metric views, Ctrl+F and [refreshed measurements](research/R11.md). The earlier dashboard and timings remain in [the original revision](https://github.com/Anuppaul/Project-Zero/tree/8222fb3b4f12bed1c86f47a3cd70d4bde83f56e3/r11).

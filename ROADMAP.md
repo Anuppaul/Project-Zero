@@ -2,9 +2,13 @@
 
 [Research question](RESEARCH.md) · [Protocol](METHODOLOGY.md) · [Evidence](experiments/PZ-001.md)
 
+## R12 · Native CPU optimization
+
+[Incremental updates](research/R12.md) are implemented. Next separate GTK initialization, first rendering and data collection costs. Repeat on Ubuntu hardware with a larger process list and longer sampling windows. Both performance targets remain open.
+
 ## R11 · Native component library
 
-[Resources and Report](r11/README.md) share direct-byte components. Next validate the Ubuntu desktop and physical sensors, measure larger process populations and test incremental row updates against the [baseline](research/R11.md).
+[Resources and Report](r11/README.md) share direct-byte components. Next validate the Ubuntu desktop and physical sensors, and measure larger process populations against the [baseline](research/R11.md).
 
 ## R10 · Native SDK
 

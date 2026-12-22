@@ -9,6 +9,16 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**R12 · Native CPU optimization** [Run the monitor](r12/) · [Study and limitations](research/R12.md) · [All six pairs](r12/run/summary.csv)
+
+| Apps view · six pairs | R11 | R12 | R12 target |
+|---|---:|---:|---|
+| Median CPU (one core) | 4.2497% | 1.9995% | <2% · borderline |
+| Median window visibility | 714 ms | 867 ms | <500 ms · missed |
+| Desktop executable | 67,144 B | 68,605 B | — |
+
+R12 median CPU was 52.9% lower and median startup time was 21.5% higher than the paired R11 baseline. R12 was below 2% CPU in 3/6 launches and below 500 ms in 1/6. Both limits were met together in 0/6. The CPU median is within one measurement tick of 2%. These are fresh Debian/Xvfb runs with one-second refresh.
+
 **R11 · Resources for Linux** [Run the monitor](r11/README.md) · [Component library](r11/lib/README.md) · [Performance study](research/R11.md)
 
 [![R11 Resources with the Apps table and live sidebar](r11/evidence/dark.png)](r11/README.md)
