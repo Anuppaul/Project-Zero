@@ -69,6 +69,10 @@ The container runs non-root with read-only root and input, temporary writable fi
 
 CI uses synthetic provider fixtures to exercise both paths, including a failed first attempt and repair. Synthetic usage counters are tests of accounting, not research findings.
 
+## R4-A offline comparison for PZ-002
+
+[Measure stored calculator representations](r4a/README.md) using two tokenizers without model calls. The [CSV](r4a/results.csv) is separate from the live study.
+
 ## R4 hosted live study
 
 The [R4 GitHub Actions workflow](../.github/workflows/r4-live.yml) runs all 30 pairs

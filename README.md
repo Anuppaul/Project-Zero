@@ -37,6 +37,12 @@ PZ-002 measured **6,144 bytes** on Linux x86-64. It was **65.94% smaller** than 
 
 [Results and build settings](experiments/PZ-002.md#executable-size-comparison) · [C source](benchmarks/pz002-size/calculator.c) · [Benchmark script](benchmarks/pz002-size/compare.sh) · [CSV](benchmarks/pz002-size/results.csv)
 
+## R4-A · Offline token comparison
+
+The smaller executable took more tokens to express as editable hex. With `o200k_base`, the PZ-002 hex used **4,711 tokens** versus **1,949** for C source plus header. Base64 used **3,389**. The same ordering held under `cl100k_base`. These counts describe the saved text. Historical generation usage and speed remain unknown.
+
+[Full results and offline instructions](benchmarks/r4a/README.md) · [Counter](benchmarks/r4a/count.py) · [CSV](benchmarks/r4a/results.csv)
+
 ## PZ-001 on Ubuntu 26.04
 
 ![PZ-001 on Ubuntu 26.04 with two empty inputs, Add and Clear buttons, and the initial result label](experiments/screenshots/pz-001-ubuntu-26.04.webp)

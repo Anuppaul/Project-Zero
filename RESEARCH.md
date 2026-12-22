@@ -34,6 +34,12 @@ The [PZ-002 size experiment](experiments/PZ-002.md#executable-size-comparison) c
 
 The [benchmark](benchmarks/pz002-size/compare.sh) measures on-disk file length excluding shared libraries. ELF layout, symbol resolution and compiler flags affect this result. The C implementation used the existing calculator as a reference, so these [observations](benchmarks/pz002-size/results.csv) contribute no paired trials or evidence about token consumption or generation speed.
 
+## R4-A · Offline representation cost
+
+[Counting the saved PZ-002 artifacts](benchmarks/r4a/README.md) found no token savings in the four tested binary encodings. Editable hex exceeded C source plus header by 141.71% with o200k_base and 143.91% with cl100k_base. Even Base64, the shortest tested binary representation by token count, exceeded C by 73.88% and 83.72%, respectively.
+
+The [counts and hashes](benchmarks/r4a/results.csv) are deterministic measurements of one calculator under two tokenizers. They cannot establish the total tokens or time required to produce a working application. R4-A contributes no live trials.
+
 ## Scope and limitations
 
 The direct arm supplies all file bytes including loader metadata. The operating system and existing libraries provide loading and widgets. An independent verifier may inspect bytes and run tests. An instruction generator, address fixer or prebuilt executable template changes the experiment and must be evaluated separately.

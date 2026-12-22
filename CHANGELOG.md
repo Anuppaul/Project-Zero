@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Published [R4-A offline counts](benchmarks/r4a/README.md) on 22 December 2026 with a [counter](benchmarks/r4a/count.py), [CSV snapshot](benchmarks/r4a/results.csv) and regression tests. PZ-002 editable hex used 4,711 o200k_base tokens against 1,949 for C source plus header.
+
 - Published the [PZ-002 executable size comparison](experiments/PZ-002.md#executable-size-comparison) on 22 December 2026 with [C source](benchmarks/pz002-size/calculator.c), a [benchmark script](benchmarks/pz002-size/compare.sh) and [CSV results](benchmarks/pz002-size/results.csv). PZ-002 measured 6,144 bytes against 18,040 for standard C and 8,576 for the smallest tested C build. All five executables passed 430 terminal sequences each.
 
 - Recorded the PZ-002 [Ubuntu 26.04 desktop test](experiments/PZ-002.md#ubuntu-2604-desktop-test) on 22 December 2026. The GTK window opened, all eight repository checksums matched and all 430 PZ-002 terminal sequences passed. [View screenshot](experiments/screenshots/pz-002-ubuntu-26.04.webp).
