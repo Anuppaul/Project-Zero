@@ -57,7 +57,7 @@ A desktop tester confirmed that the GTK window opened and addition worked. The t
 
 ## Active direction — Universal Binary Generation Framework
 
-Neural model training is paused, not canceled. [R1–R5 historical evidence](research/evidence/README.md) remains available, including negative and inconclusive results. The next phase will attach a portable binary-generation protocol to existing AI systems (ChatGPT, Codex, Claude, or suitable APIs); the model must supply complete native machine-code bytes, not conventional application source. No R6 host integration is claimed yet.
+Neural model training is paused, not canceled. [R1–R5 historical evidence](research/evidence/README.md) remains available, including negative and inconclusive results. The next phase will attach a portable binary-generation protocol to existing AI systems (ChatGPT, Codex, Claude, or suitable APIs); the model must supply complete native machine-code bytes, not conventional application source. [Connect Codex, Claude Desktop or another host](framework/CONNECT.md). R6-A includes local MCP stdio and JSON tools. Desktop UI validation is pending.
 
 | Selected research evidence | C | Direct binary |
 |---|---:|---:|

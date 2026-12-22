@@ -2,8 +2,10 @@
 
 ## Unreleased
 
+- Added the R6-A local MCP server, JSON fallback, config generator and byte round-trip tests. Desktop UI checks remain open.
+
 - Archived R4-B through R5 original reproduction bundles, reports, raw CSVs, GUI evidence, cloud pilot and superseded R4-J run, with checksums. Preserved existing early-stage evidence.
-- Paused new neural model training without canceling the research; adopted the R6 Universal Binary Generation Framework design (implementation pending).
+- Paused new neural model training without canceling the research; adopted the R6 Universal Binary Generation Framework design.
 
 - Added the [PZN1 binary-native tokenizer](benchmarks/native/README.md), reversible CLI, benchmark snapshots and restored calculator tests on 22 December 2026. PZ-002 used 1,761 static IDs or 1,248 copy IDs. Base64 transport of the packed copy stream used 2,468 o200k_base tokens.
 

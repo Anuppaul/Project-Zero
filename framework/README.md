@@ -2,6 +2,10 @@
 
 **Active research direction — 22 December 2026.** R5 neural-model training is paused, not canceled. All prior research is preserved in [historical evidence](../research/evidence/README.md). Working PZ-001 and PZ-002 native calculator artifacts remain the initial feasibility evidence.
 
+## Connect an existing host
+
+[Installation and compatibility matrix](CONNECT.md) · [Attachment instructions](ATTACH.md). Desktop compatibility requires a native host smoke test in addition to SDK transport tests. R5 training stays paused.
+
 ## Goal
 
 Use the reasoning of an existing AI to produce complete runnable machine-code applications directly through a portable protocol. The person talks to ChatGPT, Codex, Claude or another suitable AI/API in normal language. The AI plans the software and supplies exact machine-byte tokens; the framework decodes, validates, tests and reports. No source-language application compilation, assembler, linker, source-to-native translation or app-template assembly in the experimental native arm.
@@ -10,7 +14,7 @@ The project will initially target Linux x86-64 ELF and GTK system APIs, as prove
 
 | Phase | Milestone | Status |
 |---|---|---|
-| R6-A | Universal model-agnostic binary generation contract and attachment | Next |
+| R6-A | Universal model-agnostic binary generation contract and attachment | Local stdio + JSON implemented, desktop acceptance pending |
 | R6-B | Model-compatible dictionary and transport optimization | Planned |
 | R6-C | Strict lossless writer, structural validation, sandbox and repair protocol | Planned |
 | R6-D | Fresh complete PZ-002-style GUI app with existing AI and no source compiler | Planned |
@@ -29,7 +33,7 @@ The project will initially target Linux x86-64 ELF and GTK system APIs, as prove
 | Generic API | System/developer instruction pack, JSON schema or tool calls, streaming response parser | Must support model output and usage telemetry; no assumption of custom-token vocabulary access. |
 | Offline model | Same protocol through a local adapter | Native token-vocabulary integration is optional, not required. |
 
-An attachment is the protocol, dictionary and target constraints, not executable access by itself. A tool-capable host needs an explicit authorized writer and sandbox. No model provider has been integrated or verified under R6 yet.
+An attachment is the protocol, dictionary and target constraints, not executable access by itself. A tool-capable host needs an explicit authorized writer and sandbox. The shared local MCP adapter is available. Live provider verification remains open.
 
 ## Acceptance criteria
 

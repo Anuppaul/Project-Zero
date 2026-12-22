@@ -4,7 +4,7 @@
 
 ## Active research direction — R6
 
-[Universal Binary Generation Framework roadmap](framework/README.md). R5 neural training is paused, not withdrawn; [all historical evidence](research/evidence/README.md) is retained. R6-A protocol design/attachment is next, followed by native encoding, generation, validation, and fair existing-model comparisons. Previous PZ application milestones remain valid workloads.
+[Universal Binary Generation Framework roadmap](framework/README.md). R5 neural training is paused, not withdrawn; [all historical evidence](research/evidence/README.md) is retained. [R6-A local MCP and JSON bridge](framework/CONNECT.md) passed SDK tests. Verify both desktop clients before claiming support. Native encoding, generation and fair existing-model comparisons remain open. Previous PZ application milestones remain valid workloads.
 
 ## PZ-001 · Addition calculator — working prototype
 

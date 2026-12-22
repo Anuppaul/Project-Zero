@@ -1,6 +1,6 @@
 # PZ-BGF protocol design (R6-A proposal)
 
-Status: proposed, not yet implemented. Initial architecture: x86-64 Linux ELF, little endian.
+R6-A implements the local PZ-BGF/1 subset. See [host setup](CONNECT.md). Initial architecture: x86-64 Linux ELF, little endian.
 
 ## Conversation lifecycle
 
@@ -19,3 +19,7 @@ A dictionary entry is a literal byte sequence, not a macro that computes address
 ## Measurements
 
 Track separately: representation IDs, actual provider token usage (where available), prompt/dictionary/repair counts, wall generation time, decode time, compiler time for source arm, valid output rate, functional coverage, files and runtime dependencies. No conversion of custom IDs into hosted-model token counts. Measure transport overhead for each adapter rather than assuming that smaller byte encodings use fewer model tokens. Preserve failures, no post-hoc removal of negative studies.
+
+## PZ-BGF/1 local transport
+
+Use pz_contract for the machine-readable schema. A manifest has exactly version "PZ-BGF/1", target "linux-x86_64-elf", size (64 to 1048576 bytes), and records (1 to 8192 strings). Each record is h followed by lowercase hex byte pairs, z followed by a positive decimal zero count, or c followed by positive decimal distance and count separated by a comma. Counts are canonical with no leading zeros. Overlapping copies read from the growing byte stream. Dictionary references are reserved for a later version. pz_validate returns the digest of the expansion. pz_save checks the same manifest against the supplied digest and writes once. The broader lifecycle above remains a proposal.
