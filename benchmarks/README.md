@@ -68,3 +68,31 @@ Failures in fully measured pairs count toward resources spent per successful bui
 The container runs non-root with read-only root and input, temporary writable filesystems, no network, dropped capabilities, no new privileges, and memory, CPU, process and file-size limits. It receives only a candidate file. Containers share the host kernel and do not prove malicious code safe. Run on a disposable VM without sensitive data. Acceptance tests verify the task's observable behavior, not arbitrary adversarial correctness. Raw records are private by default and runs/ is ignored by Git. Review before publishing.
 
 CI uses synthetic provider fixtures to exercise both paths, including a failed first attempt and repair. Synthetic usage counters are tests of accounting, not research findings.
+
+## R4 hosted live study
+
+The [R4 GitHub Actions workflow](../.github/workflows/r4-live.yml) runs all 30 pairs
+on one Ubuntu x86-64 runner and publishes the measurement evidence as a workflow
+artifact. Add the repository's `OPENAI_API_KEY` secret under Settings → Secrets
+and variables → Actions. Never put keys in Git, workflow inputs, or prompts.
+
+Select **R4 live comparative benchmark** in Actions and choose **Run workflow**.
+The default model is `gpt-6.1-terra` with medium reasoning. A capability probe
+checks access and captures the returned model identifier before the trials.
+The probe is excluded from study totals. The actual model ID, exact prompts,
+engine hashes, image ID, and resource limits are frozen in the run plan.
+
+The workflow uses 30 pairs, three attempts per arm, 60,000 observed total tokens
+per arm, at most 12,000 output tokens per attempt, and a 300-second arm deadline.
+The shorter deadline allows the 60 arms to fit in the hosted job timeout.
+The workflow makes paid API requests. The limits are not an exact billing cap.
+It does not run on ordinary commits. Failed/incomplete arms are documented
+and never silently replaced with simulated measurements.
+
+The default downloadable `r4-measurements-*` artifact includes the plan,
+summary, CSV, Markdown report and per-attempt usage, latency and validation
+metadata. Generated code, raw responses and diagnostic text are excluded from
+this export. The public repository's workflow artifacts may be downloadable
+by readers. Enable the optional raw upload only when disclosure of the public
+calculator task and generated responses is intended; otherwise run locally to
+retain the complete private evidence.

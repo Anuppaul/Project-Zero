@@ -1,0 +1,87 @@
+name: R4 live comparative benchmark
+# The initial launch is explicitly authorized by the study request. Subsequent
+# experiments are manual, so routine pushes never spend API credits.
+on:
+  workflow_dispatch:
+    inputs:
+      model:
+        description: "OpenAI model ID available to the benchmark project"
+        type: string
+        default: "gpt-6.1-terra"
+        required: true
+      publish_raw:
+        description: "Upload raw generated artifacts and responses (public repository)"
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths: [.github/workflows/r4-live.yml]
+permissions:
+  contents: read
+concurrency:
+  group: pz-r4-live
+  cancel-in-progress: false
+jobs:
+  study:
+    if: github.event_name == 'workflow_dispatch' || github.event.head_commit.message == 'Launch authorized R4 thirty-pair study'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 350
+    env:
+      PZ_MODEL: ${{ inputs.model || 'gpt-6.1-terra' }}
+      STUDY_DIR: runs/r4-live
+    steps:
+      - name: Check API credential availability
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: |
+          if [ -z "$OPENAI_API_KEY" ]; then
+            echo "::error::Repository secret OPENAI_API_KEY is missing. No trial was started."
+            exit 1
+          fi
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Test engine and evaluator
+        run: |
+          python3 tests/test_benchmark.py
+          python3 benchmarks/run.py build-image
+          python3 benchmarks/run.py preflight
+      - name: Verify live model availability
+        id: model
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: |
+          python3 benchmarks/live_probe.py
+      - name: Run 30 paired trials
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          PZ_EXPECTED_MODEL: ${{ steps.model.outputs.model }}
+        run: |
+          python3 benchmarks/run.py run --dir "$STUDY_DIR" \
+            --model "$PZ_MODEL" --expected-model "$PZ_EXPECTED_MODEL" \
+            --pairs 30 --attempts 3 --tokens 60000 --output-tokens 12000 \
+            --seconds 300 --reasoning medium
+      - name: Generate public measurement evidence
+        if: always()
+        run: |
+          if [ -f "$STUDY_DIR/plan.json" ]; then
+            python3 benchmarks/run.py report --dir "$STUDY_DIR"
+            python3 benchmarks/export_live_evidence.py "$STUDY_DIR" runs/r4-evidence
+            cat "$STUDY_DIR/report.md" >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Preserve measurement evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: r4-measurements-${{ github.run_id }}-${{ github.run_attempt }}
+          path: runs/r4-evidence/
+          if-no-files-found: ignore
+          retention-days: 90
+      - name: Preserve raw generated artifacts and responses
+        if: always() && github.event_name == 'workflow_dispatch' && inputs.publish_raw
+        uses: actions/upload-artifact@v4
+        with:
+          name: r4-raw-${{ github.run_id }}-${{ github.run_attempt }}
+          path: runs/r4-live/
+          if-no-files-found: ignore
+          retention-days: 30
