@@ -2,6 +2,10 @@
 
 [Research question](RESEARCH.md) · [Protocol](METHODOLOGY.md) · [Evidence](experiments/PZ-001.md)
 
+## R13 · Native startup optimization
+
+[Deferred pages and phase measurements](research/R13.md) reached the median startup target in the Xvfb lab. Next measure CPU with longer sampling windows, larger process populations and a native Ubuntu desktop. Measure full rendering and first interaction latency after switching tabs.
+
 ## R12 · Native CPU optimization
 
 [Incremental updates](research/R12.md) are implemented. Next separate GTK initialization, first rendering and data collection costs. Repeat on Ubuntu hardware with a larger process list and longer sampling windows. Both performance targets remain open.

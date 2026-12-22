@@ -9,6 +9,18 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**R13 · Native startup optimization** [Run R13](r13/) · [Study](research/R13.md) · [Raw measurements](r13/run/samples.csv)
+
+| Apps · six measured pairs | R12 | R13 | R13 result |
+|---|---:|---:|---|
+| Median window visibility | 573.15 ms | 444.79 ms | Below 500 ms in 4/6 |
+| Median CPU, one core | 3.188% | 2.937% | Below 2% in 1/6 |
+| Median PSS | 23.52 MiB | 22.22 MiB | Before secondary tabs |
+| Median RSS | 25.03 MiB | 23.70 MiB | Before secondary tabs |
+| ELF | 68,605 B | 72,688 B | +4,083 B |
+
+Fresh Debian/Xvfb measurements. R13 reached both limits together in one of six launches. The first secondary page request incurred a median 35.95 ms of deferred construction in a separate [timing series](r13/run/phases.csv).
+
 **R12 · Native CPU optimization** [Run the monitor](r12/) · [Study and limitations](research/R12.md) · [All six pairs](r12/run/summary.csv)
 
 | Apps view · six pairs | R11 | R12 | R12 target |

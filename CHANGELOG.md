@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added [R13](r13/), a direct-byte Resources build with one-time secondary page construction. [Paired results](research/R13.md) show a 444.79 ms median visible window and 2.937% median CPU. Included separate timing probes, layout checks and shortcut tests.
+
 - Added [R12](r12/), a direct-byte Resources build with persistent GTK rows, change checks for metrics and progress bars, fewer sensor probes and deferred history initialization. [Six pairs](research/R12.md) show lower median CPU and slower median startup. R11 remains unchanged.
 
 - Published [six paired Apps runs](benchmarks/r11-resources/) with Ubuntu Resources and R11 on Debian/Xvfb, including helper-aware RAM and CPU, window timings, ELF and library inventories, screenshots and raw samples.

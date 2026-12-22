@@ -1,0 +1,939 @@
+:.Lx "<interface>
+<object class='GtkBox' id='aa'>
+<property name='visible'>True</property>
+<property name='orientation'>vertical</property>
+<property name='spacing'>0</property>
+<property name='name'>Processes</property>
+<child>
+<object class='GtkScrolledWindow'>
+<property name='vexpand'>1</property>
+<child>
+<object class='GtkTreeView' id='processes'>
+<property name='model'>model</property>
+<property name='enable-grid-lines'>horizontal</property>
+<property name='enable-search'>0</property>
+<child>
+<object class='GtkTreeViewColumn'>
+<property name='title'>Process</property>
+<property name='expand'>1</property>
+<property name='sort-column-id'>0</property>
+<property name='resizable'>1</property>
+<property name='min-width'>148</property>
+<child>
+<object class='GtkCellRendererPixbuf'>
+<property name='icon-name'>application-x-executable-symbolic</property>
+<property name='xpad'>6</property>
+</object>
+</child>
+<child>
+<object class='GtkCellRendererText'>
+<property name='ypad'>7</property>
+<property name='xpad'>9</property>
+<property name='ellipsize'>end</property>
+</object>
+<attributes>
+<attribute name='text'>0</attribute>
+</attributes>
+</child>
+</object>
+</child>
+<child>
+<object class='GtkTreeViewColumn'>
+<property name='title'>Process ID</property>
+<property name='expand'>0</property>
+<property name='sort-column-id'>1</property>
+<property name='resizable'>1</property>
+<property name='min-width'>86</property>
+<child>
+<object class='GtkCellRendererText'>
+<property name='ypad'>10</property>
+<property name='xpad'>9</property>
+<property name='xalign'>1</property>
+</object>
+<attributes>
+<attribute name='text'>1</attribute>
+</attributes>
+</child>
+</object>
+</child>
+<child>
+<object class='GtkTreeViewColumn'>
+<property name='title'>User</property>
+<property name='expand'>0</property>
+<property name='sort-column-id'>6</property>
+<property name='resizable'>1</property>
+<property name='min-width'>86</property>
+<child>
+<object class='GtkCellRendererText'>
+<property name='ypad'>10</property>
+<property name='xpad'>9</property>
+<property name='xalign'>1</property>
+</object>
+<attributes>
+<attribute name='text'>6</attribute>
+</attributes>
+</child>
+</object>
+</child>
+<child>
+<object class='GtkTreeViewColumn' id='memCol2'>
+<property name='title'>Memory</property>
+<property name='expand'>0</property>
+<property name='sort-column-id'>2</property>
+<property name='resizable'>1</property>
+<property name='min-width'>86</property>
+<child>
+<object class='GtkCellRendererText' id='cellmem2'>
+<property name='ypad'>7</property>
+<property name='xpad'>9</property>
+<property name='xalign'>1</property>
+</object>
+</child>
+</object>
+</child>
+<child>
+<object class='GtkTreeViewColumn' id='cpuCol2'>
+<property name='title'>Processor</property>
+<property name='expand'>0</property>
+<property name='sort-column-id'>5</property>
+<property name='resizable'>1</property>
+<property name='min-width'>86</property>
+<child>
+<object class='GtkCellRendererText' id='cellcpu2'>
+<property name='ypad'>7</property>
+<property name='xpad'>9</property>
+<property name='xalign'>1</property>
+</object>
+</child>
+</object>
+</child>
+<child>
+<object class='GtkTreeViewColumn'>
+<property name='title'>GPU</property>
+<property name='expand'>0</property>
+<property name='resizable'>1</property>
+<property name='min-width'>60</property>
+<child>
+<object class='GtkCellRendererText'>
+<property name='ypad'>10</property>
+<property name='xpad'>9</property>
+<property name='xalign'>1</property>
+<property name='text'>—</property>
+</object>
+</child>
+</object>
+</child>
+<child>
+<object class='GtkTreeViewColumn'>
+<property name='title'>Threads</property>
+<property name='expand'>0</property>
+<property name='sort-column-id'>3</property>
+<property name='resizable'>1</property>
+<property name='min-width'>86</property>
+<child>
+<object class='GtkCellRendererText'>
+<property name='ypad'>10</property>
+<property name='xpad'>9</property>
+<property name='xalign'>1</property>
+</object>
+<attributes>
+<attribute name='text'>3</attribute>
+</attributes>
+</child>
+</object>
+</child>
+<child>
+<object class='GtkTreeViewColumn'>
+<property name='title'>State</property>
+<property name='expand'>0</property>
+<property name='sort-column-id'>4</property>
+<property name='resizable'>1</property>
+<property name='min-width'>86</property>
+<child>
+<object class='GtkCellRendererText'>
+<property name='ypad'>10</property>
+<property name='xpad'>9</property>
+<property name='xalign'>1</property>
+</object>
+<attributes>
+<attribute name='text'>4</attribute>
+</attributes>
+</child>
+</object>
+</child>
+</object>
+</child>
+</object>
+</child>
+<child>
+<object class='GtkBox'>
+<property name='visible'>True</property>
+<property name='orientation'>horizontal</property>
+<property name='spacing'>8</property>
+<property name='name'>actions</property>
+<child>
+<object class='GtkLabel' id='pmsg'>
+<property name='visible'>True</property>
+<property name='label'>
+</property>
+<property name='name'>muted</property>
+<property name='xalign'>0</property>
+<property name='hexpand'>1</property>
+</object>
+</child>
+<child>
+<object class='GtkButton' id='details'>
+<property name='visible'>True</property>
+<property name='relief'>none</property>
+<property name='tooltip-text'>About Resources</property>
+<child>
+<object class='GtkImage'>
+<property name='visible'>True</property>
+<property name='icon-name'>dialog-information-symbolic</property>
+<property name='pixel-size'>16</property>
+</object>
+</child>
+</object>
+</child>
+<child>
+<object class='GtkBox'>
+<property name='visible'>True</property>
+<property name='orientation'>horizontal</property>
+<property name='spacing'>0</property>
+<child>
+<object class='GtkButton'>
+<property name='visible'>True</property>
+<property name='label'>End Process</property>
+<property name='sensitive'>0</property>
+<property name='tooltip-text'>Read-only monitor</property>
+</object>
+</child>
+<child>
+<object class='GtkButton'>
+<property name='visible'>True</property>
+<property name='relief'>none</property>
+<property name='tooltip-text'>Read-only monitor</property>
+<property name='sensitive'>0</property>
+<child>
+<object class='GtkImage'>
+<property name='visible'>True</property>
+<property name='icon-name'>pan-down-symbolic</property>
+<property name='pixel-size'>16</property>
+</object>
+</child>
+</object>
+</child>
+</object>
+</child>
+</object>
+</child>
+</object>
+<object class='GtkBox' id='ab'>
+<property name='visible'>True</property>
+<property name='orientation'>vertical</property>
+<property name='spacing'>0</property>
+<property name='name'>Processor</property>
+<child>
+<object class='GtkBox'>
+<property name='visible'>True</property>
+<property name='orientation'>vertical</property>
+<property name='spacing'>24</property>
+<property name='margin'>32</property>
+<child>
+<object class='GtkBox'>
+<property name='visible'>True</property>
+<property name='orientation'>vertical</property>
+<property name='spacing'>9</property>
+<child>
+<object class='GtkLabel'>
+<property name='visible'>True</property>
+<property name='label'>Usage</property>
+<property name='name'>section</property>
+<property name='xalign'>0</property>
+</object>
+</child>
+<child>
+<object class='GtkBox'>
+<property name='visible'>True</property>
+<property name='orientation'>vertical</property>
+<property name='spacing'>1</property>
+<property name='name'>card</property>
+<child>
+<object class='GtkDrawingArea' id='cpu'>
+<property name='vexpand'>True</property>
+<property name='visible'>True</property>
+<property name='height-request'>148</property>
+</object>
+</child>
+<child>
+<object class='GtkBox'>
+<property name='visible'>True</property>
+<property name='orientation'>horizontal</property>
+<property name='spacing'>12</property>
+<property name='name'>stat</property>
+<child>
+<object class='GtkLabel'>
+<property name='visible'>True</property>
+<property name='label'>Usage</property>
+<property name='name'>normal</property>
+<property name='xalign'>0</property>
+<property name='hexpand'>1</property>
+</object>
+</child>
+<child>
+<object class='GtkLabel' id='usage'>
+<property name='visible'>True</property>
+<property name='label'>
+</property>
+<property name='name'>value</property>
+<property name='xalign'>0</property>
+<property name='ellipsize'>end</property>
+<property name='max-width-chars'>54</property>
+</object>
+</child>
+</object>
+</child>
+<child>
+<object class='GtkBox'>
+<property name='visible'>True</property>
+<property name='orientation'>horizontal</property>
+<property name='spacing'>12</property>
+<property name='margin'>10</property>
+<child>
+<object class='GtkLabel'>
+<property name='visible'>True</property>
+<property name='label'>Logical CPUs</property>
+<property name='name'>normal</property>
+<property name='xalign'>0</property>
+<property name='hexpand'>1</property>
+</object>
+</child>
+<child>
+<object class='GtkSwitch' id='expand'>
+<property name='valign'>center</property>
+</object>
+</child>
+</object>
+</child>
+<child>
+<object class='GtkRevealer' id='cores'>
+<property name='vexpand' bind-source='expand' bind-property='active' bind-flags='sync-create'/>
+<child>
+<object class='GtkScrolledWindow'>
+<property name='vexpand'>1</property>
+<property name='shadow-type'>in</property>
+<child>
+<object class='GtkTextView'>
+<property name='buffer'>extra</property>
+<property name='editable'>0</property>
+<property name='cursor-visible'>0</property>
+<property name='monospace'>1</property>
+<property name='top-margin'>15</property>
+<property name='left-margin'>15</property>
+<property name='pixels-below-lines'>6</property>
+</object>
+</child>
+</object>
+</child>
+</object>
+</child>
+</object>
+</child>
+</object>
+</child>
+<child>
+<object class='GtkBox'>
+<property name='visible'>True</property>
+<property name='orientation'>vertical</property>
+<property name='spacing'>9</property>
+<child>
+<object class='GtkLabel'>
+<property name='visible'>True</property>
+<property name='label'>Properties</property>
+<property name='name'>section</property>
+<property name='xalign'>0</property>
+</object>
+</child>
+<child>
+<object class='GtkBox'>
+<property name='visible'>True</property>
+<property name='orientation'>vertical</property>
+<property name='spacing'>1</property>
+<property name='name'>card</property>
+<child>
+<object class='GtkBox'>
+<property name='visible'>True</property>
+<property name='orientation'>horizontal</property>
+<property name='spacing'>12</property>
+<property name='name'>stat</property>
+<child>
+<object class='GtkLabel'>
+<property name='visible'>True</property>
+<property name='label'>Model</property>
+<property name='name'>normal</property>
+<property name='xalign'>0</property>
+<property name='hexpand'>1</property>
+</object>
+</child>
+<child>
+<object class='GtkLabel' id='cpuModel'>
+<property name='visible'>True</property>
+<property name='label'>
+</property>
+<property name='name'>value</property>
+<property name='xalign'>0</property>
+<property name='ellipsize'>end</property>
+<property name='max-width-chars'>54</property>
+</object>
+</child>
+</object>
+</child>
+<child>
+<object class='GtkBox'>
+<property name='visible'>True</property>
+<property name='orientation'>horizontal</property>
+<property name='spacing'>12</property>
+<property name='name'>stat</property>
+<child>
+<object class='GtkLabel'>
+<property name='visible'>True</property>
+<property name='label'>Logical CPUs</property>
+<property name='name'>normal</property>
+<property name='xalign'>0</property>
+<property name='hexpand'>1</property>
+</object>
+</child>
+<child>
+<object class='GtkLabel' id='procs'>
+<property name='visible'>True</property>
+<property name='label'>
+</property>
+<property name='name'>value</property>
+<property name='xalign'>0</property>
+<property name='ellipsize'>end</property>
+<property name='max-width-chars'>54</property>
+</object>
+</child>
+</object>
+</child>
+<child>
+<object class='GtkBox'>
+<property name='visible'>True</property>
+<property name='orientation'>horizontal</property>
+<property name='spacing'>12</property>
+<property name='name'>stat</property>
+<child>
+<object class='GtkLabel'>
+<property name='visible'>True</property>
+<property name='label'>System</property>
+<property name='name'>normal</property>
+<property name='xalign'>0</property>
+<property name='hexpand'>1</property>
+</object>
+</child>
+<child>
+<object class='GtkLabel' id='status'>
+<property name='visible'>True</property>
+<property name='label'>
+</property>
+<property name='name'>value</property>
+<property name='xalign'>0</property>
+<property name='ellipsize'>end</property>
+<property name='max-width-chars'>54</property>
+</object>
+</child>
+</object>
+</child>
+</object>
+</child>
+</object>
+</child>
+</object>
+</child>
+</object>
+<object class='GtkBox' id='ac'>
+<property name='visible'>True</property>
+<property name='orientation'>vertical</property>
+<property name='spacing'>0</property>
+<property name='name'>Memory</property>
+<child>
+<object class='GtkBox'>
+<property name='visible'>True</property>
+<property name='orientation'>vertical</property>
+<property name='spacing'>24</property>
+<property name='margin'>32</property>
+<child>
+<object class='GtkBox'>
+<property name='visible'>True</property>
+<property name='orientation'>vertical</property>
+<property name='spacing'>9</property>
+<child>
+<object class='GtkLabel'>
+<property name='visible'>True</property>
+<property name='label'>Memory</property>
+<property name='name'>section</property>
+<property name='xalign'>0</property>
+</object>
+</child>
+<child>
+<object class='GtkBox'>
+<property name='visible'>True</property>
+<property name='orientation'>vertical</property>
+<property name='spacing'>1</property>
+<property name='name'>card</property>
+<child>
+<object class='GtkDrawingArea' id='mem'>
+<property name='visible'>True</property>
+<property name='height-request'>240</property>
+</object>
+</child>
+<child>
+<object class='GtkBox'>
+<property name='visible'>True</property>
+<property name='orientation'>horizontal</property>
+<property name='spacing'>12</property>
+<property name='name'>stat</property>
+<child>
+<object class='GtkLabel'>
+<property name='visible'>True</property>
+<property name='label'>Used</property>
+<property name='name'>normal</property>
+<property name='xalign'>0</property>
+<property name='hexpand'>1</property>
+</object>
+</child>
+<child>
+<object class='GtkLabel' id='ram'>
+<property name='visible'>True</property>
+<property name='label'>
+</property>
+<property name='name'>value</property>
+<property name='xalign'>0</property>
+<property name='ellipsize'>end</property>
+<property name='max-width-chars'>54</property>
+</object>
+</child>
+</object>
+</child>
+</object>
+</child>
+</object>
+</child>
+<child>
+<object class='GtkBox'>
+<property name='visible'>True</property>
+<property name='orientation'>vertical</property>
+<property name='spacing'>9</property>
+<child>
+<object class='GtkLabel'>
+<property name='visible'>True</property>
+<property name='label'>Swap</property>
+<property name='name'>section</property>
+<property name='xalign'>0</property>
+</object>
+</child>
+<child>
+<object class='GtkBox'>
+<property name='visible'>True</property>
+<property name='orientation'>vertical</property>
+<property name='spacing'>1</property>
+<property name='name'>card</property>
+<child>
+<object class='GtkBox'>
+<property name='visible'>True</property>
+<property name='orientation'>horizontal</property>
+<property name='spacing'>12</property>
+<property name='name'>stat</property>
+<child>
+<object class='GtkLabel'>
+<property name='visible'>True</property>
+<property name='label'>Usage</property>
+<property name='name'>normal</property>
+<property name='xalign'>0</property>
+<property name='hexpand'>1</property>
+</object>
+</child>
+<child>
+<object class='GtkLabel' id='swap'>
+<property name='visible'>True</property>
+<property name='label'>
+</property>
+<property name='name'>value</property>
+<property name='xalign'>0</property>
+<property name='ellipsize'>end</property>
+<property name='max-width-chars'>54</property>
+</object>
+</child>
+</object>
+</child>
+</object>
+</child>
+</object>
+</child>
+</object>
+</child>
+</object>
+<object class='GtkBox' id='ad'>
+<property name='visible'>True</property>
+<property name='orientation'>vertical</property>
+<property name='spacing'>0</property>
+<property name='name'>GPU</property>
+<child>
+<object class='GtkBox'>
+<property name='visible'>True</property>
+<property name='orientation'>vertical</property>
+<property name='spacing'>24</property>
+<property name='margin'>32</property>
+<child>
+<object class='GtkBox'>
+<property name='visible'>True</property>
+<property name='orientation'>vertical</property>
+<property name='spacing'>9</property>
+<child>
+<object class='GtkLabel'>
+<property name='visible'>True</property>
+<property name='label'>GPU and Sensors</property>
+<property name='name'>section</property>
+<property name='xalign'>0</property>
+</object>
+</child>
+<child>
+<object class='GtkBox'>
+<property name='visible'>True</property>
+<property name='orientation'>vertical</property>
+<property name='spacing'>1</property>
+<property name='name'>card</property>
+<child>
+<object class='GtkLabel' id='hardware'>
+<property name='visible'>True</property>
+<property name='label'>
+</property>
+<property name='name'>normal</property>
+<property name='xalign'>0</property>
+<property name='margin'>20</property>
+</object>
+</child>
+</object>
+</child>
+</object>
+</child>
+</object>
+</child>
+</object>
+<object class='GtkBox' id='ae'>
+<property name='visible'>True</property>
+<property name='orientation'>vertical</property>
+<property name='spacing'>0</property>
+<property name='name'>Drive</property>
+<child>
+<object class='GtkBox'>
+<property name='visible'>True</property>
+<property name='orientation'>vertical</property>
+<property name='spacing'>24</property>
+<property name='margin'>32</property>
+<child>
+<object class='GtkBox'>
+<property name='visible'>True</property>
+<property name='orientation'>vertical</property>
+<property name='spacing'>9</property>
+<child>
+<object class='GtkLabel'>
+<property name='visible'>True</property>
+<property name='label'>Storage</property>
+<property name='name'>section</property>
+<property name='xalign'>0</property>
+</object>
+</child>
+<child>
+<object class='GtkBox'>
+<property name='visible'>True</property>
+<property name='orientation'>vertical</property>
+<property name='spacing'>1</property>
+<property name='name'>card</property>
+<child>
+<object class='GtkDrawingArea' id='driveplot'>
+<property name='visible'>True</property>
+<property name='height-request'>148</property>
+</object>
+</child>
+<child>
+<object class='GtkBox'>
+<property name='visible'>True</property>
+<property name='orientation'>horizontal</property>
+<property name='spacing'>12</property>
+<property name='name'>stat</property>
+<child>
+<object class='GtkLabel'>
+<property name='visible'>True</property>
+<property name='label'>Root filesystem</property>
+<property name='name'>normal</property>
+<property name='xalign'>0</property>
+<property name='hexpand'>1</property>
+</object>
+</child>
+<child>
+<object class='GtkLabel' id='root'>
+<property name='visible'>True</property>
+<property name='label'>
+</property>
+<property name='name'>value</property>
+<property name='xalign'>0</property>
+<property name='ellipsize'>end</property>
+<property name='max-width-chars'>54</property>
+</object>
+</child>
+</object>
+</child>
+</object>
+</child>
+</object>
+</child>
+<child>
+<object class='GtkBox'>
+<property name='visible'>True</property>
+<property name='orientation'>vertical</property>
+<property name='spacing'>9</property>
+<child>
+<object class='GtkLabel'>
+<property name='visible'>True</property>
+<property name='label'>Device Activity</property>
+<property name='name'>section</property>
+<property name='xalign'>0</property>
+</object>
+</child>
+<child>
+<object class='GtkBox'>
+<property name='visible'>True</property>
+<property name='orientation'>vertical</property>
+<property name='spacing'>1</property>
+<property name='name'>card</property>
+<child>
+<object class='GtkLabel'>
+<property name='visible'>True</property>
+<property name='label'>Device                    Read MiB   Written MiB</property>
+<property name='name'>cols</property>
+<property name='xalign'>0</property>
+</object>
+</child>
+<child>
+<object class='GtkScrolledWindow'>
+<property name='vexpand'>1</property>
+<property name='shadow-type'>in</property>
+<child>
+<object class='GtkTextView'>
+<property name='buffer'>block</property>
+<property name='editable'>0</property>
+<property name='cursor-visible'>0</property>
+<property name='monospace'>1</property>
+<property name='top-margin'>15</property>
+<property name='left-margin'>15</property>
+<property name='pixels-below-lines'>6</property>
+</object>
+</child>
+</object>
+</child>
+</object>
+</child>
+</object>
+</child>
+</object>
+</child>
+</object>
+<object class='GtkBox' id='af'>
+<property name='visible'>True</property>
+<property name='orientation'>vertical</property>
+<property name='spacing'>0</property>
+<property name='name'>Network</property>
+<child>
+<object class='GtkBox'>
+<property name='visible'>True</property>
+<property name='orientation'>vertical</property>
+<property name='spacing'>24</property>
+<property name='margin'>32</property>
+<child>
+<object class='GtkBox'>
+<property name='visible'>True</property>
+<property name='orientation'>vertical</property>
+<property name='spacing'>9</property>
+<child>
+<object class='GtkLabel'>
+<property name='visible'>True</property>
+<property name='label'>Network Activity</property>
+<property name='name'>section</property>
+<property name='xalign'>0</property>
+</object>
+</child>
+<child>
+<object class='GtkBox'>
+<property name='visible'>True</property>
+<property name='orientation'>vertical</property>
+<property name='spacing'>1</property>
+<property name='name'>card</property>
+<child>
+<object class='GtkDrawingArea' id='netplot'>
+<property name='visible'>True</property>
+<property name='height-request'>148</property>
+</object>
+</child>
+<child>
+<object class='GtkLabel'>
+<property name='visible'>True</property>
+<property name='label'>Interface             Received MiB      Sent MiB</property>
+<property name='name'>cols</property>
+<property name='xalign'>0</property>
+</object>
+</child>
+<child>
+<object class='GtkScrolledWindow'>
+<property name='vexpand'>1</property>
+<property name='shadow-type'>in</property>
+<child>
+<object class='GtkTextView'>
+<property name='buffer'>nic</property>
+<property name='editable'>0</property>
+<property name='cursor-visible'>0</property>
+<property name='monospace'>1</property>
+<property name='top-margin'>15</property>
+<property name='left-margin'>15</property>
+<property name='pixels-below-lines'>6</property>
+</object>
+</child>
+</object>
+</child>
+</object>
+</child>
+</object>
+</child>
+</object>
+</child>
+</object>
+<object class='GtkBox' id='ag'>
+<property name='visible'>True</property>
+<property name='orientation'>vertical</property>
+<property name='spacing'>0</property>
+<property name='name'>Battery</property>
+<child>
+<object class='GtkBox'>
+<property name='visible'>True</property>
+<property name='orientation'>vertical</property>
+<property name='spacing'>24</property>
+<property name='margin'>32</property>
+<child>
+<object class='GtkBox'>
+<property name='visible'>True</property>
+<property name='orientation'>vertical</property>
+<property name='spacing'>9</property>
+<child>
+<object class='GtkLabel'>
+<property name='visible'>True</property>
+<property name='label'>Power</property>
+<property name='name'>section</property>
+<property name='xalign'>0</property>
+</object>
+</child>
+<child>
+<object class='GtkBox'>
+<property name='visible'>True</property>
+<property name='orientation'>vertical</property>
+<property name='spacing'>1</property>
+<property name='name'>card</property>
+<child>
+<object class='GtkBox'>
+<property name='visible'>True</property>
+<property name='orientation'>horizontal</property>
+<property name='spacing'>12</property>
+<property name='name'>stat</property>
+<child>
+<object class='GtkLabel'>
+<property name='visible'>True</property>
+<property name='label'>Charge (%)</property>
+<property name='name'>normal</property>
+<property name='xalign'>0</property>
+<property name='hexpand'>1</property>
+</object>
+</child>
+<child>
+<object class='GtkLabel' id='batt'>
+<property name='visible'>True</property>
+<property name='label'>
+</property>
+<property name='name'>value</property>
+<property name='xalign'>0</property>
+<property name='ellipsize'>end</property>
+<property name='max-width-chars'>54</property>
+</object>
+</child>
+</object>
+</child>
+</object>
+</child>
+</object>
+</child>
+</object>
+</child>
+</object>
+<object class='GtkBox' id='ah'>
+<property name='visible'>True</property>
+<property name='orientation'>vertical</property>
+<property name='spacing'>0</property>
+<property name='name'>Snapshots</property>
+<child>
+<object class='GtkBox'>
+<property name='visible'>True</property>
+<property name='orientation'>vertical</property>
+<property name='spacing'>24</property>
+<property name='margin'>32</property>
+<child>
+<object class='GtkBox'>
+<property name='visible'>True</property>
+<property name='orientation'>horizontal</property>
+<property name='spacing'>12</property>
+<child>
+<object class='GtkLabel'>
+<property name='visible'>True</property>
+<property name='label'>Latest 100 samples</property>
+<property name='name'>section</property>
+<property name='xalign'>0</property>
+<property name='hexpand'>1</property>
+</object>
+</child>
+<child>
+<object class='GtkButton' id='export'>
+<property name='visible'>True</property>
+<property name='label'>Export CSV</property>
+<property name='name'>export</property>
+</object>
+</child>
+</object>
+</child>
+<child>
+<object class='GtkScrolledWindow'>
+<property name='vexpand'>1</property>
+<property name='shadow-type'>in</property>
+<child>
+<object class='GtkTextView'>
+<property name='buffer'>history</property>
+<property name='editable'>0</property>
+<property name='cursor-visible'>0</property>
+<property name='monospace'>1</property>
+<property name='top-margin'>15</property>
+<property name='left-margin'>15</property>
+<property name='pixels-below-lines'>6</property>
+</object>
+</child>
+</object>
+</child>
+<child>
+<object class='GtkLabel' id='message'>
+<property name='visible'>True</property>
+<property name='label'>
+</property>
+<property name='name'>muted</property>
+<property name='xalign'>0</property>
+<property name='ellipsize'>middle</property>
+</object>
+</child>
+</object>
+</child>
+</object>
+</interface>"00

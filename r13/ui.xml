@@ -1,0 +1,741 @@
+|<interface>
+<object class="GtkTextBuffer" id="block">
+</object>
+<object class="GtkTextBuffer" id="nic">
+</object>
+<object class="GtkTextBuffer" id="history">
+</object>
+<object class="GtkTextBuffer" id="extra">
+</object>
+<object class="GtkListStore" id="model">
+<columns>
+<column type="gchararray"/>
+<column type="gint"/>
+<column type="gint"/>
+<column type="gint"/>
+<column type="gchararray"/>
+<column type="gint"/>
+<column type="gchararray"/>
+</columns>
+</object>
+<object class="GtkListStore" id="group">
+<columns>
+<column type="gchararray"/>
+<column type="gint"/>
+<column type="gint"/>
+<column type="gint"/>
+<column type="gchararray"/>
+</columns>
+</object>
+<object class="GtkPopover" id="popup">
+<child>
+<object class="GtkBox">
+<property name="visible">True</property>
+<property name="orientation">vertical</property>
+<property name="spacing">3</property>
+<property name="margin">7</property>
+<child>
+<object class="GtkToggleButton" id="pause">
+<property name="visible">True</property>
+<property name="label">Pause</property>
+<property name="name">pause</property>
+<accelerator key="F6" signal="clicked"/>
+</object>
+</child>
+<child>
+<object class="GtkToggleButton" id="theme">
+<property name="visible">True</property>
+<property name="label">Dark Style</property>
+<property name="name">theme</property>
+<accelerator key="F7" signal="clicked"/>
+</object>
+</child>
+<child>
+<object class="GtkButton" id="save">
+<property name="visible">True</property>
+<property name="label">Save Snapshot</property>
+<property name="name">save</property>
+<accelerator key="F9" signal="clicked"/>
+</object>
+</child>
+<child>
+<object class="GtkButton" id="about">
+<property name="visible">True</property>
+<property name="label">About Resources</property>
+<property name="name">about</property>
+<accelerator key="F8" signal="clicked"/>
+</object>
+</child>
+</object>
+</child>
+</object>
+<object class="GtkWindow" id="win">
+<property name="title">Resources</property>
+<property name="name">main</property>
+<property name="default-width">1100</property>
+<property name="default-height">680</property>
+<child type="titlebar">
+<object class="GtkBox">
+<property name="visible">True</property>
+<property name="name">head</property>
+<child>
+<object class="GtkHeaderBar">
+<property name="visible">True</property>
+<property name="name">sidebar</property>
+<property name="width-request">252</property>
+<property name="title">Resources</property>
+<child>
+<object class="GtkMenuButton" id="menu">
+<property name="popover">popup</property>
+<property name="relief">none</property>
+<property name="tooltip-text">Main Menu</property>
+<child>
+<object class="GtkImage">
+<property name="visible">True</property>
+<property name="icon-name">open-menu-symbolic</property>
+<property name="pixel-size">16</property>
+</object>
+</child>
+</object>
+<packing>
+<property name="pack-type">end</property>
+</packing>
+</child>
+</object>
+</child>
+<child>
+<object class="GtkHeaderBar">
+<property name="visible">True</property>
+<property name="name">bar</property>
+<property name="hexpand">1</property>
+<property name="show-close-button">1</property>
+<property name="decoration-layout">:minimize,maximize,close</property>
+<child>
+<object class="GtkToggleButton" id="find">
+<property name="visible">True</property>
+<property name="relief">none</property>
+<property name="tooltip-text">Search</property>
+<child>
+<object class="GtkImage">
+<property name="visible">True</property>
+<property name="icon-name">edit-find-symbolic</property>
+<property name="pixel-size">16</property>
+</object>
+</child>
+</object>
+</child>
+<child type="title">
+<object class="GtkLabel" id="caption">
+<property name="visible">True</property>
+<property name="label">Apps</property>
+<property name="name">heading</property>
+</object>
+</child>
+</object>
+</child>
+</object>
+</child>
+<child>
+<object class="GtkBox">
+<property name="visible">True</property>
+<property name="orientation">vertical</property>
+<property name="spacing">0</property>
+<child>
+<object class="GtkRevealer" id="bar">
+<property name="transition-type">slide-down</property>
+<child>
+<object class="GtkSearchEntry" id="search">
+<property name="placeholder-text">Search apps and processes</property>
+<property name="margin">8</property>
+</object>
+</child>
+</object>
+</child>
+<child>
+<object class="GtkNotebook" id="tabs">
+<property name="tab-pos">left</property>
+<property name="vexpand">1</property>
+<child>
+<object class="GtkBox">
+<property name="visible">True</property>
+<property name="orientation">vertical</property>
+<property name="spacing">0</property>
+<property name="name">Apps</property>
+<child>
+<object class="GtkScrolledWindow">
+<property name="vexpand">1</property>
+<child>
+<object class="GtkTreeView" id="apps">
+<property name="model">group</property>
+<property name="enable-grid-lines">horizontal</property>
+<property name="enable-search">0</property>
+<child>
+<object class="GtkTreeViewColumn">
+<property name="title">App</property>
+<property name="expand">1</property>
+<property name="sort-column-id">0</property>
+<property name="resizable">1</property>
+<property name="min-width">148</property>
+<child>
+<object class="GtkCellRendererPixbuf">
+<property name="stock-size">2</property>
+<property name="xpad">7</property>
+</object>
+<attributes>
+<attribute name="icon-name">4</attribute>
+</attributes>
+</child>
+<child>
+<object class="GtkCellRendererText">
+<property name="ypad">10</property>
+<property name="xpad">9</property>
+<property name="ellipsize">end</property>
+</object>
+<attributes>
+<attribute name="text">0</attribute>
+</attributes>
+</child>
+</object>
+</child>
+<child>
+<object class="GtkTreeViewColumn" id="memCol">
+<property name="title">Memory</property>
+<property name="expand">0</property>
+<property name="sort-column-id">2</property>
+<property name="resizable">1</property>
+<property name="min-width">86</property>
+<child>
+<object class="GtkCellRendererText" id="cellmem">
+<property name="ypad">10</property>
+<property name="xpad">9</property>
+<property name="xalign">1</property>
+</object>
+</child>
+</object>
+</child>
+<child>
+<object class="GtkTreeViewColumn" id="cpuCol">
+<property name="title">Processor</property>
+<property name="expand">0</property>
+<property name="sort-column-id">3</property>
+<property name="resizable">1</property>
+<property name="min-width">86</property>
+<child>
+<object class="GtkCellRendererText" id="cellcpu">
+<property name="ypad">10</property>
+<property name="xpad">9</property>
+<property name="xalign">1</property>
+</object>
+</child>
+</object>
+</child>
+<child>
+<object class="GtkTreeViewColumn">
+<property name="title">GPU</property>
+<property name="expand">0</property>
+<property name="resizable">1</property>
+<property name="min-width">60</property>
+<child>
+<object class="GtkCellRendererText">
+<property name="ypad">10</property>
+<property name="xpad">9</property>
+<property name="xalign">1</property>
+<property name="text">—</property>
+</object>
+</child>
+</object>
+</child>
+</object>
+</child>
+</object>
+</child>
+<child>
+<object class="GtkBox">
+<property name="visible">True</property>
+<property name="orientation">horizontal</property>
+<property name="spacing">8</property>
+<property name="name">actions</property>
+<child>
+<object class="GtkLabel" id="amsg">
+<property name="visible">True</property>
+<property name="label">
+</property>
+<property name="name">muted</property>
+<property name="xalign">0</property>
+<property name="hexpand">1</property>
+</object>
+</child>
+<child>
+<object class="GtkButton" id="info">
+<property name="visible">True</property>
+<property name="relief">none</property>
+<property name="tooltip-text">About Resources</property>
+<child>
+<object class="GtkImage">
+<property name="visible">True</property>
+<property name="icon-name">dialog-information-symbolic</property>
+<property name="pixel-size">16</property>
+</object>
+</child>
+</object>
+</child>
+<child>
+<object class="GtkBox">
+<property name="visible">True</property>
+<property name="orientation">horizontal</property>
+<property name="spacing">0</property>
+<child>
+<object class="GtkButton">
+<property name="visible">True</property>
+<property name="label">End App</property>
+<property name="sensitive">0</property>
+<property name="tooltip-text">Read-only monitor</property>
+</object>
+</child>
+<child>
+<object class="GtkButton">
+<property name="visible">True</property>
+<property name="relief">none</property>
+<property name="tooltip-text">Read-only monitor</property>
+<property name="sensitive">0</property>
+<child>
+<object class="GtkImage">
+<property name="visible">True</property>
+<property name="icon-name">pan-down-symbolic</property>
+<property name="pixel-size">16</property>
+</object>
+</child>
+</object>
+</child>
+</object>
+</child>
+</object>
+</child>
+</object>
+</child>
+<child type="tab">
+<object class="GtkBox">
+<property name="visible">True</property>
+<property name="orientation">horizontal</property>
+<property name="spacing">14</property>
+<property name="width-request">202</property>
+<property name="height-request">39</property>
+<child>
+<object class="GtkImage">
+<property name="visible">True</property>
+<property name="icon-name">view-app-grid-symbolic</property>
+<property name="pixel-size">19</property>
+</object>
+</child>
+<child>
+<object class="GtkBox">
+<property name="visible">True</property>
+<property name="orientation">vertical</property>
+<property name="spacing">4</property>
+<property name="hexpand">1</property>
+<property name="valign">center</property>
+<child>
+<object class="GtkLabel">
+<property name="visible">True</property>
+<property name="label">Apps</property>
+<property name="name">nav</property>
+<property name="xalign">0</property>
+</object>
+</child>
+</object>
+</child>
+</object>
+</child>
+<child>
+<object class="GtkBox" id="aa"><property name="name">Processes</property></object>
+</child>
+<child type="tab">
+<object class="GtkBox">
+<property name="visible">True</property>
+<property name="orientation">horizontal</property>
+<property name="spacing">14</property>
+<property name="width-request">202</property>
+<property name="height-request">39</property>
+<child>
+<object class="GtkImage">
+<property name="visible">True</property>
+<property name="icon-name">view-list-symbolic</property>
+<property name="pixel-size">19</property>
+</object>
+</child>
+<child>
+<object class="GtkBox">
+<property name="visible">True</property>
+<property name="orientation">vertical</property>
+<property name="spacing">4</property>
+<property name="hexpand">1</property>
+<property name="valign">center</property>
+<child>
+<object class="GtkLabel">
+<property name="visible">True</property>
+<property name="label">Processes</property>
+<property name="name">nav</property>
+<property name="xalign">0</property>
+</object>
+</child>
+</object>
+</child>
+</object>
+</child>
+<child>
+<object class="GtkBox" id="ab"><property name="name">Processor</property></object>
+</child>
+<child type="tab">
+<object class="GtkBox">
+<property name="visible">True</property>
+<property name="orientation">horizontal</property>
+<property name="spacing">14</property>
+<property name="width-request">202</property>
+<property name="height-request">62</property>
+<child>
+<object class="GtkImage">
+<property name="visible">True</property>
+<property name="icon-name">computer-symbolic</property>
+<property name="pixel-size">19</property>
+</object>
+</child>
+<child>
+<object class="GtkBox">
+<property name="visible">True</property>
+<property name="orientation">vertical</property>
+<property name="spacing">4</property>
+<property name="hexpand">1</property>
+<property name="valign">center</property>
+<child>
+<object class="GtkLabel">
+<property name="visible">True</property>
+<property name="label">Processor</property>
+<property name="name">nav</property>
+<property name="xalign">0</property>
+</object>
+</child>
+<child>
+<object class="GtkLabel" id="cpct">
+<property name="visible">True</property>
+<property name="label">—</property>
+<property name="name">sub</property>
+<property name="xalign">0</property>
+<property name="max-width-chars">24</property>
+<property name="ellipsize">end</property>
+</object>
+</child>
+<child>
+<object class="GtkProgressBar" id="procbar">
+<property name="visible">True</property>
+<property name="name">procbar</property>
+<property name="hexpand">1</property>
+</object>
+</child>
+</object>
+</child>
+</object>
+</child>
+<child>
+<object class="GtkBox" id="ac"><property name="name">Memory</property></object>
+</child>
+<child type="tab">
+<object class="GtkBox">
+<property name="visible">True</property>
+<property name="orientation">horizontal</property>
+<property name="spacing">14</property>
+<property name="width-request">202</property>
+<property name="height-request">62</property>
+<child>
+<object class="GtkImage">
+<property name="visible">True</property>
+<property name="icon-name">media-flash-symbolic</property>
+<property name="pixel-size">19</property>
+</object>
+</child>
+<child>
+<object class="GtkBox">
+<property name="visible">True</property>
+<property name="orientation">vertical</property>
+<property name="spacing">4</property>
+<property name="hexpand">1</property>
+<property name="valign">center</property>
+<child>
+<object class="GtkLabel">
+<property name="visible">True</property>
+<property name="label">Memory</property>
+<property name="name">nav</property>
+<property name="xalign">0</property>
+</object>
+</child>
+<child>
+<object class="GtkLabel" id="mpct">
+<property name="visible">True</property>
+<property name="label">—</property>
+<property name="name">sub</property>
+<property name="xalign">0</property>
+<property name="max-width-chars">24</property>
+<property name="ellipsize">end</property>
+</object>
+</child>
+<child>
+<object class="GtkProgressBar" id="membar">
+<property name="visible">True</property>
+<property name="name">membar</property>
+<property name="hexpand">1</property>
+</object>
+</child>
+</object>
+</child>
+</object>
+</child>
+<child>
+<object class="GtkBox" id="ad"><property name="name">GPU</property></object>
+</child>
+<child type="tab">
+<object class="GtkBox">
+<property name="visible">True</property>
+<property name="orientation">horizontal</property>
+<property name="spacing">14</property>
+<property name="width-request">202</property>
+<property name="height-request">62</property>
+<child>
+<object class="GtkImage">
+<property name="visible">True</property>
+<property name="icon-name">video-display-symbolic</property>
+<property name="pixel-size">19</property>
+</object>
+</child>
+<child>
+<object class="GtkBox">
+<property name="visible">True</property>
+<property name="orientation">vertical</property>
+<property name="spacing">4</property>
+<property name="hexpand">1</property>
+<property name="valign">center</property>
+<child>
+<object class="GtkLabel">
+<property name="visible">True</property>
+<property name="label">GPU</property>
+<property name="name">nav</property>
+<property name="xalign">0</property>
+</object>
+</child>
+<child>
+<object class="GtkLabel" id="device">
+<property name="visible">True</property>
+<property name="label">—</property>
+<property name="name">sub</property>
+<property name="xalign">0</property>
+<property name="max-width-chars">24</property>
+<property name="ellipsize">end</property>
+</object>
+</child>
+</object>
+</child>
+</object>
+</child>
+<child>
+<object class="GtkBox" id="ae"><property name="name">Drive</property></object>
+</child>
+<child type="tab">
+<object class="GtkBox">
+<property name="visible">True</property>
+<property name="orientation">horizontal</property>
+<property name="spacing">14</property>
+<property name="width-request">202</property>
+<property name="height-request">62</property>
+<child>
+<object class="GtkImage">
+<property name="visible">True</property>
+<property name="icon-name">drive-harddisk-symbolic</property>
+<property name="pixel-size">19</property>
+</object>
+</child>
+<child>
+<object class="GtkBox">
+<property name="visible">True</property>
+<property name="orientation">vertical</property>
+<property name="spacing">4</property>
+<property name="hexpand">1</property>
+<property name="valign">center</property>
+<child>
+<object class="GtkLabel">
+<property name="visible">True</property>
+<property name="label">Drive</property>
+<property name="name">nav</property>
+<property name="xalign">0</property>
+</object>
+</child>
+<child>
+<object class="GtkLabel" id="io">
+<property name="visible">True</property>
+<property name="label">—</property>
+<property name="name">sub</property>
+<property name="xalign">0</property>
+<property name="max-width-chars">24</property>
+<property name="ellipsize">end</property>
+</object>
+</child>
+<child>
+<object class="GtkProgressBar" id="drivebar">
+<property name="visible">True</property>
+<property name="name">drivebar</property>
+<property name="hexpand">1</property>
+</object>
+</child>
+</object>
+</child>
+</object>
+</child>
+<child>
+<object class="GtkBox" id="af"><property name="name">Network</property></object>
+</child>
+<child type="tab">
+<object class="GtkBox">
+<property name="visible">True</property>
+<property name="orientation">horizontal</property>
+<property name="spacing">14</property>
+<property name="width-request">202</property>
+<property name="height-request">62</property>
+<child>
+<object class="GtkImage">
+<property name="visible">True</property>
+<property name="icon-name">network-wired-symbolic</property>
+<property name="pixel-size">19</property>
+</object>
+</child>
+<child>
+<object class="GtkBox">
+<property name="visible">True</property>
+<property name="orientation">vertical</property>
+<property name="spacing">4</property>
+<property name="hexpand">1</property>
+<property name="valign">center</property>
+<child>
+<object class="GtkLabel">
+<property name="visible">True</property>
+<property name="label">Network</property>
+<property name="name">nav</property>
+<property name="xalign">0</property>
+</object>
+</child>
+<child>
+<object class="GtkLabel" id="net">
+<property name="visible">True</property>
+<property name="label">—</property>
+<property name="name">sub</property>
+<property name="xalign">0</property>
+<property name="max-width-chars">24</property>
+<property name="ellipsize">end</property>
+</object>
+</child>
+<child>
+<object class="GtkProgressBar" id="netbar">
+<property name="visible">True</property>
+<property name="name">netbar</property>
+<property name="hexpand">1</property>
+</object>
+</child>
+</object>
+</child>
+</object>
+</child>
+<child>
+<object class="GtkBox" id="ag"><property name="name">Battery</property></object>
+</child>
+<child type="tab">
+<object class="GtkBox">
+<property name="visible">True</property>
+<property name="orientation">horizontal</property>
+<property name="spacing">14</property>
+<property name="width-request">202</property>
+<property name="height-request">62</property>
+<child>
+<object class="GtkImage">
+<property name="visible">True</property>
+<property name="icon-name">battery-good-symbolic</property>
+<property name="pixel-size">19</property>
+</object>
+</child>
+<child>
+<object class="GtkBox">
+<property name="visible">True</property>
+<property name="orientation">vertical</property>
+<property name="spacing">4</property>
+<property name="hexpand">1</property>
+<property name="valign">center</property>
+<child>
+<object class="GtkLabel">
+<property name="visible">True</property>
+<property name="label">Battery</property>
+<property name="name">nav</property>
+<property name="xalign">0</property>
+</object>
+</child>
+<child>
+<object class="GtkLabel" id="power">
+<property name="visible">True</property>
+<property name="label">—</property>
+<property name="name">sub</property>
+<property name="xalign">0</property>
+<property name="max-width-chars">24</property>
+<property name="ellipsize">end</property>
+</object>
+</child>
+</object>
+</child>
+</object>
+</child>
+<child>
+<object class="GtkBox" id="ah"><property name="name">Snapshots</property></object>
+</child>
+<child type="tab">
+<object class="GtkBox">
+<property name="visible">True</property>
+<property name="orientation">horizontal</property>
+<property name="spacing">14</property>
+<property name="width-request">202</property>
+<property name="height-request">39</property>
+<child>
+<object class="GtkImage">
+<property name="visible">True</property>
+<property name="icon-name">document-save-symbolic</property>
+<property name="pixel-size">19</property>
+</object>
+</child>
+<child>
+<object class="GtkBox">
+<property name="visible">True</property>
+<property name="orientation">vertical</property>
+<property name="spacing">4</property>
+<property name="hexpand">1</property>
+<property name="valign">center</property>
+<child>
+<object class="GtkLabel">
+<property name="visible">True</property>
+<property name="label">Snapshots</property>
+<property name="name">nav</property>
+<property name="xalign">0</property>
+</object>
+</child>
+</object>
+</child>
+</object>
+</child>
+</object>
+</child>
+</object>
+</child>
+</object>
+<object class="GtkLabel" id="pmsg"></object>
+<object class="GtkLabel" id="usage"></object>
+<object class="GtkLabel" id="cpuModel"></object>
+<object class="GtkLabel" id="procs"></object>
+<object class="GtkLabel" id="status"></object>
+<object class="GtkLabel" id="ram"></object>
+<object class="GtkLabel" id="swap"></object>
+<object class="GtkLabel" id="hardware"></object>
+<object class="GtkLabel" id="root"></object>
+<object class="GtkLabel" id="batt"></object>
+<object class="GtkLabel" id="message"></object>
+</interface>

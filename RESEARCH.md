@@ -1,5 +1,11 @@
 # Research profile
 
+## R13 · Native startup optimization
+
+[Report](research/R13.md) · [Implementation](r13/) · [Production series](r13/run/summary.csv) · [Phase measurements](r13/run/phases.csv)
+
+Deferring secondary pages reduced median launch-to-window time from 573.15 to 444.79 ms in six paired Apps trials. The CPU target remains open. The first secondary page construction took a median 35.95 ms in separate instrumented runs.
+
 ## R12 · Native CPU optimization
 
 [Study](research/R12.md) · [Executable and byte fragments](r12/) · [Measurements](r12/run/samples.csv)
