@@ -1,0 +1,40 @@
+name: PZ-002 Ollama CPU pilot
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/ollama.yml']
+permissions:
+  contents: read
+jobs:
+  pilot:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Build the isolated PZ-002 evaluator
+        run: docker build -t pz002-eval -f benchmarks/ollama/Dockerfile .
+      - name: Verify both evaluator paths with trusted fixtures
+        run: python3 tests/ollama_integration.py pz002-eval
+      - name: Load a small local model on the runner
+        run: |
+          docker run -d --name local-model -p 127.0.0.1:11434:11434 -e OLLAMA_NO_CLOUD=1 ollama/ollama:0.13.5
+          curl --retry 12 --retry-delay 2 --retry-connrefused --fail http://127.0.0.1:11434/api/version
+          docker exec local-model ollama pull qwen3:0.6b > /dev/null 2>&1
+      - name: Measure one pair and five raw prompts
+        run: |
+          python3 benchmarks/ollama/pilot.py --model qwen3:0.6b --image pz002-eval --dir runs/cpu || test -f runs/cpu/results.json
+          python3 - <<'PY'
+          import json, pathlib
+          data = json.loads(pathlib.Path('runs/cpu/results.json').read_text())
+          assert len(data["rows"]) == 7
+          for row in data["rows"]:
+              row.pop("diagnostic", None)
+              if "validation" in row:
+                  row["validation"].pop("diagnostic", None)
+          print("PILOT_RESULTS", json.dumps(data, separators=(",",":")))
+          assert all(row["status"] != "unavailable" for row in data["rows"])
+          PY
+          cat runs/cpu/report.md >> "$GITHUB_STEP_SUMMARY"
