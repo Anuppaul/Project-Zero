@@ -19,6 +19,7 @@ The current build establishes feasibility on one platform. The comparative study
 - [x] Implement a [native calculator](experiments/PZ-002.md) with a keypad and keyboard input.
 - [x] Verify signed results, zero division, rounding, overflow and recovery in [CI](https://github.com/Anuppaul/Project-Zero/actions/runs/50986934735).
 - [x] Compare [offline token counts](benchmarks/r4a/README.md) for four binary representations and C using two tokenizers (R4-A).
+- [x] Measure [binary-native ID counts](benchmarks/native/README.md) and verify lossless reconstruction of PZ-002.
 - [ ] Freeze a matching source-generation task and repeat the paired comparison.
 
 ## Planned experiments

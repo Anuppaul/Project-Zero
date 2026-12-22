@@ -29,3 +29,18 @@ jobs:
             -l:libgtk-3.so.0 -l:libgdk-3.so.0 -l:libgobject-2.0.so.0 -l:libglib-2.0.so.0
           python3 tests/pz002.py "$RUNNER_TEMP/pz002-c"
           xvfb-run -a dbus-run-session -- env GTK_MODULES=gail:atk-bridge NO_AT_BRIDGE=0 /usr/bin/python3 tests/pz002_gui.py "$RUNNER_TEMP/pz002-c"
+      - name: Verify native token streams and compare with frozen counts
+        run: |
+          python3 tests/native_tokens.py -v
+          python3 benchmarks/native/benchmark.py --check
+      - name: Replay both restored calculators through the CLI and GTK window
+        run: |
+          for profile in static copy; do
+            restored="$RUNNER_TEMP/restored-$profile"
+            python3 benchmarks/native/tokenizer.py encode pz002/calculator "$restored.pzn" --profile "$profile"
+            python3 benchmarks/native/tokenizer.py decode "$restored.pzn" "$restored"
+            cmp pz002/calculator "$restored"
+            chmod +x "$restored"
+            python3 tests/pz002.py "$restored"
+            xvfb-run -a dbus-run-session -- env GTK_MODULES=gail:atk-bridge NO_AT_BRIDGE=0 /usr/bin/python3 tests/pz002_gui.py "$restored"
+          done

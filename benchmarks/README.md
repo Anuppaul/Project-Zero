@@ -73,6 +73,10 @@ CI uses synthetic provider fixtures to exercise both paths, including a failed f
 
 [Measure stored calculator representations](r4a/README.md) using two tokenizers without model calls. The [CSV](r4a/results.csv) is separate from the live study.
 
+## Binary-native token comparison
+
+[Run PZN1](native/README.md) to compare native IDs, packed sizes and Base64 transport costs on PZ-002 and C. This offline experiment is independent of hosted trials.
+
 ## R4 hosted live study
 
 The [R4 GitHub Actions workflow](../.github/workflows/r4-live.yml) runs all 30 pairs

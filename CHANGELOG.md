@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added the [PZN1 binary-native tokenizer](benchmarks/native/README.md), reversible CLI, benchmark snapshots and restored calculator tests on 22 December 2026. PZ-002 used 1,761 static IDs or 1,248 copy IDs. Base64 transport of the packed copy stream used 2,468 o200k_base tokens.
+
 - Published [R4-A offline counts](benchmarks/r4a/README.md) on 22 December 2026 with a [counter](benchmarks/r4a/count.py), [CSV snapshot](benchmarks/r4a/results.csv) and regression tests. PZ-002 editable hex used 4,711 o200k_base tokens against 1,949 for C source plus header.
 
 - Published the [PZ-002 executable size comparison](experiments/PZ-002.md#executable-size-comparison) on 22 December 2026 with [C source](benchmarks/pz002-size/calculator.c), a [benchmark script](benchmarks/pz002-size/compare.sh) and [CSV results](benchmarks/pz002-size/results.csv). PZ-002 measured 6,144 bytes against 18,040 for standard C and 8,576 for the smallest tested C build. All five executables passed 430 terminal sequences each.

@@ -24,3 +24,5 @@ jobs:
           sha256sum -c SHA256SUMS
           python tests/r4a.py -v
           python benchmarks/r4a/count.py --check
+      - name: Verify the text cost of transporting packed native tokens
+        run: python benchmarks/native/benchmark.py --text --check

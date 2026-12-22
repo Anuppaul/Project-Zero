@@ -43,6 +43,12 @@ The smaller executable took more tokens to express as editable hex. With `o200k_
 
 [Full results and offline instructions](benchmarks/r4a/README.md) · [Counter](benchmarks/r4a/count.py) · [CSV](benchmarks/r4a/results.csv)
 
+## Binary-native tokenization
+
+The [PZN1 tokenizer](benchmarks/native/README.md) encoded the unchanged PZ-002 ELF in **1,761 fixed-vocabulary IDs** or **1,248 IDs with backward references**. Both restored the exact executable. The C source plus header used 1,616 IDs with the same backward-reference profile.
+
+These IDs are specific to PZN1. Sending the packed copy stream as Base64 still costs **2,468 o200k_base tokens**, above the 1,949-token C baseline. [Native measurements](benchmarks/native/results.csv) · [Text transport control](benchmarks/native/transport.csv)
+
 ## PZ-001 on Ubuntu 26.04
 
 ![PZ-001 on Ubuntu 26.04 with two empty inputs, Add and Clear buttons, and the initial result label](experiments/screenshots/pz-001-ubuntu-26.04.webp)

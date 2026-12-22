@@ -40,6 +40,12 @@ The [benchmark](benchmarks/pz002-size/compare.sh) measures on-disk file length e
 
 The [counts and hashes](benchmarks/r4a/results.csv) are deterministic measurements of one calculator under two tokenizers. They cannot establish the total tokens or time required to produce a working application. R4-A contributes no live trials.
 
+## Binary-native tokenization
+
+[The PZN1 experiment](benchmarks/native/README.md) tested a representation designed after observing the zero padding in PZ-002. No training or fitted dictionary was used. The static profile needed 1,761 IDs. Adding backward references yielded 1,248 for the ELF and 1,616 for both C files, a 22.77% difference. With the header excluded, C alone used 1,236 IDs.
+
+This is an exploratory single-artifact result. The custom vocabulary changes what one ID represents. [Base64 transport](benchmarks/native/transport.csv) of the copy stream required 2,468 o200k_base tokens, above the 1,949-token C total. No model generated native IDs in this experiment. The paired study remains open.
+
 ## Scope and limitations
 
 The direct arm supplies all file bytes including loader metadata. The operating system and existing libraries provide loading and widgets. An independent verifier may inspect bytes and run tests. An instruction generator, address fixer or prebuilt executable template changes the experiment and must be evaluated separately.
