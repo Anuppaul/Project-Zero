@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="brand/project-zero.svg" width="192" alt="Project Zero — black slashed zero">
+  <img src="brand/readme-logo.png" width="192" alt="Project Zero — black slashed zero">
 </p>
 <h1 align="center">Project Zero</h1>
 <p align="center"><strong>Direct AI generation of native executables</strong></p>
