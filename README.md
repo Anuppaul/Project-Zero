@@ -7,7 +7,28 @@
   <a href="ROADMAP.md">Roadmap</a> · <a href="RESEARCH.md">Research</a> · <a href="REPRODUCIBILITY.md">Reproduce</a> · <a href="licenses/README.md">Licenses</a> · <a href="CITATION.cff">Cite</a>
 </p>
 
-Can the same AI deliver a working desktop app with fewer tokens and in less time by writing executable bytes directly?
+How far can AI take a desktop application by writing native executable bytes directly? Generation time and token cost are secondary measurements.
+
+## PZ3 · Native text editor
+
+[Run PZ3](pz3/README.md) · [Test report](pz3/TESTS.md) · [Experiment](experiments/PZ-003.md)
+
+| Item | Result |
+|---|---|
+| Executable | 32,768 bytes, Linux x86-64, dynamically linked to GtkSourceView 4 and libc |
+| Editing | Three tabs, UTF-8, undo/redo, find and replace, font and zoom controls, line numbers, dark and light themes |
+| File handling | Direct path Open and Save As, overwrite checks, separate recovery drafts |
+| Evidence | 20 passing GUI checks on Debian 13 under Xvfb. Ubuntu verification pending. |
+
+![PZ3 editing Bengali and English](pz3/preview.png)
+
+```sh
+cd pz3
+sha256sum -c SHA256SUMS
+./pz3 field-notes.txt
+```
+
+## Earlier applications
 
 **PZ-001** is a 2,560-byte Linux x86-64 addition calculator. It opens a GTK 3 window and supports a terminal check. [The first CI run](https://github.com/Anuppaul/Project-Zero/actions/runs/50976837604) passed 127 terminal cases and a GUI smoke test. **A general hosted-model token and speed advantage remains unproven.** The [R3 automated benchmark engine](benchmarks/README.md#automated-r3-engine) is implemented for prospective paired trials.
 
@@ -83,7 +104,7 @@ The rows measure different experiments and are not interchangeable. [Full eviden
 | --- | --- | --- |
 | PZ-001 | Addition calculator | Working prototype · paired study pending |
 | PZ-002 | Four-operation calculator | Working prototype · paired study pending |
-| PZ-003 | Native text editor | Planned |
+| PZ-003 | [PZ3 native text editor](pz3/README.md) | Experimental build tested under Xvfb |
 | PZ-004 | Reusable UI components | Planned |
 | PZ-005 | Direct binary maintenance | Planned |
 | PZ-006 | Larger application | Planned |

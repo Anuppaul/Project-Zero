@@ -1,5 +1,11 @@
 # Research profile
 
+## Current priority · Application complexity
+
+[PZ3](experiments/PZ-003.md) extends direct machine-byte development to a stateful desktop editor. The primary questions concern working behavior, data integrity and recovery as application complexity increases. Token efficiency and generation time remain secondary. The earlier comparison protocol and evidence remain available below.
+
+## Earlier research question
+
 **Can an AI model deliver the same working desktop application with fewer total tokens and in less time by writing executable bytes directly?**
 
 Project Zero studies the cost of producing software. The first specimen is a native addition calculator with two input fields, error handling and a reset button. Requiring a GUI makes integration with the platform part of the task.

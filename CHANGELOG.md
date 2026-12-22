@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added [PZ3](pz3/README.md), a direct-byte GTK editor with three tabs, undo/redo, search and replacement, appearance controls and recoverable drafts. Replaced the prototype's native chooser with a focused path dialog. Added 20 [GUI checks](pz3/TESTS.md), screenshots and a reproducible hex image.
+
 - Added the [R6-A.1 direct-byte CLI](framework/native/README.md), executable, flat hex image, SHA-256 manifest and 41 test results.
 
 - Added the R6-A local MCP server, JSON fallback, config generator and byte round-trip tests. Desktop UI checks remain open.
