@@ -58,3 +58,7 @@ The direct arm supplies all file bytes including loader metadata. The operating 
 ## Active research decision — 2026-12-22
 
 Pause new neural model training (R5); retain all checkpoints, data, successes and failures. R6 will test a [universal binary generation framework](framework/README.md) attached to existing model hosts. [Historical evidence index](research/evidence/README.md) documents what each study can and cannot establish. General-purpose model capability and hosted token/speed advantages remain unproven.
+
+## R6-A.1 · Direct binary CLI
+
+The [4,096-byte native CLI](framework/native/README.md) passed [41 checks](framework/native/results.tsv) including exact hex restoration on both calculators. This measures standalone tool functionality. AI token savings and generation speed remain open questions.

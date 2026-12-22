@@ -2,6 +2,21 @@
 
 **Active research direction — 22 December 2026.** R5 neural-model training is paused, not canceled. All prior research is preserved in [historical evidence](../research/evidence/README.md). Working PZ-001 and PZ-002 native calculator artifacts remain the initial feasibility evidence.
 
+## Native CLI track
+
+[Standalone R6-A.1 release](native/README.md) · [Raw tests](native/results.tsv)
+
+| Stage | Native feature | Status |
+|---|---|---|
+| R6-A.1 | CLI, file inspection and contract discovery | 41 checks passed |
+| R6-A.2 | Byte record decoder | Planned |
+| R6-A.3 | ELF structural validator | Planned |
+| R6-A.4 | Embedded instruction dictionary | Planned |
+| R6-A.5 | JSON parsing | Planned |
+| R6-A.6 | MCP stdio | Planned |
+| R6-A.7 | Cloud and desktop integration | Planned |
+| R6-A.8 | Automatic configuration | Planned |
+
 ## Connect an existing host
 
 [Installation and compatibility matrix](CONNECT.md) · [Attachment instructions](ATTACH.md). Desktop compatibility requires a native host smoke test in addition to SDK transport tests. R5 training stays paused.

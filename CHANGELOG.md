@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added the [R6-A.1 direct-byte CLI](framework/native/README.md), executable, flat hex image, SHA-256 manifest and 41 test results.
+
 - Added the R6-A local MCP server, JSON fallback, config generator and byte round-trip tests. Desktop UI checks remain open.
 
 - Archived R4-B through R5 original reproduction bundles, reports, raw CSVs, GUI evidence, cloud pilot and superseded R4-J run, with checksums. Preserved existing early-stage evidence.

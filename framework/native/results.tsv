@@ -1,0 +1,42 @@
+result	expected_exit	actual_exit	arguments_and_checks	output
+PASS	0	0	help	Project Zero | R6-A.1 Usage: project-zero COMMAND   help | version | doctor | contract   size FILE | inspect FILE | hex FILE | compare FILE FILE
+PASS	0	0		Project Zero | R6-A.1 Usage: project-zero COMMAND   help | version | doctor | contract   size FILE | inspect FILE | hex FILE | compare FILE FILE
+PASS	0	0	--help	Project Zero | R6-A.1 Usage: project-zero COMMAND   help | version | doctor | contract   size FILE | inspect FILE | hex FILE | compare FILE FILE
+PASS	0	0	-h	Project Zero | R6-A.1 Usage: project-zero COMMAND   help | version | doctor | contract   size FILE | inspect FILE | hex FILE | compare FILE FILE
+PASS	0	0	version	project-zero 0.1.0 (R6-A.1) linux-x86_64
+PASS	0	0	--version	project-zero 0.1.0 (R6-A.1) linux-x86_64
+PASS	0	0	doctor | jq -e .commands	[   "help",   "version",   "doctor",   "contract",   "size",   "inspect",   "compare",   "hex" ]
+PASS	0	0	contract | jq -e .version	"PZ-BGF/1"
+PASS	0	0	inspect project-zero	ELF64 little-endian x86-64 ET_EXEC (System V header)
+PASS	0	0	inspect ../../pz001/calculator	ELF64 little-endian x86-64 ET_EXEC (System V header)
+PASS	0	0	inspect ../../pz002/calculator	ELF64 little-endian x86-64 ET_EXEC (System V header)
+PASS	1	1	inspect /tmp/r6tests/short	unsupported or truncated header
+PASS	1	1	inspect /tmp/r6tests/invalid	unsupported or truncated header
+PASS	0	0	size /tmp/r6tests/empty	0
+PASS	0	0	size /tmp/r6tests/big	4294967301
+PASS	0	0	size ../../pz002/calculator	6144
+PASS	0	0	size ../../pz001/calculator	2560
+PASS	0	0	size project-zero	4096
+PASS	0	0	compare project-zero /tmp/r6rebuild	identical
+PASS	0	0	compare ../../binary/pz002 ../../pz002/calculator	identical
+PASS	1	1	compare ../../binary/pz001 ../../binary/pz002	different
+PASS	1	1	compare '/tmp/r6tests/random file' /tmp/r6tests/other	different
+PASS	0	0	compare /tmp/r6tests/empty /tmp/r6tests/empty	identical
+PASS	3	3	compare project-zero missing	project-zero: I/O error or non-regular file
+PASS	3	3	size .	project-zero: I/O error or non-regular file
+PASS	3	3	size /tmp/r6tests/fifo	project-zero: I/O error or non-regular file
+PASS	3	3	size /dev/null	project-zero: I/O error or non-regular file
+PASS	3	3	hex missing	project-zero: I/O error or non-regular file
+PASS	3	3	hex ../../binary/pz002 > /dev/full	project-zero: I/O error or non-regular file
+PASS	3	3	--version >/dev/full	
+PASS	2	2	size	project-zero: invalid command or argument count. Try --help.
+PASS	2	2	compare x	project-zero: invalid command or argument count. Try --help.
+PASS	2	2	help extra	project-zero: invalid command or argument count. Try --help.
+PASS	2	2	hel	project-zero: invalid command or argument count. Try --help.
+PASS	2	2	unknown	project-zero: invalid command or argument count. Try --help.
+PASS	2	2	""	project-zero: invalid command or argument count. Try --help.
+PASS	0	0	hex /tmp/r6tests/empty	
+PASS	0	0	hex project-zero | tr a-f A-F | basenc --base16 -d | cmp - project-zero	
+PASS	0	0	hex ../../binary/pz002 | tr a-f A-F | basenc --base16 -d | cmp - ../../binary/pz002	
+PASS	0	0	hex ../../binary/pz001 | tr a-f A-F | basenc --base16 -d | cmp - ../../binary/pz001	
+PASS	0	0	hex '/tmp/r6tests/random file' | tr a-f A-F | basenc --base16 -d | cmp - '/tmp/r6tests/random file'

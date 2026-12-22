@@ -55,6 +55,12 @@ These IDs are specific to PZN1. Sending the packed copy stream as Base64 still c
 
 A desktop tester confirmed that the GTK window opened and addition worked. The terminal returned `Result: 40` for `25 15`. All four checksums matched and **127 of 127 terminal cases passed**. [View the desktop test record](experiments/PZ-001.md#ubuntu-2604-desktop-test).
 
+## R6-A.1 · Native command line
+
+[Download the Linux x86-64 CLI](framework/native/project-zero) · [Usage and byte map](framework/native/README.md) · [41 checks](framework/native/results.tsv)
+
+The standalone 4,096-byte CLI supports byte comparison, hex export, size, header identification and protocol discovery. It runs independently of the Python MCP adapter. Native manifest decoding and MCP support remain planned.
+
 ## Active direction — Universal Binary Generation Framework
 
 Neural model training is paused, not canceled. [R1–R5 historical evidence](research/evidence/README.md) remains available, including negative and inconclusive results. The next phase will attach a portable binary-generation protocol to existing AI systems (ChatGPT, Codex, Claude, or suitable APIs); the model must supply complete native machine-code bytes, not conventional application source. [Connect Codex, Claude Desktop or another host](framework/CONNECT.md). R6-A includes local MCP stdio and JSON tools. Desktop UI validation is pending.

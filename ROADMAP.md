@@ -6,6 +6,8 @@
 
 [Universal Binary Generation Framework roadmap](framework/README.md). R5 neural training is paused, not withdrawn; [all historical evidence](research/evidence/README.md) is retained. [R6-A local MCP and JSON bridge](framework/CONNECT.md) passed SDK tests. Verify both desktop clients before claiming support. Native encoding, generation and fair existing-model comparisons remain open. Previous PZ application milestones remain valid workloads.
 
+[R6-A.1 native CLI](framework/native/README.md) is available on Linux x86-64. The next native milestone is R6-A.2 byte record decoding. The Python adapter remains a reference implementation.
+
 ## PZ-001 · Addition calculator — working prototype
 
 - [x] Emit an x86-64 ELF directly as literal bytes.
