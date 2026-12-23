@@ -2,9 +2,15 @@
 
 [Research question](RESEARCH.md) · [Protocol](METHODOLOGY.md) · [Evidence](experiments/PZ-001.md)
 
-## R22-S2 · Per-operation authority peer policy — next
+## R22-S3 · Supervisor death and absolute wait bounds — next
 
-Add separate query and advance UID policy, deny unauthorized signed advances before mutation; test handoff. Listener acceptance remains blocked by laboratory AF_UNIX stream socket creation policy.
+Test unexpected supervisor death and harden bounded worker wait across EINTR. Preserve listener acceptance pending.
+
+## R22-S2 · Per-operation authority peer policy — handoff lab verified
+
+[Report](research/R22-S2.md) · [Reproduce](r22s2/)
+
+Two 12,472-byte native supervisors with independent query/advance UID roles and unchanged signed wire. 537 handoff assertions passed (278 compatibility + 259 role); denied signed advances leave exact state unchanged. 180 matched S1/S2 pairs, S2 slower in all four wall medians and both batch CPU results. Real listener blocked by EPERM; distinct live UID processes and production acceptance remain open.
 
 ## R22-S1 · Native authority supervisor — handoff lab verified; listener pending
 
