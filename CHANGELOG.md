@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Preserved independent [R22-C-TCP](research/R22-C-TCP.md) strict versioned TCP alternate experiment: exact IPv4 peer policy, 2,775 final checks, 33 deadline cases, 2,048 timed child launches, retained repeat R22-B wins and no identity/authentication claim. Canonical R22-C Unix-stream work untouched.
+
 - Added [R22-C](research/R22-C.md): direct-byte versioned client/server, strict framing and kernel UID/PID checks on inherited Unix streams, preserved prior TCP apps, 1,728 matched timed child launches and repeated equivalent C median wins. Abstract listener and actual cross-UID acceptance explicitly unverified.
 
 - Added [R22-B](research/R22-B.md): native monotonic absolute one-second network transaction deadline, nonblocking TCP/poll, frozen R22-A wire, deadline and stop/resume tests, 2,048 matched timed child launches, all equivalent C median cells won. Retained original native overhead and unverified release gates.

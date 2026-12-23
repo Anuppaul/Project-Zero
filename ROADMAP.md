@@ -6,6 +6,10 @@
 
 [Native apps](r22c/) and [report](research/R22-C.md): strict v1 framing, same-UID kernel credential policy, optional pinned creation-time PID, exact EOF and one-second budget. 1,728 matched timed child launches; both C baselines beaten in repeated medians. Abstract Unix socket creation denied by lab, real foreign-UID negative acceptance open. Next: R22-D reusable versioned native network context SDK/fixtures; complete remaining transport tests on suitable host. Physical and storage QEMU power-cut gates remain open.
 
+## R22-C-TCP · Supplemental strict versioned TCP alternative — lab verified
+
+[Report](research/R22-C-TCP.md) and [native apps](r22c-tcp/): independently developed from R22-B in parallel with canonical R22-C. 2,775 final checks, 33 deadline cases and 2,048 timed child launches; no authentication or matched transport comparison. Retain as alternate unprivileged transport evidence. Canonical R22-D next unchanged.
+
 ## R22-B · Absolute network transaction deadline — lab verified
 
 [Native apps](r22b/) and [report](research/R22-B.md): one monotonic one-second network budget, nonblocking sockets and remaining-time polling. 136 frozen wire cases, 33 final deadline cases, three R22-A over-budget contrasts, 2,048 timed child launches across four builds. Native wins equivalent C cells; older native CPU overhead retained. Next: R22-C explicit versioned envelope and fail-closed peer/trust policy, then reusable deadline SDK integration. Physical and QEMU power-cut gates remain open.

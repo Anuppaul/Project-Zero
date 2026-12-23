@@ -20,6 +20,17 @@ Two calculators, a three-tab editor and a task board run on Linux x86-64. The ap
 
 Strict version-1 framing, kernel UID/PID policy and absolute deadline; verified on broker-provided Unix streams. 1,728 matched timed child launches; native median wins all equivalent C cells in both runs. Standalone abstract listener and actual cross-UID testing remain open. [Checkpoint](RESEARCH-STATE.md).
 
+**[R22-C-TCP · Independent strict versioned TCP alternative](research/R22-C-TCP.md)** · [Native apps](r22c-tcp/) · [Wire checks](r22c-tcp/run/wire.csv) · [Repeat benchmarks](r22c-tcp/repeat/summary.csv)
+
+| Repeat end-to-end median | Native TCP alternative | Dynamic C | Static C |
+|---|---:|---:|---:|
+| Empty | 0.758 ms | 2.771 ms | 2.204 ms |
+| 64 B | 0.619 ms | 2.585 ms | 2.307 ms |
+| Random 4 KiB | 1.165 ms | 3.261 ms | 2.352 ms |
+| Text 4 KiB | 1.280 ms | 3.274 ms | 2.739 ms |
+
+Separately developed from R22-B, published without overwriting the canonical R22-C Unix-stream research. Exact IPv4 peer-address policy and strict v1 envelope, 2,775 wire/CLI/direct/interop checks, 33 deadline cases and 2,048 timed child launches. No local identity authentication; repeat native R22-B CPU/timing wins retained. No matched TCP-vs-Unix transport claim.
+
 **[R22-B · Absolute monotonic transaction deadline](research/R22-B.md)** · [Native client/server](r22b/) · [Deadline cases](r22b/run/deadline.csv) · [Repeat benchmark](r22b/repeat/summary.csv)
 
 | Repeat end-to-end median | Native R22-B | Dynamic C | Static C |

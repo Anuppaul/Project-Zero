@@ -4,6 +4,10 @@
 
 [Report](research/R22-C.md) · [Native apps and contract](r22c/) · [Checkpoint](RESEARCH-STATE.md). Strict versioned envelope, kernel SO_PEERCRED identity policy and one-second transaction deadline on inherited Unix socketpairs. Per build 81 valid, 297 malformed and 30 real trust/descriptor/invocation cases; 640 synthetic native credential-policy decisions and 1,728 matched timed child launches. All repeated equivalent C median cells won. Abstract listener and real cross-UID socket tests remain open; no cryptographic/remote authorization claim.
 
+## R22-C-TCP · Independent strict versioned TCP alternative
+
+[Report](research/R22-C-TCP.md) · [Native apps and contract](r22c-tcp/). Independent parallel experiment on R22-B, not a replacement for canonical R22-C. Exact version/type/reserved and kernel peer-address validation; 2,775 wire/CLI/direct/interop checks, 33 deadline cases and 2,048 timed child launches. Equivalent TCP C medians lower for native, while R22-B wins repeat CPU and end-to-end comparisons. No same-host authentication; not a matched Unix-vs-TCP comparison.
+
 ## R22-B · Native absolute transaction deadline
 
 [Report](research/R22-B.md) · [Native apps](r22b/) · [Checkpoint](RESEARCH-STATE.md). Static literal bytes, one shared monotonic network budget, verified rejection of slow fragments across accept, payload and EOF. 2,048 matched child launches; equivalent dynamic/static C medians beaten in both runs; R22-A weaker-semantics timing regressions retained. Protocol version/trust and production gates open.
