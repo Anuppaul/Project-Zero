@@ -4,6 +4,7 @@ All measurements, including failures, interrupted runs, limited-domain successes
 
 | Study | Primary result / caveat | Evidence |
 |---|---|---|
+| R17 | 27 rotated Apps observations and 256-worker interactions, including CPU threshold misses during churn and typing | [Study](../R17.md) · [Data](../../r17/run/) |
 | R16 | Native UI invalidation: 6/6 below 1% CPU in the 40-sleeper Xvfb lab; mixed comparative CPU, fewer setter calls | [Paper](../R16.md) · [Evidence](../../r16/) |
 | R15 | 92 native live intervals; 16 controls; sparse and fixed-population studies; no production speed claim | [Paper](../R15.md) · [Evidence](../../r15/) |
 | PZ-001 | 127/127 terminal cases; Ubuntu 26.04 user desktop validation | [Experiment](../../experiments/PZ-001.md) |

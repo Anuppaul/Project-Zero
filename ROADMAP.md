@@ -10,12 +10,13 @@
 
 [Implemented and measured](research/R16.md) exact label/renderer/graph invalidation, visible status updates and direct timer dispatch. R16 passes the active CPU and launch thresholds in the short fixed-population Debian/Xvfb experiment, but comparative results remain mixed (Apps median regressed). All previous production builds remain available.
 
-## R17 · Real desktop workload scaling — planned
+## R17 · Real desktop workload scaling — lab complete, physical desktop pending
 
-- Freeze larger process populations, sustained search typing, process churn and all live hardware pages.
-- Run longer randomized/rotated paired production comparisons on Ubuntu 26.04 with a real desktop compositor. Attribute application, display-server and compositor CPU separately.
-- Validate live refresh, input response, snapshots and startup after any code change. Preserve failed and negative trials.
-- Only claim an active CPU target or comparative win on the environment actually tested.
+[Controlled study](research/R17.md) covers three populations, three builds, all views and separate interactive phases. R16 typing reached 8.426% CPU in the observed phase. Repeat using the [desktop runner](r17/README.md) on Ubuntu 26.04 with a real compositor, retaining application, display server and compositor CPU separately where accessible.
+
+## R18 · Search performance — proposed
+
+Measure input-to-result latency and callback counts under sustained typing, filter clearing and process turnover. Preserve case-insensitive results, frozen search and live refresh. Test longer paired windows before attributing the typing cost to any single GTK operation.
 
 ## R14 · Native event-driven runtime
 

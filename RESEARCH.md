@@ -1,5 +1,11 @@
 # Research profile
 
+## R17 · Real desktop workload scaling
+
+[Research report](research/R17.md) · [Reproduction](r17/) · [Scaling medians](r17/run/summary.csv) · [Interaction CPU and RAM](r17/run/interaction.csv)
+
+Across 40 to 256 additional idle processes, median R16 Apps CPU increased from 0.467% to 0.600% and median PSS from 22.19 to 22.29 MiB. A separate 256-worker typing phase reached 8.426% CPU. These Debian/Xvfb results leave native Ubuntu hardware and compositor costs open.
+
 ## R16 · Native UI invalidation optimization
 
 [Study](research/R16.md) · [Implementation](r16/) · [CPU](r16/run/summary.csv) · [Counters](r16/run/counter-summary.csv)

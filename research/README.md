@@ -7,3 +7,5 @@ For each study publish the frozen task, method prompts, exact model settings, en
 Remove personal information, credentials, private prompts, restricted provider material and third-party content without redistribution rights. Preserve a redaction log. Publish usage counters where available. No private reasoning traces are required.
 
 Use [CITATION.cff](../CITATION.cff) and pin the commit you evaluated. Include a dataset identifier when citing measured results.
+
+[R17](R17.md) measures startup, RAM and CPU across three process populations and a separate interaction workload.

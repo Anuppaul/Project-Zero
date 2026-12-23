@@ -39,3 +39,7 @@ Use the [R15 reproduction protocol](r15/README.md) in a disposable X11 session. 
 ## R16 native UI invalidation
 
 Use [the R16 reproduction protocol](r16/README.md) to rebuild literal bytes, run the exact native cache fixtures, compare the three production builds, and observe separate native call counters, cadence and process churn. Run all desktop interactions in a private data directory. See [research and limitations](research/R16.md).
+
+## R17 workload scaling
+
+Follow the [desktop reproduction steps](r17/README.md) for the native fixtures, isolated X11 interaction study, benchmark summaries and verification. Record the host type and distinguish Xvfb from a physical desktop.

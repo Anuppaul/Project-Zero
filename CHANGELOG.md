@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added [R17](research/R17.md), two literal Linux ELF measurement helpers, rotated 40/128/256-worker benchmarks, application and Xvfb CPU, RSS/PSS, visible startup, process churn and search data. R13, R14 and R16 retain their original bytes.
+
 - Added [R16](r16/) native UI invalidation: exact label/renderer/graph cache checks, visible Processor status updates, rate-graph scaling once per draw, direct one-second timer dispatch, 30 native fixture cases, live cadence/churn and production GUI checks. [Measured](research/R16.md) all six R16 windows below 1% in a 40-sleeper Xvfb lab, with mixed comparative CPU and fewer targeted setter calls. Original R13/R14 artifacts retained.
 
 - Added [R15 native performance profiling](research/R15.md): sixteen direct-byte thread CPU scopes, five native clock calibration runs, two independent reproducible probe ELFs, 92 valid live intervals and 16 unchanged control windows across sparse and 40-sleeper workloads. Added raw CSVs, chart, GUI validation and screenshots. No production optimization or Ubuntu desktop performance claim.

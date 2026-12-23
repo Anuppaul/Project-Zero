@@ -1,0 +1,15 @@
+r11/zero: OK
+r13/resources: OK
+r14/resources: OK
+r16/resources: OK
+r17/worker: OK
+r17/clock: OK
+Clock byte match, 3 malformed inputs and 10 CPU/wall timestamp bounds PASS
+Worker image, idle lifetime and cleanup PASS
+r13 byte identity PASS
+r14 byte identity PASS
+r16 byte identity PASS
+PASS: 6 label cases (unchanged, changed, repeated, empty and nonempty text)
+PASS: 12 renderer cases (exact formatted bytes, cache hits, distinct renderers, signed value and full-table fallback)
+PASS: 12 exact graph-cache cases, including initial growth, saturation, changed history, graph switch and explicit invalidation
+Reproduced medians, paired differences and SVG PASS

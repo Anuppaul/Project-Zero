@@ -9,6 +9,27 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**R17 · Real desktop workload scaling** [Study](research/R17.md) · [Native worker and clock reader](r17/) · [Raw data](r17/run/)
+
+[![R17 CPU scaling and memory](r17/run/scaling.svg)](research/R17.md)
+
+| Extra idle workers | R13 Apps CPU | R14 Apps CPU | R16 Apps CPU | R16 PSS | R16 startup |
+|---|---:|---:|---:|---:|---:|
+| 40 | 0.333% | 0.333% | 0.467% | 22.19 MiB | 106.03 ms |
+| 128 | 0.733% | 0.467% | 0.467% | 22.23 MiB | 106.06 ms |
+| 256 | 0.667% | 0.600% | 0.600% | 22.29 MiB | 106.30 ms |
+
+All 27 Apps windows were below 1% CPU in the Debian/Xvfb study. The separate R16 interaction test at 256 workers measured **0.792% on Processes, 1.064% during process turnover and 8.426% while typing search queries**. Active filtering deserves further profiling. Physical Ubuntu 26.04 and compositor measurements remain open.
+
+<details>
+<summary>R17 reproducibility and limitations</summary>
+
+- [All 27 production measurements](r17/run/samples.csv) · [Medians](r17/run/summary.csv) · [Matched differences](r17/run/paired.csv)
+- [Interaction phases](r17/run/interaction.csv) · [Live event trace](r17/run/events.csv) · [Environment](r17/run/environment.txt)
+- [Desktop runner](r17/desktop.sh) · [Original binary identities and tests](r17/run/verification.txt)
+
+</details>
+
 **R16 · Native UI invalidation optimization** [Run](r16/) · [Study](research/R16.md) · [Paired CPU](r16/run/summary.csv) · [Native counters](r16/run/counter-summary.csv)
 
 [![R16 CPU comparison with the 1% target](r16/cpu.svg)](research/R16.md)
@@ -232,6 +253,7 @@ The command-line checks use the same installed libraries as the GUI.
 | [R8](#r8) | Can an existing AI reuse native components? | Two board variants, local SDK test and three-way comparison. |
 | [R9](#r9) | Can the runtime leave the board behind? | Two CLI and two GTK applications share a 4 KiB core. |
 | [R10](#r10) | Can local address resolution shorten AI output? | Three byte-identical comparisons with 5.0–72.4% fewer stored tokens. |
+| [R17](research/R17.md) | How do process counts and interaction change CPU use? | 27 launch windows, three populations, live typing and churn. |
 | [R16](research/R16.md) | Can redundant native GUI updates be suppressed? | Exact label, renderer and graph checks; measured call reductions, mixed comparative CPU. |
 | [R15](research/R15.md) | Where is native GUI CPU spent? | Native thread CPU probes, unchanged controls, sparse and fixed-population trials. |
 | [R11](#r11) | How much does a live native GUI cost? | Shared components, nine views, SQLite persistence and measured CPU and RAM. |
