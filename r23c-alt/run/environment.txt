@@ -1,0 +1,14 @@
+Date: 2026-12-23; laboratory, no physical host assertion
+Kernel: 6.18.64 machine: x86_64
+OS: Debian GNU/Linux 13 (trixie)
+Python external tooling: 3.12.16
+Page size: 4096
+SSE4.2: True
+Temporary filesystem: tmpfs (stat -f)
+memfd_noexec: 0
+r21c2/check 1834 ba8c08a6c33a4dbcc5d73134afc42dc29b3beb45969c937df01093545aa68e7e Git blob verified: afbea5ecc81d81cd49af18b11c5b3074069d19a4
+r21c2/snapshot 1834 9a9cd168afb6774511a0e8edb8f73c77b6f53cecceb82fcd1e58281aef1bc55a Git blob verified: c5645fbd2052ebaa99df45bddc5219e1dfddd386
+r22i/sha256.bin 965 e75ff9cb9dd3f8da829c9e31624561cd99e8bf40fc3018a8b50ea81a949af000 Git blob verified: 2a62fca0720f76c9359c3ea9129df0214352ad9e
+r23a/profile.json 10116 313dacff9b778306ff370ef6486474259fa740344f9811c6067912193816288f Git blob verified: 939f129e68a895c63072da7f93ee4a96fc5d40f5
+ELF inspection: 2317-byte RX PT_LOAD, one 4 KiB page, non-executable GNU_STACK; no PT_INTERP, no PT_DYNAMIC. Diagnostic 2347 bytes. 4096-byte explicit launcher scratch plus reused SHA stack (not an RSS estimate).
+Compiler/assembler: none for Project Zero bytes; no conventional compiled comparison. External Python layout, test, benchmark; readelf for inspection. Initial fcntl constant omission in external Python fixed; xxd unavailable, used Python hex serialization. A 3907-assertion preliminary suite and 640 timed launches succeeded before final checks for closed standard FDs, empty environment and CLOEXEC were added; preliminary raw timings superseded, final complete raw data retained.

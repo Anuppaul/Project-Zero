@@ -13,6 +13,10 @@ Two calculators, a three-tab editor and a task board run on Linux x86-64. The ap
 
 3,065-byte static byte-authored launcher executes six pinned static SDK components by post-seal SHA-256 of an executable memfd then execveat of the same FD. 301 assertions per run, 602 across two runs; 18 controlled post-seal source overwrite/replacement/root-rename trials per run all executed original bytes, 72 direct sealed-FD mutation denials per run. 160 matched direct/sealed pairs; sealed wall median 0.489/0.409 ms vs direct 0.383/0.334 ms (overhead 0.106/0.075 ms). No shared runtime libraries; not an atomic tree snapshot, runtime sandbox or production acceptance.
 
+**[R23-C-ALT supplemental sealed launch evidence](research/R23-C-ALT.md) · [Reproduce](r23c-alt/)**
+
+Independent R23-B-parent two-reader alternate, reconciled after canonical R23-C. 2,317-byte launcher; 3,930 assertions per retained suite (11,790 across three), 3,668 executable-byte mutations per suite, 36 total post-seal source-substitution trials, 320 matched direct/alternate pairs and 96 live memory observations. All eight matched wall/CPU median cells slower than direct. Four-seal narrower policy, not a replacement for canonical six-target launcher; R23-D next unchanged.
+
 **[R23-B native SDK integrity verifier](research/R23-B.md) · [Reproduce](r23b/)**
 
 4,877-byte static byte-authored ELF verifies all 31 pinned files and seven directories of the frozen R23-A extracted profile. 449 cases per run, 898 across two final-suite runs; byte-identical ELF and hex. 160 matched native/Python launch pairs: native wall medians 1.615/1.656 ms vs 31.790/31.188 ms (includes interpreter startup; ordinary oracle, not equivalent concurrent security). No runtime Python or shared libraries for verification; external extraction/testing remain. No atomic snapshot, publisher signature or production acceptance.

@@ -2,7 +2,7 @@
 
 Master authority: [GOAL.md](GOAL.md). Last reconciled verified parent:
 `d0813ad83648a2d8abfe6afde2c87635f1d447e8` (R23-B).
-This checkpoint belongs to the R23-C publication commit; verify its commit and tree against main before advancing.
+Canonical R23-C checkpoint was published at `33f8526824fa00f9881717def5f1654e0888a5a1`; subsequent R23-C-ALT supplement retains its state. Verify current main before advancing.
 
 | Field | State |
 |---|---|
@@ -13,6 +13,7 @@ This checkpoint belongs to the R23-C publication commit; verify its commit and t
 | Evidence | [R23-C](research/R23-C.md) · [Reproduce](r23c/) · [Results](r23c/run/verify-final.txt) · [Raw benchmark](r23c/run/benchmark.csv) |
 | Dependencies | Static native launcher Linux x86-64, openat2, trusted procfs, executable memfd, all 6 seals, close_range, prctl, execveat; no shared runtime libraries. R23-A extraction and target dependencies unchanged. |
 | Limitations | Only six pinned static targets; no full-tree atomicity, runtime sandbox, attacker control of process/kernel, argument/data-path guarantees, publisher signing or physical acceptance. Prior listener/durability and non-atomic authority revocation gates open. |
+| Supplemental sealed-launch evidence | [R23-C-ALT](research/R23-C-ALT.md): Independent R23-B-parent two-reader alternate, reconciled after canonical R23-C. 2,317-byte launcher; 3,930 assertions per retained suite (11,790 across three), 3,668 executable-byte mutations per suite, 36 total post-seal source-substitution trials, 320 matched direct/alternate pairs and 96 live memory observations. All eight matched wall/CPU median cells slower than direct. Four-seal narrower policy, not a replacement for canonical six-target launcher; R23-D next unchanged. |
 | Supplemental role/resource evidence | [R22-S2-REPLICA](research/R22-S2-REPLICA.md): Independent S1-parent run, reconciled after canonical S2; both executables and hex artifacts have exactly identical Git blob and SHA-256 hashes. 466 separate assertions, 180 matched steady pairs, 30 startup pairs and 60 live memory observations. Contrary steady timing results vs canonical, mixed startup; no speed win. Canonical S2 and R22-S3 next unchanged. Repeat 2 startup-to-first query 2.064/2.436 ms, idle parent VmRSS median 778/776 KiB, unchanged installed dependency files 2,596,384 B. |
 | Supplemental verified | [R22-C-TCP](research/R22-C-TCP.md): separate strict TCP envelope/address-policy experiment, 2,775 final cases, 33 deadline cases, 2,048 timed launches; no identity/authentication claim. Canonical R22-C and R22-D next unchanged |
 | Supplemental client evidence | [R22-G-ALT](research/R22-G-ALT.md): independent alternate from R22-F1, 144 four-way matched groups, 96 matched direct canonical pairs, additional startup and healthy child FD closure measurements; no repeatable alternate win. Canonical R22-G remains frozen baseline. |

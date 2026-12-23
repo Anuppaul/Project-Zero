@@ -12,6 +12,10 @@ Freeze a signed release envelope with a pinned public lab verification key and e
 
 3,065-byte static byte-authored launcher executes six pinned static SDK components by post-seal SHA-256 of an executable memfd then execveat of the same FD. 301 assertions per run, 602 across two runs; 18 controlled post-seal source overwrite/replacement/root-rename trials per run all executed original bytes, 72 direct sealed-FD mutation denials per run. 160 matched direct/sealed pairs; sealed wall median 0.489/0.409 ms vs direct 0.383/0.334 ms (overhead 0.106/0.075 ms). No shared runtime libraries; not an atomic tree snapshot, runtime sandbox or production acceptance.
 
+## R23-C-ALT · Supplemental independent evidence — lab verified
+
+[Report](research/R23-C-ALT.md) · [Reproduce](r23c-alt/). Independent R23-B-parent two-reader alternate, reconciled after canonical R23-C. 2,317-byte launcher; 3,930 assertions per retained suite (11,790 across three), 3,668 executable-byte mutations per suite, 36 total post-seal source-substitution trials, 320 matched direct/alternate pairs and 96 live memory observations. All eight matched wall/CPU median cells slower than direct. Four-seal narrower policy, not a replacement for canonical six-target launcher; R23-D next unchanged.
+
 ## R23-B · Native extracted-profile verifier — verified
 
 [Report](research/R23-B.md) · [Reproduce](r23b/)
