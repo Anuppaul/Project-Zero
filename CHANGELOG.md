@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added [R22-N persistent signed active envelope](research/R22-N.md) · [Reproduce](r22n/). 4,272-byte native manager retains the full 6,479-byte signed envelope; two 8,368-byte native consumers independently authenticate it. 12,493 assertions, including 3,058 malformed active cases rejected by each consumer. 180 matched lifecycle launches; update/rollback slower in both repeats. Test key and cooperative root only; replay protection remains open.
+
 - Added [R22-M signed snapshot activation](research/R22-M.md) · [Reproduce](r22m/). 8,368-byte native signed lifecycle ELF, immutable signed source snapshot and staged payload comparison, 3,187 assertions including 1,525 mutation rejects. 180 matched launches; all six signed wall/CPU medians slower. Test keys and cooperative directory only; raw active format retained.
 
 - Added [R22-L signed release manifests](research/R22-L.md) · [Reproduce](r22l/). 4,272-byte native ELF and 1,326-byte callable verifier. Both test releases passed. All 2,304 message/signature bit flips and 12,670 payload changes were rejected. Public test key only. Uses installed libsodium. Lifecycle integration remains open.

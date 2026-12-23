@@ -1,5 +1,11 @@
 # Research profile
 
+## R22-N · Persistent signed active envelope
+
+[Report](research/R22-N.md) · [Reproduce](r22n/)
+
+4,272-byte native manager retains the full 6,479-byte signed envelope; two 8,368-byte native consumers independently authenticate it. 12,493 assertions, including 3,058 malformed active cases rejected by each consumer. 180 matched lifecycle launches; update/rollback slower in both repeats. Test key and cooperative root only; replay protection remains open.
+
 ## R22-M · Signed snapshot activation
 
 [R22-M signed snapshot activation](research/R22-M.md) · [Reproduce](r22m/)
