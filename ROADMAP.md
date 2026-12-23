@@ -6,6 +6,10 @@
 
 [Native client/server](r22a/) and [research](research/R22-A.md): a synchronous bounded TCP exchange, identical 673-byte reusable ABI, independent protocol and negative tests, 1,024 timed native/dynamic-C and native/static-C child launches. Next: total transaction deadlines and versioned protocol/peer policy, then SDK integration. Not a production networking service. R21-B power-cut gate remains blocked (no VM/block-device facilities in this lab); do not claim multi-object durability before that evidence.
 
+## R21-C2 · Static versioned storage — lab verified; power-cut gate blocked
+
+[Static native apps](r21c2/) and [research](research/R21-C2.md): 5,760 matched launches; four previous losing workloads win against both dynamic and static C in both runs, mixed static-C results elsewhere. Native 1,834 bytes, no user-space shared libraries. Actual QEMU execution requires an authorized host; [setup](r21c2/setup-vm.sh) supplied. Independently proceed to R22-B absolute transaction deadlines; production and OS gates remain open.
+
 ## R21-C · Versioned multi-object storage — lab verified; power-cut gate open
 
 [Native apps](r21c/) implement bounded atomic version history, CAS writes, deletes and coherent snapshot reads. [Research](research/R21-C.md): 720 matched launches, 24 process-kill and 24 modeled persisted images. [QEMU harness](r21c/powercut.py) requires an isolated Linux guest; actual VM and device power-cut evidence remains open. Next: execute VM test on suitable host; then scale format and evaluate device evidence.

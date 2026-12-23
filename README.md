@@ -20,6 +20,17 @@ Two calculators, a three-tab editor and a task board run on Linux x86-64. The ap
 
 1,024 timed child launches in two matched series; 598 direct-call checks, independent protocol and malformed-input tests. Static native ELFs have no external user-space shared-library dependency. Local one-request prototype only; no authentication or aggregate deadline. R21-B VM/device power-cut evidence remains blocked.
 
+**[R21-C2 · Standalone static versioned storage](research/R21-C2.md)** · [Native apps](r21c2/) · [Run 1](r21c2/run/summary.csv) · [Repeat](r21c2/repeat/summary.csv)
+
+| Previously losing workload (repeat) | Native static | C dynamic | C static |
+|---|---:|---:|---:|
+| Commit, 32 | 2.857 ms | 3.796 ms | 3.477 ms |
+| Get, 32 | 1.449 ms | 1.856 ms | 1.853 ms |
+| Snapshot, 32 | 0.917 ms | 2.253 ms | 1.824 ms |
+| Snapshot, 255 | 1.634 ms | 2.330 ms | 2.559 ms |
+
+Five 1,834-byte static ELF apps; all four previous losses reversed in both 2,880-launch runs. Static C retains other wall-clock wins. QEMU installation blocked, actual VM verification open. [Research checkpoint](RESEARCH-STATE.md).
+
 **[R21-C · Versioned multi-object transactional storage](research/R21-C.md)** · [Native apps](r21c/) · [720 raw launches](r21c/run/samples.csv)
 
 | 255-generation median | Native | C -O3 native |
