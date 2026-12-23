@@ -1,0 +1,152 @@
+launch-active: OK
+launch-active.hex: OK
+launch-probe: OK
+launch-probe.hex: OK
+lifecycle-probe: OK
+lifecycle-probe.hex: OK
+wait-probe: OK
+wait-probe.hex: OK
+layout.py: OK
+test.py: OK
+lifecycle.py: OK
+compat.py: OK
+generation.py: OK
+deadline.py: OK
+bench.py: OK
+race.py: OK
+verify.sh: OK
+15392 82dfdcbdba74c63f64b5193cabd587ecb0935c6df1128b3bb50eb318f71f55c4
+15422 0f8d488a8e994125dbe7550ba3e9cf515bff4f009ede568ebae85261596b805b
+15522 bc18e7b35a1752d2093221252e472dea5d6d2255b96249440ad3f5d44715c3f9
+15422 c2928c8ad01a7a7d41ada2e5068483ba9769bf53186d5426a88156a5e11274c9
+no active state 1
+native storage exact status/output 21
+persistent journal byte identity 2
+target pending removed 1
+native local exchange exact status/output 24
+native invalid input propagated 1
+consumer preserves manager pending 1
+identity conflict 6
+selector/path denied 10
+storage symlink refused (narrower CLI) 1
+parent symlink refused 1
+bad committed pointer 9
+all stage file mutations denied 33
+mode mismatch 5
+extra stage entry 3
+symlink launcher 1
+hardlinked launcher 1
+wrong state mode 1
+state symlink denied 1
+state FIFO denied 1
+one live launcher snapshot 2
+launcher exact seals and mode 2
+launcher exact embedded digest 2
+launcher sealed mode mutation denied 2
+postseal source substitution result 2
+native timeout status/reap 1
+native timeout bounded observed 1
+timeout pointer unchanged 1
+actual native target selected cwd 3
+actual target sealed executable exact digest 3
+actual target empty environment 3
+actual target no-new-privs 3
+extra descriptor closed by target 3
+exclusive manager lock denied while live 1
+competing writers blocked 1
+pointer unchanged while target alive 1
+native target completion 3
+live target persistent journal 3
+one writer commits after reader exits 1
+writer exact acknowledgement 1
+active update selected 1
+stale launch after update 1
+rollback selected original 1
+stale launch after rollback 1
+manager state exact after all launches 1
+both stage trees and unrelated sentinel preserved 1
+TOTAL 169 native active-launch assertions
+baseline lock held 6
+baseline parent killed 6
+baseline target remains alive 6
+baseline lock released while target alive 6
+baseline orphan actually committed 6
+exact journal 33
+no torn pending journal 33
+manager pointer unchanged 33
+production lock held 12
+production coordinator signal exit 12
+direct target killed by parent death 12
+lock released after target death 12
+inherited ignored/blocked reset 4
+target signal status propagated 3
+target reaped by coordinator 3
+lock released after child signal 3
+probe lock held 12
+probe coordinator killed 12
+prearm stopped orphan holds inherited lock 6
+prearm parent identity mismatch refused before exec 6
+probe lock released 12
+armed stopped child killed 6
+final canonical committed state 1
+TOTAL 245 lifecycle assertions
+TOTAL 452 compatibility assertions final
+TOTAL 760 seeded grammar/identity cases; exact result and state preservation per case; statuses {0: 180, 125: 580}
+PASS lock-timeout 10023.801
+PASS lock-release 222.541
+PASS lock-stale 153.756
+PASS target-timeout 10035.294
+PASS lock-target-timeout 10015.549
+PASS target-success 4.22
+PASS verifier-pre 10010.877
+PASS verifier-armed 10009.498
+PASS lock-verifier 10006.262
+PASS verifier-target 10043.668
+PASS postseal-expired 10252.268
+PASS ready-after-deadline 10251.282
+lock still held by fixture 1
+lock timeout elapsed 1
+lock-timeout exact result 1
+lock released 12
+exact journal 12
+no torn journal 12
+exact pointer and pending 12
+waiting before release 1
+lock-release exact result 1
+lock-release observed elapsed within window 1
+lock-stale exact result 1
+lock-stale observed elapsed within window 1
+actual target observed 5
+target-timeout exact result 1
+target-timeout observed elapsed within window 1
+observed child reaped 8
+lock wait consumed operation budget 1
+lock-target-timeout exact result 1
+lock-target-timeout observed elapsed within window 1
+target got less than 8s 1
+target-success exact result 1
+target-success observed elapsed within window 1
+verifier stopped and lock held 3
+verifier-pre exact result 1
+verifier-pre observed elapsed within window 1
+same verifier armed 2
+verifier-armed exact result 1
+verifier-armed observed elapsed within window 1
+lock-verifier exact result 1
+lock-verifier observed elapsed within window 1
+verifier got less than 8s 1
+verifier reaped before launcher 1
+same launcher armed 1
+verifier consumed operation budget 1
+verifier-target exact result 1
+verifier-target observed elapsed within window 1
+target got less than 8s after verifier 1
+postseal coordinator stopped 1
+postseal lock held 1
+postseal-expired exact result 1
+postseal-expired observed elapsed within window 1
+coordinator stopped 1
+target committed and exited while parent stopped 1
+ready-after-deadline exact result 1
+ready-after-deadline observed elapsed within window 1
+TOTAL 103 deadline assertions; 12 cases

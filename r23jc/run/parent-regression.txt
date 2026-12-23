@@ -1,0 +1,89 @@
+launch-active: OK
+launch-active.hex: OK
+launch-probe: OK
+launch-probe.hex: OK
+lifecycle-probe: OK
+lifecycle-probe.hex: OK
+layout.py: OK
+test.py: OK
+lifecycle.py: OK
+compat.py: OK
+generation.py: OK
+bench.py: OK
+verify.sh: OK
+14519 9f88e9bcedf05a7fa2055eb71bc75b5fc082a380d57fd619c1c6803a4425329d
+14549 14d8413082ced752b1569fe170272e4b7cd39f927847ccf28eb5287d6906aa24
+14649 6161178969554a6ce1292e4bb2cfcc59f24820ba764a8ea634b5f40057d2fa3a
+no active state 1
+native storage exact status/output 21
+persistent journal byte identity 2
+target pending removed 1
+native local exchange exact status/output 24
+native invalid input propagated 1
+consumer preserves manager pending 1
+identity conflict 6
+selector/path denied 10
+storage symlink refused (narrower CLI) 1
+parent symlink refused 1
+bad committed pointer 9
+all stage file mutations denied 33
+mode mismatch 5
+extra stage entry 3
+symlink launcher 1
+hardlinked launcher 1
+wrong state mode 1
+state symlink denied 1
+state FIFO denied 1
+one live launcher snapshot 2
+launcher exact seals and mode 2
+launcher exact embedded digest 2
+launcher sealed mode mutation denied 2
+postseal source substitution result 2
+native timeout status/reap 1
+native timeout bounded observed 1
+timeout pointer unchanged 1
+actual native target selected cwd 3
+actual target sealed executable exact digest 3
+actual target empty environment 3
+actual target no-new-privs 3
+extra descriptor closed by target 3
+exclusive manager lock denied while live 1
+competing writers blocked 1
+pointer unchanged while target alive 1
+native target completion 3
+live target persistent journal 3
+one writer commits after reader exits 1
+writer exact acknowledgement 1
+active update selected 1
+stale launch after update 1
+rollback selected original 1
+stale launch after rollback 1
+manager state exact after all launches 1
+both stage trees and unrelated sentinel preserved 1
+TOTAL 169 native active-launch assertions
+baseline lock held 6
+baseline parent killed 6
+baseline target remains alive 6
+baseline lock released while target alive 6
+baseline orphan actually committed 6
+exact journal 33
+no torn pending journal 33
+manager pointer unchanged 33
+production lock held 12
+production coordinator signal exit 12
+direct target killed by parent death 12
+lock released after target death 12
+inherited ignored/blocked reset 4
+target signal status propagated 3
+target reaped by coordinator 3
+lock released after child signal 3
+probe lock held 12
+probe coordinator killed 12
+prearm stopped orphan holds inherited lock 6
+prearm parent identity mismatch refused before exec 6
+probe lock released 12
+armed stopped child killed 6
+final canonical committed state 1
+TOTAL 245 lifecycle assertions
+TOTAL 330 compatibility assertions final
+TOTAL 760 seeded grammar/identity cases; exact result and state preservation per case; statuses {0: 180, 125: 580}

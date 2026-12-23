@@ -2,9 +2,15 @@
 
 [Research question](RESEARCH.md) · [Protocol](METHODOLOGY.md) · [Evidence](experiments/PZ-001.md)
 
-## R23-J-C · Native coordinator monotonic admission/operation deadline — next
+## R23-K-A · Native validated staged activation transaction — next
 
-Bound shared-lock contention and child waits by a single explicit monotonic operation budget, distinguish lock/verifier/target timeout policy, preserve J-A lifecycle and J-B path/diagnostic rules. Verify actual contended locking and stalled direct children with exact prior-state and reap checks; measure matched resource evidence. Do not claim arbitrary filesystem or diagnostic I/O is bounded. Physical and production gates remain open.
+Implement native activation only against frozen R23-G: exact canonical pointer/generation comparison, current/candidate integrity and sealed verification, exclusive admission, safe pending entry, file fsync/atomic rename/directory fsync, prior/next recovery and uncertain acknowledgement. Verify actual process-kill, concurrent reader/writer and malformed stage tests and resource evidence; retain existing external R23-G commands until their own native parity. No physical durability claim.
+
+## R23-J-C · Native coordinator monotonic admission/operation deadline — lab verified
+
+[Report](research/R23-J-C.md) · [Selected absolute timer](r23jc-abs/) · [Relative candidate negative evidence](research/R23-J-C-RELATIVE.md)
+
+15,392-byte selected literal-byte native coordinator (+873 B vs J-B) uses one absolute CLOCK_MONOTONIC timerfd for the 10-second operation budget, bounded shared-lock admission under exclusive contention and both child waits; J-A/J-B checks retained. Relative ppoll candidate retained with reproducible stale-timeout failure: two post-deadline resumes took 10,010.543/10,048.732 ms vs 3.570/1.142 ms selected (observer exit/reap). Two selected final suites each 169 parity + 245 lifecycle + 452 compatibility + 103 deadline assertions and 760 seeded cases (1,938 assertions + 1,520 cases); 24 deadline cases, four paired-race runs. 168 matched timed launches; healthy wall medians J-B 1.915/1.770 vs 1.928/1.650 ms; contention adds wall/CPU cost; live coordinator RSS 48 KiB both. No hard arbitrary-I/O deadline, rollback, physical or production acceptance.
 
 ## R23-J-B · Native coordinator path/argument compatibility — lab verified for declared CLI
 

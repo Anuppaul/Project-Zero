@@ -1,0 +1,51 @@
+PASS lock-timeout 10007.054
+PASS lock-release 207.618
+PASS lock-stale 153.581
+PASS target-timeout 10051.744
+PASS lock-target-timeout 10053.246
+PASS target-success 4.223
+PASS verifier-pre 10057.863
+PASS verifier-armed 10060.587
+PASS lock-verifier 10046.798
+PASS postseal-expired 10253.563
+PASS ready-after-deadline 10251.574
+lock still held by fixture 1
+lock timeout elapsed 1
+lock-timeout exact result 1
+lock released 11
+exact journal 11
+no torn journal 11
+exact pointer and pending 11
+waiting before release 1
+lock-release exact result 1
+lock-release observed elapsed within window 1
+lock-stale exact result 1
+lock-stale observed elapsed within window 1
+actual target observed 4
+target-timeout exact result 1
+target-timeout observed elapsed within window 1
+observed child reaped 7
+lock wait consumed operation budget 1
+lock-target-timeout exact result 1
+lock-target-timeout observed elapsed within window 1
+target got less than 8s 1
+target-success exact result 1
+target-success observed elapsed within window 1
+verifier stopped and lock held 3
+verifier-pre exact result 1
+verifier-pre observed elapsed within window 1
+same verifier armed 1
+verifier-armed exact result 1
+verifier-armed observed elapsed within window 1
+lock-verifier exact result 1
+lock-verifier observed elapsed within window 1
+verifier got less than 8s 1
+postseal coordinator stopped 1
+postseal lock held 1
+postseal-expired exact result 1
+postseal-expired observed elapsed within window 1
+coordinator stopped 1
+target committed and exited while parent stopped 1
+ready-after-deadline exact result 1
+ready-after-deadline observed elapsed within window 1
+TOTAL 90 deadline assertions; 11 cases
