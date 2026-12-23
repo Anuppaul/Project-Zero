@@ -6,6 +6,12 @@
 
 Two 12,472-byte native supervisors with independent query/advance UID roles and unchanged signed wire. 537 handoff assertions passed (278 compatibility + 259 role); denied signed advances leave exact state unchanged. 180 matched S1/S2 pairs, S2 slower in all four wall medians and both batch CPU results. Real listener blocked by EPERM; distinct live UID processes and production acceptance remain open.
 
+## R22-S2-REPLICA · Independent resource and role replication
+
+[Report](research/R22-S2-REPLICA.md) · [Artifacts](r22s2-replica/)
+
+Independent S1-parent run, reconciled after canonical S2; both executables and hex artifacts have exactly identical Git blob and SHA-256 hashes. 466 separate assertions, 180 matched steady pairs, 30 startup pairs and 60 live memory observations. Contrary steady timing results vs canonical, mixed startup; no speed win. Canonical S2 and R22-S3 next unchanged.
+
 ## R22-S1 · Persistent native authority supervisor
 
 [Report](research/R22-S1.md) · [Reproduce](r22s1/)

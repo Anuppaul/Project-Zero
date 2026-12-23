@@ -1,8 +1,8 @@
 # Project Zero research checkpoint
 
 Master authority: [GOAL.md](GOAL.md). Last reconciled verified parent:
-`37ee430306de3cf72ff2a049b3e53a7de217d20f` (R22-S1).
-This checkpoint belongs to the R22-S2 publication commit; verify its commit and tree against main before advancing.
+`44b941721bf5a2198b41681d849bc27484c7b0dc` (canonical R22-S2).
+This checkpoint belongs to the R22-S2-REPLICA supplemental publication commit; verify its commit and tree against main before advancing.
 
 | Field | State |
 |---|---|
@@ -13,6 +13,7 @@ This checkpoint belongs to the R22-S2 publication commit; verify its commit and 
 | Evidence | [R22-S2](research/R22-S2.md) · [Reproduce](r22s2/) · [Results](r22s2/run/verify.txt) |
 | Dependencies | Linux x86-64, glibc loader, libsodium.so.23, openat2, trusted procfs and R22-I SHA-256 |
 | Limitations | Public test keys, trusted FD broker and authority storage; distinct live UID processes, real listener and remote administration, exact resource footprint, physical durability, continuous revocation open |
+| Supplemental role/resource evidence | [R22-S2-REPLICA](research/R22-S2-REPLICA.md): Independent S1-parent run, reconciled after canonical S2; both executables and hex artifacts have exactly identical Git blob and SHA-256 hashes. 466 separate assertions, 180 matched steady pairs, 30 startup pairs and 60 live memory observations. Contrary steady timing results vs canonical, mixed startup; no speed win. Canonical S2 and R22-S3 next unchanged. Repeat 2 startup-to-first query 2.064/2.436 ms, idle parent VmRSS median 778/776 KiB, unchanged installed dependency files 2,596,384 B. |
 | Supplemental verified | [R22-C-TCP](research/R22-C-TCP.md): separate strict TCP envelope/address-policy experiment, 2,775 final cases, 33 deadline cases, 2,048 timed launches; no identity/authentication claim. Canonical R22-C and R22-D next unchanged |
 | Supplemental client evidence | [R22-G-ALT](research/R22-G-ALT.md): independent alternate from R22-F1, 144 four-way matched groups, 96 matched direct canonical pairs, additional startup and healthy child FD closure measurements; no repeatable alternate win. Canonical R22-G remains frozen baseline. |
 | Supplemental signed activation | [R22-M-ALT](research/R22-M-ALT.md): Independent R22-L-parent alternate, reconciled after canonical M/N. 15,091 exact active-state/status checks, including 2,304 envelope bit flips and 12,670 payload byte mutations through the lifecycle. 90 matched K/ALT pairs, 120 early-exit launches, ten stopped-child memory observations; ALT slower in every matched wall/CPU median. Canonical M/N and next roadmap unchanged. |
