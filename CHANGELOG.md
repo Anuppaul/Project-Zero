@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added [R21-B](research/R21-B.md): native atomic single-object commit/get/check/recover, contiguous frame writes, durable acknowledgement protocol, explicit uncertain status, crash checkpoint and native ABI tests, 512 matched launches; retain earlier candidate.
+
 - Added [R21-A](research/R21-A.md): native framed-record I/O ABI, pack/unpack/verify, independent format oracle and 432 matched launches. Added [independent OS architecture direction](architecture/OS-DIRECTION.md), with no requirement to reproduce conventional OS architecture.
 
 - Added [R20-C3](research/R20-C3.md): CPUID/XCR0-selected paired AVX2 shuffle classifier, portable fallbacks, opt-in 64 KiB reader, 2,282 checked final launches, 640 direct kernel timings and preserved intermediate experiments.

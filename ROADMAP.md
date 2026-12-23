@@ -2,9 +2,13 @@
 
 [Research question](RESEARCH.md) · [Protocol](METHODOLOGY.md) · [Evidence](experiments/PZ-001.md)
 
+## R21-B · Crash-consistent single-object publication — lab verified
+
+[Native commit/get/check/recover](r21b/) implement locked pending publication, file and directory fsync, stable snapshots and explicit uncertain outcomes. [Research](research/R21-B.md): 512 matched launches, actual process-kill recovery and simulated failure returns. Physical power-loss/device evidence remains open; next test disposable VM-backed power-cut scenarios and versioned multi-object storage contracts.
+
 ## R21-A · Binary record I/O — lab verified
 
-[Pack/unpack/verify and versioned ABI](r21/) share a bounded direct-byte framing component. [Measured report](research/R21-A.md) covers 432 matched launches and independent error/ABI tests. Next: crash-consistent publication, explicit interruption and recovery tests; no durability claim yet. [Independent OS direction](architecture/OS-DIRECTION.md) preserves architectural freedom after framework release gates.
+[Pack/unpack/verify and versioned ABI](r21/) share a bounded direct-byte framing component. [Measured report](research/R21-A.md) covers 432 matched launches and independent error/ABI tests. R21-B adds a separately tested crash-consistency protocol; framing alone has no durability claim. [Independent OS direction](architecture/OS-DIRECTION.md) preserves architectural freedom after framework release gates.
 
 ## R20-A · Reusable component ABI — verified prototype
 

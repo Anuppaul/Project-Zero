@@ -1,5 +1,9 @@
 # Research profile
 
+## R21-B · Native atomic publication
+
+[Report](research/R21-B.md) · [Native apps and contract](r21b/). Explicit file and directory sync, serialized writers, snapshot reads, recovery and uncertain commit semantics. 512 matched launches, 44 checkpoint SIGKILL cases; true power-loss validation remains open.
+
 ## R21-A · Native record framing
 
 [Report](research/R21-A.md) · [Native reusable component and apps](r21/). Versioned bounded records, CRC, order and terminal validation; 432 matched process launches against C, independent malformed-input and context tests. Atomic persistence and OS gates remain open.

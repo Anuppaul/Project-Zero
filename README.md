@@ -9,6 +9,17 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**[R21-B · Crash-consistent native binary storage](research/R21-B.md)** · [Native apps and ABI](r21b/) · [512 raw launches](r21b/run/samples.csv)
+
+| Random 8 MiB median | Native | C -O3 native |
+|---|---:|---:|
+| Commit | 35.655 ms | 36.869 ms |
+| Get | 25.538 ms | 29.333 ms |
+| Check | 22.839 ms | 24.509 ms |
+| Recover | 24.140 ms | 26.790 ms |
+
+Atomic single-object publication with file and directory fsync, explicit uncertain status and pending cleanup. 44 checkpoint SIGKILL cases plus production partial-input kill. Power-loss validation remains open.
+
 **[R21-A · Native framed binary records](research/R21-A.md)** · [Pack, unpack and verify](r21/) · [432 raw launches](r21/run/samples.csv)
 
 | Random 8 MiB median | Native | C -O3 native |
