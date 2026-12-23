@@ -1,5 +1,9 @@
 # Research profile
 
+## R22-G1 · Bounded private native send optimization
+
+[Report](research/R22-G1.md) · [Artifacts](r22g1/) · [Raw measurements](r22g1/run/transactions.csv). Selected 6,347-byte private 64 KiB send client; original public 4 KiB ABI unchanged. Two repeats of six-way comparison, 1,008 batches; 16 × 1 MiB repeat 2 wall 58.629 → 42.902 ms (26.83% lower), throughput 272.901 → 372.946 MiB/s (36.66% higher). All five large/mixed cells in both repeats beat frozen and R22-E; all 14 wall/CPU medians beat both C clients. Tiny-cell losses retained; ptrace profiling blocked; native interoperability and partial send/EAGAIN verified.
+
 ## R22-G · Reusable native multiplexed client
 
 [Report](research/R22-G.md) · [Exports and native app](r22g/). 975-byte public client progress engine, 6,347-byte native mux ELF and exact PZE1 receipt/EOF validation. 16 simultaneous 1 MiB native client-to-R22-F1 receiver transfers, 18 malformed receipt cases per build and independent stalled-peer isolation. 168 matched four-way groups, wins all 14 wall and CPU medians against both C clients; process-per-session large wall losses retained. Next R22-G1 client throughput optimization.

@@ -1,0 +1,19 @@
+raw client ABI null/oversize, no-ready, partial receipt, raw send/read EAGAIN, exact EOF, guarded read-only maximum and single-byte bodies, corrupted length/offset, staggered deadline and terminal idempotence passed
+16384: direct 1 MiB body send visits=64, peer actively drains each visit
+16384: exact cap boundary, guarded maximum, forced partial send 8064 bytes, actual-count hash and EAGAIN preserved
+private-16k 12 healthy mixed receipts sent by 0.022589s; 3 stalled + 1 malformed peer rejected by 1.043791s; blocked send prefix 8080 B
+private-16k 9 boundary + 16 max-size + 4 fragmented + 2 mixed healthy; 18 malformed receipts; 7 invalid source and 7 invalid invocation; invalid transport isolated
+4 concurrent native transfers with r22e receiver exact
+4 concurrent native transfers with r22f receiver exact
+4 concurrent native transfers with r22f1 receiver exact
+16 x 1 MiB end-to-end native mux client to selected R22-F1 receiver exact
+fragmented local source delayed >1s without network activity, then valid transaction
+65536: direct 1 MiB body send visits=16, peer actively drains each visit
+65536: exact cap boundary, guarded maximum, forced partial send 8064 bytes, actual-count hash and EAGAIN preserved
+private-64k 12 healthy mixed receipts sent by 0.015176s; 3 stalled + 1 malformed peer rejected by 1.040987s; blocked send prefix 8080 B
+private-64k 9 boundary + 16 max-size + 4 fragmented + 2 mixed healthy; 18 malformed receipts; 7 invalid source and 7 invalid invocation; invalid transport isolated
+4 concurrent native transfers with r22e receiver exact
+4 concurrent native transfers with r22f receiver exact
+4 concurrent native transfers with r22f1 receiver exact
+16 x 1 MiB end-to-end native mux client to selected R22-F1 receiver exact
+fragmented local source delayed >1s without network activity, then valid transaction

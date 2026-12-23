@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added [R22-G1](research/R22-G1.md): Selected 6,347-byte private 64 KiB send client; original public 4 KiB ABI unchanged. Two repeats of six-way comparison, 1,008 batches; 16 × 1 MiB repeat 2 wall 58.629 → 42.902 ms (26.83% lower), throughput 272.901 → 372.946 MiB/s (36.66% higher). All five large/mixed cells in both repeats beat frozen and R22-E; all 14 wall/CPU medians beat both C clients. Tiny-cell losses retained; ptrace profiling blocked; native interoperability and partial send/EAGAIN verified.
+
 - Added [R22-G](research/R22-G.md): 975-byte public client progress engine, 6,347-byte native mux ELF and exact PZE1 receipt/EOF validation. 16 simultaneous 1 MiB native client-to-R22-F1 receiver transfers, 18 malformed receipt cases per build and independent stalled-peer isolation. 168 matched four-way groups, wins all 14 wall and CPU medians against both C clients; process-per-session large wall losses retained. Bounded preloaded stdin records, ordered result records, same wire as R22-E/F/F1.
 
 - Preserved [R22-G-ALT](research/R22-G-ALT.md): Independent R22-F1-parent alternate, reconciled after canonical R22-G arrived. 983-byte engine and 6,355-byte ELF; 144 four-way groups and 96 direct canonical pairs. All 18 wall/CPU cells win against both matched C variants; process comparison mixed, no repeatable overall alternate win. Dedicated startup and actual healthy child FD closure evidence; canonical R22-G and next R22-G1 unchanged.

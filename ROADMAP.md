@@ -2,9 +2,13 @@
 
 [Research question](RESEARCH.md) · [Protocol](METHODOLOGY.md) · [Evidence](experiments/PZ-001.md)
 
-## R22-G1 · Large-stream client optimization — next
+## R22-H · Integrated network SDK compatibility harness — next
 
-Profile preload, scheduler and incremental hash costs; consider private paired staging as in R22-F1 while preserving public R22-G ABI and per-session work, deadlines, receipt/EOF and fairness. Compare frozen/C/process clients across 1/8/16 sessions and mixed loads, preserve failures.
+Integrate receiver and client components in a versioned SDK catalog; independent native integration fixture and ABI/negative/regression checks. Leave unresolved profiling and physical security/durability gates open.
+
+## R22-G1 · Large-stream client optimization — lab verified
+
+[Report](research/R22-G1.md) · [Implementation](r22g1/). Selected 6,347-byte private 64 KiB send client; original public 4 KiB ABI unchanged. Two repeats of six-way comparison, 1,008 batches; 16 × 1 MiB repeat 2 wall 58.629 → 42.902 ms (26.83% lower), throughput 272.901 → 372.946 MiB/s (36.66% higher). All five large/mixed cells in both repeats beat frozen and R22-E; all 14 wall/CPU medians beat both C clients. Tiny-cell losses retained; ptrace profiling blocked; native interoperability and partial send/EAGAIN verified.
 
 ## R22-G · Native multiplexed client progress — lab verified
 
