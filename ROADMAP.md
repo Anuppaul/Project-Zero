@@ -2,9 +2,15 @@
 
 [Research question](RESEARCH.md) · [Protocol](METHODOLOGY.md) · [Evidence](experiments/PZ-001.md)
 
-## R23-J · Native coordinator compatibility and lifecycle — next
+## R23-J-B · Native coordinator path/argument compatibility — next
 
-Close explicit R23-I versus H compatibility and lifecycle gaps (path/argument policy, signal interruption and coordinator-death semantics); verify against H and I and measure resource impact. Retain physical and production gates.
+Close remaining explicit H versus I/J-A path/argument and diagnostic/refusal differences without weakening security or lifecycle policies. Verify against H/I/J-A with matched resource evidence. Retain physical and production gates.
+
+## R23-J-A · Native direct-child death lifecycle — lab verified
+
+[Report](research/R23-J-A.md) · [Reproduce](r23ja/)
+
+13,659-byte byte-authored native coordinator (+178 B vs I) arms direct-child parent-death SIGKILL and checks parent PID before exec, resets/unblocks INT/TERM. Two final suites each 170 parity + 245 lifecycle assertions (830 total), fresh I 170; 12 H/I orphan commits demonstrated, 24 J-A real target deaths, 12 prearm refusals after resume, 12 armed stopped-child deaths. 60 matched I/J-A pairs wall medians 2.150/1.981 vs 2.076/2.048 ms; 10 live pairs coordinator RSS 48 KiB both. No repeatable speed win, no atomic revocation or physical/production acceptance; strict CLI retained.
 
 ## R23-I · Native active-stage launch coordinator — lab verified for declared CLI
 

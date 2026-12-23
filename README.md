@@ -9,6 +9,10 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**[R23-J-A native direct-child death lifecycle](research/R23-J-A.md) · [Reproduce](r23ja/)**
+
+13,659-byte byte-authored native coordinator (+178 B vs I) arms direct-child parent-death SIGKILL and checks parent PID before exec, resets/unblocks INT/TERM. Two final suites each 170 parity + 245 lifecycle assertions (830 total), fresh I 170; 12 H/I orphan commits demonstrated, 24 J-A real target deaths, 12 prearm refusals after resume, 12 armed stopped-child deaths. 60 matched I/J-A pairs wall medians 2.150/1.981 vs 2.076/2.048 ms; 10 live pairs coordinator RSS 48 KiB both. No repeatable speed win, no atomic revocation or physical/production acceptance; strict CLI retained.
+
 **[R23-I native active-stage launch coordinator](research/R23-I.md) · [Reproduce](r23i/)**
 
 13,481-byte direct-authored static native ELF (7,942 B embedded unchanged signed tool references) replaces Python launch hot path for narrower canonical CLI. Exact committed pointer, shared lock, stage/tool identities, six-sealed verifier/launcher and native target timeout/reap. Two 170-assertion suites (340 total), 66 stage mutations, six live targets, four post-seal substitutions and two real timeouts; fresh H regression 155. 60 matched H/I pairs: wall medians 51.610/47.259 vs 1.944/1.946 ms (26.55×/24.29×); 10 live blocked-target pairs coordinator RSS 13,572 vs 48 KiB. No dynamic runtime libraries on native hot path; setup unchanged. Narrower CLI, no physical or production acceptance.
