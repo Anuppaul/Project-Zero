@@ -4,6 +4,8 @@
 
 - Added [R22-A](research/R22-A.md): direct-byte loopback TCP client/server, identical versioned prototype socket/span ABI, verified no external user-space shared library, independent protocol/negative and 598 direct-call checks, 1,024 timed child launches across separate dynamic and static C comparisons. R21-B power-cut gate remains open.
 
+- Added [R21-C](research/R21-C.md): five native versioned transactional storage apps, CAS, tombstones, history and immutable snapshots; 720 matched launches, 24 actual process-kill cases, 6 simulated errors and 24 modeled persistence cases. Added opt-in disposable QEMU power-cut runner (not executed in lab).
+
 - Added [R21-B](research/R21-B.md): native atomic single-object commit/get/check/recover, contiguous frame writes, durable acknowledgement protocol, explicit uncertain status, crash checkpoint and native ABI tests, 512 matched launches; retain earlier candidate.
 
 - Added [R21-A](research/R21-A.md): native framed-record I/O ABI, pack/unpack/verify, independent format oracle and 432 matched launches. Added [independent OS architecture direction](architecture/OS-DIRECTION.md), with no requirement to reproduce conventional OS architecture.

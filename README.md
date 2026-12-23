@@ -20,6 +20,18 @@ Two calculators, a three-tab editor and a task board run on Linux x86-64. The ap
 
 1,024 timed child launches in two matched series; 598 direct-call checks, independent protocol and malformed-input tests. Static native ELFs have no external user-space shared-library dependency. Local one-request prototype only; no authentication or aggregate deadline. R21-B VM/device power-cut evidence remains blocked.
 
+**[R21-C · Versioned multi-object transactional storage](research/R21-C.md)** · [Native apps](r21c/) · [720 raw launches](r21c/run/samples.csv)
+
+| 255-generation median | Native | C -O3 native |
+|---|---:|---:|
+| Commit | 6.309 ms | 6.607 ms |
+| Get | 1.938 ms | 2.249 ms |
+| Check | 1.977 ms | 1.981 ms |
+| Recover | 1.825 ms | 2.132 ms |
+| Snapshot | 3.515 ms | 3.253 ms |
+
+Atomic multi-object commit, historical reads, generation CAS, tombstones and recovery; native faster in 11/15 benchmark cells. 24 real checkpoint SIGKILL cases, 24 modeled persisted images. QEMU power-cut harness supplied but not executed; physical loss verification remains open.
+
 **[R21-B · Crash-consistent native binary storage](research/R21-B.md)** · [Native apps and ABI](r21b/) · [512 raw launches](r21b/run/samples.csv)
 
 | Random 8 MiB median | Native | C -O3 native |

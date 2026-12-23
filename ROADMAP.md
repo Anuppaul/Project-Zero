@@ -6,6 +6,10 @@
 
 [Native client/server](r22a/) and [research](research/R22-A.md): a synchronous bounded TCP exchange, identical 673-byte reusable ABI, independent protocol and negative tests, 1,024 timed native/dynamic-C and native/static-C child launches. Next: total transaction deadlines and versioned protocol/peer policy, then SDK integration. Not a production networking service. R21-B power-cut gate remains blocked (no VM/block-device facilities in this lab); do not claim multi-object durability before that evidence.
 
+## R21-C · Versioned multi-object storage — lab verified; power-cut gate open
+
+[Native apps](r21c/) implement bounded atomic version history, CAS writes, deletes and coherent snapshot reads. [Research](research/R21-C.md): 720 matched launches, 24 process-kill and 24 modeled persisted images. [QEMU harness](r21c/powercut.py) requires an isolated Linux guest; actual VM and device power-cut evidence remains open. Next: execute VM test on suitable host; then scale format and evaluate device evidence.
+
 ## R21-B · Crash-consistent single-object publication — lab verified
 
 [Native commit/get/check/recover](r21b/) implement locked pending publication, file and directory fsync, stable snapshots and explicit uncertain outcomes. [Research](research/R21-B.md): 512 matched launches, actual process-kill recovery and simulated failure returns. Physical power-loss/device evidence remains open; next test disposable VM-backed power-cut scenarios and versioned multi-object storage contracts.
