@@ -1,0 +1,30 @@
+Lab environment (no hostname or private identifiers)
+Linux 6.18.64 x86_64
+NAME="Debian GNU/Linux"
+VERSION="13 (trixie)"
+ID=debian
+Python 3.12.16
+cc (Debian 14.2.0-19) 14.2.0
+4096
+allowed CPU count 9 benchmark pinned to one allowed CPU
+C baseline commands
+cc -O3 -march=native -s r22g/baseline.c -o /tmp/r22g-c/dynamic
+cc -O3 -march=native -s -static r22g/baseline.c -o /tmp/r22g-c/static
+  6355 r22g/client
+   983 r22g/engine.bin
+  4213 r22d2/bootstrap.bin
+  5183 r22e/client
+  5115 r22e/server
+  6450 r22f1/pair-server
+ 18664 /tmp/r22g-c/dynamic
+676296 /tmp/r22g-c/static
+723259 total
+e54586d1b226b13686410f78d37337c9e2a77d41fb7f3580a746b3eb8b0b4114  r22d2/bootstrap.bin
+a158eb060cccb08696c83cf4afda63f8500e3ed873da21901edc368ab3ac6fb1  r22e/client
+679ee4c1732bb05f97b82ac2661358ed4701d6b419e7c486a3ec092499febc9b  r22e/server
+33d7ffe92a969cf12a8e2e826300f46e7a2035598c643418e33b4996891a22fe  r22f1/pair-server
+f7d5e35f89d4a6662626ea776dc61614ed3dee0a50e3f85d03665f0eb28a37ab  /tmp/r22g-c/dynamic
+f063896be7f65ad9f513228d1501c3a311f0b37306807fb1b3d2f10fb9690287  /tmp/r22g-c/static
+CPU model/topology inventory via lscpu unavailable: /sys/devices/system/cpu/possible absent in lab. No physical machine measurements.
+Native code: literal hex, Python byte packing/rel32/ELF layout; objdump/readelf inspect only.
+Conventional C binaries are comparison-only.

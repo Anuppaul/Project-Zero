@@ -1,0 +1,9 @@
+raw ABI: null/oversize, zero-ready, 256 bounded 4096-byte sends at read-only guarded maximum body, exact header/EOF, receipt fragmentation + EAGAIN, outbound EAGAIN, corrupt offset, terminal idempotence, independent staggered deadlines passed
+native mixed peer response send max healthy 0.074027 s; short 0.011081 s; all healthy child FDs closed 0.074312 s; stalled expiry 1.043057 s
+native 9 boundary, 16 maximum, 4 fragmented, 17 malformed receipts + 2 healthy, 13 mixed healthy + 3 failing, 6 source failures, 1 invalid transport isolated, 7 invocation rejections
+dynamic mixed peer response send max healthy 0.084761 s; short 0.016365 s; all healthy child FDs closed 0.084956 s; stalled expiry 1.052555 s
+dynamic 9 boundary, 16 maximum, 4 fragmented, 17 malformed receipts + 2 healthy, 13 mixed healthy + 3 failing, 6 source failures, 1 invalid transport isolated, 7 invocation rejections
+static mixed peer response send max healthy 0.112334 s; short 0.041109 s; all healthy child FDs closed 0.112495 s; stalled expiry 1.094409 s
+static 9 boundary, 16 maximum, 4 fragmented, 17 malformed receipts + 2 healthy, 13 mixed healthy + 3 failing, 6 source failures, 1 invalid transport isolated, 7 invocation rejections
+actual native interoperability r22e 4 independent exact payloads and receipts
+actual native interoperability r22f1 4 independent exact payloads and receipts

@@ -19,6 +19,15 @@ Two calculators, a three-tab editor and a task board run on Linux x86-64. The ap
 
 975-byte public client progress engine, 6,347-byte native mux ELF and exact PZE1 receipt/EOF validation. 16 simultaneous 1 MiB native client-to-R22-F1 receiver transfers, 18 malformed receipt cases per build and independent stalled-peer isolation. 168 matched four-way groups, wins all 14 wall and CPU medians against both C clients; process-per-session large wall losses retained. Lab only; local source/sink not network deadline or durability guarantee.
 
+**[R22-G-ALT · Supplemental client evidence](research/R22-G-ALT.md)** · [Artifacts](r22g-alt/) · [Direct canonical comparison](r22g-alt/run/canonical-summary.csv)
+
+| Repeat 2, 16 × 1 MiB | Alternate | Canonical R22-G |
+|---|---:|---:|
+| Wall | 58.305 ms | 62.009 ms |
+| Client CPU | 38.899 ms | 41.222 ms |
+
+Independent R22-F1-parent alternate, reconciled after canonical R22-G arrived. 983-byte engine and 6,355-byte ELF; 144 four-way groups and 96 direct canonical pairs. All 18 wall/CPU cells win against both matched C variants; process comparison mixed, no repeatable overall alternate win. Dedicated startup and actual healthy child FD closure evidence; canonical R22-G and next R22-G1 unchanged.
+
 **[R22-F1 · Paired native session hashing](research/R22-F1.md)** · [Selected executable and private ABI](r22f1/) · [Benchmark](r22f1/run/pair-summary.csv)
 
 | Repeat 2, 16 simultaneous 1 MiB streams | Frozen R22-F | Paired native | Dynamic C | Static C | Native processes |

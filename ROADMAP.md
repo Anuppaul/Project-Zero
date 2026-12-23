@@ -10,6 +10,10 @@ Profile preload, scheduler and incremental hash costs; consider private paired s
 
 [Report](research/R22-G.md) · [Implementation](r22g/). 975-byte public client progress engine, 6,347-byte native mux ELF and exact PZE1 receipt/EOF validation. 16 simultaneous 1 MiB native client-to-R22-F1 receiver transfers, 18 malformed receipt cases per build and independent stalled-peer isolation. 168 matched four-way groups, wins all 14 wall and CPU medians against both C clients; process-per-session large wall losses retained.
 
+## R22-G-ALT · Supplemental client evidence — lab verified
+
+[Report](research/R22-G-ALT.md) · [Artifacts](r22g-alt/). Independent R22-F1-parent alternate, reconciled after canonical R22-G arrived. 983-byte engine and 6,355-byte ELF; 144 four-way groups and 96 direct canonical pairs. All 18 wall/CPU cells win against both matched C variants; process comparison mixed, no repeatable overall alternate win. Dedicated startup and actual healthy child FD closure evidence; canonical R22-G and next R22-G1 unchanged.
+
 ## R22-F1 · Large-stream progress optimization — lab verified
 
 [Report](research/R22-F1.md) · [Artifacts](r22f1/). Selected 6,450-byte direct-byte receiver stages up to 4 KiB per session, then overlaps two independent FNV-1a chains; original public R22-F ABI unchanged. All eight wall and eight CPU median cells beat frozen R22-F, reuse, both C mux builds and R22-E processes in the six-way experiment; 16.90–27.13% wall reduction vs frozen, same full-session memory. Failed unroll/readiness reuse experiments retained.
