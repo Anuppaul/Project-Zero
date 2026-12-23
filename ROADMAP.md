@@ -2,9 +2,15 @@
 
 [Research question](RESEARCH.md) · [Protocol](METHODOLOGY.md) · [Evidence](experiments/PZ-001.md)
 
-## R22-R2 · Independent consumer freshness — next
+## R22-S1 · Native authority listener and explicit local peer policy — next
 
-Authenticate fresh Q query before independent native exchange/ping execution; reject stale cache and unavailable/mismatched authority.
+Implement a bounded local service around the Q worker, configured peer UID policy, actual connections, worker cleanup and failure recovery.
+
+## R22-R2 · Independent consumer freshness — lab verified
+
+[Report](research/R22-R2.md) · [Reproduce](r22r2/)
+
+Two 12,464-byte native consumers independently authenticate fresh authority queries and compare exact read-only private cache snapshots before RX execution. 17,418 assertions; 1,922 cache and 1,114 wire mutations rejected by both. 180 matched P/R2 pairs (540 native launches); all matched wall/CPU medians slower. No continuous revocation, production credentials, remote service or physical validation.
 
 ## R22-R1 · Authenticated native cache writer — lab verified
 
