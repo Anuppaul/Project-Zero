@@ -2,9 +2,15 @@
 
 [Research question](RESEARCH.md) · [Protocol](METHODOLOGY.md) · [Evidence](experiments/PZ-001.md)
 
-## R23-H · Verified active-stage static launch — next
+## R23-I · Native active-stage selection/launch coordinator — next
 
-Integrate active-stage selection with sealed verified static-component launch, verify selected identity and rollback, exercise corruption and launch failure. Preserve production and physical durability gates.
+Investigate a byte-authored native coordinator against frozen R23-H contract; require selection, seal, lock, failure and security parity, compare matched resource measurements. Preserve physical and production gates; retain negative results.
+
+## R23-H · Verified active-stage static launch — verified
+
+[Report](research/R23-H.md) · [Reproduce](r23h/)
+
+External Python consumer requires exact committed active generation/name, holds shared directory lock, verifies both tools and full profile, then executes signed six-sealed launcher; unchanged R23-C independently verifies and seals target. Two 155-assertion suites (310 total), 66 stage file mutations denied, six live target identity observations, two competing two-writer trials and two real target timeouts. Fresh R23-G regression 225 assertions. 60 matched C/H pairs: wall medians 0.666/0.674 vs 72.929/69.397 ms; added scope and substantial overhead. No new native instructions, physical durability or production acceptance.
 
 ## R23-G · Verified staged activation and rollback — verified
 
@@ -16,7 +22,7 @@ External Python orchestration revalidates staged tools and profile, locks the tr
 
 [Report](research/R23-G-ALT.md) · [Reproduce](r23g-alt/)
 
-Independent alternate frozen against R23-F, reconciled after canonical R23-G. External 8,690 B orchestration additionally requests stage-data fsync and retains a reversible active/previous pair; no generation check. 238 lifecycle + 140 packaged assertions per final-format suite (1,134 across three), 45 real SIGKILL trials, 99 staged file mutations. 60 pre-staged verify/activate pairs: wall medians 65.884/62.146 vs 72.932/68.962 ms, wait4 maxRSS medians 30,068/30,400 KiB for both. No new native instructions or physical durability. Different, incompatible pointer/lock protocol; disposable parents only. Canonical R23-G and R23-H next unchanged.
+Independent alternate frozen against R23-F, reconciled after canonical R23-G. External 8,690 B orchestration additionally requests stage-data fsync and retains a reversible active/previous pair; no generation check. 238 lifecycle + 140 packaged assertions per final-format suite (1,134 across three), 45 real SIGKILL trials, 99 staged file mutations. 60 pre-staged verify/activate pairs: wall medians 65.884/62.146 vs 72.932/68.962 ms, wait4 maxRSS medians 30,068/30,400 KiB for both. No new native instructions or physical durability. Different, incompatible pointer/lock protocol; disposable parents only. Canonical R23-G retained; did not change R23-H scope.
 
 ## R23-F · Authenticated archive private staging — verified
 
