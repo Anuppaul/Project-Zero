@@ -1,5 +1,9 @@
 # Research profile
 
+## R20-A · Reusable streaming ABI
+
+[Research report](research/R20-A.md) · [ABI and independent apps](r20/). Shared native reader, independently verified outputs, 96 measured launches. The desktop loader overhead remains a research issue.
+
 ## R19-B · Selective filtering and immediate clear
 
 [Study](research/R19-B.md) · [Implementation and reproduction](r19b/). Lower matched CPU and latency on Xvfb. The initial regression and final measurements are both retained.

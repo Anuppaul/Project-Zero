@@ -9,6 +9,15 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**[R20-A · Reusable streaming ABI](research/R20-A.md)** · [Two native CLI apps](r20/) · [Raw pairs](r20/run/samples.csv)
+
+| App / 8 MiB | Native size | C size | Native wall | C wall |
+|---|---:|---:|---:|---:|
+| CRC-32 | 4,494 B | 14,488 B | 32.23 ms | 26.28 ms |
+| Byte/line/word stats | 4,517 B | 14,488 B | 36.12 ms | 17.31 ms |
+
+96 launches; native size wins, both C timings win. The R11 loader still loads GUI libraries for CLI tools.
+
 **[R19-B · Selective filtering and immediate clear](research/R19-B.md)** · [Run Resources](r19b/) · [Raw CPU measurements](r19b/production/windows.csv)
 
 | Live turnover · Debian/Xvfb | R18 | R19-B |

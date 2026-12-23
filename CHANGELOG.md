@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added [R20-A](research/R20-A.md), shared streaming byte ABI, CRC-32 and statistics applications, independent oracle tests and matched C baseline.
+
 - Added [R19-B](research/R19-B.md) with native active-view filtering, zero-delay clear, fixed-height process rows, and independent display, model and CPU measurements.
 
 - Added [R19-A](research/R19.md) timing probes and eight live search windows under process turnover.

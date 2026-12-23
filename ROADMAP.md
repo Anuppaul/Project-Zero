@@ -2,6 +2,14 @@
 
 [Research question](RESEARCH.md) · [Protocol](METHODOLOGY.md) · [Evidence](experiments/PZ-001.md)
 
+## R20-A · Reusable component ABI — verified prototype
+
+[Two streaming apps](r20/) share an identical native reader and use caller-owned state. [Paired benchmark](research/R20-A.md) records smaller native files but slower execution and a larger dependency footprint.
+
+## R20-B · Minimal CLI loader — pending
+
+Preserve the R20 component ABI, remove implicit desktop dependencies for terminal programs, retest error paths, reproduce images and repeat the paired benchmark. Keep GUI compatibility as an independent gate.
+
 ## R15 · Native performance profiling
 
 [Measured](research/R15.md) the sampling and between-tick main-thread CPU scopes for Apps and Processor before changing production code. Added a separate fixed 40-process fixture. The between-tick residual dominates the observed test workload; exclusive GTK and compositor cost are not yet established.

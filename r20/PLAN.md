@@ -1,0 +1,2 @@
+# R20-A · Independent component ABI
+Freeze the R11 resolver and R19-B evidence. Implement a caller-owned streaming reader, CRC-32 and ASCII word statistics as reusable native components. Compose two independently runnable CLI apps sharing the identical reader bytes. Cross-check byte streams against independent Python oracles, exercise chunk boundaries and I/O failure, and compare runtime and artifact size with equivalent C programs. Measure fresh launch and 8 MiB workload separately. This is a bounded SDK experiment; GUI and physical desktop gates remain open.
