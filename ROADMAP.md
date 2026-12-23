@@ -2,9 +2,13 @@
 
 [Research question](RESEARCH.md) · [Protocol](METHODOLOGY.md) · [Evidence](experiments/PZ-001.md)
 
-## R22-K · Native directory-FD confined lifecycle — next
+## R22-L · Signed release manifest verifier — next
 
-Bounded relative path resolution, source/root ownership and mode checks, openat2 or explicitly supported secure alternative, path escape/symlink/special-file and concurrent replacement negative tests. Physical durability, signature and hostile in-process gates remain distinct.
+Freeze manifest and public-key trust policy; native verification with independently generated test vectors and malformed signature, key, manifest and version negatives. Test keys only.
+
+## R22-K · Native directory-FD confined lifecycle — lab verified
+
+[Report](research/R22-K.md) · [Implementation](r22k/). 3,894-byte native lifecycle ELF and 2,754-byte loader, inherited private dirfd, bounded component names, openat2 O_PATH before readable open, descriptor identity/owner/mode/link checks. 12,788 assertions including 12,670 operation-policy mutation rejects; root and inode replacement, stage negatives and syscall failure injection passed. 90 matched operation pairs; both update wall medians slightly slower, no overall speed claim. Foreign UID and socket inode fixtures blocked; cooperative private directory and trusted procfs only.
 
 ## R22-J · Native SDK package lifecycle — lab verified
 

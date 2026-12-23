@@ -9,6 +9,14 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**[R22-K · Native directory-FD confined lifecycle](research/R22-K.md)** · [Artifacts and ABI](r22k/) · [Benchmark](r22k/run/summary.csv)
+
+| Manager | Loader | Assertions |
+|---:|---:|---:|
+| 3,894 B | 2,754 B | 12,788 |
+
+3,894-byte native lifecycle ELF and 2,754-byte loader, inherited private dirfd, bounded component names, openat2 O_PATH before readable open, descriptor identity/owner/mode/link checks. 12,788 assertions including 12,670 operation-policy mutation rejects; root and inode replacement, stage negatives and syscall failure injection passed. 90 matched operation pairs; both update wall medians slightly slower, no overall speed claim. Foreign UID and socket inode fixtures blocked; cooperative private directory and trusted procfs only.
+
 **[R22-J · Native version-aware package lifecycle](research/R22-J.md)** · [Artifacts and ABI](r22j/) · [Benchmark](r22j/run/summary.csv)
 
 | Lifecycle manager | Exchange consumer | Independent ping consumer |

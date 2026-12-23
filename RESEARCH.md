@@ -1,5 +1,9 @@
 # Research profile
 
+## R22-K · Native directory-FD confined lifecycle
+
+[Report](research/R22-K.md) · [Artifacts](r22k/) · [Raw measurements](r22k/run/transactions.csv). 3,894-byte native lifecycle ELF and 2,754-byte loader, inherited private dirfd, bounded component names, openat2 O_PATH before readable open, descriptor identity/owner/mode/link checks. 12,788 assertions including 12,670 operation-policy mutation rejects; root and inode replacement, stage negatives and syscall failure injection passed. 90 matched operation pairs; both update wall medians slightly slower, no overall speed claim. Foreign UID and socket inode fixtures blocked; cooperative private directory and trusted procfs only.
+
 ## R22-J · Native version-aware package lifecycle
 
 [Report](research/R22-J.md) · [Artifacts](r22j/) · [Raw measurements](r22j/run/transactions.csv). 3,029-byte native lifecycle manager, two exact pinned metadata versions and two consumer ELFs. 12,668 nonapproved mutations and 1,602 native lookup negatives rejected; 6 kill checkpoints, stage revalidation, 4 injected syscall failures, 60 actual activations with 456 exact concurrent-reader snapshots. 90 matched native/Python pairs; repeat 2 update 0.427 vs 20.110 ms including interpreter startup on tmpfs, not compiled-language or physical storage benchmark. Cooperative local directory, supplied rollback package; no signing/power-loss claim.
