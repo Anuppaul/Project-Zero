@@ -2,9 +2,15 @@
 
 [Research question](RESEARCH.md) · [Protocol](METHODOLOGY.md) · [Evidence](experiments/PZ-001.md)
 
-## R23-D · Signed laboratory SDK release envelope — next
+## R23-E · Bind signed release admission to immutable snapshots — next
 
-Freeze a signed release envelope with a pinned public lab verification key and exact catalog/archive/launcher identities. Implement native verification and independent mutation fixtures; test-only key is not production signing. Preserve existing embedded pins and physical/security acceptance gates.
+Verify and retain the exact signed release record artifacts for subsequent intake without reopening mutable paths. Test post-verification mutation and failure paths; preserve existing R23-A/B/C pins and production gates.
+
+## R23-D · Signed laboratory SDK release envelope — verified
+
+[Report](research/R23-D.md) · [Reproduce](r23d/)
+
+4,272-byte byte-authored native verifier approves one exact 59,326-byte release record using pinned lab Ed25519 key and four SHA-256 identities (catalog, archive, profile verifier, launcher). 3,327 assertions per run; 6,654 across two runs, including 2,048 envelope bit flips and 973 sampled payload mutations per run. 120 matched native/Python fresh process pairs: wall medians 1.704/1.654 vs 61.236/60.022 ms including interpreter startup. Reuses libsodium and R22-I SHA; 2,596,384 B installed shared-library files. Public test key only; no production signing, atomic install or use-after-verify guarantee.
 
 ## R23-C · Native verified static-component launch — verified
 
@@ -14,7 +20,7 @@ Freeze a signed release envelope with a pinned public lab verification key and e
 
 ## R23-C-ALT · Supplemental independent evidence — lab verified
 
-[Report](research/R23-C-ALT.md) · [Reproduce](r23c-alt/). Independent R23-B-parent two-reader alternate, reconciled after canonical R23-C. 2,317-byte launcher; 3,930 assertions per retained suite (11,790 across three), 3,668 executable-byte mutations per suite, 36 total post-seal source-substitution trials, 320 matched direct/alternate pairs and 96 live memory observations. All eight matched wall/CPU median cells slower than direct. Four-seal narrower policy, not a replacement for canonical six-target launcher; R23-D next unchanged.
+[Report](research/R23-C-ALT.md) · [Reproduce](r23c-alt/). Independent R23-B-parent two-reader alternate, reconciled after canonical R23-C. 2,317-byte launcher; 3,930 assertions per retained suite (11,790 across three), 3,668 executable-byte mutations per suite, 36 total post-seal source-substitution trials, 320 matched direct/alternate pairs and 96 live memory observations. All eight matched wall/CPU median cells slower than direct. Four-seal narrower policy, not a replacement for canonical six-target launcher; did not change R23-D scope.
 
 ## R23-B · Native extracted-profile verifier — verified
 
