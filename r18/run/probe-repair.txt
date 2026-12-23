@@ -1,0 +1,8 @@
+Two preliminary control probe launches terminated during the typing phase.
+The observer encountered ProcessLookupError reading /proc/<pid>/smaps_rollup.
+No complete timing record was produced. Both used the same initial probe.
+The added call at .EF was not aligned for the System V x86-64 ABI.
+Probe-only repair: change /.Zk to 53 /.Zk 5B to align the stack before calling.
+The initial probe is reproducible from build.sh at c1398d0695077bbc653d694c7973098a5904a6ac.
+No signal or core dump was collected to independently establish causality.
+The production image has no such call and reproduces identically after this repair.

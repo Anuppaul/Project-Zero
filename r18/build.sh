@@ -19,7 +19,7 @@ cat r14/objects.z r11/lib/base.z r14/cpu.z r11/lib/gpu.z r12/groups.z r11/lib/io
 if [[ ${1:-plain} = plain ]]; then
   cat "$event" r16/{invalidation,resources}.z
 else
-  sed 's/:\.EF /:.EF \/.Zk /;s/\$\.Vo >\.eR/$.Vo >.eR \/.Zf/' "$event"
+  sed 's/:\.EF /:.EF 53 \/.Zk 5B /;s/\$\.Vo >\.eR/$.Vo >.eR \/.Zf/' "$event"
   cat r16/invalidation.z r14/probe.z r18/key.z
   sed 's/:\.Ts /:.Ts \/.Zs /;s/\/\.EP BB/\/.EP \/.Zt BB/;s/:\.Ep \/\.ES /:.Ep \/.ES \/.Zu /' r16/resources.z
 fi
