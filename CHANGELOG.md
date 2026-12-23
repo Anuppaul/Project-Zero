@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added [R22-S1 persistent native authority](research/R22-S1.md) · [Reproduce](r22s1/). Two 12,472-byte native supervisor ELFs. Trusted Unix FD-handoff lab verified: 278 assertions, kernel UID gate, exact signed protocol, one worker, bounded timeout and shutdown/recovery; 180 matched Q/S1 pairs, four wall medians and both batch CPU results improved. AF_UNIX stream listener implemented but acceptance blocked by EPERM; production credentials and physical validation open.
+
 - Added [R22-R2 authenticated native consumers](research/R22-R2.md) · [Reproduce](r22r2/). Two 12,464-byte native consumers independently authenticate fresh authority queries and compare exact read-only private cache snapshots before RX execution. 17,418 assertions; 1,922 cache and 1,114 wire mutations rejected by both. 180 matched P/R2 pairs (540 native launches); all matched wall/CPU medians slower. No continuous revocation, production credentials, remote service or physical validation.
 
 - Added [R22-R1 authenticated cache writer](research/R22-R1.md) · [Reproduce](r22r/). 12,464-byte native authenticated cache writer; 4,672 assertions including 1,114 wire mutations, cache restoration, stage substitution, lost ACK, contention and process-kill recovery. 180 matched Q/R1 pairs (720 native launches); added cache durability slower in all four wall/CPU medians. Independent consumer freshness, remote service and physical durability remain open.

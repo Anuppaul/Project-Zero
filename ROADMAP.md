@@ -2,9 +2,15 @@
 
 [Research question](RESEARCH.md) · [Protocol](METHODOLOGY.md) · [Evidence](experiments/PZ-001.md)
 
-## R22-S1 · Native authority listener and explicit local peer policy — next
+## R22-S2 · Per-operation authority peer policy — next
 
-Implement a bounded local service around the Q worker, configured peer UID policy, actual connections, worker cleanup and failure recovery.
+Add separate query and advance UID policy, deny unauthorized signed advances before mutation; test handoff. Listener acceptance remains blocked by laboratory AF_UNIX stream socket creation policy.
+
+## R22-S1 · Native authority supervisor — handoff lab verified; listener pending
+
+[Report](research/R22-S1.md) · [Reproduce](r22s1/)
+
+Two 12,472-byte native supervisor ELFs. Trusted Unix FD-handoff lab verified: 278 assertions, kernel UID gate, exact signed protocol, one worker, bounded timeout and shutdown/recovery; 180 matched Q/S1 pairs, four wall medians and both batch CPU results improved. AF_UNIX stream listener implemented but acceptance blocked by EPERM; production credentials and physical validation open.
 
 ## R22-R2 · Independent consumer freshness — lab verified
 

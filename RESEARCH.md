@@ -1,5 +1,11 @@
 # Research profile
 
+## R22-S1 · Persistent native authority supervisor
+
+[Report](research/R22-S1.md) · [Reproduce](r22s1/)
+
+Two 12,472-byte native supervisor ELFs. Trusted Unix FD-handoff lab verified: 278 assertions, kernel UID gate, exact signed protocol, one worker, bounded timeout and shutdown/recovery; 180 matched Q/S1 pairs, four wall medians and both batch CPU results improved. AF_UNIX stream listener implemented but acceptance blocked by EPERM; production credentials and physical validation open.
+
 ## R22-R2 · Independent authenticated consumer activation
 
 [Report](research/R22-R2.md) · [Reproduce](r22r2/)
