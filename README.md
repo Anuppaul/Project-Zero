@@ -9,6 +9,10 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**[R23-J-B native coordinator compatibility](research/R23-J-B.md) · [Reproduce](r23jb/)**
+
+14,519-byte literal-byte native coordinator (+860 B vs J-A) accepts relative parent and bounded positive ASCII decimal spellings, with exact canonical state, no-symlink path checks and direct-child death lifecycle unchanged; adds fixed best-effort coordinator diagnostics. Two final suites each 169 parity + 245 lifecycle + 330 differential assertions and 760 seeded cases (1,488 assertions + 1,520 cases total); fresh J-A 415. 14 additional H-compatible successes vs I/J-A, seven H successes intentionally refused. 40 canonical four-way groups and 40 compatibility H/J-B pairs (240 launches); canonical wall medians H 52.874/51.822 vs J-B 1.903/1.900 ms, J-A 1.934/1.809 ms; 8 live groups coordinator RSS 48 KiB for native. No repeatable incremental speed win, no full H parity or production acceptance.
+
 **[R23-J-A native direct-child death lifecycle](research/R23-J-A.md) · [Reproduce](r23ja/)**
 
 13,659-byte byte-authored native coordinator (+178 B vs I) arms direct-child parent-death SIGKILL and checks parent PID before exec, resets/unblocks INT/TERM. Two final suites each 170 parity + 245 lifecycle assertions (830 total), fresh I 170; 12 H/I orphan commits demonstrated, 24 J-A real target deaths, 12 prearm refusals after resume, 12 armed stopped-child deaths. 60 matched I/J-A pairs wall medians 2.150/1.981 vs 2.076/2.048 ms; 10 live pairs coordinator RSS 48 KiB both. No repeatable speed win, no atomic revocation or physical/production acceptance; strict CLI retained.

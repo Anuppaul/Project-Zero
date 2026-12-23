@@ -2,9 +2,15 @@
 
 [Research question](RESEARCH.md) · [Protocol](METHODOLOGY.md) · [Evidence](experiments/PZ-001.md)
 
-## R23-J-B · Native coordinator path/argument compatibility — next
+## R23-J-C · Native coordinator monotonic admission/operation deadline — next
 
-Close remaining explicit H versus I/J-A path/argument and diagnostic/refusal differences without weakening security or lifecycle policies. Verify against H/I/J-A with matched resource evidence. Retain physical and production gates.
+Bound shared-lock contention and child waits by a single explicit monotonic operation budget, distinguish lock/verifier/target timeout policy, preserve J-A lifecycle and J-B path/diagnostic rules. Verify actual contended locking and stalled direct children with exact prior-state and reap checks; measure matched resource evidence. Do not claim arbitrary filesystem or diagnostic I/O is bounded. Physical and production gates remain open.
+
+## R23-J-B · Native coordinator path/argument compatibility — lab verified for declared CLI
+
+[Report](research/R23-J-B.md) · [Reproduce](r23jb/)
+
+14,519-byte literal-byte native coordinator (+860 B vs J-A) accepts relative parent and bounded positive ASCII decimal spellings, with exact canonical state, no-symlink path checks and direct-child death lifecycle unchanged; adds fixed best-effort coordinator diagnostics. Two final suites each 169 parity + 245 lifecycle + 330 differential assertions and 760 seeded cases (1,488 assertions + 1,520 cases total); fresh J-A 415. 14 additional H-compatible successes vs I/J-A, seven H successes intentionally refused. 40 canonical four-way groups and 40 compatibility H/J-B pairs (240 launches); canonical wall medians H 52.874/51.822 vs J-B 1.903/1.900 ms, J-A 1.934/1.809 ms; 8 live groups coordinator RSS 48 KiB for native. No repeatable incremental speed win, no full H parity or production acceptance.
 
 ## R23-J-A · Native direct-child death lifecycle — lab verified
 
