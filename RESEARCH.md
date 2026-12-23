@@ -1,5 +1,9 @@
 # Research profile
 
+## R22-A · Direct-byte loopback TCP service
+
+[Report](research/R22-A.md) · [Native components and protocol](r22a/). 673 identical reusable bytes, two static ELFs with no external user-space shared libraries, 598 direct-call checks, 136 native wire/negative cases, 8 cross-paired exchanges. Separate dynamic and static C comparisons, 1,024 timed child launches and blocked-memory snapshots. No total transaction deadline, peer authentication or OS claim.
+
 ## R21-B · Native atomic publication
 
 [Report](research/R21-B.md) · [Native apps and contract](r21b/). Explicit file and directory sync, serialized writers, snapshot reads, recovery and uncertain commit semantics. 512 matched launches, 44 checkpoint SIGKILL cases; true power-loss validation remains open.

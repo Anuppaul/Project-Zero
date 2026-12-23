@@ -9,6 +9,17 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**[R22-A · Native loopback TCP digest service](research/R22-A.md)** · [Client, server and ABI](r22a/) · [Primary raw pairs](r22a/run/samples.csv) · [Static C pairs](r22a/run/static/samples.csv)
+
+| Random 4 KiB median | Native / Dynamic C | Native / Static C (separate series) |
+|---|---:|---:|
+| Server startup | 0.298 / 0.807 ms | 0.289 / 0.658 ms |
+| Client round trip | 0.594 / 1.138 ms | 0.573 / 0.915 ms |
+| Client executable | 1,146 / 14,544 B | 1,146 / 676,296 B |
+| Server executable | 1,174 / 14,544 B | 1,174 / 676,296 B |
+
+1,024 timed child launches in two matched series; 598 direct-call checks, independent protocol and malformed-input tests. Static native ELFs have no external user-space shared-library dependency. Local one-request prototype only; no authentication or aggregate deadline. R21-B VM/device power-cut evidence remains blocked.
+
 **[R21-B · Crash-consistent native binary storage](research/R21-B.md)** · [Native apps and ABI](r21b/) · [512 raw launches](r21b/run/samples.csv)
 
 | Random 8 MiB median | Native | C -O3 native |

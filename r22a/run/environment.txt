@@ -1,0 +1,10 @@
+Date: 2026-12-23
+Virtual lab Linux x86-64; kernel 6.18.64; Debian 13.7 (trixie)
+Native tools: Python literal byte/ELF layout, readelf and objdump inspection, SHA-256
+Conventional baseline: GCC (Debian 14.2.0-19) 14.2.0
+Dynamic: gcc -O3 -march=native -s; static comparison additionally -static
+IPv4 loopback sockets available and tested. AF_UNIX filesystem bind denied; not used.
+No qemu-system-x86_64/qemu-img, /dev/kvm, /dev/loop-control, /dev/mapper/control or /dev/nbd0 observed; effective/bounding capabilities zero.
+Workspace filesystem ext4; no disk changes for testing.
+No CPU affinity pinning or physical CPU claim. Input fixtures generated deterministically.
+Only local loopback; no external network service. No Git CLI/Actions.
