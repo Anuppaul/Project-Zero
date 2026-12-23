@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added [R22-J](research/R22-J.md): 3,029-byte native lifecycle manager, two exact pinned metadata versions and two consumer ELFs. 12,668 nonapproved mutations and 1,602 native lookup negatives rejected; 6 kill checkpoints, stage revalidation, 4 injected syscall failures, 60 actual activations with 456 exact concurrent-reader snapshots. 90 matched native/Python pairs; repeat 2 update 0.427 vs 20.110 ms including interpreter startup on tmpfs, not compiled-language or physical storage benchmark. Cooperative local directory, supplied rollback package; no signing/power-loss claim.
+
 - Added [R22-I](research/R22-I.md): Native pinned external package loading: 965-byte scalar SHA-256, 1,736-byte loader, 3,422-byte external exchange ELF plus frozen 6,335-byte catalog. 196 hash oracle matches, 6,335 single-bit package substitutions rejected, ten re-pinned bad metadata rejects, RX write fault and forced mprotect failure cleanup, 36 valid transfers. 270 paired groups (540 launches); external executable 57.22% smaller but one-consumer total 21.98% larger, external wins 4/18 wall and 2/18 CPU medians. No signature or generic path sandbox.
 
 - Added [R22-H](research/R22-H.md): A 6,335-byte immutable v1.0 network catalog integrates three exact frozen public components and five exports, with a 267-byte strict native resolver and 7,999-byte independent static exchange ELF. 815 native metadata/argument rejects, 18 offline integrity negatives, 20 independent resolved-engine checks, 36 native full exchanges; 270 timed launches and 15 live memory observations. Both public engines share one sealed 4 KiB SDK page; no shared user libraries. Prior regressions passed. Metadata-only resolver is not code authenticity or external package loader.

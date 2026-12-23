@@ -9,6 +9,14 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**[R22-J · Native version-aware package lifecycle](research/R22-J.md)** · [Artifacts and ABI](r22j/) · [Benchmark](r22j/run/summary.csv)
+
+| Lifecycle manager | Exchange consumer | Independent ping consumer |
+|---:|---:|---:|
+| 3,029 B | 4,131 B | 3,477 B |
+
+3,029-byte native lifecycle manager, two exact pinned metadata versions and two consumer ELFs. 12,668 nonapproved mutations and 1,602 native lookup negatives rejected; 6 kill checkpoints, stage revalidation, 4 injected syscall failures, 60 actual activations with 456 exact concurrent-reader snapshots. 90 matched native/Python pairs; repeat 2 update 0.427 vs 20.110 ms including interpreter startup on tmpfs, not compiled-language or physical storage benchmark. Cooperative local directory, supplied rollback package; no signing/power-loss claim.
+
 **[R22-I · Native pinned external SDK loader](research/R22-I.md)** · [Artifacts and ABI](r22i/) · [Benchmark](r22i/run/launch-summary.csv)
 
 | Native SHA-256 | Loader | External ELF | External catalog |

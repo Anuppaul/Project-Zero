@@ -1,0 +1,58 @@
+r22i/ABI.md: OK
+r22i/PLAN.md: OK
+r22i/README.md: OK
+r22i/bench.py: OK
+r22i/exchange: OK
+r22i/exchange.hex: OK
+r22i/layout.py: OK
+r22i/loader.bin: OK
+r22i/loader.bin.hex: OK
+r22i/memory.py: OK
+r22i/run/blocked.txt: OK
+r22i/run/environment.txt: OK
+r22i/run/launch-summary.csv: OK
+r22i/run/launch.csv: OK
+r22i/run/memory-summary.csv: OK
+r22i/run/memory.csv: OK
+r22i/run/r22h-regression.txt: OK
+r22i/run/tests.txt: OK
+r22i/sha.py: OK
+r22i/sha256.bin: OK
+r22i/sha256.bin.hex: OK
+r22i/test.py: OK
+r22i/verify.sh: OK
+r22h/ABI.md: OK
+r22h/PLAN.md: OK
+r22h/README.md: OK
+r22h/bench.py: OK
+r22h/catalog.json: OK
+r22h/check_catalog.py: OK
+r22h/exchange: OK
+r22h/exchange.hex: OK
+r22h/layout.py: OK
+r22h/memory.py: OK
+r22h/network-sdk.bin: OK
+r22h/network-sdk.bin.hex: OK
+r22h/resolver.bin: OK
+r22h/resolver.bin.hex: OK
+r22h/run/environment.txt: OK
+r22h/run/launch-summary.csv: OK
+r22h/run/launch.csv: OK
+r22h/run/memory-summary.csv: OK
+r22h/run/memory.csv: OK
+r22h/run/r22d2-regression.txt: OK
+r22h/run/r22f-regression.txt: OK
+r22h/run/r22f1-regression.txt: OK
+r22h/run/r22g1-regression.txt: OK
+r22h/run/tests.txt: OK
+r22h/test.py: OK
+r22h/verify.sh: OK
+sha256.bin 965 e75ff9cb9dd3f8da829c9e31624561cd99e8bf40fc3018a8b50ea81a949af000
+loader.bin 1736 c49bcfd41a2c16c3333c2160fd5eeb5dfab82de9138b863ba894329d16b509b7
+exchange 3422 022514ddb6a23282ccc5a606d7dd9b73879f0e32131b24163cd6b5b4bbba0802
+SHA-256: 196 guard-backed oracle matches including known vectors, 5 invalid arguments
+Pathname Unix socket fixture blocked by sandbox EPERM; not verified
+10 re-pinned malformed metadata diagnostic loads rejected after digest match
+Loader: 6335 single-bit package substitutions, 8 wrong sizes, 7 invalid/null path/type cases; verified private snapshot, RX write fault, distinct mappings and cleanup
+Forced mprotect EPERM and cleanup passed
+External CLI: 36 valid transfers, 28 invalid framing, 5 invalid invocation, 17 package rejections, delayed source passed

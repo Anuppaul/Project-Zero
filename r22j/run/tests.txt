@@ -1,0 +1,10 @@
+Versioned loader: 12668 nonapproved one-low-bit mutations, 2 exact other-approved-version mutations accepted; 10 valid exports; 1602 native resolver rejections
+Policy: 15 invalid state/operation pairs, 4 bad source/stage, 4 corrupt/symlink active, 5 invocation/path, held directory lock rejected; install/update/explicit rollback accepted
+Interruption: 6 SIGSTOP/SIGKILL checkpoints across install/update/rollback before and after rename, stage recovery and lock release; no power-cut claim
+Staged revalidation: 2 actual mutations rejected (invalid digest and other approved version); source mutation after snapshot cannot alter accepted stage
+Injected write EPERM: old active preserved, stage cleaned
+Injected stage fsync EPERM: old active preserved, stage cleaned
+Injected renameat2 EPERM: old active preserved, stage cleaned
+Injected directory fsync EPERM: distinct committed-unsynced exit 4; new active exact
+Consumers: 54 exact exchange cases; 2 valid + 8 malformed/stalled ping cases; 6 actual shared-active-package transfers across install/update/rollback; 6 invalid ping cases
+Concurrent native reader: 456 exact snapshots (222 v1.0, 234 v1.1), 60 atomic activations, zero torn/missing snapshots

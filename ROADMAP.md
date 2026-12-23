@@ -2,9 +2,13 @@
 
 [Research question](RESEARCH.md) · [Protocol](METHODOLOGY.md) · [Evidence](experiments/PZ-001.md)
 
-## R22-J · Native SDK package lifecycle — next
+## R22-K · Native directory-FD confined lifecycle — next
 
-Independent second consumer, pinned version allowlist, validated bounded staging, atomic activation and rollback with tamper/downgrade/interruption acceptance. Keep signature trust, actual power-cut durability and path confinement as separate gates.
+Bounded relative path resolution, source/root ownership and mode checks, openat2 or explicitly supported secure alternative, path escape/symlink/special-file and concurrent replacement negative tests. Physical durability, signature and hostile in-process gates remain distinct.
+
+## R22-J · Native SDK package lifecycle — lab verified
+
+[Report](research/R22-J.md) · [Implementation](r22j/). 3,029-byte native lifecycle manager, two exact pinned metadata versions and two consumer ELFs. 12,668 nonapproved mutations and 1,602 native lookup negatives rejected; 6 kill checkpoints, stage revalidation, 4 injected syscall failures, 60 actual activations with 456 exact concurrent-reader snapshots. 90 matched native/Python pairs; repeat 2 update 0.427 vs 20.110 ms including interpreter startup on tmpfs, not compiled-language or physical storage benchmark. Cooperative local directory, supplied rollback package; no signing/power-loss claim.
 
 ## R22-I · Native external SDK package loader — lab verified
 
