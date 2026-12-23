@@ -1,0 +1,16 @@
+R16 · Native UI invalidation optimization
+Date: 2026-12-23 (Asia/Kolkata)
+Frozen base commit: a8172c51d205dc6747e7091b9fb4c7337f07b031
+OS: Debian GNU/Linux 13.7 (trixie), Linux 6.18.64 x86-64
+CPU: AMD EPYC 9V74 80-Core Processor (reported by procfs; sandbox affinity 0-8 / 9 vCPUs)
+glibc: 2.41; GTK shared library libgtk-3.so.0.2417.32; SQLite libsqlite3.so.0.8.6
+Display: private Xvfb X11 over loopback, 1400x1050x24; window 1100x800; no desktop compositor
+Environment: fresh HOME / XDG_DATA_HOME / XDG_RUNTIME_DIR, GSETTINGS_BACKEND=memory, LC_ALL=C.UTF-8, G_DEBUG=fatal-warnings, NO_AT_BRIDGE=1, GDK_BACKEND=x11
+40 nonbusy sleep fixtures / 8 name cohorts (5 per name); same population throughout all launches.
+Three complete matched triplets. Rotate r13,r14,r16 then r14,r16,r13 then r16,r13,r14.
+Two active pages, Apps then Processor, 3-second settling after visible/window resize or page selection. Measure 12 seconds each.
+CPU: user + kernel ticks for the application PID, normalized by actual wall time, one logical CPU. Tick frequency 100 Hz. Child fixture and observer CPU excluded.
+Separate Xvfb process CPU observed via its PID; not included in app CPU target.
+RSS and PSS from smaps_rollup at window end. Startup from Popen to discovery of visible Resources window (not first interactive frame).
+One initial R13 control launch aborted due to observer log-stat mistake; preserved separately, excluded from paired summary.
+No physical sysfs telemetry; not physical Ubuntu 26.04 or a full desktop workload.

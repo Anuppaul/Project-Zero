@@ -9,6 +9,31 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**R16 · Native UI invalidation optimization** [Run](r16/) · [Study](research/R16.md) · [Paired CPU](r16/run/summary.csv) · [Native counters](r16/run/counter-summary.csv)
+
+[![R16 CPU comparison with the 1% target](r16/cpu.svg)](research/R16.md)
+
+| 40 sleeping fixtures · three matched triplets | R13 | R14 | R16 |
+|---|---:|---:|---:|
+| Median active Apps CPU (one core) | 0.417% | 0.333% | 0.500% |
+| Median active Processor CPU | 0.417% | 0.500% | 0.417% |
+| Highest CPU across six windows | 0.583% | 0.667% | 0.750% |
+| Median visible window | 99.48 ms | 99.94 ms | 103.00 ms |
+| Native ELF | 72,688 B | 74,660 B | 75,177 B |
+
+R16 met the 1% CPU target in 6/6 active windows and 500 ms startup in 3/3 launches in the Debian/Xvfb fixed-population lab. **Both earlier builds also met the CPU target in this lab.** R16 reduced the measured label setter calls from 87 to 21 (75.86%), but its Apps median CPU was higher than R14; Processor median CPU was lower. Refresh remained approximately 1,001 ms, with search, process churn, pause/resume, all nine views and persistence checks passing. Physical Ubuntu 26.04 verification remains open.
+
+<details>
+<summary>R16 evidence and verification</summary>
+
+- [Native bytes and reproduction](r16/README.md) · [Full study](research/R16.md)
+- [18 uninstrumented windows](r16/run/samples.csv) · [Matched differences](r16/run/paired.csv) · [24 counter intervals](r16/run/counters.csv)
+- [GUI and byte checks](r16/validation.txt) · [Refresh/search trace](r16/run/events.csv) · [Churn trace](r16/run/churn.csv)
+- [Actual screenshots](r16/evidence/) · [Hash manifest](r16/SHA256SUMS) · [Environment](r16/run/environment.txt)
+- [Excluded incomplete observer attempt](r16/aborted/)
+
+</details>
+
 **R15 · Native performance profiling** [Study](research/R15.md) · [Native probes](r15/) · [Sparse measurements](r15/run/summary.csv) · [40-process pilot](r15/load/summary.csv)
 
 [![R15 main-thread CPU per live interval](r15/scopes.svg)](research/R15.md)
@@ -207,6 +232,7 @@ The command-line checks use the same installed libraries as the GUI.
 | [R8](#r8) | Can an existing AI reuse native components? | Two board variants, local SDK test and three-way comparison. |
 | [R9](#r9) | Can the runtime leave the board behind? | Two CLI and two GTK applications share a 4 KiB core. |
 | [R10](#r10) | Can local address resolution shorten AI output? | Three byte-identical comparisons with 5.0–72.4% fewer stored tokens. |
+| [R16](research/R16.md) | Can redundant native GUI updates be suppressed? | Exact label, renderer and graph checks; measured call reductions, mixed comparative CPU. |
 | [R15](research/R15.md) | Where is native GUI CPU spent? | Native thread CPU probes, unchanged controls, sparse and fixed-population trials. |
 | [R11](#r11) | How much does a live native GUI cost? | Shared components, nine views, SQLite persistence and measured CPU and RAM. |
 

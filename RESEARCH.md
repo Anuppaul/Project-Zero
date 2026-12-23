@@ -1,5 +1,17 @@
 # Research profile
 
+## R16 · Native UI invalidation optimization
+
+[Study](research/R16.md) · [Implementation](r16/) · [CPU](r16/run/summary.csv) · [Counters](r16/run/counter-summary.csv)
+
+| Metric | R14 | R16 |
+|---|---:|---:|
+| Targeted label setters (24-interval probe study, matched views) | 87 | 21 |
+| Apps median CPU (separate production study) | 0.333% | 0.500% |
+| Processor median CPU | 0.500% | 0.417% |
+
+R16 met the 1% CPU threshold in every one of its six windows in this fixed 40-sleeper Xvfb lab, but both baseline builds did too; no general comparative gain is established. Cadence and process-churn tests preserve the live behavior. Retain R13/R14 as references, and validate longer realistic workloads on Ubuntu hardware.
+
 ## R15 · Native performance profiling
 
 [Study](research/R15.md) · [Native probes](r15/) · [Sparse series](r15/run/summary.csv) · [40-sleeper pilot](r15/load/summary.csv)

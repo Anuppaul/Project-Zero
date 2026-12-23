@@ -1,0 +1,27 @@
+PASS: 6 label cases (unchanged, changed, repeated, empty and nonempty text)
+PASS: 12 renderer cases (exact formatted bytes, cache hits, distinct renderers, signed value and full-table fallback)
+PASS: 12 exact graph-cache cases, including initial growth, saturation, changed history, graph switch and explicit invalidation
+Production and observer plain builds byte-match PASS
+All 9 page bodies and sidebar tabs match, excluding the F10 accelerator handled in native code
+Read path and fallback PASS for 7 lengths and missing path
+24 matched native live-counter intervals PASS
+active median ms 1001.309 range 1000.605 1001.509
+resumed median ms 1000.4970000000001 range 1000.091 1001.682
+Pause duration ms 3405.981 no samples, frozen filter, resume PASS
+Live process churn PASS: 5 -> 13 -> 5
+Captured groups
+Captured processes
+Captured search
+Captured memory
+Captured hardware
+Captured storage
+Captured network
+Captured battery
+Captured overview
+Captured cores
+Captured dark
+Captured snapshots
+Save, restart, second save, CSV order and column bounds PASS
+Secondary dialog visible
+GTK fatal-warnings run PASS
+18 whole-process control windows; complete matched triplets, R16 6/6 below 1% CPU and 3/3 below 500 ms. Summary, paired CSV, counter summary and SVG reproduced byte-for-byte: PASS

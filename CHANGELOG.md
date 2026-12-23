@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added [R16](r16/) native UI invalidation: exact label/renderer/graph cache checks, visible Processor status updates, rate-graph scaling once per draw, direct one-second timer dispatch, 30 native fixture cases, live cadence/churn and production GUI checks. [Measured](research/R16.md) all six R16 windows below 1% in a 40-sleeper Xvfb lab, with mixed comparative CPU and fewer targeted setter calls. Original R13/R14 artifacts retained.
+
 - Added [R15 native performance profiling](research/R15.md): sixteen direct-byte thread CPU scopes, five native clock calibration runs, two independent reproducible probe ELFs, 92 valid live intervals and 16 unchanged control windows across sparse and 40-sleeper workloads. Added raw CSVs, chart, GUI validation and screenshots. No production optimization or Ubuntu desktop performance claim.
 
 - Added experimental [R14](r14/) with native timer cancellation, coalesced dispatch, on-demand search models, icon cache invalidation, a short procfs reader and [two paired series](research/R14.md). R13 remains available. The final series showed higher median CPU and startup latency.

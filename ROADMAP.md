@@ -6,12 +6,16 @@
 
 [Measured](research/R15.md) the sampling and between-tick main-thread CPU scopes for Apps and Processor before changing production code. Added a separate fixed 40-process fixture. The between-tick residual dominates the observed test workload; exclusive GTK and compositor cost are not yet established.
 
-## R16 · Native UI invalidation and event-loop optimization — planned
+## R16 · Native UI invalidation and event-loop optimization
 
-- Instrument event-loop and redraw/resize scheduling, property-change counts and actual repaint work.
-- Coalesce redundant work while preserving one-second live sampling, graph history, search, pause/resume and snapshots.
-- Compare unchanged R13, R14 and the new build with longer paired windows, multiple process populations, sustained typing and process churn; measure desktop/compositor CPU independently on Ubuntu 26.04.
-- Target active CPU below 1% and visible window below 500 ms without regressions. Retain negative results.
+[Implemented and measured](research/R16.md) exact label/renderer/graph invalidation, visible status updates and direct timer dispatch. R16 passes the active CPU and launch thresholds in the short fixed-population Debian/Xvfb experiment, but comparative results remain mixed (Apps median regressed). All previous production builds remain available.
+
+## R17 · Real desktop workload scaling — planned
+
+- Freeze larger process populations, sustained search typing, process churn and all live hardware pages.
+- Run longer randomized/rotated paired production comparisons on Ubuntu 26.04 with a real desktop compositor. Attribute application, display-server and compositor CPU separately.
+- Validate live refresh, input response, snapshots and startup after any code change. Preserve failed and negative trials.
+- Only claim an active CPU target or comparative win on the environment actually tested.
 
 ## R14 · Native event-driven runtime
 

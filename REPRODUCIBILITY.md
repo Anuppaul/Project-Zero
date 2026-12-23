@@ -35,3 +35,7 @@ Byte reconstruction verifies an archived artifact. Independent model generation 
 ## R15 native performance profiling
 
 Use the [R15 reproduction protocol](r15/README.md) in a disposable X11 session. It reconstructs both production ELFs and both direct-byte probe ELFs, validates their interaction behavior, and measures brief control and profiling windows separately. The [raw measurements](r15/run/) and [fixture pilot](r15/load/) are retained, with their assumptions and limitations in [the report](research/R15.md).
+
+## R16 native UI invalidation
+
+Use [the R16 reproduction protocol](r16/README.md) to rebuild literal bytes, run the exact native cache fixtures, compare the three production builds, and observe separate native call counters, cadence and process churn. Run all desktop interactions in a private data directory. See [research and limitations](research/R16.md).
