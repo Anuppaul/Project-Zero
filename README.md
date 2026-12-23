@@ -9,6 +9,16 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**[R22-D2 · Standalone native network SDK bootstrap](research/R22-D2.md)** · [Native resolver and ELF consumers](r22d2/) · [Tests](r22d2/run/tests.txt)
+
+| Artifact | Bytes |
+|---|---:|
+| Native resolver | 1,866 |
+| Native bootstrap including SDK | 4,213 |
+| Each standalone native ELF | 4,719 |
+
+Kernel auxv and versioned ELF symbol discovery, anonymous RW copy then RX seal, exact live bound/fallback slot verification. 75 explicit resolver rejects, 1,000 mutated-image trials and 60 successful native pairs. Startup-inclusive bound median slightly slower in both repeats; prior direct-call result retained. No host loader needed by native consumers.
+
 **[R22-D1 · Kernel vDSO clock optimization](research/R22-D1.md)** · [SDK and loader](r22d1/) · [Matched timings](r22d1/run/summary.csv)
 
 | Direct-call median, 4 KiB | Original native | Bound native | Optimized C |

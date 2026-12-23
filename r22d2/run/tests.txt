@@ -1,0 +1,12 @@
+kernel symbol resolved exactly against independent versioned dlvsym oracle
+1 positive and 9 negative auxv cases
+75 explicit malformed/truncated resolver cases rejected (5 at inaccessible page edge)
+1000 bounded mutated-image trials completed (nonzero results not executed)
+b live child SDK identical except slot, RX mapping, no RWX, slot verified
+f live child SDK identical except slot, RX mapping, no RWX, slot verified
+auto live child SDK identical except slot, RX mapping, no RWX, slot verified
+exact embedded bootstrap: absent vDSO auto fallback, required-bound rejection, present auto and forced fallback, invalid mode rejected
+b 20 successful pairs, 2 malformed counterparts, deadline 1.018416 s
+f 20 successful pairs, 2 malformed counterparts, deadline 1.018129 s
+auto 20 successful pairs, 2 malformed counterparts, deadline 1.017291 s
+5 malformed invocation rejections

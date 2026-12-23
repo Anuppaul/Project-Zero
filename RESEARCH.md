@@ -1,5 +1,9 @@
 # Research profile
 
+## R22-D2 · Standalone native vDSO bootstrap
+
+[Report](research/R22-D2.md) · [ABI and native consumers](r22d2/). Exact kernel versioned-symbol discovery from auxv, RW copy and RX seal, native bound and fallback verified including actual child slot. 75 malformed rejects, 1,000 mutated-image trials, 60 native pairs. 720 timed child launches; bound startup medians slightly slower. Independent framed-transfer application next.
+
 ## R22-D1 · Kernel vDSO clock optimization
 
 [Report](research/R22-D1.md) · [ABI/loader](r22d1/). Literal clock adapter, optional trusted vDSO binding, unchanged four entry offsets and clock checks. 156 inherited checks across bound/unbound/error modes, 1,920 matched four-way groups: bound wins all eight medians against original and C. Unbound remains slower. Direct native binder next.

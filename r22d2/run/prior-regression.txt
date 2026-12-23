@@ -1,0 +1,48 @@
+r22d1/ABI.md: OK
+r22d1/PLAN.md: OK
+r22d1/README.md: OK
+r22d1/bench.py: OK
+r22d1/fixture_test.py: OK
+r22d1/fixtures.py: OK
+r22d1/layout.py: OK
+r22d1/loader.py: OK
+r22d1/network.bin: OK
+r22d1/network.hex: OK
+r22d1/network.map: OK
+r22d1/profile.py: OK
+r22d1/reader: OK
+r22d1/reader.hex: OK
+r22d1/run/elf.txt: OK
+r22d1/run/environment.txt: OK
+r22d1/run/prior-regression.txt: OK
+r22d1/run/profile.csv: OK
+r22d1/run/samples.csv: OK
+r22d1/run/strace-C.txt: OK
+r22d1/run/strace-old.txt: OK
+r22d1/run/summary.csv: OK
+r22d1/run/tests.txt: OK
+r22d1/test.py: OK
+r22d1/verify.sh: OK
+r22d1/writer: OK
+r22d1/writer.hex: OK
+2160 5015e4af8d8ff24ba410ebfe27862e637764e4d368fa5a55e73bcd67009d0a1b
+writer 2559 fc22ed15beefafb01628c57e05b60e608f4010b61023da1155542b9bc8cb9545
+reader 2559 a80a9c45cb3755b870d058f9147a7005be3a02a191562c5e31e628dabf9258bc
+clock calls 0 6
+clock calls 64 8
+8 error routes fell back to syscall
+bound
+deadline 1.0010934120000456
+52 positive and negative cases passed
+cross-span absolute expiry and invalidation passed
+unbound
+deadline 1.0011131559986097
+52 positive and negative cases passed
+cross-span absolute expiry and invalidation passed
+error fallback
+deadline 1.001127686999098
+52 positive and negative cases passed
+cross-span absolute expiry and invalidation passed
+bound clock epoch, closed-peer send and fragmented receive passed
+unbound clock epoch, closed-peer send and fragmented receive passed
+20 independent native consumer pairs and 2 malformed counterpart cases passed

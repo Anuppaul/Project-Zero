@@ -2,6 +2,10 @@
 
 [Research question](RESEARCH.md) · [Protocol](METHODOLOGY.md) · [Evidence](experiments/PZ-001.md)
 
+## R22-D2 · Standalone native SDK bootstrap — lab verified
+
+[Report](research/R22-D2.md) · [Resolver and native consumers](r22d2/). Kernel auxv and versioned ELF symbol resolution, one-page RX SDK mapping, verified bound/automatic/fallback. 75 malformed resolver rejects, 1,000 mutated-image trials and 60 successful pairs; 720 timed launches with small bound startup disadvantage. Next R22-E: independent framed-transfer native application, multiple isolated sessions, larger payloads, exact malformed/deadline behavior and matched conventional comparison. Prior physical and transport gates open.
+
 ## R22-D1 · Kernel vDSO clock adapter — bound optimization lab verified
 
 [Report](research/R22-D1.md) · [SDK and loader](r22d1/). Bound native wins all eight median cells against old native and C; unbound fallback loses against old. 1,920 matched four-way groups, original API preserved. Next R22-D2: direct-byte standalone vDSO resolver/bootstrap, RX seal, bound native consumers and fallback. Prior physical and transport gates open.

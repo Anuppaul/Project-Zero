@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added [R22-D2](research/R22-D2.md): native versioned kernel vDSO resolver and standalone SDK bootstrap, RW then RX, actual child slot and bytes verified, fallback tested. 75 malformed rejects, 1,000 mutated-image trials, 60 native pairs, 720 timed launches; bound startup slightly slower. No host dynamic linker required by native fixtures.
+
 - Added [R22-D1](research/R22-D1.md): direct-byte kernel-vDSO clock adapter, immutable optional load-time binding and raw syscall fallback; same ABI and deadline checks, 1,920 matched four-way groups, bound wins 8/8 median cells against original and C. Unbound losses retained; native standalone binder pending.
 
 - Added [R22-D](research/R22-D.md): reusable 32-byte context and four versioned native calls, guarded buffer and independent native consumers, 960 matched direct-transaction pairs; all eight medians favor optimized C. Retain measured candidate and prior results.
