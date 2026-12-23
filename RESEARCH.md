@@ -1,5 +1,11 @@
 # Research profile
 
+## R23-F · Authenticated archive private staging
+
+[Report](research/R23-F.md) · [Reproduce](r23f/)
+
+External Python packaging orchestration integrates unchanged R23-E native sealed admission, R23-A parser with authenticated in-memory catalog and R23-B sealed verifier. New private 33-file stage (31 profile + 2 signed tools); no original release path reopen or new native instructions. 623 staging + 140 packaged assertions per run, 1,526 across two runs; all 33 injected partial writes cleaned up per run, explicit cleanup-failure residue reported. 60 matched A/F pairs: wall medians 67.643/63.027 vs 88.882/82.386 ms. No activation, atomic install, production signing or physical durability.
+
 ## R23-E · Immutable signed-release admission
 
 [Report](research/R23-E.md) · [Reproduce](r23e/)

@@ -9,6 +9,10 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**[R23-F authenticated archive private staging](research/R23-F.md) · [Reproduce](r23f/)**
+
+External Python packaging orchestration integrates unchanged R23-E native sealed admission, R23-A parser with authenticated in-memory catalog and R23-B sealed verifier. New private 33-file stage (31 profile + 2 signed tools); no original release path reopen or new native instructions. 623 staging + 140 packaged assertions per run, 1,526 across two runs; all 33 injected partial writes cleaned up per run, explicit cleanup-failure residue reported. 60 matched A/F pairs: wall medians 67.643/63.027 vs 88.882/82.386 ms. No activation, atomic install, production signing or physical durability.
+
 **[R23-E immutable signed-release admission](research/R23-E.md) · [Reproduce](r23e/)**
 
 Two 4,272-byte byte-authored native ELFs admit and independently consume a sealed 59,326-byte signed record via SCM_RIGHTS; a separate test-only probe stops after verification. 3,577 assertions per run, 7,154 across two runs; 2,048 envelope and 973 sampled payload mutations rejected without FD per run, 12 controlled source substitutions retained originals, 2 killed producers delivered no FD. 120 matched D/admit/chain triples: wall medians 1.410/1.326, 1.453/1.473, 2.882/2.904 ms respectively. Existing lab key/libsodium, 2,596,384 B installed library files; no production signing, atomic staging or install.

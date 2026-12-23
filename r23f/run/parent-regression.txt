@@ -1,0 +1,43 @@
+admit-release: OK
+admit-probe: OK
+consume-release: OK
+admit-release.hex: OK
+admit-probe.hex: OK
+consume-release.hex: OK
+layout.py: OK
+test.py: OK
+verify.sh: OK
+admit-release 4272 f91cd2b92d0b6cf1ba376b3bf81535c6724db70ff75d491f67c437371fbf8c19
+admit-probe 4272 739575dc3f095cca3a8abe4c3c283507d8b42b96d11b8aeda94c1781c1e97ebb
+consume-release 4272 6bf872c58fd62894abcdc21662231bbf509c3cb5b6a3d3ffa20c3cf631261f34
+sealed regular mode size 14
+six seals 14
+receiver CLOEXEC 14
+same complete signed record 14
+native consumer artifact parity & unchanged offset 56
+sealed pwrite denial 14
+sealed shrink denial 14
+sealed grow denial 14
+sealed mmap write denial 14
+sealed execute-mode denial 14
+record unchanged after attempts 14
+producer rejects envelope bit flip no FD 2048
+producer rejects payload mutation no FD 973
+producer rejects boundary truncation no FD 16
+producer rejects short no FD 259
+producer rejects extended no FD 3
+producer rejects valid signature over changed identity 8
+consumer rejects wrong seal/mode/length 5
+consumer rejects independently sealed tamper 15
+unsealed regular file rejected 1
+invalid selector rejected 5
+fragmented input FD parity 2
+non-socket stdout rejected 1
+datagram transport rejected 1
+dead peer rejected without SIGPIPE 1
+closed stdin rejected no FD 1
+probe stopped after verification 14
+no early FD publication 14
+killed after verification no FD 2
+post-verification source mutation original retained 12
+TOTAL 3577 assertions

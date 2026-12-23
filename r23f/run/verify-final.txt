@@ -1,0 +1,39 @@
+stage.py: OK
+test.py: OK
+verify.sh: OK
+malformed handoff refused without leaked fd 6
+root exact namespace and mode 6
+profile directory mode 6
+exact profile file set 6
+profile subdirectory modes 36
+stage profile file identity & mode 186
+tools exact namespace and mode 6
+staged tool exact identity 12
+packaged smoke suite 140 assertions 1
+staged sealed launcher integration 1
+success preserves sibling 1
+mutated source staged original 3
+original release paths absent isolated stage 1
+envelope mutations before stage 256
+payload mutations before stage 25
+short/extended signed record 6
+archive structural fixtures 12
+archive bounds/encoding fixtures 4
+catalog mutation refused 1
+unsealed snapshot refused 1
+exclusive name collision preserves other stage 1
+partial write cleanup 33
+short writes retried successfully 1
+file mode failure cleanup 1
+native verifier mismatch cleanup 1
+tool readback mismatch cleanup 1
+verifier timeout cleanup 1
+archive parser failure before stage 1
+cleanup failure reported no success 1
+failed cleanup residue retained for operator 1
+failure matrix leaks no descriptors 1
+insecure parent rejected 1
+symlink parent rejected 1
+missing parent rejected 1
+all failed stages preserve only sentinel 1
+TOTAL 623 staging assertions; plus 140 packaged integration assertions
