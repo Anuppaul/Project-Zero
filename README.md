@@ -9,6 +9,10 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**[R22-R1 authenticated cache writer](research/R22-R1.md) · [Reproduce](r22r/)**
+
+12,464-byte native authenticated cache writer; 4,672 assertions including 1,114 wire mutations, cache restoration, stage substitution, lost ACK, contention and process-kill recovery. 180 matched Q/R1 pairs (720 native launches); added cache durability slower in all four wall/CPU medians. Independent consumer freshness, remote service and physical durability remain open.
+
 **[R22-Q authenticated anchor transport](research/R22-Q.md) · [Reproduce](r22q/)**
 
 8,368-byte native client and 12,472-byte authority worker; deployment-bound signed tickets and nonce-bound signed responses, atomic compare-and-advance and fresh-query recovery. 4,431 assertions; 865 malformed requests and 1,114 mutated responses rejected. 180 native socketpair transactions/360 launches, five-second deadline verified. Public test keys, no remote service or native cache integration yet.

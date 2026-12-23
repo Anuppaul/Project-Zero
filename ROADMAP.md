@@ -2,9 +2,15 @@
 
 [Research question](RESEARCH.md) · [Protocol](METHODOLOGY.md) · [Evidence](experiments/PZ-001.md)
 
-## R22-R · Authenticated native cache and consumers — next
+## R22-R2 · Independent consumer freshness — next
 
-Integrate fresh authority responses into native cache activation/recovery and independent consumer verification; test old cache restore, uncertain ACK/reconnect and unavailable authority.
+Authenticate fresh Q query before independent native exchange/ping execution; reject stale cache and unavailable/mismatched authority.
+
+## R22-R1 · Authenticated native cache writer — lab verified
+
+[Report](research/R22-R1.md) · [Reproduce](r22r/)
+
+12,464-byte native authenticated cache writer; 4,672 assertions including 1,114 wire mutations, cache restoration, stage substitution, lost ACK, contention and process-kill recovery. 180 matched Q/R1 pairs (720 native launches); added cache durability slower in all four wall/CPU medians. Independent consumer freshness, remote service and physical durability remain open.
 
 ## R22-Q · Authenticated independent anchor transport — lab verified
 

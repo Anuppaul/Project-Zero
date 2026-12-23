@@ -1,5 +1,11 @@
 # Research profile
 
+## R22-R1 · Authenticated cache installation and recovery
+
+[Report](research/R22-R1.md) · [Reproduce](r22r/)
+
+12,464-byte native authenticated cache writer; 4,672 assertions including 1,114 wire mutations, cache restoration, stage substitution, lost ACK, contention and process-kill recovery. 180 matched Q/R1 pairs (720 native launches); added cache durability slower in all four wall/CPU medians. Independent consumer freshness, remote service and physical durability remain open.
+
 ## R22-Q · Authenticated anchor transport
 
 [Report](research/R22-Q.md) · [Reproduce](r22q/)
