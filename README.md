@@ -9,6 +9,16 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**[R21-A · Native framed binary records](research/R21-A.md)** · [Pack, unpack and verify](r21/) · [432 raw launches](r21/run/samples.csv)
+
+| Random 8 MiB median | Native | C -O3 native |
+|---|---:|---:|
+| Pack | 27.745 ms | 30.226 ms |
+| Unpack | 24.251 ms | 26.357 ms |
+| Verify | 23.578 ms | 24.829 ms |
+
+Independent versioned framing and bounded validation, reused CRC ABI. Future [OS direction](architecture/OS-DIRECTION.md) is binary-first and architecture-independent; this is not a bootable OS or durable storage engine.
+
 **[R20-C3 · Paired AVX2 statistics](research/R20-C3.md)** · [Direct byte apps](r20c3/) · [2,282 raw launches](r20c3/run/samples.csv)
 
 | Median wall | Native C3 | Original SIMD C |

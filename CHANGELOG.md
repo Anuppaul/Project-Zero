@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added [R21-A](research/R21-A.md): native framed-record I/O ABI, pack/unpack/verify, independent format oracle and 432 matched launches. Added [independent OS architecture direction](architecture/OS-DIRECTION.md), with no requirement to reproduce conventional OS architecture.
+
 - Added [R20-C3](research/R20-C3.md): CPUID/XCR0-selected paired AVX2 shuffle classifier, portable fallbacks, opt-in 64 KiB reader, 2,282 checked final launches, 640 direct kernel timings and preserved intermediate experiments.
 
 - Added [R20-C2](research/R20-C2.md): once-per-stream POPCNT selector with portable C1 fallback, native stream audit consumer, exhaustive and forced-fallback checks, scalar/optimized SIMD C baseline comparisons, 520 matched launches and 60 memory observations. Retained failed performance attempt and all prior artifacts.

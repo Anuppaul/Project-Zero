@@ -2,6 +2,10 @@
 
 [Research question](RESEARCH.md) · [Protocol](METHODOLOGY.md) · [Evidence](experiments/PZ-001.md)
 
+## R21-A · Binary record I/O — lab verified
+
+[Pack/unpack/verify and versioned ABI](r21/) share a bounded direct-byte framing component. [Measured report](research/R21-A.md) covers 432 matched launches and independent error/ABI tests. Next: crash-consistent publication, explicit interruption and recovery tests; no durability claim yet. [Independent OS direction](architecture/OS-DIRECTION.md) preserves architectural freedom after framework release gates.
+
 ## R20-A · Reusable component ABI — verified prototype
 
 [Two streaming apps](r20/) share an identical native reader and use caller-owned state. [Paired benchmark](research/R20-A.md) records smaller native files but slower execution and a larger dependency footprint.

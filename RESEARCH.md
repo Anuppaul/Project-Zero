@@ -1,5 +1,9 @@
 # Research profile
 
+## R21-A · Native record framing
+
+[Report](research/R21-A.md) · [Native reusable component and apps](r21/). Versioned bounded records, CRC, order and terminal validation; 432 matched process launches against C, independent malformed-input and context tests. Atomic persistence and OS gates remain open.
+
 ## R20-C3 · Paired AVX2 masks and optional reader
 
 [Report](research/R20-C3.md) · [Native app and evidence](r20c3/). 2,282 final process launches and 640 direct kernel timings. 64 MiB text/word wall medians 23.1%/23.6% below original SIMD C; 8 MiB CPU medians improve but small wall gaps overlap. Three feature dispatch modes and preserved earlier experiments.

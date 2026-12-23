@@ -20,9 +20,18 @@ Adopted 23 December 2026. Project Zero investigates whether AI can design, emit,
 | 3 — independent apps | Build previously unseen applications across GUI, CLI, storage, and networking workloads; add maintenance/repair tasks. | Frozen requirements and baselines; test all specified functions; measure executable/dependency size, startup, memory and CPU; record all attempts, failures, and repairs. |
 | 4 — universal AI integration | Single native tool distribution, model-neutral instructions, optional local decoder, reusable components; host adapters as compatibility requires. | Actual tests with supported clients, documented unsupported hosts, safe isolated execution, end-to-end generation and recovery. Compare fair source baselines using matched reuse and actual model telemetry where available. |
 | 5 — production release | Packaging, ABI/version compatibility, update/rollback, input validation, security boundary, documentation, release signing/checksums, accessibility, physical Linux validation. | All release-blocking regressions resolved; independently rerunnable acceptance suite, threat model, audited dependency/licensing record, installation and recovery tests; explicit supported platforms and limitations. |
-| 6 — Project Zero OS | Original binary-authored x86-64 operating system; research design to be chosen after Phase 5. | Boot in a VM, memory management, interrupts, scheduling, process isolation, system calls, filesystem, drivers, input/display, userland, networking, security, updates and recovery tested incrementally. Provide a documented native runtime/compatibility layer and run the actual Project Zero apps under it. Hardware support and production claims require separate evidence. |
+| 6 — Project Zero OS | Original binary-authored x86-64 operating system; architecture selected after Phase 5, not constrained to conventional OS models. | Boot in a VM; memory management/protection, asynchronous hardware events, work scheduling, execution isolation, resource-access interfaces, durable storage, device support, input/display, applications, networking, security, updates and recovery tested incrementally. Provide a documented native runtime/compatibility layer and run the actual Project Zero apps under it. Hardware support and production claims require separate evidence. |
 
 The OS is a separate final research program, not a promise that Linux ELF binaries run unchanged on a new kernel. Determine the compatibility strategy and supported hardware explicitly. Begin with isolated virtual machines and disposable disk images; do not overwrite host disks or boot settings.
+
+## Independent OS architecture principle
+
+The OS must not be required to reproduce Linux, Windows or macOS architecture,
+kernel organization, process model, syscall interface or filesystem model.
+Investigate original binary-first alternatives and select by evidence.
+Hardware protection, resource arbitration and reliable operation remain
+mandatory outcomes regardless of architecture. See [OS direction](architecture/OS-DIRECTION.md).
+Early host-side component research does not constitute a bootable OS.
 
 ## Operating procedure
 
