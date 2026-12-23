@@ -1,0 +1,9 @@
+Abstract AF_UNIX socket creation: EPERM (also reproduced with independent Python socket).
+AF_UNIX socketpair creation: PASS.
+AF_INET socket creation: PASS.
+AF_ALG socket creation: EPERM.
+ptrace tracing attempt: EPERM.
+Unprivileged user namespace maps only the invoking host uid; newuidmap unavailable.
+Native abstract listener smoke: status 1, no READY (expected given independent socket denial).
+Proceed with inherited connected socketpair mode; peer credentials are connection-creation
+credentials, not proof of current descriptor holder. Broker must be trusted.

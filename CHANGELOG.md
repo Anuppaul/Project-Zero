@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added [R22-C](research/R22-C.md): direct-byte versioned client/server, strict framing and kernel UID/PID checks on inherited Unix streams, preserved prior TCP apps, 1,728 matched timed child launches and repeated equivalent C median wins. Abstract listener and actual cross-UID acceptance explicitly unverified.
+
 - Added [R22-B](research/R22-B.md): native monotonic absolute one-second network transaction deadline, nonblocking TCP/poll, frozen R22-A wire, deadline and stop/resume tests, 2,048 matched timed child launches, all equivalent C median cells won. Retained original native overhead and unverified release gates.
 
 - Added [R22-A](research/R22-A.md): direct-byte loopback TCP client/server, identical versioned prototype socket/span ABI, verified no external user-space shared library, independent protocol/negative and 598 direct-call checks, 1,024 timed child launches across separate dynamic and static C comparisons. R21-B power-cut gate remains open.

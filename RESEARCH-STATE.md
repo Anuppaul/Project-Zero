@@ -1,25 +1,24 @@
 # Project Zero research checkpoint
 
 Master authority: [GOAL.md](GOAL.md). Last reconciled verified parent:
-`3ed836bc429a3b08fa90c9e0851ea0acad0cb46d` (R21-C2).
-This checkpoint belongs to the R22-B publication commit; verify its
+`5cba07085ee022dbdc829197e383410246fd7f00` (R22-B).
+This checkpoint belongs to the R22-C publication commit; verify its
 commit and file tree against main before advancing.
 
 | Field | State |
 |---|---|
 | Current phase | Phase 2 SDK / Phase 3 independent apps; production acceptance not reached |
-| Latest milestone | R22-B absolute monotonic network transaction deadline |
-| Verified | 136 frozen native wire cases, 33 final deadline cases across three builds, three prior over-budget contrasts, two cross-pair exchanges, 2,048 timed child launches |
-| Benchmarks | Both C baselines beaten in 8/8 exchange/end-to-end/child CPU median cells; R22-A weaker-semantics reference wins most CPU and timing cells |
-| Evidence | [Report](research/R22-B.md), [deadline](r22b/run/deadline.csv), [run 1](r22b/run/summary.csv), [repeat](r22b/repeat/summary.csv), [hashes](r22b/SHA256SUMS) |
-| Dependencies | Static Linux x86-64 syscalls, kernel socket and monotonic clock support; no external user-space library |
-| Limitations | One-shot loopback, fixed 1s network budget, local stdin/stdout unbounded, no hard real-time/peer auth/version; new deadline context private |
-| Prior verified | [R21-C2](research/R21-C2.md): static versioned storage, four former benchmark losses reversed, 5,760 verified launches; R22-A original wire and 598 direct-call checks preserved |
+| Latest milestone | R22-C strict versioned local protocol and peer policy; inherited Unix stream verified |
+| Verified | Per build 81 valid, 297 malformed and 30 trust/descriptor/invocation cases; four native/C pairs, 640 synthetic direct policy decisions; R22-B regression passes |
+| Benchmarks | Two matched runs, 864 exchanges, 1,728 timed launches; native beats both C variants in all 8/8 repeated median cells each for startup, exchange, end-to-end, child CPU |
+| Evidence | [Report](research/R22-C.md), [tests](r22c/run/tests.txt), [run 1](r22c/run/summary.csv), [repeat](r22c/repeat/summary.csv), [hashes](r22c/SHA256SUMS) |
+| Dependencies | Static Linux x86-64 syscalls, AF_UNIX stream, kernel SO_PEERCRED, monotonic clock; external test Python/GCC only |
+| Limitations | Broker creation-time credentials, same-UID trust, optional PID pin; not cryptographic or remote auth. Abstract listener blocked by EPERM; actual foreign UID socket negative test unavailable. Synthetic decisions are not substitute evidence |
+| Prior verified | [R22-B](research/R22-B.md) absolute deadline, [R21-C2](research/R21-C2.md) storage four benchmark losses reversed; all legacy apps retained |
 | Blocked branch | Native storage QEMU power-cut: package TLS failure and no guest tools; [setup](r21c2/README.md). Physical power cut/Ubuntu evidence remains open |
-| Next executable task | R22-C: explicit versioned wire envelope and fail-closed version/peer policy, compatibility and negative tests, fair C benchmark, then SDK deadline context integration |
+| Next executable task | R22-D reusable versioned native network deadline/credential/span context ABI, independent native fixtures, negative tests, matched C measurement. Run abstract and actual cross-UID acceptance on suitable host |
 | Open release gates | SDK stable ABI/integration, physical Ubuntu, data durability, AI integration, packaging, isolation, security, signing, accessibility, production acceptance |
 | Long-term | Original binary-first OS only after framework acceptance |
 
-Master goal remains incomplete. Preserve all unsuccessful experiments and
-negative benchmark results. Do not bypass power-cut or physical/production
-release gates.
+Master goal remains incomplete. Preserve unsuccessful experiments and
+negative results. Do not bypass power-cut, peer-policy or production gates.

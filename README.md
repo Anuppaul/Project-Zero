@@ -9,6 +9,17 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**[R22-C · Versioned native local protocol](research/R22-C.md)** · [Native client/server](r22c/) · [Repeat benchmark](r22c/repeat/summary.csv)
+
+| Repeat end-to-end median | Native R22-C | Dynamic C | Static C |
+|---|---:|---:|---:|
+| Empty | 1.485 ms | 2.846 ms | 2.137 ms |
+| 64 B | 0.849 ms | 2.736 ms | 1.550 ms |
+| Random 4 KiB | 1.189 ms | 3.420 ms | 2.850 ms |
+| Text 4 KiB | 1.252 ms | 3.344 ms | 2.532 ms |
+
+Strict version-1 framing, kernel UID/PID policy and absolute deadline; verified on broker-provided Unix streams. 1,728 matched timed child launches; native median wins all equivalent C cells in both runs. Standalone abstract listener and actual cross-UID testing remain open. [Checkpoint](RESEARCH-STATE.md).
+
 **[R22-B · Absolute monotonic transaction deadline](research/R22-B.md)** · [Native client/server](r22b/) · [Deadline cases](r22b/run/deadline.csv) · [Repeat benchmark](r22b/repeat/summary.csv)
 
 | Repeat end-to-end median | Native R22-B | Dynamic C | Static C |
