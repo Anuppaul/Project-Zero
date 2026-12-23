@@ -1,0 +1,5 @@
+PASS 540 transition/history/consumer assertions
+PASS 15721 malformation/overflow assertions; 2245 malformed objects each rejected by activation, current-state verification and both consumers
+OBSERVED LIMITATION: full trusted-state restoration permits replay; external monotonic anchor required.
+PASS 82 interruption/snapshot/limitation assertions; 16343 total assertions
+PASS 93 descriptor/syscall/transfer assertions; 16436 FINAL total assertions

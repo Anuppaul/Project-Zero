@@ -9,6 +9,10 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**[R22-O signed transition counter](research/R22-O.md) · [Reproduce](r22o/)**
+
+8,368-byte native manager and two native consumers; signed monotonic transition ticket persisted atomically with the release. 16,436 assertions including 2,245 malformed records rejected in four contexts; stale/skip/overflow denied and explicit rollback advances sequence. All six wall/CPU medians slower in 180 matched launches. Full trusted-state restoration still permits replay; independent anchor remains open.
+
 **[R22-N persistent signed active envelope](research/R22-N.md) · [Reproduce](r22n/)**
 
 4,272-byte native manager retains the full 6,479-byte signed envelope; two 8,368-byte native consumers independently authenticate it. 12,493 assertions, including 3,058 malformed active cases rejected by each consumer. 180 matched lifecycle launches; update/rollback slower in both repeats. Test key and cooperative root only; replay protection remains open.

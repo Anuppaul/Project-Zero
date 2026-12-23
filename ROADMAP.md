@@ -2,9 +2,15 @@
 
 [Research question](RESEARCH.md) · [Protocol](METHODOLOGY.md) · [Evidence](experiments/PZ-001.md)
 
-## R22-O · Persistent version/replay state — next
+## R22-P · Independent monotonic anchor and transaction recovery — next
 
-Specify authorized rollback versus unauthorized replay, transactional state and interrupted-transition recovery.
+Investigate protected or external monotonic state, test full active record restore against an unchanged anchor, and recover interrupted cross-object commits; distinguish a lab anchor from physical hardware.
+
+## R22-O · Signed transition counter — lab verified
+
+[Report](research/R22-O.md) · [Reproduce](r22o/)
+
+8,368-byte native manager and two native consumers; signed monotonic transition ticket persisted atomically with the release. 16,436 assertions including 2,245 malformed records rejected in four contexts; stale/skip/overflow denied and explicit rollback advances sequence. All six wall/CPU medians slower in 180 matched launches. Full trusted-state restoration still permits replay; independent anchor remains open.
 
 ## R22-N · Persistent signed active envelope — lab verified
 

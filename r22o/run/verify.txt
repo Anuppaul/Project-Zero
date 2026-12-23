@@ -1,0 +1,54 @@
+lifecycle: OK
+lifecycle-after: OK
+lifecycle-after.hex: OK
+lifecycle-before: OK
+lifecycle-before.hex: OK
+lifecycle-open: OK
+lifecycle-open.hex: OK
+lifecycle-verified: OK
+lifecycle-verified.hex: OK
+lifecycle.hex: OK
+exchange: OK
+exchange-snapshot: OK
+exchange-snapshot.hex: OK
+exchange.hex: OK
+ping: OK
+ping.hex: OK
+verify: OK
+verify.bin: OK
+verify.bin.hex: OK
+verify.hex: OK
+v0.manifest: OK
+v1.manifest: OK
+../r22i/sha256.bin: OK
+../r22h/network-sdk.bin: OK
+../r22j/network-sdk-v1.1.bin: OK
+lifecycle: OK
+lifecycle-after: OK
+lifecycle-after.hex: OK
+lifecycle-before: OK
+lifecycle-before.hex: OK
+lifecycle-open: OK
+lifecycle-open.hex: OK
+lifecycle-verified: OK
+lifecycle-verified.hex: OK
+lifecycle.hex: OK
+exchange: OK
+exchange-snapshot: OK
+exchange-snapshot.hex: OK
+exchange.hex: OK
+ping: OK
+ping.hex: OK
+lifecycle 8368 fee734a44045d9e028291453657dc5529562503c3ddcaac13e660dab02127e8e
+lifecycle-before 8368 412b0d13eb20ec85f35732c02ebae4ac631ee93eb915e2f41da25936319a70f2
+lifecycle-after 8368 20cb7a65df7530d9216ab482170521ce268bd1f26c78b7ba0db37a4cfb59f9e9
+lifecycle-verified 8368 a5e2c111a79c279ab620dc2a2ca6d0c94c67f275f019d85d0bce61a40fb187af
+lifecycle-open 8368 2c19545bf9274b3e8a90db3458b50e51e00fbf537945ad91a7e446cebc2b66da
+exchange 8368 18c2ab758a7bedc21d3750568ed92f5c3703c93c5aef04a42368cd0688c700bb
+exchange-snapshot 8368 ad73a969a3d3bb5c788844d806724b6d16a5fce11002b0284d88e87987b18605
+ping 8368 6bdea49d1dafabc685bfd64c9c06b7c13662afa0894eb7da3600c3c3e4ace48e
+PASS 540 transition/history/consumer assertions
+PASS 15721 malformation/overflow assertions; 2245 malformed objects each rejected by activation, current-state verification and both consumers
+OBSERVED LIMITATION: full trusted-state restoration permits replay; external monotonic anchor required.
+PASS 82 interruption/snapshot/limitation assertions; 16343 total assertions
+PASS 93 descriptor/syscall/transfer assertions; 16436 FINAL total assertions
