@@ -2,9 +2,15 @@
 
 [Research question](RESEARCH.md) · [Protocol](METHODOLOGY.md) · [Evidence](experiments/PZ-001.md)
 
-## R22-S5 · Broker lifetime pin and revocation — next
+## R22-S6 · Broker-death transaction recovery — next
 
-Bind broker to a kernel process handle and reject admission after broker death, including inherited control endpoint holders. Preserve transaction roles and deadlines.
+Test broker-death recovery around stage/commit/ack boundaries with controlled disposable native fixtures, preserving signed state and uncertain-ACK recovery.
+
+## R22-S5 · Broker lifetime pin and revocation — handoff lab verified
+
+[Report](research/R22-S5.md) · [Reproduce](r22s5/)
+
+Two 12,472-byte native supervisors; unchanged listener, handoff binds socket-derived broker pidfd and revokes admission on peer death. 842 assertions passed, including 43 lifetime checks with retained control endpoint, stopped worker, queued advance and independent worker check; committed state unchanged. 180 matched S4/S5 pairs and 40 memory observations; mixed wall results. Real listener blocked by EPERM; atomic commit-race recovery remains open.
 
 ## R22-S4 · Explicit broker identity and admission policy — handoff lab verified
 

@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added [R22-S5 broker lifetime and revocation](research/R22-S5.md) · [Reproduce](r22s5/). Two 12,472-byte native supervisors; unchanged listener, handoff binds socket-derived broker pidfd and revokes admission on peer death. 842 assertions passed, including 43 lifetime checks with retained control endpoint, stopped worker, queued advance and independent worker check; committed state unchanged. 180 matched S4/S5 pairs and 40 memory observations; mixed wall results. Real listener blocked by EPERM; atomic commit-race recovery remains open.
+
 - Added [R22-S4 native broker identity](research/R22-S4.md) · [Reproduce](r22s4/). Two 12,472-byte native supervisors; listener byte-identical to S3, handoff pins kernel broker PID/UID/GID at startup and per message. 799 assertions passed, including 24 different live PID senders at same UID/GID denied with exact state preserved. 180 matched S3/S4 pairs and 40 memory observations; mixed performance. Real listener blocked by EPERM; broker lifetime/PID reuse remains open.
 
 - Added [R22-S3 absolute supervisor deadline](research/R22-S3.md) · [Reproduce](r22s3/). Two 12,472-byte native supervisors with absolute monotonic worker expiry and unchanged UID/signed protocol. 625 assertions passed; 12 unexpected supervisor-death trials killed/reaped workers and preserved state. Stopped-worker expiry 6.001 s, expired timer acted 0.271 ms after resume. 180 matched S2/S3 pairs and 40 memory observations; timing lower in this run, no repeatable speed claim. Real listener still blocked by EPERM.
