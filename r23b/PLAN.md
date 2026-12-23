@@ -1,0 +1,6 @@
+# R23-B frozen extracted-profile verifier
+
+Baseline: R23-A commit 10aadf1fa8d0de70a5dc7c6324341fec65e5dc68, frozen archive SHA-256 d63cdd00bd6bd747ded7381068817c3c96c74f59bb19d7b3bff29d0be119919f.
+Hypothesis: a single static, byte-authored ELF with embedded trusted pins can independently verify the 31-file extracted tree without a Python runtime or external crypto library. Reuse the exact R22-I SHA-256 executable bytes. No compiler or assembler. External Python layout/test tools only.
+Acceptance: every catalog entry including catalog itself, exact regular type/size/mode/hash, no hardlinks or symlink traversal, exact directory topology and entry counts, bounded file reads and EOF, reject missing/extra/modified members, nonzero on all failures. Native program never executes payloads, never writes tree. Verify independent extraction, systematic mutations, wrong type/mode, symlinks, extras, invalid CLI, reproducible bytes; record timings against an independently written Python extracted-tree verifier with equal workload (not archive verification).
+Scope: trusted verifier binary and procfs, caller-selected root, quiescent tree; not an atomic tree snapshot, sandbox, signature, archive extractor, or installer. Unsupported kernel policy fails closed. Root and subdirs exact 0700 as R23-A extract.

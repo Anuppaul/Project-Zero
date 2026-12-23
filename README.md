@@ -9,6 +9,10 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**[R23-B native SDK integrity verifier](research/R23-B.md) · [Reproduce](r23b/)**
+
+4,877-byte static byte-authored ELF verifies all 31 pinned files and seven directories of the frozen R23-A extracted profile. 449 cases per run, 898 across two final-suite runs; byte-identical ELF and hex. 160 matched native/Python launch pairs: native wall medians 1.615/1.656 ms vs 31.790/31.188 ms (includes interpreter startup; ordinary oracle, not equivalent concurrent security). No runtime Python or shared libraries for verification; external extraction/testing remain. No atomic snapshot, publisher signature or production acceptance.
+
 **[R23-A native laboratory SDK profile](research/R23-A.md) · [Reproduce](r23a/) · [Archive](r23a/dist/project-zero-sdk-lab-1.0.0-linux-x86_64.tar.gz)**
 
 Versioned laboratory profile 1.0.0: 41,012-byte reproducible archive, 11 native ELFs and five raw native modules/images (87,880 payload bytes). 26/26 unchanged upstream source blobs matched; 81 packaging assertions plus 140 integration assertions on each of two independent extracted runs (361 executions, 221 distinct). All passed. No new native instructions; external Python packaging/test glue. Real listener, physical durability, stable universal ABI and production acceptance remain open.

@@ -2,9 +2,15 @@
 
 [Research question](RESEARCH.md) · [Protocol](METHODOLOGY.md) · [Evidence](experiments/PZ-001.md)
 
-## R23-B · Native extracted-profile verifier — next
+## R23-C · Native verified static-component launch — next
 
-Implement a byte-authored native verifier for the frozen extracted profile, removing Python from ordinary component integrity checking. Independently test tampering and fail-closed behavior; not a universal installer. Preserve external trust, listener and physical acceptance gates.
+Design and test a bounded native verified launch from private sealed snapshots for selected static SDK components; eliminate verify-then-execute pathname substitution for those components, not a general installer or runtime sandbox. Preserve security and physical acceptance gates.
+
+## R23-B · Native extracted-profile verifier — verified
+
+[Report](research/R23-B.md) · [Reproduce](r23b/)
+
+4,877-byte static byte-authored ELF verifies all 31 pinned files and seven directories of the frozen R23-A extracted profile. 449 cases per run, 898 across two final-suite runs; byte-identical ELF and hex. 160 matched native/Python launch pairs: native wall medians 1.615/1.656 ms vs 31.790/31.188 ms (includes interpreter startup; ordinary oracle, not equivalent concurrent security). No runtime Python or shared libraries for verification; external extraction/testing remain. No atomic snapshot, publisher signature or production acceptance.
 
 ## R23-A · Versioned native laboratory SDK profile — verified
 
