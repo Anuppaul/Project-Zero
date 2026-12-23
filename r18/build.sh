@@ -1,0 +1,27 @@
+#!/bin/bash
+set -euo pipefail
+cd "$(dirname "$0")/.."
+case ${1:-plain} in
+  plain) event=r18/events.z ;;
+  probe|control)
+    event=r18/events.z
+    if [[ $1 = control ]]; then event=r16/events.z; fi
+    ;;
+  *) exit 2 ;;
+esac
+{
+cat r11/lib/*.api r11/app/resources.api r12/delta.api r13/lazy.api r16/{events,invalidation}.api
+if [[ ${1:-plain} != plain ]]; then
+  echo '+.Zngtk_tree_model_iter_n_children;'
+  cat r11/app/report.api
+fi
+cat r14/objects.z r11/lib/base.z r14/cpu.z r11/lib/gpu.z r12/groups.z r11/lib/io.z r16/plot.z r14/process.z r12/sensors.z r11/lib/{store,system}.z r12/{rows,metrics}.z r14/lazy.z r13/pages.z r14/read.z
+if [[ ${1:-plain} = plain ]]; then
+  cat "$event" r16/{invalidation,resources}.z
+else
+  sed 's/:\.EF /:.EF \/.Zk /;s/\$\.Vo >\.eR/$.Vo >.eR \/.Zf/' "$event"
+  cat r16/invalidation.z r14/probe.z r18/key.z
+  sed 's/:\.Ts /:.Ts \/.Zs /;s/\/\.EP BB/\/.EP \/.Zt BB/;s/:\.Ep \/\.ES /:.Ep \/.ES \/.Zu /' r16/resources.z
+fi
+cat r11/app/style.z r14/ui.xml
+} | r11/zero
