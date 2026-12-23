@@ -1,5 +1,11 @@
 # Research profile
 
+## R22-S4 · Explicit broker identity and admission
+
+[Report](research/R22-S4.md) · [Reproduce](r22s4/)
+
+Two 12,472-byte native supervisors; listener byte-identical to S3, handoff pins kernel broker PID/UID/GID at startup and per message. 799 assertions passed, including 24 different live PID senders at same UID/GID denied with exact state preserved. 180 matched S3/S4 pairs and 40 memory observations; mixed performance. Real listener blocked by EPERM; broker lifetime/PID reuse remains open.
+
 ## R22-S3 · Absolute supervisor deadline and parent-death verification
 
 [Report](research/R22-S3.md) · [Reproduce](r22s3/)

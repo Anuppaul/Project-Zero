@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added [R22-S4 native broker identity](research/R22-S4.md) · [Reproduce](r22s4/). Two 12,472-byte native supervisors; listener byte-identical to S3, handoff pins kernel broker PID/UID/GID at startup and per message. 799 assertions passed, including 24 different live PID senders at same UID/GID denied with exact state preserved. 180 matched S3/S4 pairs and 40 memory observations; mixed performance. Real listener blocked by EPERM; broker lifetime/PID reuse remains open.
+
 - Added [R22-S3 absolute supervisor deadline](research/R22-S3.md) · [Reproduce](r22s3/). Two 12,472-byte native supervisors with absolute monotonic worker expiry and unchanged UID/signed protocol. 625 assertions passed; 12 unexpected supervisor-death trials killed/reaped workers and preserved state. Stopped-worker expiry 6.001 s, expired timer acted 0.271 ms after resume. 180 matched S2/S3 pairs and 40 memory observations; timing lower in this run, no repeatable speed claim. Real listener still blocked by EPERM.
 
 - Added [R22-S2 per-operation native authority policy](research/R22-S2.md) · [Reproduce](r22s2/). Two 12,472-byte native supervisors with independent query/advance UID roles and unchanged signed wire. 537 handoff assertions passed (278 compatibility + 259 role); denied signed advances leave exact state unchanged. 180 matched S1/S2 pairs, S2 slower in all four wall medians and both batch CPU results. Real listener blocked by EPERM; distinct live UID processes and production acceptance remain open.
