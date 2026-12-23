@@ -9,6 +9,15 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**[R22-D · Reusable network context](research/R22-D.md)** · [SDK and native fixtures](r22d/) · [Raw timings](r22d/run/samples.csv)
+
+| Direct-call median, 4 KiB | Native | Optimized C |
+|---|---:|---:|
+| Repeat 1 | 4.987 µs | 4.547 µs |
+| Repeat 2 | 4.977 µs | 4.536 µs |
+
+32-byte context, four ABI calls, two independent direct-byte consumers, 52 checks per build and 960 matched transaction pairs. Native loses all eight direct-call median cells; optimization remains open. Prior standalone native results retained.
+
 **[R22-C · Versioned native local protocol](research/R22-C.md)** · [Native client/server](r22c/) · [Repeat benchmark](r22c/repeat/summary.csv)
 
 | Repeat end-to-end median | Native R22-C | Dynamic C | Static C |

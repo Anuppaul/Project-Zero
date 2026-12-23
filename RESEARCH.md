@@ -1,5 +1,9 @@
 # Research profile
 
+## R22-D · Reusable native network context
+
+[Report](research/R22-D.md) · [ABI and fixtures](r22d/). Compact 32-byte v1 context, four native callable entries, 52 direct tests per build and 20 independent native pairs. 960 matched direct-transaction pairs; C wins all eight medians. Preserve this negative evidence and optimize without reducing validation.
+
 ## R22-C · Versioned native protocol and local peer policy
 
 [Report](research/R22-C.md) · [Native apps and contract](r22c/) · [Checkpoint](RESEARCH-STATE.md). Strict versioned envelope, kernel SO_PEERCRED identity policy and one-second transaction deadline on inherited Unix socketpairs. Per build 81 valid, 297 malformed and 30 real trust/descriptor/invocation cases; 640 synthetic native credential-policy decisions and 1,728 matched timed child launches. All repeated equivalent C median cells won. Abstract listener and real cross-UID socket tests remain open; no cryptographic/remote authorization claim.

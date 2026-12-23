@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added [R22-D](research/R22-D.md): reusable 32-byte context and four versioned native calls, guarded buffer and independent native consumers, 960 matched direct-transaction pairs; all eight medians favor optimized C. Retain measured candidate and prior results.
+
 - Preserved independent [R22-C-TCP](research/R22-C-TCP.md) strict versioned TCP alternate experiment: exact IPv4 peer policy, 2,775 final checks, 33 deadline cases, 2,048 timed child launches, retained repeat R22-B wins and no identity/authentication claim. Canonical R22-C Unix-stream work untouched.
 
 - Added [R22-C](research/R22-C.md): direct-byte versioned client/server, strict framing and kernel UID/PID checks on inherited Unix streams, preserved prior TCP apps, 1,728 matched timed child launches and repeated equivalent C median wins. Abstract listener and actual cross-UID acceptance explicitly unverified.

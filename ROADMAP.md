@@ -2,6 +2,10 @@
 
 [Research question](RESEARCH.md) · [Protocol](METHODOLOGY.md) · [Evidence](experiments/PZ-001.md)
 
+## R22-D · Reusable versioned network context — lab verified; optimization open
+
+[Component and independent native fixtures](r22d/) · [Measured report](research/R22-D.md). 32-byte context, version/size, kernel credential, absolute deadline and exact span/EOF wrappers. 52 direct checks per build, 20 native pairs, 960 matched direct-call pairs; C wins all eight median cells. Next R22-D1: profile and reduce direct-call overhead without weakening the contract. Abstract and foreign-UID acceptance and physical gates remain open.
+
 ## R22-C · Versioned local wire and peer policy — inherited transport lab verified
 
 [Native apps](r22c/) and [report](research/R22-C.md): strict v1 framing, same-UID kernel credential policy, optional pinned creation-time PID, exact EOF and one-second budget. 1,728 matched timed child launches; both C baselines beaten in repeated medians. Abstract Unix socket creation denied by lab, real foreign-UID negative acceptance open. Next: R22-D reusable versioned native network context SDK/fixtures; complete remaining transport tests on suitable host. Physical and storage QEMU power-cut gates remain open.

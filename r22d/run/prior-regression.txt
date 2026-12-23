@@ -1,0 +1,41 @@
+r22c/ABI.md: OK
+r22c/PLAN.md: OK
+r22c/README.md: OK
+r22c/abstract_test.py: OK
+r22c/baseline.c: OK
+r22c/bench.py: OK
+r22c/client: OK
+r22c/client.hex: OK
+r22c/client.map: OK
+r22c/layout.py: OK
+r22c/repeat/environment.txt: OK
+r22c/repeat/fixtures.csv: OK
+r22c/repeat/memory.csv: OK
+r22c/repeat/samples.csv: OK
+r22c/repeat/summary.csv: OK
+r22c/run/abstract-status.txt: OK
+r22c/run/elf.txt: OK
+r22c/run/environment.txt: OK
+r22c/run/fixtures.csv: OK
+r22c/run/memory.csv: OK
+r22c/run/samples.csv: OK
+r22c/run/summary.csv: OK
+r22c/run/tests.txt: OK
+r22c/run/transport-preflight.txt: OK
+r22c/server: OK
+r22c/server.hex: OK
+r22c/server.map: OK
+r22c/test.py: OK
+r22c/verify.sh: OK
+client 2442 f35b115ab84d3d5dcacf59b8f30b8540c778427c7560d905c18a099d30aec569
+server 2467 e446da022a5d35c985a128e78242516dce4108e26c508331598c3c4f55abf560
+native
+81 independent valid wire and paired cases
+297 malformed/truncated/version/legacy wire rejections
+Oversized local input rejection PASS
+30 real trust/descriptor/invocation rejection cases
+Server trickle rejected at 1.017335s
+Client trickle rejected at 1.001745s
+640 direct native synthetic policy decisions (not foreign-UID socket tests)
+BLOCKED: abstract Unix listener unavailable: errno 1
+Abstract socket acceptance SKIPPED (not verified)
