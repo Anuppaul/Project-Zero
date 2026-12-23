@@ -1,5 +1,9 @@
 # Research profile
 
+## R20-C2 · Selected native statistics and stream audit
+
+[Report](research/R20-C2.md) · [Direct binaries and tests](r20c2/). Optional POPCNT selected once per stream, portable C1 fallback, independent audit app sharing CRC and stats ABI. 520 matched launches and 60 memory snapshots. Random stats median 2.997 ms vs 16.017 ms scalar C and 4.251 ms SIMD C; SIMD C wins on text and single-word stats. Rejected per-chunk dispatch retained.
+
 ## R20-C1 · SSE2 statistics hot path
 
 [Report](research/R20-C1.md) · [Reproducible bytes and verification](r20c/). The same streaming ABI and loader, independent direct-call tests, 180 verified process launches and 96 component timings. Random 8 MiB median wall fell from 22.805 to 4.460 ms (C scalar baseline: 15.820 ms). Empty-input startup remained comparable; executable grew by 298 B and the libc-only dependency footprint was unchanged. No general speed or physical-machine claim.

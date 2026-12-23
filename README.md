@@ -9,6 +9,16 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**[R20-C2 · Native statistics and stream audit](research/R20-C2.md)** · [Apps and ABI](r20c2/) · [520 raw launches](r20c2/run/samples.csv)
+
+| 8 MiB random median | R20-C2 | Scalar C -O2 | SIMD C |
+|---|---:|---:|---:|
+| Stats | 2.997 ms | 16.017 ms | 4.251 ms |
+| Audit (stats + CRC-32) | 22.833 ms | 33.032 ms | 27.760 ms |
+| Stats executable | 5,059 B | 14,488 B | 18,584 B |
+
+One feature check per stream; original portable C1 fallback and unchanged ABI. SIMD C wins on text and single-word stats, so the result is workload-specific. The first, slower dispatch attempt is retained.
+
 **[R20-C1 · SIMD streaming statistics](research/R20-C1.md)** · [Native bytes and tests](r20c/) · [180 raw launches](r20c/run/samples.csv)
 
 | Matched median | R20-B | R20-C1 | C (-O2 -s) |

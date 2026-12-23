@@ -1,0 +1,74 @@
+
+r20c2/stats:     file format binary
+
+
+Disassembly of section .data:
+
+00000000000010bc <.data+0x10bc>:
+    10bc:	48 c7 07 00 00 00 00 	movq   $0x0,(%rdi)
+    10c3:	48 c7 47 08 00 00 00 	movq   $0x0,0x8(%rdi)
+    10ca:	00 
+    10cb:	48 c7 47 10 00 00 00 	movq   $0x0,0x10(%rdi)
+    10d2:	00 
+    10d3:	c6 47 18 00          	movb   $0x0,0x18(%rdi)
+    10d7:	c3                   	ret
+    10d8:	53                   	push   %rbx
+    10d9:	b8 01 00 00 00       	mov    $0x1,%eax
+    10de:	0f a2                	cpuid
+    10e0:	f7 c1 00 00 80 00    	test   $0x800000,%ecx
+    10e6:	5b                   	pop    %rbx
+    10e7:	48 8d 05 db 00 00 00 	lea    0xdb(%rip),%rax        # 0x11c9
+    10ee:	0f 84 07 00 00 00    	je     0x10fb
+    10f4:	48 8d 05 01 00 00 00 	lea    0x1(%rip),%rax        # 0x10fc
+    10fb:	c3                   	ret
+    10fc:	48 83 fe 10          	cmp    $0x10,%rsi
+    1100:	0f 82 c3 00 00 00    	jb     0x11c9
+    1106:	48 01 32             	add    %rsi,(%rdx)
+    1109:	45 31 c0             	xor    %r8d,%r8d
+    110c:	45 31 c9             	xor    %r9d,%r9d
+    110f:	44 0f b6 52 18       	movzbl 0x18(%rdx),%r10d
+    1114:	b8 20 20 20 20       	mov    $0x20202020,%eax
+    1119:	66 0f 6e e0          	movd   %eax,%xmm4
+    111d:	66 0f 70 e4 00       	pshufd $0x0,%xmm4,%xmm4
+    1122:	b8 0a 0a 0a 0a       	mov    $0xa0a0a0a,%eax
+    1127:	66 0f 6e e8          	movd   %eax,%xmm5
+    112b:	66 0f 70 ed 00       	pshufd $0x0,%xmm5,%xmm5
+    1130:	b8 08 08 08 08       	mov    $0x8080808,%eax
+    1135:	66 0f 6e f0          	movd   %eax,%xmm6
+    1139:	66 0f 70 f6 00       	pshufd $0x0,%xmm6,%xmm6
+    113e:	b8 0e 0e 0e 0e       	mov    $0xe0e0e0e,%eax
+    1143:	66 0f 6e f8          	movd   %eax,%xmm7
+    1147:	66 0f 70 ff 00       	pshufd $0x0,%xmm7,%xmm7
+    114c:	f3 0f 6f 07          	movdqu (%rdi),%xmm0
+    1150:	66 0f 6f c8          	movdqa %xmm0,%xmm1
+    1154:	66 0f 74 cd          	pcmpeqb %xmm5,%xmm1
+    1158:	66 0f d7 c1          	pmovmskb %xmm1,%eax
+    115c:	f3 0f b8 c0          	popcnt %eax,%eax
+    1160:	49 01 c0             	add    %rax,%r8
+    1163:	66 0f 6f c8          	movdqa %xmm0,%xmm1
+    1167:	66 0f 64 ce          	pcmpgtb %xmm6,%xmm1
+    116b:	66 0f 6f d7          	movdqa %xmm7,%xmm2
+    116f:	66 0f 64 d0          	pcmpgtb %xmm0,%xmm2
+    1173:	66 0f db ca          	pand   %xmm2,%xmm1
+    1177:	66 0f 74 c4          	pcmpeqb %xmm4,%xmm0
+    117b:	66 0f eb c8          	por    %xmm0,%xmm1
+    117f:	66 0f d7 c1          	pmovmskb %xmm1,%eax
+    1183:	35 ff ff 00 00       	xor    $0xffff,%eax
+    1188:	41 89 c3             	mov    %eax,%r11d
+    118b:	d1 e0                	shl    $1,%eax
+    118d:	44 09 d0             	or     %r10d,%eax
+    1190:	f7 d0                	not    %eax
+    1192:	44 21 d8             	and    %r11d,%eax
+    1195:	f3 0f b8 c0          	popcnt %eax,%eax
+    1199:	49 01 c1             	add    %rax,%r9
+    119c:	45 89 da             	mov    %r11d,%r10d
+    119f:	41 c1 ea 0f          	shr    $0xf,%r10d
+    11a3:	48 83 c7 10          	add    $0x10,%rdi
+    11a7:	48 83 ee 10          	sub    $0x10,%rsi
+    11ab:	48 83 fe 10          	cmp    $0x10,%rsi
+    11af:	0f 83 97 ff ff ff    	jae    0x114c
+    11b5:	4c 01 42 08          	add    %r8,0x8(%rdx)
+    11b9:	4c 01 4a 10          	add    %r9,0x10(%rdx)
+    11bd:	44 88 52 18          	mov    %r10b,0x18(%rdx)
+    11c1:	48 29 32             	sub    %rsi,(%rdx)
+    11c4:	e9 00 00 00 00       	jmp    0x11c9

@@ -14,9 +14,9 @@
 
 [Native SSE2 component and report](research/R20-C1.md) preserve the R20 v1 context, scalar tail and libc-only SDK. All 48 nonempty matched triples favored C1 over both R20-B and the existing scalar C comparison; the measured random-input median reduction versus B was 80.4%. Exhaustive masks, byte lanes, guarded lengths, split sequences and extended ABI fixture passed. Physical Ubuntu and production gates remain open.
 
-## R20-C2 · Independent streaming consumer — pending
+## R20-C2 · Independent streaming consumer and optional POPCNT — lab verified
 
-Freeze an independently specified application using the existing stream ABI, including explicit error cases and matched baseline. Measure functional correctness, size, dependencies, startup, CPU and memory. Retain R20-A/B/C1; continue SDK and broader application release gates from [GOAL.md](GOAL.md).
+[Stream audit and selected callback](r20c2/) combine two unchanged ABI-compatible streaming operations. [Measured report](research/R20-C2.md): 520 matched launches against scalar and explicitly SIMD C, 60 memory observations, exhaustive and forced-fallback verification. R20-C milestone complete in lab; physical Ubuntu and broader [GOAL.md](GOAL.md) gates remain open.
 
 ## R15 · Native performance profiling
 
