@@ -1,5 +1,9 @@
 # Research profile
 
+## R22-E · Independent native framed-data transfer
+
+[Report](research/R22-E.md) · [Protocol and native apps](r22e/). Exact binary stdin-to-stdout transfer up to 1 MiB with typed length/hash receipt and immutable self-loading SDK. 11 boundary pairs and 29 malformed wire checks per build, 6 cross-build pairs, 8 concurrent process-isolated sessions. 240 matched three-way groups; native wins all eight wall and CPU medians vs both C variants. Same-process multiplexing next.
+
 ## R22-D2 · Standalone native vDSO bootstrap
 
 [Report](research/R22-D2.md) · [ABI and native consumers](r22d2/). Exact kernel versioned-symbol discovery from auxv, RW copy and RX seal, native bound and fallback verified including actual child slot. 75 malformed rejects, 1,000 mutated-image trials, 60 native pairs. 720 timed child launches; bound startup medians slightly slower. Independent framed-transfer application next.

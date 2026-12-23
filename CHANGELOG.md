@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added [R22-E](research/R22-E.md): independent direct-byte framed binary transfer up to 1 MiB, exact receiver output, validated receipt, 8 isolated concurrent sessions and cross-build interoperability. 240 matched three-way transaction groups: native wins all eight wall/CPU median cells vs dynamic and static C. Startup and process memory separately measured.
+
 - Added [R22-D2](research/R22-D2.md): native versioned kernel vDSO resolver and standalone SDK bootstrap, RW then RX, actual child slot and bytes verified, fallback tested. 75 malformed rejects, 1,000 mutated-image trials, 60 native pairs, 720 timed launches; bound startup slightly slower. No host dynamic linker required by native fixtures.
 
 - Added [R22-D1](research/R22-D1.md): direct-byte kernel-vDSO clock adapter, immutable optional load-time binding and raw syscall fallback; same ABI and deadline checks, 1,920 matched four-way groups, bound wins 8/8 median cells against original and C. Unbound losses retained; native standalone binder pending.

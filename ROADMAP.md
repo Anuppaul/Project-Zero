@@ -2,6 +2,10 @@
 
 [Research question](RESEARCH.md) · [Protocol](METHODOLOGY.md) · [Evidence](experiments/PZ-001.md)
 
+## R22-E · Independent native framed-transfer app — lab verified
+
+[Report](research/R22-E.md) · [Native client/server](r22e/). Arbitrary binary data up to 1 MiB, exact EOF and receipt, 8 concurrent process-isolated sessions, 6 cross-build interoperability pairs. 240 matched three-way groups, 1,440 child launches; native wins all eight wall/CPU medians vs both C variants. Next R22-F: bounded same-process nonblocking progress/session engine with independent deadlines and backpressure, matched C and process-per-session comparison. Prior physical and transport gates open.
+
 ## R22-D2 · Standalone native SDK bootstrap — lab verified
 
 [Report](research/R22-D2.md) · [Resolver and native consumers](r22d2/). Kernel auxv and versioned ELF symbol resolution, one-page RX SDK mapping, verified bound/automatic/fallback. 75 malformed resolver rejects, 1,000 mutated-image trials and 60 successful pairs; 720 timed launches with small bound startup disadvantage. Next R22-E: independent framed-transfer native application, multiple isolated sessions, larger payloads, exact malformed/deadline behavior and matched conventional comparison. Prior physical and transport gates open.

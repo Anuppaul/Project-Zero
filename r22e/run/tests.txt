@@ -1,0 +1,10 @@
+both native ELF images embed identical frozen R22-D2 bootstrap
+native 11 boundary pairs; 2 independent valid wire cases; 29 malformed wire cases; 7 invalid descriptor/arg; oversized source and 2 local I/O failures rejected
+native 3 deadline cases 1.015713 1.021584 1.018702
+dynamic 11 boundary pairs; 2 independent valid wire cases; 29 malformed wire cases; 7 invalid descriptor/arg; oversized source and 2 local I/O failures rejected
+dynamic 3 deadline cases 1.01546 1.02151 1.020851
+static 11 boundary pairs; 2 independent valid wire cases; 29 malformed wire cases; 7 invalid descriptor/arg; oversized source and 2 local I/O failures rejected
+static 3 deadline cases 1.015233 1.017828 1.01888
+6 mixed-build cross-pairs passed
+2 native required-bound and forced-fallback pairs passed
+8 concurrent independent native transfers and 1 isolated malformed peer passed

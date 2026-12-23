@@ -1,0 +1,41 @@
+r22d2/ABI.md: OK
+r22d2/PLAN.md: OK
+r22d2/README.md: OK
+r22d2/bench.py: OK
+r22d2/bootstrap.bin: OK
+r22d2/bootstrap.hex: OK
+r22d2/bootstrap.map: OK
+r22d2/fixture_test.py: OK
+r22d2/fixtures.py: OK
+r22d2/reader: OK
+r22d2/reader.hex: OK
+r22d2/resolver.bin: OK
+r22d2/resolver.hex: OK
+r22d2/resolver.map: OK
+r22d2/resolver.py: OK
+r22d2/run/elf.txt: OK
+r22d2/run/environment.txt: OK
+r22d2/run/prior-regression.txt: OK
+r22d2/run/samples.csv: OK
+r22d2/run/summary.csv: OK
+r22d2/run/tests.txt: OK
+r22d2/test.py: OK
+r22d2/verify.sh: OK
+r22d2/writer: OK
+r22d2/writer.hex: OK
+1866 e81110a925f63efff87645e4c03bcc8603e70b055c3584b76b5df89984a8814c
+bootstrap 4213 e54586d1b226b13686410f78d37337c9e2a77d41fb7f3580a746b3eb8b0b4114
+writer 4719 fcf882262f7b9d9404b15f29bcca8755478f9cb8b9a444c8fd6fa11914aaf7b3
+reader 4719 44735937e19eebb7c232daf7fca49044f5bf8376bf02ecdac146c881595980ff
+kernel symbol resolved exactly against independent versioned dlvsym oracle
+1 positive and 9 negative auxv cases
+75 explicit malformed/truncated resolver cases rejected (5 at inaccessible page edge)
+1000 bounded mutated-image trials completed (nonzero results not executed)
+b live child SDK identical except slot, RX mapping, no RWX, slot verified
+f live child SDK identical except slot, RX mapping, no RWX, slot verified
+auto live child SDK identical except slot, RX mapping, no RWX, slot verified
+exact embedded bootstrap: absent vDSO auto fallback, required-bound rejection, present auto and forced fallback, invalid mode rejected
+b 20 successful pairs, 2 malformed counterparts, deadline 1.017496 s
+f 20 successful pairs, 2 malformed counterparts, deadline 1.018406 s
+auto 20 successful pairs, 2 malformed counterparts, deadline 1.017731 s
+5 malformed invocation rejections

@@ -9,6 +9,17 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**[R22-E · Independent native framed-data transfer](research/R22-E.md)** · [Native apps and protocol](r22e/) · [Raw benchmark](r22e/run/summary.csv)
+
+| Repeat 2, 1 MiB | Native | Dynamic C | Static C |
+|---|---:|---:|---:|
+| Process-pair wall | 6.154 ms | 7.779 ms | 7.021 ms |
+| Launch-inclusive goodput | 162.501 MiB/s | 128.547 MiB/s | 142.436 MiB/s |
+| Child CPU | 5.758 ms | 7.393 ms | 6.610 ms |
+| Server RSS/PSS | 1052/1048 KiB | 1588/1155 KiB | 1628/1620 KiB |
+
+Arbitrary binary input, exact receiver output, verified length/hash receipt, 8 isolated concurrent native sessions, 6 native/C interoperable cross-pairs; 240 matched three-way transaction groups. Native wins all eight wall/CPU medians against both C variants. No production or physical hardware claim.
+
 **[R22-D2 · Standalone native network SDK bootstrap](research/R22-D2.md)** · [Native resolver and ELF consumers](r22d2/) · [Tests](r22d2/run/tests.txt)
 
 | Artifact | Bytes |
