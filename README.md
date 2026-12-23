@@ -9,6 +9,31 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**R15 · Native performance profiling** [Study](research/R15.md) · [Native probes](r15/) · [Sparse measurements](r15/run/summary.csv) · [40-process pilot](r15/load/summary.csv)
+
+[![R15 main-thread CPU per live interval](r15/scopes.svg)](research/R15.md)
+
+| Three paired trials · sparse process population | R13 Apps | R14 Apps | R13 Processor | R14 Processor |
+|---|---:|---:|---:|---:|
+| Median unchanged process CPU (one core) | 0.333% | 0.303% | 0.667% | 0.606% |
+| Mean main-thread CPU / live interval | 3.664 ms | 2.835 ms | 4.660 ms | 5.235 ms |
+| Sampling tick CPU / live interval | 1.310 ms | 0.819 ms | 0.842 ms | 1.187 ms |
+| Between-tick CPU share | 64.23% | 71.11% | 81.94% | 77.33% |
+
+Separate 40-sleeper pilot (one pair): Apps process refresh grew from 0.346 to 1.086 ms in R13 and from 0.185 to 1.064 ms in R14. The between-tick residual still dominated. R15 is profiling, not a faster production build. These are short Debian/Xvfb measurements, not a verified Ubuntu desktop target or exclusive GTK/rendering attribution.
+
+<details>
+<summary>Reproduction and evidence · 92 live intervals, 16 control windows</summary>
+
+- [Direct machine-byte probes and reproduction](r15/README.md)
+- [Scope definition, disjoint timings and overlapping callbacks](research/R15.md)
+- Sparse population: [raw intervals](r15/run/frames.csv) · [controls](r15/run/controls.csv) · [environment](r15/run/environment.txt)
+- Fixture population: [raw intervals](r15/load/frames.csv) · [controls](r15/load/controls.csv) · [environment](r15/load/environment.txt)
+- [Calibration](r15/calibration.csv) · [Validation](r15/validation.txt) · [Hashes](r15/SHA256SUMS)
+- [R13 capture](r15/evidence/r13-processor.png) · [R14 capture](r15/evidence/r14-processor.png)
+
+</details>
+
 **R14 · Native event-driven runtime** [Experimental build](r14/) · [Study](research/R14.md) · [Event trace](r14/run/events.csv)
 
 | Active Apps · six pairs | R13 | R14 |
@@ -182,6 +207,7 @@ The command-line checks use the same installed libraries as the GUI.
 | [R8](#r8) | Can an existing AI reuse native components? | Two board variants, local SDK test and three-way comparison. |
 | [R9](#r9) | Can the runtime leave the board behind? | Two CLI and two GTK applications share a 4 KiB core. |
 | [R10](#r10) | Can local address resolution shorten AI output? | Three byte-identical comparisons with 5.0–72.4% fewer stored tokens. |
+| [R15](research/R15.md) | Where is native GUI CPU spent? | Native thread CPU probes, unchanged controls, sparse and fixed-population trials. |
 | [R11](#r11) | How much does a live native GUI cost? | Shared components, nine views, SQLite persistence and measured CPU and RAM. |
 
 R1 and R2 are navigation labels for the original PZ-001 and PZ-002 studies. **PZ3 is an application. R3 is the benchmark engine.** No general hosted-model speed or cost advantage has been demonstrated.

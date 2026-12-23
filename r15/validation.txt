@@ -1,0 +1,8 @@
+Byte reconstruction of R13 and R14 baselines and both native probe ELFs: PASS
+Five 10,000-pair native clock calibration runs: PASS
+r13: live process scan, search interaction, Processor draw, pause/resume, save/export, fatal GTK warnings PASS
+r14: live process scan, search interaction, Processor draw, pause/resume, save/export, fatal GTK warnings PASS
+Initial GUI observer sequence did not observe a Processor draw after switching through search. The observer was revised to test Processor first, then process/search; both exact same probe ELFs passed the complete revised interaction test. No production or instrumented executable was changed in response.
+Sparse-process benchmark: 72 recorded live intervals, 12 control windows; scope arithmetic and expected scan/draw behavior PASS.
+Fixed-population pilot: 20 recorded live intervals, 4 control windows, 45 per-process and 13 group updates invoked on every Apps interval: PASS
+Regenerate both trial and summary CSVs and the chart byte-for-byte: PASS

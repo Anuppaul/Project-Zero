@@ -2,6 +2,17 @@
 
 [Research question](RESEARCH.md) · [Protocol](METHODOLOGY.md) · [Evidence](experiments/PZ-001.md)
 
+## R15 · Native performance profiling
+
+[Measured](research/R15.md) the sampling and between-tick main-thread CPU scopes for Apps and Processor before changing production code. Added a separate fixed 40-process fixture. The between-tick residual dominates the observed test workload; exclusive GTK and compositor cost are not yet established.
+
+## R16 · Native UI invalidation and event-loop optimization — planned
+
+- Instrument event-loop and redraw/resize scheduling, property-change counts and actual repaint work.
+- Coalesce redundant work while preserving one-second live sampling, graph history, search, pause/resume and snapshots.
+- Compare unchanged R13, R14 and the new build with longer paired windows, multiple process populations, sustained typing and process churn; measure desktop/compositor CPU independently on Ubuntu 26.04.
+- Target active CPU below 1% and visible window below 500 ms without regressions. Retain negative results.
+
 ## R14 · Native event-driven runtime
 
 [Measured](research/R14.md) live refresh, paused search and active CPU. Keep R13 as the performance baseline. The next experiment should separate data collection from GTK update costs and benchmark sustained typing and process churn on Ubuntu hardware. The 1% active CPU target remains open.

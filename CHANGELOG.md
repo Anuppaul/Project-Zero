@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added [R15 native performance profiling](research/R15.md): sixteen direct-byte thread CPU scopes, five native clock calibration runs, two independent reproducible probe ELFs, 92 valid live intervals and 16 unchanged control windows across sparse and 40-sleeper workloads. Added raw CSVs, chart, GUI validation and screenshots. No production optimization or Ubuntu desktop performance claim.
+
 - Added experimental [R14](r14/) with native timer cancellation, coalesced dispatch, on-demand search models, icon cache invalidation, a short procfs reader and [two paired series](research/R14.md). R13 remains available. The final series showed higher median CPU and startup latency.
 
 - Added [R13](r13/), a direct-byte Resources build with one-time secondary page construction. [Paired results](research/R13.md) show a 444.79 ms median visible window and 2.937% median CPU. Included separate timing probes, layout checks and shortcut tests.

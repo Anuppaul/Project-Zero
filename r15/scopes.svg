@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="328" viewBox="0 0 900 328" role="img" aria-labelledby="title desc">
+<title id="title">R15 — main-thread CPU per live interval</title>
+<desc id="desc">Stacked bars showing measured sampling tick and between-tick CPU in milliseconds across Apps and Processor views. Small Debian Xvfb test, three pairs.</desc>
+<rect width="900" height="328" rx="14" fill="#ffffff"/>
+<g font-family="system-ui,sans-serif" fill="#202936">
+<text x="24" y="32" font-size="19" font-weight="bold">R15 · Where does main-thread CPU time go?</text>
+<text x="24" y="53" font-size="12">CPU milliseconds / live interval · three paired runs · sparse-process Xvfb lab</text>
+<text x="24" y="98" font-size="14" font-weight="600">R13 Apps</text>
+<rect x="175" y="82" width="154.63" height="24" rx="3" fill="#17803d"/>
+<rect x="329.63" y="82" width="277.68" height="24" rx="3" fill="#6d798b"/>
+<text x="613.31" y="99" font-size="13">3.664 ms</text>
+<text x="24" y="146" font-size="14" font-weight="600">R14 Apps</text>
+<rect x="175" y="130" width="96.64" height="24" rx="3" fill="#17803d"/>
+<rect x="271.64" y="130" width="237.84" height="24" rx="3" fill="#6d798b"/>
+<text x="515.49" y="147" font-size="13">2.835 ms</text>
+<text x="24" y="194" font-size="14" font-weight="600">R13 Processor</text>
+<rect x="175" y="178" width="99.32" height="24" rx="3" fill="#17803d"/>
+<rect x="274.32" y="178" width="450.58" height="24" rx="3" fill="#6d798b"/>
+<text x="730.90" y="195" font-size="13">4.660 ms</text>
+<text x="24" y="242" font-size="14" font-weight="600">R14 Processor</text>
+<rect x="175" y="226" width="140.06" height="24" rx="3" fill="#17803d"/>
+<rect x="315.06" y="226" width="477.66" height="24" rx="3" fill="#6d798b"/>
+<text x="798.72" y="243" font-size="13">5.235 ms</text>
+<rect x="175" y="284" width="14" height="14" rx="3" fill="#17803d"/><text x="197" y="296" font-size="13">Sampling tick</text>
+<rect x="349" y="284" width="14" height="14" rx="3" fill="#6d798b"/><text x="371" y="296" font-size="13">Between-tick residual (not exclusive GTK)</text>
+</g></svg>

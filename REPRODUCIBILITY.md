@@ -31,3 +31,7 @@ Expect 127 terminal cases and a passing GTK smoke test. The original paths remai
 ## Repeating the study
 
 Byte reconstruction verifies an archived artifact. Independent model generation can yield different bytes. Follow the [method](METHODOLOGY.md) and retain trial records before comparing costs.
+
+## R15 native performance profiling
+
+Use the [R15 reproduction protocol](r15/README.md) in a disposable X11 session. It reconstructs both production ELFs and both direct-byte probe ELFs, validates their interaction behavior, and measures brief control and profiling windows separately. The [raw measurements](r15/run/) and [fixture pilot](r15/load/) are retained, with their assumptions and limitations in [the report](research/R15.md).

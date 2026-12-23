@@ -1,0 +1,22 @@
+Experiment: R15 native performance profiling, sparse-process X11 lab
+Date: 2026-12-23 (Asia/Kolkata)
+Baseline revision: c305aa62eef8d36d1d66cf66224f05a6aa89dd4b
+Operating system: Debian GNU/Linux 13.7 (trixie)
+Kernel: Linux 6.18.64 x86-64
+CPU reported by procfs: AMD EPYC 9V74 80-Core Processor
+Affinity: CPUs 0-8 (9 logical vCPUs available to observer)
+glibc: 2.41 (Debian 2.41-12+deb13u6)
+GTK shared library: libgtk-3.so.0.2417.32
+SQLite shared library: libsqlite3.so.0.8.6
+Proc stat clock ticks per second: 100
+Display: Xvfb 1400x1050x24, X11, no desktop compositor/window manager
+App window: 1100x800
+GSETTINGS_BACKEND=memory; LC_ALL=C.UTF-8; NO_AT_BRIDGE=1; G_DEBUG=fatal-warnings
+Isolated temporary HOME and XDG_DATA_HOME
+Very small PID population in this container (process scan visible row counts are in frames.csv).
+No sysfs mount; hardware telemetry is not representative of a physical desktop.
+No perf availability. ptrace denied by host; no syscall-by-syscall attribution.
+No parallel app instances. External CPU does not include Xvfb or benchmark observer.
+Three paired trials; 6 live intervals per page, 4 initial/transition records discarded in profiling.
+Control windows: 6 seconds (R13) and 6.6 seconds (R14), rates normalized by actual wall time.
+Sequence alternates the four control/instrumented launches between pairs. Apps then Processor in every launch.

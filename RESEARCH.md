@@ -1,5 +1,16 @@
 # Research profile
 
+## R15 · Native performance profiling
+
+[Study](research/R15.md) · [Native probes](r15/) · [Sparse series](r15/run/summary.csv) · [40-sleeper pilot](r15/load/summary.csv)
+
+| Main-thread CPU share outside the live tick | Apps | Processor |
+|---|---:|---:|
+| R13 | 64.23% | 81.94% |
+| R14 | 71.11% | 77.33% |
+
+92 live intervals and 16 whole-process controls across the two separately reported series. Forty additional sleeping processes increased the process refresh cost, yet the between-tick residual remained the largest Apps category. It is not exclusively GTK or rendering. The original ELFs remain unchanged, and R15 does not establish the physical Ubuntu desktop CPU target.
+
 ## R14 · Native event-driven runtime
 
 [Study](research/R14.md) · [Implementation](r14/) · [CPU trials](r14/run/summary.csv) · [Refresh and pause trace](r14/run/events.csv)
