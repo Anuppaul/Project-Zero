@@ -1,5 +1,9 @@
 # Research profile
 
+## R22-H · Integrated native networking SDK
+
+[Report](research/R22-H.md) · [Artifacts](r22h/) · [Catalog](r22h/catalog.json). A 6,335-byte immutable v1.0 network catalog integrates three exact frozen public components and five exports, with a 267-byte strict native resolver and 7,999-byte independent static exchange ELF. 815 native metadata/argument rejects, 18 offline integrity negatives, 20 independent resolved-engine checks, 36 native full exchanges; 270 timed launches and 15 live memory observations. Both public engines share one sealed 4 KiB SDK page; no shared user libraries. Prior regressions passed. Metadata-only resolver is not code authenticity or external package loader.
+
 ## R22-G1 · Bounded private native send optimization
 
 [Report](research/R22-G1.md) · [Artifacts](r22g1/) · [Raw measurements](r22g1/run/transactions.csv). Selected 6,347-byte private 64 KiB send client; original public 4 KiB ABI unchanged. Two repeats of six-way comparison, 1,008 batches; 16 × 1 MiB repeat 2 wall 58.629 → 42.902 ms (26.83% lower), throughput 272.901 → 372.946 MiB/s (36.66% higher). All five large/mixed cells in both repeats beat frozen and R22-E; all 14 wall/CPU medians beat both C clients. Tiny-cell losses retained; ptrace profiling blocked; native interoperability and partial send/EAGAIN verified.

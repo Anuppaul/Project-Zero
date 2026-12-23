@@ -9,6 +9,14 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**[R22-H · Integrated native networking SDK](research/R22-H.md)** · [Artifacts and ABI](r22h/) · [Catalog](r22h/catalog.json)
+
+| Native catalog | Resolver | Integrated exchange ELF |
+|---:|---:|---:|
+| 6,335 B (3 components, 5 exports) | 267 B | 7,999 B |
+
+A 6,335-byte immutable v1.0 network catalog integrates three exact frozen public components and five exports, with a 267-byte strict native resolver and 7,999-byte independent static exchange ELF. 815 native metadata/argument rejects, 18 offline integrity negatives, 20 independent resolved-engine checks, 36 native full exchanges; 270 timed launches and 15 live memory observations. Both public engines share one sealed 4 KiB SDK page; no shared user libraries. Prior regressions passed. Metadata-only resolver is not code authenticity or external package loader.
+
 **[R22-G1 · Private native client optimization](research/R22-G1.md)** · [Executable and candidates](r22g1/) · [Benchmark](r22g1/run/summary.csv)
 
 | Repeat 2, 16 × 1 MiB | Frozen 4 KiB | Selected 64 KiB | Native processes |

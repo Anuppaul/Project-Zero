@@ -2,9 +2,13 @@
 
 [Research question](RESEARCH.md) · [Protocol](METHODOLOGY.md) · [Evidence](experiments/PZ-001.md)
 
-## R22-H · Integrated network SDK compatibility harness — next
+## R22-I · Native external SDK package loader — next
 
-Integrate receiver and client components in a versioned SDK catalog; independent native integration fixture and ABI/negative/regression checks. Leave unresolved profiling and physical security/durability gates open.
+Bounded file read, pinned digest plus strict catalog version verification, immutable RX mapping, independent consumer and negative tamper/truncation/version/mapping tests. Pinned integrity is not signature trust; retain physical/security/durability and prior profile gates.
+
+## R22-H · Integrated network SDK compatibility harness — lab verified
+
+[Report](research/R22-H.md) · [Implementation](r22h/). A 6,335-byte immutable v1.0 network catalog integrates three exact frozen public components and five exports, with a 267-byte strict native resolver and 7,999-byte independent static exchange ELF. 815 native metadata/argument rejects, 18 offline integrity negatives, 20 independent resolved-engine checks, 36 native full exchanges; 270 timed launches and 15 live memory observations. Both public engines share one sealed 4 KiB SDK page; no shared user libraries. Prior regressions passed. Metadata-only resolver is not code authenticity or external package loader.
 
 ## R22-G1 · Large-stream client optimization — lab verified
 
