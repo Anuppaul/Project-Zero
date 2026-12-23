@@ -2,9 +2,15 @@
 
 [Research question](RESEARCH.md) · [Protocol](METHODOLOGY.md) · [Evidence](experiments/PZ-001.md)
 
-## R22-Q · Authenticated independent anchor transport — next
+## R22-R · Authenticated native cache and consumers — next
 
-Define deployment-bound and nonce-bound authenticated responses, atomic compare-and-advance, uncertain acknowledgement recovery, replay and reconnect checks. Real TPM/administrative isolation remains distinct.
+Integrate fresh authority responses into native cache activation/recovery and independent consumer verification; test old cache restore, uncertain ACK/reconnect and unavailable authority.
+
+## R22-Q · Authenticated independent anchor transport — lab verified
+
+[Report](research/R22-Q.md) · [Reproduce](r22q/)
+
+8,368-byte native client and 12,472-byte authority worker; deployment-bound signed tickets and nonce-bound signed responses, atomic compare-and-advance and fresh-query recovery. 4,431 assertions; 865 malformed requests and 1,114 mutated responses rejected. 180 native socketpair transactions/360 launches, five-second deadline verified. Public test keys, no remote service or native cache integration yet.
 
 ## R22-P · Independent lab anchor and recovery — lab verified
 

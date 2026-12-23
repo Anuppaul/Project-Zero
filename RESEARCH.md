@@ -1,5 +1,11 @@
 # Research profile
 
+## R22-Q · Authenticated anchor transport
+
+[Report](research/R22-Q.md) · [Reproduce](r22q/)
+
+8,368-byte native client and 12,472-byte authority worker; deployment-bound signed tickets and nonce-bound signed responses, atomic compare-and-advance and fresh-query recovery. 4,431 assertions; 865 malformed requests and 1,114 mutated responses rejected. 180 native socketpair transactions/360 launches, five-second deadline verified. Public test keys, no remote service or native cache integration yet.
+
 ## R22-P · Independent lab anchor and recovery
 
 [Report](research/R22-P.md) · [Reproduce](r22p/)

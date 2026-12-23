@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added [R22-Q authenticated anchor transport](research/R22-Q.md) · [Reproduce](r22q/). 8,368-byte native client and 12,472-byte authority worker; deployment-bound signed tickets and nonce-bound signed responses, atomic compare-and-advance and fresh-query recovery. 4,431 assertions; 865 malformed requests and 1,114 mutated responses rejected. 180 native socketpair transactions/360 launches, five-second deadline verified. Public test keys, no remote service or native cache integration yet.
+
 - Added [R22-P independent lab anchor](research/R22-P.md) · [Reproduce](r22p/). 8,368-byte native manager and both consumers use a separately trusted authoritative anchor with cache recovery. 10,200 assertions including 2,229 mutated caches rejected by both consumers and 15 kill checkpoints; full cache restore rejected against unchanged anchor. 180 matched launches, four of six wall/CPU medians slower. Both-state restore still replayable; TPM unavailable.
 
 - Added [R22-O signed transition counter](research/R22-O.md) · [Reproduce](r22o/). 8,368-byte native manager and two native consumers; signed monotonic transition ticket persisted atomically with the release. 16,436 assertions including 2,245 malformed records rejected in four contexts; stale/skip/overflow denied and explicit rollback advances sequence. All six wall/CPU medians slower in 180 matched launches. Full trusted-state restoration still permits replay; independent anchor remains open.
