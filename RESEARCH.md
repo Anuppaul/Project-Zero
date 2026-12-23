@@ -1,5 +1,11 @@
 # Research profile
 
+## R23-E · Immutable signed-release admission
+
+[Report](research/R23-E.md) · [Reproduce](r23e/)
+
+Two 4,272-byte byte-authored native ELFs admit and independently consume a sealed 59,326-byte signed record via SCM_RIGHTS; a separate test-only probe stops after verification. 3,577 assertions per run, 7,154 across two runs; 2,048 envelope and 973 sampled payload mutations rejected without FD per run, 12 controlled source substitutions retained originals, 2 killed producers delivered no FD. 120 matched D/admit/chain triples: wall medians 1.410/1.326, 1.453/1.473, 2.882/2.904 ms respectively. Existing lab key/libsodium, 2,596,384 B installed library files; no production signing, atomic staging or install.
+
 ## R23-D · Signed laboratory SDK release envelope
 
 [Report](research/R23-D.md) · [Reproduce](r23d/)

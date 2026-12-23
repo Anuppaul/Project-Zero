@@ -1,0 +1,26 @@
+verify-release: OK
+verify-release.bin: OK
+verify-release.hex: OK
+verify-release.bin.hex: OK
+release.envelope: OK
+layout.py: OK
+oracle.py: OK
+test.py: OK
+verify.sh: OK
+verify-release.bin 1502
+verify-release 4272
+valid 1
+envelope bit flips 2048
+payload mutations 973
+boundary truncation 19
+truncations 260
+extensions 4
+re-signed changed header 12
+re-signed matching altered payload 1
+wrong key supplied 1
+wrong signer pinned header 1
+reordered artifacts 1
+duplicate artifact 1
+fragmented input 4
+closed stdin 1
+TOTAL 3327 native assertions

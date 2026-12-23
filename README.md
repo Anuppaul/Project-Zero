@@ -9,6 +9,10 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**[R23-E immutable signed-release admission](research/R23-E.md) · [Reproduce](r23e/)**
+
+Two 4,272-byte byte-authored native ELFs admit and independently consume a sealed 59,326-byte signed record via SCM_RIGHTS; a separate test-only probe stops after verification. 3,577 assertions per run, 7,154 across two runs; 2,048 envelope and 973 sampled payload mutations rejected without FD per run, 12 controlled source substitutions retained originals, 2 killed producers delivered no FD. 120 matched D/admit/chain triples: wall medians 1.410/1.326, 1.453/1.473, 2.882/2.904 ms respectively. Existing lab key/libsodium, 2,596,384 B installed library files; no production signing, atomic staging or install.
+
 **[R23-D signed laboratory SDK release envelope](research/R23-D.md) · [Reproduce](r23d/)**
 
 4,272-byte byte-authored native verifier approves one exact 59,326-byte release record using pinned lab Ed25519 key and four SHA-256 identities (catalog, archive, profile verifier, launcher). 3,327 assertions per run; 6,654 across two runs, including 2,048 envelope bit flips and 973 sampled payload mutations per run. 120 matched native/Python fresh process pairs: wall medians 1.704/1.654 vs 61.236/60.022 ms including interpreter startup. Reuses libsodium and R22-I SHA; 2,596,384 B installed shared-library files. Public test key only; no production signing, atomic install or use-after-verify guarantee.

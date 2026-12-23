@@ -2,9 +2,15 @@
 
 [Research question](RESEARCH.md) · [Protocol](METHODOLOGY.md) · [Evidence](experiments/PZ-001.md)
 
-## R23-E · Bind signed release admission to immutable snapshots — next
+## R23-F · Authenticated archive private staging — next
 
-Verify and retain the exact signed release record artifacts for subsequent intake without reopening mutable paths. Test post-verification mutation and failure paths; preserve existing R23-A/B/C pins and production gates.
+Integrate R23-E sealed archive intake into a private staging directory using the existing audited extraction helper without reopening mutable release inputs. Verify staged catalog and tools, test failure cleanup before activation, retain production and physical acceptance gates.
+
+## R23-E · Immutable signed-release admission — verified
+
+[Report](research/R23-E.md) · [Reproduce](r23e/)
+
+Two 4,272-byte byte-authored native ELFs admit and independently consume a sealed 59,326-byte signed record via SCM_RIGHTS; a separate test-only probe stops after verification. 3,577 assertions per run, 7,154 across two runs; 2,048 envelope and 973 sampled payload mutations rejected without FD per run, 12 controlled source substitutions retained originals, 2 killed producers delivered no FD. 120 matched D/admit/chain triples: wall medians 1.410/1.326, 1.453/1.473, 2.882/2.904 ms respectively. Existing lab key/libsodium, 2,596,384 B installed library files; no production signing, atomic staging or install.
 
 ## R23-D · Signed laboratory SDK release envelope — verified
 
