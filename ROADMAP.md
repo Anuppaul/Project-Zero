@@ -14,9 +14,13 @@
 
 [Controlled study](research/R17.md) covers three populations, three builds, all views and separate interactive phases. R16 typing reached 8.426% CPU in the observed phase. Repeat using the [desktop runner](r17/README.md) on Ubuntu 26.04 with a real compositor, retaining application, display server and compositor CPU separately where accessible.
 
-## R18 · Search performance — proposed
+## R18 · Native search scheduling — lab complete
 
-Measure input-to-result latency and callback counts under sustained typing, filter clearing and process turnover. Preserve case-insensitive results, frozen search and live refresh. Test longer paired windows before attributing the typing cost to any single GTK operation.
+[Paired results](research/R18.md) show lower typing CPU with an observable latency cost. Keep R16 available. The 1% target and physical desktop validation remain open.
+
+## R19 · Search and process turnover profiling
+
+Measure per-filter costs and model updates independently. Compare immediate clear and selective filtering against R16 and R18 with slow and fast typing, including simultaneous PID turnover. Retain the one-second live sampler and check result membership, paint latency and focus behavior. See [master goal](GOAL.md).
 
 ## R14 · Native event-driven runtime
 

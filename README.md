@@ -9,6 +9,19 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**R18 · Native search scheduling** [Study](research/R18.md) · [Reproduce](r18/) · [Raw pairs](r18/run/paired.csv) · [Project goal](GOAL.md)
+
+[![CPU across four paired typing runs](r18/run/typing.svg)](research/R18.md)
+
+| 256 idle workers · Debian/Xvfb | R16 | R18 |
+|---|---:|---:|
+| Typing CPU | 9.356% | 3.999% |
+| Churn CPU | 1.214% | 1.256% |
+| Typing PSS | 24.07 MiB | 24.03 MiB |
+| Visible startup | 114.40 ms | 117.99 ms |
+
+Four launches per build. Search used less CPU in all four pairs, with a longer wait for settled results. Both median workloads remain above 1% CPU.
+
 **R17 · Real desktop workload scaling** [Study](research/R17.md) · [Native worker and clock reader](r17/) · [Raw data](r17/run/)
 
 [![R17 CPU scaling and memory](r17/run/scaling.svg)](research/R17.md)

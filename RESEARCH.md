@@ -1,5 +1,11 @@
 # Research profile
 
+## R18 · Native search scheduling
+
+[Paper](research/R18.md) · [Native bytes](r18/events.z) · [Results](r18/run/summary.txt)
+
+Four paired trials found a 57.3% drop in median typing CPU with 256 idle workers. The new schedule delays settled results. Churn and typing remain above the 1% goal in the medians.
+
 ## R17 · Real desktop workload scaling
 
 [Research report](research/R17.md) · [Reproduction](r17/) · [Scaling medians](r17/run/summary.csv) · [Interaction CPU and RAM](r17/run/interaction.csv)
