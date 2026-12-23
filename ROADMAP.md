@@ -14,6 +14,10 @@
 
 [Native SSE2 component and report](research/R20-C1.md) preserve the R20 v1 context, scalar tail and libc-only SDK. All 48 nonempty matched triples favored C1 over both R20-B and the existing scalar C comparison; the measured random-input median reduction versus B was 80.4%. Exhaustive masks, byte lanes, guarded lengths, split sequences and extended ABI fixture passed. Physical Ubuntu and production gates remain open.
 
+## R20-C3 · Statistics SIMD follow-up — lab verified
+
+[Paired AVX2 classifier and larger opt-in reader](research/R20-C3.md) target C2 text and single-word gaps. Direct kernel and larger-input speed improvements measured; small wall-time advantages are inconclusive, and newer AVX2 C still wins small-input wall comparisons. Preserve v1 ABI and portable fallback.
+
 ## R20-C2 · Independent streaming consumer and optional POPCNT — lab verified
 
 [Stream audit and selected callback](r20c2/) combine two unchanged ABI-compatible streaming operations. [Measured report](research/R20-C2.md): 520 matched launches against scalar and explicitly SIMD C, 60 memory observations, exhaustive and forced-fallback verification. R20-C milestone complete in lab; physical Ubuntu and broader [GOAL.md](GOAL.md) gates remain open.

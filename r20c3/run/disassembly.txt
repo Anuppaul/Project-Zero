@@ -1,0 +1,130 @@
+
+r20c3/stats:     file format binary
+
+
+Disassembly of section .data:
+
+00000000000011c9 <.data+0x11c9>:
+    11c9:	53                   	push   %rbx
+    11ca:	31 c0                	xor    %eax,%eax
+    11cc:	0f a2                	cpuid
+    11ce:	83 f8 07             	cmp    $0x7,%eax
+    11d1:	0f 82 48 00 00 00    	jb     0x121f
+    11d7:	b8 01 00 00 00       	mov    $0x1,%eax
+    11dc:	0f a2                	cpuid
+    11de:	81 e1 00 00 80 18    	and    $0x18800000,%ecx
+    11e4:	81 f9 00 00 80 18    	cmp    $0x18800000,%ecx
+    11ea:	0f 85 2f 00 00 00    	jne    0x121f
+    11f0:	31 c9                	xor    %ecx,%ecx
+    11f2:	0f 01 d0             	xgetbv
+    11f5:	83 e0 06             	and    $0x6,%eax
+    11f8:	83 f8 06             	cmp    $0x6,%eax
+    11fb:	0f 85 1e 00 00 00    	jne    0x121f
+    1201:	b8 07 00 00 00       	mov    $0x7,%eax
+    1206:	31 c9                	xor    %ecx,%ecx
+    1208:	0f a2                	cpuid
+    120a:	f7 c3 20 00 00 00    	test   $0x20,%ebx
+    1210:	0f 84 09 00 00 00    	je     0x121f
+    1216:	5b                   	pop    %rbx
+    1217:	48 8d 05 c2 00 00 00 	lea    0xc2(%rip),%rax        # 0x12e0
+    121e:	c3                   	ret
+    121f:	5b                   	pop    %rbx
+    1220:	e9 b3 fe ff ff       	jmp    0x10d8
+    1225:	48 83 fe 20          	cmp    $0x20,%rsi
+    1229:	0f 82 cd fe ff ff    	jb     0x10fc
+    122f:	48 01 32             	add    %rsi,(%rdx)
+    1232:	45 31 c0             	xor    %r8d,%r8d
+    1235:	45 31 c9             	xor    %r9d,%r9d
+    1238:	44 0f b6 52 18       	movzbl 0x18(%rdx),%r10d
+    123d:	41 83 f2 01          	xor    $0x1,%r10d
+    1241:	c5 fe 6f 25 77 00 00 	vmovdqu 0x77(%rip),%ymm4        # 0x12c0
+    1248:	00 
+    1249:	b8 0a 0a 0a 0a       	mov    $0xa0a0a0a,%eax
+    124e:	66 0f 6e e8          	movd   %eax,%xmm5
+    1252:	c4 e2 7d 58 ed       	vpbroadcastd %xmm5,%ymm5
+    1257:	c5 fe 6f 07          	vmovdqu (%rdi),%ymm0
+    125b:	c5 fd 74 cd          	vpcmpeqb %ymm5,%ymm0,%ymm1
+    125f:	c5 fd d7 c1          	vpmovmskb %ymm1,%eax
+    1263:	f3 0f b8 c0          	popcnt %eax,%eax
+    1267:	49 01 c0             	add    %rax,%r8
+    126a:	c4 e2 5d 00 c8       	vpshufb %ymm0,%ymm4,%ymm1
+    126f:	c5 f5 74 c8          	vpcmpeqb %ymm0,%ymm1,%ymm1
+    1273:	c5 fd d7 c1          	vpmovmskb %ymm1,%eax
+    1277:	41 89 c3             	mov    %eax,%r11d
+    127a:	d1 e0                	shl    $1,%eax
+    127c:	44 09 d0             	or     %r10d,%eax
+    127f:	45 89 da             	mov    %r11d,%r10d
+    1282:	41 c1 ea 1f          	shr    $0x1f,%r10d
+    1286:	41 f7 d3             	not    %r11d
+    1289:	44 21 d8             	and    %r11d,%eax
+    128c:	f3 0f b8 c0          	popcnt %eax,%eax
+    1290:	49 01 c1             	add    %rax,%r9
+    1293:	48 83 c7 20          	add    $0x20,%rdi
+    1297:	48 83 ee 20          	sub    $0x20,%rsi
+    129b:	48 83 fe 20          	cmp    $0x20,%rsi
+    129f:	0f 83 b2 ff ff ff    	jae    0x1257
+    12a5:	4c 01 42 08          	add    %r8,0x8(%rdx)
+    12a9:	4c 01 4a 10          	add    %r9,0x10(%rdx)
+    12ad:	41 83 f2 01          	xor    $0x1,%r10d
+    12b1:	44 88 52 18          	mov    %r10b,0x18(%rdx)
+    12b5:	48 29 32             	sub    %rsi,(%rdx)
+    12b8:	c5 f8 77             	vzeroupper
+    12bb:	e9 3c fe ff ff       	jmp    0x10fc
+    12c0:	20 80 80 80 80 80    	and    %al,-0x7f7f7f80(%rax)
+    12c6:	80 80 80 09 0a 0b 0c 	addb   $0xc,0xb0a0980(%rax)
+    12cd:	0d 80 80 20 80       	or     $0x80208080,%eax
+    12d2:	80 80 80 80 80 80 80 	addb   $0x80,-0x7f7f7f80(%rax)
+    12d9:	09 0a                	or     %ecx,(%rdx)
+    12db:	0b 0c 0d 80 80 48 83 	or     -0x7cb77f80(,%rcx,1),%ecx
+    12e2:	fe 40 0f             	incb   0xf(%rax)
+    12e5:	82                   	(bad)
+    12e6:	3b ff                	cmp    %edi,%edi
+    12e8:	ff                   	(bad)
+    12e9:	ff 48 01             	decl   0x1(%rax)
+    12ec:	32 45 31             	xor    0x31(%rbp),%al
+    12ef:	c0 45 31 c9          	rolb   $0xc9,0x31(%rbp)
+    12f3:	44 0f b6 52 18       	movzbl 0x18(%rdx),%r10d
+    12f8:	41 83 f2 01          	xor    $0x1,%r10d
+    12fc:	c5 fe 6f 25 bc ff ff 	vmovdqu -0x44(%rip),%ymm4        # 0x12c0
+    1303:	ff 
+    1304:	b8 0a 0a 0a 0a       	mov    $0xa0a0a0a,%eax
+    1309:	66 0f 6e e8          	movd   %eax,%xmm5
+    130d:	c4 e2 7d 58 ed       	vpbroadcastd %xmm5,%ymm5
+    1312:	c5 fe 6f 07          	vmovdqu (%rdi),%ymm0
+    1316:	c5 fe 6f 5f 20       	vmovdqu 0x20(%rdi),%ymm3
+    131b:	c5 fd 74 cd          	vpcmpeqb %ymm5,%ymm0,%ymm1
+    131f:	c5 e5 74 d5          	vpcmpeqb %ymm5,%ymm3,%ymm2
+    1323:	c5 fd d7 c9          	vpmovmskb %ymm1,%ecx
+    1327:	c5 fd d7 c2          	vpmovmskb %ymm2,%eax
+    132b:	48 c1 e0 20          	shl    $0x20,%rax
+    132f:	48 09 c8             	or     %rcx,%rax
+    1332:	f3 48 0f b8 c0       	popcnt %rax,%rax
+    1337:	49 01 c0             	add    %rax,%r8
+    133a:	c4 e2 5d 00 c8       	vpshufb %ymm0,%ymm4,%ymm1
+    133f:	c4 e2 5d 00 d3       	vpshufb %ymm3,%ymm4,%ymm2
+    1344:	c5 f5 74 c8          	vpcmpeqb %ymm0,%ymm1,%ymm1
+    1348:	c5 ed 74 d3          	vpcmpeqb %ymm3,%ymm2,%ymm2
+    134c:	c5 fd d7 c9          	vpmovmskb %ymm1,%ecx
+    1350:	c5 fd d7 c2          	vpmovmskb %ymm2,%eax
+    1354:	48 c1 e0 20          	shl    $0x20,%rax
+    1358:	48 09 c8             	or     %rcx,%rax
+    135b:	49 89 c3             	mov    %rax,%r11
+    135e:	48 d1 e0             	shl    $1,%rax
+    1361:	4c 09 d0             	or     %r10,%rax
+    1364:	4d 89 da             	mov    %r11,%r10
+    1367:	49 c1 ea 3f          	shr    $0x3f,%r10
+    136b:	49 f7 d3             	not    %r11
+    136e:	4c 21 d8             	and    %r11,%rax
+    1371:	f3 48 0f b8 c0       	popcnt %rax,%rax
+    1376:	49 01 c1             	add    %rax,%r9
+    1379:	48 83 c7 40          	add    $0x40,%rdi
+    137d:	48 83 ee 40          	sub    $0x40,%rsi
+    1381:	48 83 fe 40          	cmp    $0x40,%rsi
+    1385:	0f 83 87 ff ff ff    	jae    0x1312
+    138b:	4c 01 42 08          	add    %r8,0x8(%rdx)
+    138f:	4c 01 4a 10          	add    %r9,0x10(%rdx)
+    1393:	41 83 f2 01          	xor    $0x1,%r10d
+    1397:	44 88 52 18          	mov    %r10b,0x18(%rdx)
+    139b:	48 29 32             	sub    %rsi,(%rdx)
+    139e:	c5 f8 77             	vzeroupper
+    13a1:	e9 7f fe ff        	jmp    0x1225

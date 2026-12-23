@@ -9,6 +9,17 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**[R20-C3 · Paired AVX2 statistics](research/R20-C3.md)** · [Direct byte apps](r20c3/) · [2,282 raw launches](r20c3/run/samples.csv)
+
+| Median wall | Native C3 | Original SIMD C |
+|---|---:|---:|
+| Text 8 MiB | 2.632 ms | 2.657 ms |
+| Single word 8 MiB | 2.897 ms | 3.046 ms |
+| Text 64 MiB | 14.060 ms | 18.273 ms |
+| Single word 64 MiB | 16.774 ms | 21.942 ms |
+
+Small 8 MiB wall differences are inconclusive; CPU time and larger input demonstrate the improvement. Stronger equal-buffer AVX2 C wins the 8 MiB wall comparisons, while C3 wins both 64 MiB median wall comparisons. Portable fallback retained.
+
 **[R20-C2 · Native statistics and stream audit](research/R20-C2.md)** · [Apps and ABI](r20c2/) · [520 raw launches](r20c2/run/samples.csv)
 
 | 8 MiB random median | R20-C2 | Scalar C -O2 | SIMD C |

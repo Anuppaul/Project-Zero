@@ -1,5 +1,9 @@
 # Research profile
 
+## R20-C3 · Paired AVX2 masks and optional reader
+
+[Report](research/R20-C3.md) · [Native app and evidence](r20c3/). 2,282 final process launches and 640 direct kernel timings. 64 MiB text/word wall medians 23.1%/23.6% below original SIMD C; 8 MiB CPU medians improve but small wall gaps overlap. Three feature dispatch modes and preserved earlier experiments.
+
 ## R20-C2 · Selected native statistics and stream audit
 
 [Report](research/R20-C2.md) · [Direct binaries and tests](r20c2/). Optional POPCNT selected once per stream, portable C1 fallback, independent audit app sharing CRC and stats ABI. 520 matched launches and 60 memory snapshots. Random stats median 2.997 ms vs 16.017 ms scalar C and 4.251 ms SIMD C; SIMD C wins on text and single-word stats. Rejected per-chunk dispatch retained.
