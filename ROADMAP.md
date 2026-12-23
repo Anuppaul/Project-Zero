@@ -20,9 +20,9 @@
 
 ## R19 · Search and process turnover profiling
 
-[R19-A completed](research/R19.md) with native timing markers and concurrent turnover. R19-B remains open for immediate clear, selective filtering and membership checks.
+[R19-A completed](research/R19.md) with native timing markers and concurrent turnover. [R19-B](research/R19-B.md) measured selective filtering and immediate clear. Next validate column sizing, focus and real compositor response on Ubuntu 26.04.
 
-Measure per-filter costs and model updates independently. Compare immediate clear and selective filtering against R16 and R18 with slow and fast typing, including simultaneous PID turnover. Retain the one-second live sampler and check result membership, paint latency and focus behavior. See [master goal](GOAL.md).
+Retain R18 and R19-B for longer paired tests. Continue the [master goal](GOAL.md) with a reusable component ABI audit and independent application workloads.
 
 ## R14 · Native event-driven runtime
 

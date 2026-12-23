@@ -1,5 +1,9 @@
 # Research profile
 
+## R19-B · Selective filtering and immediate clear
+
+[Study](research/R19-B.md) · [Implementation and reproduction](r19b/). Lower matched CPU and latency on Xvfb. The initial regression and final measurements are both retained.
+
 ## R19-A · Search under process turnover
 
 [Study](research/R19.md) · [Raw and derived observations](r19/run/). R18 combined 16 edits into five fast or 15 slow passes. Slow CPU results were mixed.

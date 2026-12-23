@@ -9,6 +9,17 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**[R19-B · Selective filtering and immediate clear](research/R19-B.md)** · [Run Resources](r19b/) · [Raw CPU measurements](r19b/production/windows.csv)
+
+| Live turnover · Debian/Xvfb | R18 | R19-B |
+|---|---:|---:|
+| Fast typing CPU | 6.743% | 4.000% |
+| Slow typing CPU | 10.203% | 3.876% |
+| Fast clear to model completion | 112.13 ms | 2.04 ms |
+| First row-region pixel change after clear | 143.83 ms | 15.57 ms |
+
+Two CPU windows per condition and five separate display observations per build. The 1% target remains open.
+
 **[R19-A · Search under process turnover](research/R19.md)** — R18 ran 5 filter passes for 16 fast edits and 15 for 16 slower edits. [All eight measurements](r19/run/summary.csv)
 
 **R18 · Native search scheduling** [Study](research/R18.md) · [Reproduce](r18/) · [Raw pairs](r18/run/paired.csv) · [Project goal](GOAL.md)
