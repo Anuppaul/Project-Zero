@@ -1,8 +1,8 @@
 # Project Zero research checkpoint
 
 Master authority: [GOAL.md](GOAL.md). Last reconciled verified parent:
-`04e221da2bc3836cee87c5b1262c5a81d34ae469` (R23-F).
-This checkpoint belongs to the R23-G publication commit; verify its commit and tree against main before advancing.
+`19573097bd995fc46c461b9be9584e96c90c8094` (canonical R23-G).
+This checkpoint belongs to the R23-G-ALT supplemental publication commit; verify its commit and tree against main before advancing.
 
 | Field | State |
 |---|---|
@@ -13,6 +13,7 @@ This checkpoint belongs to the R23-G publication commit; verify its commit and t
 | Evidence | [R23-G](research/R23-G.md) · [Reproduce](r23g/) · [Results](r23g/run/verify-final.txt) · [Raw benchmark](r23g/run/benchmark.csv) |
 | Dependencies | External Python stdlib orchestration (activate.py 6,105 B) and unchanged R23-F stage.py, R23-E native admission/consumer, R23-B sealed verifier; selected installed file footprints: Python 13,363,368 B, stdlib 46,251,612 B, native shared libraries 2,596,384 B. No new native instructions. |
 | Limitations | Fixed public lab key and one pinned release; trusted stable owner-only parent, quiescent stages, cooperating flock; pointer not signed, one-step rollback only, no stage-data sync or physical power-loss test; no protection after returning stage identity or production signing. |
+| Supplemental staged lifecycle evidence | [R23-G-ALT](research/R23-G-ALT.md): Independent alternate frozen against R23-F, reconciled after canonical R23-G. External 8,690 B orchestration additionally requests stage-data fsync and retains a reversible active/previous pair; no generation check. 238 lifecycle + 140 packaged assertions per final-format suite (1,134 across three), 45 real SIGKILL trials, 99 staged file mutations. 60 pre-staged verify/activate pairs: wall medians 65.884/62.146 vs 72.932/68.962 ms, wait4 maxRSS medians 30,068/30,400 KiB for both. No new native instructions or physical durability. Different, incompatible pointer/lock protocol; disposable parents only. Canonical R23-G and R23-H next unchanged. |
 | Supplemental sealed-launch evidence | [R23-C-ALT](research/R23-C-ALT.md): Independent R23-B-parent two-reader alternate, reconciled after canonical R23-C. 2,317-byte launcher; 3,930 assertions per retained suite (11,790 across three), 3,668 executable-byte mutations per suite, 36 total post-seal source-substitution trials, 320 matched direct/alternate pairs and 96 live memory observations. All eight matched wall/CPU median cells slower than direct. Four-seal narrower policy, not a replacement for canonical six-target launcher; did not change R23-D scope. |
 | Supplemental role/resource evidence | [R22-S2-REPLICA](research/R22-S2-REPLICA.md): Independent S1-parent run, reconciled after canonical S2; both executables and hex artifacts have exactly identical Git blob and SHA-256 hashes. 466 separate assertions, 180 matched steady pairs, 30 startup pairs and 60 live memory observations. Contrary steady timing results vs canonical, mixed startup; no speed win. Canonical S2 and R22-S3 next unchanged. Repeat 2 startup-to-first query 2.064/2.436 ms, idle parent VmRSS median 778/776 KiB, unchanged installed dependency files 2,596,384 B. |
 | Supplemental verified | [R22-C-TCP](research/R22-C-TCP.md): separate strict TCP envelope/address-policy experiment, 2,775 final cases, 33 deadline cases, 2,048 timed launches; no identity/authentication claim. Canonical R22-C and R22-D next unchanged |

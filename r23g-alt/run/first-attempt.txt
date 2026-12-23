@@ -1,0 +1,73 @@
+KILL initial before-pending prior no-pending
+KILL initial partial-pending prior pending
+KILL initial synced-pending prior pending
+KILL initial replaced committed no-pending
+KILL initial synced-parent committed no-pending
+KILL update before-pending prior no-pending
+KILL update partial-pending prior pending
+KILL update synced-pending prior pending
+KILL update replaced committed no-pending
+KILL update synced-parent committed no-pending
+KILL rollback before-pending prior no-pending
+KILL rollback partial-pending prior pending
+KILL rollback synced-pending prior pending
+KILL rollback replaced committed no-pending
+KILL rollback synced-parent committed no-pending
+inactive status 1
+rollback without previous 1
+initial activation 1
+exact state initial 1
+same stage refused 1
+bad stage identifiers 7
+missing stage refused 1
+update 1
+rollback 1
+reverse rollback 1
+status 1
+exact 33 mutation fixtures 1
+staged file mutation refused 33
+wrong file mode 1
+missing file 1
+special or linked profile file 3
+wrong stage directory mode 4
+extra stage namespace entry 4
+symlink verifier refused 1
+hardlinked verifier refused 1
+symlink stage refused 1
+corrupt current blocks activate 1
+corrupt current blocks status 1
+rollback recovers corrupt current 1
+rollback to corrupt previous denied 1
+restored previous rollback 1
+retained stage identities 1
+140 packaged smoke + native exchange 1
+malformed state refused 9
+malformed state retained 9
+insecure state mode refused 1
+hardlinked state refused 1
+symlink state refused 1
+concurrent lock refusal 1
+lock released 1
+FIFO lock refused 1
+symlink lock refused 1
+malformed pending metadata refused 1
+malformed pending retained 1
+pending blocks transition 1
+explicit recovery discards pending 1
+all stages still retained 1
+insecure parent refused 1
+real SIGKILL checkpoint 15
+old/new atomic pair after kill 15
+expected pending after kill 15
+recovery returns committed pair 15
+recovery retains exact pair and stages 15
+post-recovery status 15
+pending blocks after kill 6
+checkpoint exception returned failure 5
+checkpoint exception coherent state 5
+checkpoint exception recover 5
+injected syscall failure 4
+injected syscall coherent pair 4
+injected syscall recovery 4
+no leaked descriptors 1
+TOTAL 229 lifecycle assertions; plus 140 packaged integration assertions
