@@ -9,6 +9,10 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**[R22-S6 broker-death recovery](research/R22-S6.md) · [Reproduce](r22s6/)**
+
+Two 12,472-byte native supervisors; unchanged listener, handoff checks broker lifetime before response construction/write. 1,532 assertions passed including 690 recovery checks across 40 native checkpoint trials: 18 prior/no ACK, 18 committed/no ACK, four committed/exact signed ACK. Fresh signed query/retry/replay resolved all. 180 matched S5/S6 pairs and 40 memory observations; mixed performance. Real listener and physical durability pending; non-atomic revocation race demonstrated.
+
 **[R22-S5 broker lifetime and revocation](research/R22-S5.md) · [Reproduce](r22s5/)**
 
 Two 12,472-byte native supervisors; unchanged listener, handoff binds socket-derived broker pidfd and revokes admission on peer death. 842 assertions passed, including 43 lifetime checks with retained control endpoint, stopped worker, queued advance and independent worker check; committed state unchanged. 180 matched S4/S5 pairs and 40 memory observations; mixed wall results. Real listener blocked by EPERM; atomic commit-race recovery remains open.

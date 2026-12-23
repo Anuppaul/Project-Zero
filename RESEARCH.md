@@ -1,5 +1,11 @@
 # Research profile
 
+## R22-S6 · Broker-death transaction recovery
+
+[Report](research/R22-S6.md) · [Reproduce](r22s6/)
+
+Two 12,472-byte native supervisors; unchanged listener, handoff checks broker lifetime before response construction/write. 1,532 assertions passed including 690 recovery checks across 40 native checkpoint trials: 18 prior/no ACK, 18 committed/no ACK, four committed/exact signed ACK. Fresh signed query/retry/replay resolved all. 180 matched S5/S6 pairs and 40 memory observations; mixed performance. Real listener and physical durability pending; non-atomic revocation race demonstrated.
+
 ## R22-S5 · Broker lifetime and revocation
 
 [Report](research/R22-S5.md) · [Reproduce](r22s5/)

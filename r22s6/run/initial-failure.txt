@@ -1,0 +1,3 @@
+First recovery harness invocation failed before starting native fixture: importing recursive layout module before local test module shadowed test import with an older module (AttributeError Handoff). Corrected harness ordering and explicit path-based layout import. No native instruction changed for this harness fix.
+Second fixture validation correctly rejected stage-open image identical to canonical because that checkpoint emission was omitted. Added explicit compile-time stage-open pause and reran; canonical bytes unchanged.
+Third harness invocation failed on missing socket import before half-close; added import and reran.
