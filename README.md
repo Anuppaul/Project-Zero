@@ -9,6 +9,16 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**[R22-F1 · Paired native session hashing](research/R22-F1.md)** · [Selected executable and private ABI](r22f1/) · [Benchmark](r22f1/run/pair-summary.csv)
+
+| Repeat 2, 16 simultaneous 1 MiB streams | Frozen R22-F | Paired native | Dynamic C | Static C | Native processes |
+|---|---:|---:|---:|---:|---:|
+| Wall | 37.803 ms | **28.179 ms** | 70.897 ms | 70.000 ms | 41.389 ms |
+| CPU | 33.930 ms | **24.768 ms** | 66.844 ms | 66.101 ms | 35.828 ms |
+| Goodput | 423.248 MiB/s | **567.807 MiB/s** | 225.680 MiB/s | 228.571 MiB/s | 386.572 MiB/s |
+
+Selected 6,450-byte direct-byte receiver stages up to 4 KiB per session, then overlaps two independent FNV-1a chains; original public R22-F ABI unchanged. All eight wall and eight CPU median cells beat frozen R22-F, reuse, both C mux builds and R22-E processes in the six-way experiment; 16.90–27.13% wall reduction vs frozen, same full-session memory. Failed unroll/readiness reuse experiments retained. Lab evidence only, not production or physical hardware acceptance.
+
 **[R22-F · Native same-process session engine](research/R22-F.md)** · [Engine and ABI](r22f/) · [Raw benchmark](r22f/run/summary.csv)
 
 | Repeat 2, 8 concurrent sessions | Native mux | Dynamic C mux | Static C mux | Native process |

@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added [R22-F1](research/R22-F1.md): Selected 6,450-byte direct-byte receiver stages up to 4 KiB per session, then overlaps two independent FNV-1a chains; original public R22-F ABI unchanged. All eight wall and eight CPU median cells beat frozen R22-F, reuse, both C mux builds and R22-E processes in the six-way experiment; 16.90–27.13% wall reduction vs frozen, same full-session memory. Failed unroll/readiness reuse experiments retained. Public engine unchanged; private staged engine drains all spans before next network step.
+
 - Added [R22-F](research/R22-F.md): 974-byte direct-machine-byte session engine, 6,192-byte standalone ELF, 16 concurrent maximum-size streams, independent deadlines and backpressure. 144 matched four-way groups; native mux wins all 12 wall/CPU median cells against both C mux builds, but some R22-E process comparison losses remain. Next R22-F1 large-stream optimization; preserve 4 KiB bounded progress. Exact wire compatibility, ordered distinct local records, no output durability claim.
 
 - Added [R22-E](research/R22-E.md): independent direct-byte framed binary transfer up to 1 MiB, exact receiver output, validated receipt, 8 isolated concurrent sessions and cross-build interoperability. 240 matched three-way transaction groups: native wins all eight wall/CPU median cells vs dynamic and static C. Startup and process memory separately measured.

@@ -2,9 +2,13 @@
 
 [Research question](RESEARCH.md) · [Protocol](METHODOLOGY.md) · [Evidence](experiments/PZ-001.md)
 
-## R22-F1 · Large-stream progress optimization — next
+## R22-G · Reusable multiplexed client progress — next
 
-Profile poll/ready/syscall and incremental hashing costs; compare frozen 4 KiB R22-F engine and matched C/process baselines on mixed-size and 8/16-session workloads. Maintain deadlines, exact EOF, fairness and bounded work; retain negative evidence. Client-side multiplexing follows.
+Independent native nonblocking client-side progress and same-process client wrapper; exact receipt validation, original R22-E and selected R22-F1 receiver interoperability, per-session bounds/deadlines and peer backpressure fairness. Compare matched C and process-per-session, preserve failed trials.
+
+## R22-F1 · Large-stream progress optimization — lab verified
+
+[Report](research/R22-F1.md) · [Artifacts](r22f1/). Selected 6,450-byte direct-byte receiver stages up to 4 KiB per session, then overlaps two independent FNV-1a chains; original public R22-F ABI unchanged. All eight wall and eight CPU median cells beat frozen R22-F, reuse, both C mux builds and R22-E processes in the six-way experiment; 16.90–27.13% wall reduction vs frozen, same full-session memory. Failed unroll/readiness reuse experiments retained.
 
 ## R22-F · Bounded same-process session engine — lab verified
 
