@@ -1,0 +1,12 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+sha256sum -c SHA256SUMS
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+python3 layout.py "$tmp"
+for f in lifecycle lifecycle-before lifecycle-after lifecycle-snapshot lifecycle-open; do
+  cmp "$tmp/$f" "$f"
+  cmp "$tmp/$f.hex" "$f.hex"
+done
+python3 test.py

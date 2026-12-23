@@ -12,6 +12,10 @@
 
 8,368-byte native signed lifecycle ELF, immutable signed source snapshot and staged payload comparison, 3,187 assertions including 1,525 mutation rejects. 180 matched launches; all six signed wall/CPU medians slower. Test keys and cooperative directory only; raw active format retained.
 
+## R22-M-ALT · Supplemental independent signed activation — lab verified
+
+[Report](research/R22-M-ALT.md) · [Artifacts](r22m-alt/). Independent R22-L-parent alternate, reconciled after canonical M/N. 15,091 exact active-state/status checks, including 2,304 envelope bit flips and 12,670 payload byte mutations through the lifecycle. 90 matched K/ALT pairs, 120 early-exit launches, ten stopped-child memory observations; ALT slower in every matched wall/CPU median. Canonical M/N and next roadmap unchanged.
+
 ## R22-L · Signed release verifier
 
 [R22-L signed release manifests](research/R22-L.md) · [Reproduce](r22l/)
