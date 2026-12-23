@@ -9,6 +9,10 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**[R23-A native laboratory SDK profile](research/R23-A.md) · [Reproduce](r23a/) · [Archive](r23a/dist/project-zero-sdk-lab-1.0.0-linux-x86_64.tar.gz)**
+
+Versioned laboratory profile 1.0.0: 41,012-byte reproducible archive, 11 native ELFs and five raw native modules/images (87,880 payload bytes). 26/26 unchanged upstream source blobs matched; 81 packaging assertions plus 140 integration assertions on each of two independent extracted runs (361 executions, 221 distinct). All passed. No new native instructions; external Python packaging/test glue. Real listener, physical durability, stable universal ABI and production acceptance remain open.
+
 **[R22-S6 broker-death recovery](research/R22-S6.md) · [Reproduce](r22s6/)**
 
 Two 12,472-byte native supervisors; unchanged listener, handoff checks broker lifetime before response construction/write. 1,532 assertions passed including 690 recovery checks across 40 native checkpoint trials: 18 prior/no ACK, 18 committed/no ACK, four committed/exact signed ACK. Fresh signed query/retry/replay resolved all. 180 matched S5/S6 pairs and 40 memory observations; mixed performance. Real listener and physical durability pending; non-atomic revocation race demonstrated.

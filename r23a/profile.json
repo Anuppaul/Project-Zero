@@ -1,0 +1,376 @@
+{
+  "entries": [
+    {
+      "abi": "n/a",
+      "dependencies": [],
+      "kind": "documentation",
+      "mode": 420,
+      "path": "ABI.md",
+      "sha256": "a6d8470ee5a4c30d67828ff109f72732655827958562c32b66dae7eaf03b75ef",
+      "size": 5208,
+      "source": "r23a/ABI.md"
+    },
+    {
+      "abi": "n/a",
+      "dependencies": [],
+      "kind": "documentation",
+      "mode": 420,
+      "path": "DEPENDENCIES.md",
+      "sha256": "855d808ed08140449891b7374abce24b66c01f444da751ee0275d91a393627d0",
+      "size": 1547,
+      "source": "r23a/DEPENDENCIES.md"
+    },
+    {
+      "abi": "n/a",
+      "dependencies": [],
+      "kind": "documentation",
+      "mode": 420,
+      "path": "LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358,
+      "source": "LICENSE"
+    },
+    {
+      "abi": "n/a",
+      "dependencies": [],
+      "kind": "documentation",
+      "mode": 420,
+      "path": "NOTICE",
+      "sha256": "99d500520ff4d695c00d1fb81c19d0cf011ab62cd0b15dc5e0044226803414d4",
+      "size": 254,
+      "source": "NOTICE"
+    },
+    {
+      "abi": "n/a",
+      "dependencies": [],
+      "kind": "documentation",
+      "mode": 420,
+      "path": "README.md",
+      "sha256": "215b2783700b51bb67fe954ac881981f326acc2606081ea99235b2800c832b08",
+      "size": 1422,
+      "source": "r23a/README.md"
+    },
+    {
+      "abi": "PZANCQ01/PZANCR01; PZE1 where applicable",
+      "dependencies": [
+        "linux-x86_64",
+        "glibc-loader",
+        "libsodium.so.23",
+        "libc.so.6"
+      ],
+      "kind": "native-elf",
+      "mode": 493,
+      "path": "bin/authority-handoff",
+      "sha256": "ac1bcb39c873cdd3d83f6e3a979c4db23d3e10936592e9082e4ce362ff1cf59a",
+      "size": 12472,
+      "source": "r22s6/authority-handoff"
+    },
+    {
+      "abi": "PZANCQ01/PZANCR01; PZE1 where applicable",
+      "dependencies": [
+        "linux-x86_64",
+        "glibc-loader",
+        "libsodium.so.23",
+        "libc.so.6"
+      ],
+      "kind": "native-elf",
+      "mode": 493,
+      "path": "bin/cache",
+      "sha256": "63ec5af1fc3b31664d0a9974d48fe33fd55fdb018663c510be252ad2def725c8",
+      "size": 12464,
+      "source": "r22r/cache"
+    },
+    {
+      "abi": "PZANCQ01/PZANCR01; PZE1 where applicable",
+      "dependencies": [
+        "linux-x86_64",
+        "glibc-loader",
+        "libsodium.so.23",
+        "libc.so.6"
+      ],
+      "kind": "native-elf",
+      "mode": 493,
+      "path": "bin/client",
+      "sha256": "dee22cab008a7161789e1c5772948e3ef2af9e5ae2c8d2bf1058d368dbc04610",
+      "size": 8368,
+      "source": "r22q/client"
+    },
+    {
+      "abi": "PZANCQ01/PZANCR01; PZE1 where applicable",
+      "dependencies": [
+        "linux-x86_64",
+        "glibc-loader",
+        "libsodium.so.23",
+        "libc.so.6"
+      ],
+      "kind": "native-elf",
+      "mode": 493,
+      "path": "bin/exchange",
+      "sha256": "9503bf2252dc71a50b5dc9a5a8a1da5dd5ebb5b58b308da513a86476db8026a3",
+      "size": 12464,
+      "source": "r22r2/exchange"
+    },
+    {
+      "abi": "PZNETSDK 1.0/1.1 pinned; PZE1",
+      "dependencies": [
+        "linux-x86_64",
+        "4KiB-pages"
+      ],
+      "kind": "native-elf",
+      "mode": 493,
+      "path": "bin/local-exchange",
+      "sha256": "1b70e23ba20f8d53f5eeeac173689977ae8de7342f8276be6b418596816ba61c",
+      "size": 4131,
+      "source": "r22j/exchange"
+    },
+    {
+      "abi": "PZANCQ01/PZANCR01; PZE1 where applicable",
+      "dependencies": [
+        "linux-x86_64",
+        "glibc-loader",
+        "libsodium.so.23",
+        "libc.so.6"
+      ],
+      "kind": "native-elf",
+      "mode": 493,
+      "path": "bin/ping",
+      "sha256": "5e23bbfbed1f87a79139bd5d97e252b880daf06bb92100e5029f7db0038528f8",
+      "size": 12464,
+      "source": "r22r2/ping"
+    },
+    {
+      "abi": "PZTV1",
+      "dependencies": [
+        "linux-x86_64",
+        "SSE4.2"
+      ],
+      "kind": "native-elf",
+      "mode": 493,
+      "path": "bin/store-check",
+      "sha256": "ba8c08a6c33a4dbcc5d73134afc42dc29b3beb45969c937df01093545aa68e7e",
+      "size": 1834,
+      "source": "r21c2/check"
+    },
+    {
+      "abi": "PZTV1",
+      "dependencies": [
+        "linux-x86_64",
+        "SSE4.2"
+      ],
+      "kind": "native-elf",
+      "mode": 493,
+      "path": "bin/store-commit",
+      "sha256": "a4e6c1da0240b8b3f96510185121e49f11485dec1513d31e1fdc50bd68489da4",
+      "size": 1834,
+      "source": "r21c2/commit"
+    },
+    {
+      "abi": "PZTV1",
+      "dependencies": [
+        "linux-x86_64",
+        "SSE4.2"
+      ],
+      "kind": "native-elf",
+      "mode": 493,
+      "path": "bin/store-get",
+      "sha256": "10291948be286fb028a9ac6263199d72957810eef142e60cf6bc74f77954ee56",
+      "size": 1834,
+      "source": "r21c2/get"
+    },
+    {
+      "abi": "PZTV1",
+      "dependencies": [
+        "linux-x86_64",
+        "SSE4.2"
+      ],
+      "kind": "native-elf",
+      "mode": 493,
+      "path": "bin/store-recover",
+      "sha256": "8ad79fb8ff1fcfcadb2632734c9ed2b6113be5ae6e86deb90293e716ec692361",
+      "size": 1834,
+      "source": "r21c2/recover"
+    },
+    {
+      "abi": "PZTV1",
+      "dependencies": [
+        "linux-x86_64",
+        "SSE4.2"
+      ],
+      "kind": "native-elf",
+      "mode": 493,
+      "path": "bin/store-snapshot",
+      "sha256": "9a9cd168afb6774511a0e8edb8f73c77b6f53cecceb82fcd1e58281aef1bc55a",
+      "size": 1834,
+      "source": "r21c2/snapshot"
+    },
+    {
+      "abi": "PZREL001",
+      "dependencies": [],
+      "kind": "signed-lab-data",
+      "mode": 420,
+      "path": "data/v0.manifest",
+      "sha256": "e2c55b7410697b412145b07f0642314f5604ea25019bfc843f2f27bdda8027ad",
+      "size": 144,
+      "source": "r22l/v0.manifest"
+    },
+    {
+      "abi": "PZREL001",
+      "dependencies": [],
+      "kind": "signed-lab-data",
+      "mode": 420,
+      "path": "data/v1.manifest",
+      "sha256": "46805ee169ddac719b34283c86b6e3be9ff4a78115d5be778debd727f8af8ac5",
+      "size": 144,
+      "source": "r22l/v1.manifest"
+    },
+    {
+      "abi": "SysV/PZNETSDK ABI 1",
+      "dependencies": [
+        "linux-x86_64",
+        "4KiB-pages"
+      ],
+      "kind": "native-raw",
+      "mode": 420,
+      "path": "lib/loader.bin",
+      "sha256": "335c9095eaf4de91793ce945f6c69dde9decab779fbd03e873972d4f0609d02e",
+      "size": 2121,
+      "source": "r22j/loader.bin"
+    },
+    {
+      "abi": "SysV/PZNETSDK ABI 1",
+      "dependencies": [
+        "linux-x86_64",
+        "4KiB-pages"
+      ],
+      "kind": "native-raw",
+      "mode": 420,
+      "path": "lib/network-sdk-v1.0.bin",
+      "sha256": "a6c3d2b09f394f52b06ba9b422c570506c627a3c4a6f06b2e84a8fb6da85d290",
+      "size": 6335,
+      "source": "r22h/network-sdk.bin"
+    },
+    {
+      "abi": "SysV/PZNETSDK ABI 1",
+      "dependencies": [
+        "linux-x86_64",
+        "4KiB-pages"
+      ],
+      "kind": "native-raw",
+      "mode": 420,
+      "path": "lib/network-sdk-v1.1.bin",
+      "sha256": "f05bb7c70dd09cab494415b4d87d36ff6ea9ff3ed3e68e3370de33ef5a862cd6",
+      "size": 6335,
+      "source": "r22j/network-sdk-v1.1.bin"
+    },
+    {
+      "abi": "SysV/PZNETSDK ABI 1",
+      "dependencies": [
+        "linux-x86_64",
+        "4KiB-pages"
+      ],
+      "kind": "native-raw",
+      "mode": 420,
+      "path": "lib/resolver.bin",
+      "sha256": "cf5522427d99ffc22d1032fed745385b69951d32e5e65da3a01ff9b6cad5a76e",
+      "size": 591,
+      "source": "r22j/resolver.bin"
+    },
+    {
+      "abi": "SysV/PZNETSDK ABI 1",
+      "dependencies": [
+        "linux-x86_64",
+        "4KiB-pages"
+      ],
+      "kind": "native-raw",
+      "mode": 420,
+      "path": "lib/sha256.bin",
+      "sha256": "e75ff9cb9dd3f8da829c9e31624561cd99e8bf40fc3018a8b50ea81a949af000",
+      "size": 965,
+      "source": "r22i/sha256.bin"
+    },
+    {
+      "abi": "n/a",
+      "dependencies": [],
+      "kind": "documentation",
+      "mode": 420,
+      "path": "licenses/CC-BY-4.0.txt",
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "size": 18657,
+      "source": "licenses/CC-BY-4.0.txt"
+    },
+    {
+      "abi": "n/a",
+      "dependencies": [],
+      "kind": "documentation",
+      "mode": 420,
+      "path": "licenses/README.md",
+      "sha256": "a92fb5ee22708bf040249a7ae02d864262dc0a588858cbe329d63f224d47e6e1",
+      "size": 1608,
+      "source": "licenses/README.md"
+    },
+    {
+      "abi": "n/a",
+      "dependencies": [],
+      "kind": "documentation",
+      "mode": 420,
+      "path": "reference/r21c-ABI.md",
+      "sha256": "a6460a85154cfde88fe67ffb7d480126f43981ea9e2ab8e19d331212e6384de0",
+      "size": 4937,
+      "source": "r21c/ABI.md"
+    },
+    {
+      "abi": "n/a",
+      "dependencies": [],
+      "kind": "documentation",
+      "mode": 420,
+      "path": "reference/r22h-ABI.md",
+      "sha256": "6301e7b795a7f4321596dc1bf1ed6054c5617e185349a5d86695fc14581fa6f1",
+      "size": 4079,
+      "source": "r22h/ABI.md"
+    },
+    {
+      "abi": "n/a",
+      "dependencies": [],
+      "kind": "documentation",
+      "mode": 420,
+      "path": "reference/r22j-ABI.md",
+      "sha256": "1ed7e321915f8f7f3adaebff54a364ef049ff3561da5abd509f9a217c9ce2362",
+      "size": 4882,
+      "source": "r22j/ABI.md"
+    },
+    {
+      "abi": "n/a",
+      "dependencies": [],
+      "kind": "documentation",
+      "mode": 420,
+      "path": "reference/r22q-README.md",
+      "sha256": "fe31361ed8506ffbbb759de380346a4c9b712858528210f972c1db3a72c14859",
+      "size": 4545,
+      "source": "r22q/README.md"
+    },
+    {
+      "abi": "n/a",
+      "dependencies": [
+        "python3",
+        "cryptography"
+      ],
+      "kind": "external-test",
+      "mode": 420,
+      "path": "tools/smoke.py",
+      "sha256": "8bc654c5940a0ec99a5f72183b1df49c72cff19d2b4bcc68a6990514df8b3b49",
+      "size": 8298,
+      "source": "r23a/smoke.py"
+    }
+  ],
+  "excluded": [
+    "authority-service real listener pending",
+    "diagnostic pause binaries",
+    "host libraries",
+    "production keys"
+  ],
+  "parent_commit": "4d4a3f27d26c5d869890556b5026c77d4883f5c8",
+  "platform": "linux-x86_64",
+  "profile": "project-zero-sdk-lab",
+  "status": "laboratory-only",
+  "version": "1.0.0"
+}
