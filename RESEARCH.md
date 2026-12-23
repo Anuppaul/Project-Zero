@@ -1,5 +1,9 @@
 # Research profile
 
+## R22-F · Bounded native multiplexing
+
+[Report](research/R22-F.md) · [ABI and implementation](r22f/). 974-byte direct-machine-byte session engine, 6,192-byte standalone ELF, 16 concurrent maximum-size streams, independent deadlines and backpressure. 144 matched four-way groups; native mux wins all 12 wall/CPU median cells against both C mux builds, but some R22-E process comparison losses remain. Next R22-F1 large-stream optimization; preserve 4 KiB bounded progress.
+
 ## R22-E · Independent native framed-data transfer
 
 [Report](research/R22-E.md) · [Protocol and native apps](r22e/). Exact binary stdin-to-stdout transfer up to 1 MiB with typed length/hash receipt and immutable self-loading SDK. 11 boundary pairs and 29 malformed wire checks per build, 6 cross-build pairs, 8 concurrent process-isolated sessions. 240 matched three-way groups; native wins all eight wall and CPU medians vs both C variants. Same-process multiplexing next.

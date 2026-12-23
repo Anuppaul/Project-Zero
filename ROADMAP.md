@@ -2,6 +2,14 @@
 
 [Research question](RESEARCH.md) · [Protocol](METHODOLOGY.md) · [Evidence](experiments/PZ-001.md)
 
+## R22-F1 · Large-stream progress optimization — next
+
+Profile poll/ready/syscall and incremental hashing costs; compare frozen 4 KiB R22-F engine and matched C/process baselines on mixed-size and 8/16-session workloads. Maintain deadlines, exact EOF, fairness and bounded work; retain negative evidence. Client-side multiplexing follows.
+
+## R22-F · Bounded same-process session engine — lab verified
+
+[Report](research/R22-F.md) · [Implementation](r22f/). 974-byte direct-machine-byte session engine, 6,192-byte standalone ELF, 16 concurrent maximum-size streams, independent deadlines and backpressure. 144 matched four-way groups; native mux wins all 12 wall/CPU median cells against both C mux builds, but some R22-E process comparison losses remain. Next R22-F1 large-stream optimization; preserve 4 KiB bounded progress.
+
 ## R22-E · Independent native framed-transfer app — lab verified
 
 [Report](research/R22-E.md) · [Native client/server](r22e/). Arbitrary binary data up to 1 MiB, exact EOF and receipt, 8 concurrent process-isolated sessions, 6 cross-build interoperability pairs. 240 matched three-way groups, 1,440 child launches; native wins all eight wall/CPU medians vs both C variants. Next R22-F: bounded same-process nonblocking progress/session engine with independent deadlines and backpressure, matched C and process-per-session comparison. Prior physical and transport gates open.

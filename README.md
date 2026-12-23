@@ -9,6 +9,16 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**[R22-F · Native same-process session engine](research/R22-F.md)** · [Engine and ABI](r22f/) · [Raw benchmark](r22f/run/summary.csv)
+
+| Repeat 2, 8 concurrent sessions | Native mux | Dynamic C mux | Static C mux | Native process |
+|---|---:|---:|---:|---:|
+| 64 KiB each, wall | 1.985 ms | 4.074 ms | 3.956 ms | 4.286 ms |
+| 1 MiB each, wall | 26.857 ms | 52.385 ms | 45.314 ms | 25.195 ms |
+| Empty RSS/PSS | 32/28 KiB | 564/131 KiB | 604/596 KiB | 220/132 KiB |
+
+974-byte direct-machine-byte session engine, 6,192-byte standalone ELF, 16 concurrent maximum-size streams, independent deadlines and backpressure. 144 matched four-way groups; native mux wins all 12 wall/CPU median cells against both C mux builds, but some R22-E process comparison losses remain. Next R22-F1 large-stream optimization; preserve 4 KiB bounded progress. Lab only, not process security isolation or durable output.
+
 **[R22-E · Independent native framed-data transfer](research/R22-E.md)** · [Native apps and protocol](r22e/) · [Raw benchmark](r22e/run/summary.csv)
 
 | Repeat 2, 1 MiB | Native | Dynamic C | Static C |

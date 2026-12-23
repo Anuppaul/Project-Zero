@@ -1,0 +1,27 @@
+r22e/PLAN.md: OK
+r22e/PROTOCOL.md: OK
+r22e/README.md: OK
+r22e/baseline.c: OK
+r22e/bench.py: OK
+r22e/client: OK
+r22e/client.hex: OK
+r22e/layout.py: OK
+r22e/run/elf.txt: OK
+r22e/run/environment.txt: OK
+r22e/run/memory.csv: OK
+r22e/run/prior-regression.txt: OK
+r22e/run/startup.csv: OK
+r22e/run/summary.csv: OK
+r22e/run/tests.txt: OK
+r22e/run/transactions.csv: OK
+r22e/server: OK
+r22e/server.hex: OK
+r22e/test.py: OK
+r22e/verify.sh: OK
+client 5183 a158eb060cccb08696c83cf4afda63f8500e3ed873da21901edc368ab3ac6fb1
+server 5115 679ee4c1732bb05f97b82ac2661358ed4701d6b419e7c486a3ec092499febc9b
+both native ELF images embed identical frozen R22-D2 bootstrap
+native 11 boundary pairs; 2 independent valid wire cases; 29 malformed wire cases; 7 invalid descriptor/arg; oversized source and 2 local I/O failures rejected
+native 3 deadline cases 1.016023 1.023224 1.021006
+2 native required-bound and forced-fallback pairs passed
+8 concurrent independent native transfers and 1 isolated malformed peer passed

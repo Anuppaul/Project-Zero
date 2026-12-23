@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added [R22-F](research/R22-F.md): 974-byte direct-machine-byte session engine, 6,192-byte standalone ELF, 16 concurrent maximum-size streams, independent deadlines and backpressure. 144 matched four-way groups; native mux wins all 12 wall/CPU median cells against both C mux builds, but some R22-E process comparison losses remain. Next R22-F1 large-stream optimization; preserve 4 KiB bounded progress. Exact wire compatibility, ordered distinct local records, no output durability claim.
+
 - Added [R22-E](research/R22-E.md): independent direct-byte framed binary transfer up to 1 MiB, exact receiver output, validated receipt, 8 isolated concurrent sessions and cross-build interoperability. 240 matched three-way transaction groups: native wins all eight wall/CPU median cells vs dynamic and static C. Startup and process memory separately measured.
 
 - Added [R22-D2](research/R22-D2.md): native versioned kernel vDSO resolver and standalone SDK bootstrap, RW then RX, actual child slot and bytes verified, fallback tested. 75 malformed rejects, 1,000 mutated-image trials, 60 native pairs, 720 timed launches; bound startup slightly slower. No host dynamic linker required by native fixtures.
