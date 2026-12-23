@@ -2,9 +2,13 @@
 
 [Research question](RESEARCH.md) · [Protocol](METHODOLOGY.md) · [Evidence](experiments/PZ-001.md)
 
-## R22-G · Reusable multiplexed client progress — next
+## R22-G1 · Large-stream client optimization — next
 
-Independent native nonblocking client-side progress and same-process client wrapper; exact receipt validation, original R22-E and selected R22-F1 receiver interoperability, per-session bounds/deadlines and peer backpressure fairness. Compare matched C and process-per-session, preserve failed trials.
+Profile preload, scheduler and incremental hash costs; consider private paired staging as in R22-F1 while preserving public R22-G ABI and per-session work, deadlines, receipt/EOF and fairness. Compare frozen/C/process clients across 1/8/16 sessions and mixed loads, preserve failures.
+
+## R22-G · Native multiplexed client progress — lab verified
+
+[Report](research/R22-G.md) · [Implementation](r22g/). 975-byte public client progress engine, 6,347-byte native mux ELF and exact PZE1 receipt/EOF validation. 16 simultaneous 1 MiB native client-to-R22-F1 receiver transfers, 18 malformed receipt cases per build and independent stalled-peer isolation. 168 matched four-way groups, wins all 14 wall and CPU medians against both C clients; process-per-session large wall losses retained.
 
 ## R22-F1 · Large-stream progress optimization — lab verified
 

@@ -9,6 +9,16 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**[R22-G · Native multiplexed client](research/R22-G.md)** · [Client and experimental ABI](r22g/) · [Benchmark](r22g/run/summary.csv)
+
+| Repeat 2, 16 concurrent sessions | Native mux | Dynamic C mux | Static C mux | Native processes |
+|---|---:|---:|---:|---:|
+| Mixed sizes wall | 19.091 ms | 29.527 ms | 29.598 ms | 21.088 ms |
+| 1 MiB each wall | 56.716 ms | 92.958 ms | 89.542 ms | 52.387 ms |
+| 1 MiB each CPU | 37.345 ms | 72.389 ms | 69.284 ms | 40.689 ms |
+
+975-byte public client progress engine, 6,347-byte native mux ELF and exact PZE1 receipt/EOF validation. 16 simultaneous 1 MiB native client-to-R22-F1 receiver transfers, 18 malformed receipt cases per build and independent stalled-peer isolation. 168 matched four-way groups, wins all 14 wall and CPU medians against both C clients; process-per-session large wall losses retained. Lab only; local source/sink not network deadline or durability guarantee.
+
 **[R22-F1 · Paired native session hashing](research/R22-F1.md)** · [Selected executable and private ABI](r22f1/) · [Benchmark](r22f1/run/pair-summary.csv)
 
 | Repeat 2, 16 simultaneous 1 MiB streams | Frozen R22-F | Paired native | Dynamic C | Static C | Native processes |

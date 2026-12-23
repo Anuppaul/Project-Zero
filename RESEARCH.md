@@ -1,5 +1,9 @@
 # Research profile
 
+## R22-G · Reusable native multiplexed client
+
+[Report](research/R22-G.md) · [Exports and native app](r22g/). 975-byte public client progress engine, 6,347-byte native mux ELF and exact PZE1 receipt/EOF validation. 16 simultaneous 1 MiB native client-to-R22-F1 receiver transfers, 18 malformed receipt cases per build and independent stalled-peer isolation. 168 matched four-way groups, wins all 14 wall and CPU medians against both C clients; process-per-session large wall losses retained. Next R22-G1 client throughput optimization.
+
 ## R22-F1 · Bounded independent paired hashing
 
 [Report](research/R22-F1.md) · [Artifacts and private staging contract](r22f1/). Selected 6,450-byte direct-byte receiver stages up to 4 KiB per session, then overlaps two independent FNV-1a chains; original public R22-F ABI unchanged. All eight wall and eight CPU median cells beat frozen R22-F, reuse, both C mux builds and R22-E processes in the six-way experiment; 16.90–27.13% wall reduction vs frozen, same full-session memory. Failed unroll/readiness reuse experiments retained. Next R22-G reusable client-side nonblocking progress.

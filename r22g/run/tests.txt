@@ -1,0 +1,12 @@
+raw client ABI null/oversize, no-ready, partial receipt, raw send/read EAGAIN, exact EOF, guarded read-only maximum and single-byte bodies, corrupted length/offset, staggered deadline and terminal idempotence passed
+native 12 healthy mixed receipts sent by 0.026683s; 3 stalled + 1 malformed peer rejected by 1.043310s; blocked send prefix 4112 B
+native 9 boundary + 16 max-size + 4 fragmented + 2 mixed healthy; 18 malformed receipts; 7 invalid source and 7 invalid invocation; invalid transport isolated
+dynamic 12 healthy mixed receipts sent by 0.026480s; 3 stalled + 1 malformed peer rejected by 1.043093s; blocked send prefix 4112 B
+dynamic 9 boundary + 16 max-size + 4 fragmented + 2 mixed healthy; 18 malformed receipts; 7 invalid source and 7 invalid invocation; invalid transport isolated
+static 12 healthy mixed receipts sent by 0.026217s; 3 stalled + 1 malformed peer rejected by 1.044064s; blocked send prefix 4112 B
+static 9 boundary + 16 max-size + 4 fragmented + 2 mixed healthy; 18 malformed receipts; 7 invalid source and 7 invalid invocation; invalid transport isolated
+4 concurrent native transfers with r22e receiver exact
+4 concurrent native transfers with r22f receiver exact
+4 concurrent native transfers with r22f1 receiver exact
+16 x 1 MiB end-to-end native mux client to selected R22-F1 receiver exact
+fragmented local source delayed >1s without network activity, then valid transaction

@@ -1,0 +1,60 @@
+r22f1/PAIR-PLAN.md: OK
+r22f1/PLAN.md: OK
+r22f1/PRIVATE-ABI.md: OK
+r22f1/README.md: OK
+r22f1/batch_layout.py: OK
+r22f1/bench.py: OK
+r22f1/diag-frozen: OK
+r22f1/diag-frozen.hex: OK
+r22f1/diag-reuse: OK
+r22f1/diag-reuse.hex: OK
+r22f1/hash_probe.py: OK
+r22f1/layout.py: OK
+r22f1/memory.py: OK
+r22f1/pair-server: OK
+r22f1/pair-server.hex: OK
+r22f1/pair-server.map: OK
+r22f1/pair_bench.py: OK
+r22f1/pair_probe.py: OK
+r22f1/private-engine.bin: OK
+r22f1/private-engine.hex: OK
+r22f1/private-engine.map: OK
+r22f1/run/environment.txt: OK
+r22f1/run/hash-al16.bin: OK
+r22f1/run/hash-al8.bin: OK
+r22f1/run/hash-loop.bin: OK
+r22f1/run/hash-profile.csv: OK
+r22f1/run/hash-profile.txt: OK
+r22f1/run/hash-unroll8.bin: OK
+r22f1/run/memory-summary.csv: OK
+r22f1/run/memory.csv: OK
+r22f1/run/pair-probe.txt: OK
+r22f1/run/pair-summary.csv: OK
+r22f1/run/pair-tests.txt: OK
+r22f1/run/pair-transactions.csv: OK
+r22f1/run/poll-counts.csv: OK
+r22f1/run/profiling-limits.txt: OK
+r22f1/run/summary.csv: OK
+r22f1/run/tests.txt: OK
+r22f1/run/transactions.csv: OK
+r22f1/server: OK
+r22f1/server.hex: OK
+r22f1/test.py: OK
+r22f1/trace.py: OK
+r22f1/verify.sh: OK
+server 6321 70e589a018a44c65fdb668f651db06e8821637ab4300b3f36dfbb74aaf6f2809
+diag-frozen 6268 d950f81e85bbdb3908d4c3d88145e665a2628c15c34a456f772bef8a113d06ff
+diag-reuse 6429 fadf5d3e178d4fea90d97e0ab59488a1cebc422c13818660558b6e7a945cbcb1
+pair-server 6450 33d7ffe92a969cf12a8e2e826300f46e7a2035598c643418e33b4996891a22fe
+109 two-lane guarded independent-seed cases and 5 scalar-tail cases passed
+raw ABI null/short capacity, no-ready, partial header, EAGAIN, terminal idempotence, independent staggered deadline, invalid offset and guarded maximum body passed
+native healthy completion 0.000605 s; incomplete and outbound-full expiration 1.018115 s
+native 9 boundary + 16 maximum-size + 4 fragmented + 4 mixed healthy sessions; 15 malformed cases, 1 additional malformed peer and 2 stalled peers; 1 invalid transport isolated; 7 invocation rejections
+16 mixed payloads exact; 13 healthy mixed peers (12 x 1 MiB, one 4 B), healthy max 0.031890s, short 0.001897s, stalled expiry 1.049117s
+4 actual R22-E clients interoperate
+raw ABI null/short capacity, no-ready, partial header, EAGAIN, terminal idempotence, independent staggered deadline, invalid offset and guarded maximum body passed
+native healthy completion 0.000557 s; incomplete and outbound-full expiration 1.021444 s
+native 9 boundary + 16 maximum-size + 4 fragmented + 4 mixed healthy sessions; 15 malformed cases, 1 additional malformed peer and 2 stalled peers; 1 invalid transport isolated; 7 invocation rejections
+16 mixed payloads exact; 13 healthy mixed peers (12 x 1 MiB, one 4 B), healthy max 0.020780s, short 0.001362s, stalled expiry 1.037643s
+4 actual R22-E clients interoperate
+11 odd-count unequal-length sessions verify pair/tail hashing
