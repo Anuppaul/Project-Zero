@@ -1,5 +1,9 @@
 # Research profile
 
+## R19-A · Search under process turnover
+
+[Study](research/R19.md) · [Raw and derived observations](r19/run/). R18 combined 16 edits into five fast or 15 slow passes. Slow CPU results were mixed.
+
 ## R18 · Native search scheduling
 
 [Paper](research/R18.md) · [Native bytes](r18/events.z) · [Results](r18/run/summary.txt)

@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added [R19-A](research/R19.md) timing probes and eight live search windows under process turnover.
+
 - Added the experimental [R18 Resources executable](r18/), native search event probes, paired CPU observations and [latency study](research/R18.md). R16 remains available.
 
 - Added [R17](research/R17.md), two literal Linux ELF measurement helpers, rotated 40/128/256-worker benchmarks, application and Xvfb CPU, RSS/PSS, visible startup, process churn and search data. R13, R14 and R16 retain their original bytes.

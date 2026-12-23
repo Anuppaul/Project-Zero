@@ -9,6 +9,8 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**[R19-A · Search under process turnover](research/R19.md)** — R18 ran 5 filter passes for 16 fast edits and 15 for 16 slower edits. [All eight measurements](r19/run/summary.csv)
+
 **R18 · Native search scheduling** [Study](research/R18.md) · [Reproduce](r18/) · [Raw pairs](r18/run/paired.csv) · [Project goal](GOAL.md)
 
 [![CPU across four paired typing runs](r18/run/typing.svg)](research/R18.md)

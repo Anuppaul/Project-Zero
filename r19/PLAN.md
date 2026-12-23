@@ -1,0 +1,2 @@
+# R19-A · Live search under turnover
+Freeze R16 and R18. Test whether R18 still combines edits when they arrive more than 110 ms apart. Compare two xdotool delays, 40 and 320 ms, in reversed build and speed order across two rounds. Keep 256 idle workers and cycle 12 additional workers. Trace sample and refilter wall times separately and verify final row counts, including clear. Keep diagnostic CPU separate from production measurements.
