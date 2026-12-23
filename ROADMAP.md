@@ -2,9 +2,13 @@
 
 [Research question](RESEARCH.md) · [Protocol](METHODOLOGY.md) · [Evidence](experiments/PZ-001.md)
 
-## R22-I · Native external SDK package loader — next
+## R22-J · Native SDK package lifecycle — next
 
-Bounded file read, pinned digest plus strict catalog version verification, immutable RX mapping, independent consumer and negative tamper/truncation/version/mapping tests. Pinned integrity is not signature trust; retain physical/security/durability and prior profile gates.
+Independent second consumer, pinned version allowlist, validated bounded staging, atomic activation and rollback with tamper/downgrade/interruption acceptance. Keep signature trust, actual power-cut durability and path confinement as separate gates.
+
+## R22-I · Native external SDK package loader — lab verified
+
+[Report](research/R22-I.md) · [Implementation](r22i/). Native pinned external package loading: 965-byte scalar SHA-256, 1,736-byte loader, 3,422-byte external exchange ELF plus frozen 6,335-byte catalog. 196 hash oracle matches, 6,335 single-bit package substitutions rejected, ten re-pinned bad metadata rejects, RX write fault and forced mprotect failure cleanup, 36 valid transfers. 270 paired groups (540 launches); external executable 57.22% smaller but one-consumer total 21.98% larger, external wins 4/18 wall and 2/18 CPU medians. No signature or generic path sandbox.
 
 ## R22-H · Integrated network SDK compatibility harness — lab verified
 

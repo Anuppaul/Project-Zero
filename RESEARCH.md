@@ -1,5 +1,9 @@
 # Research profile
 
+## R22-I · Pinned native external package loading
+
+[Report](research/R22-I.md) · [Artifacts](r22i/) · [Raw measurements](r22i/run/launch.csv). Native pinned external package loading: 965-byte scalar SHA-256, 1,736-byte loader, 3,422-byte external exchange ELF plus frozen 6,335-byte catalog. 196 hash oracle matches, 6,335 single-bit package substitutions rejected, ten re-pinned bad metadata rejects, RX write fault and forced mprotect failure cleanup, 36 valid transfers. 270 paired groups (540 launches); external executable 57.22% smaller but one-consumer total 21.98% larger, external wins 4/18 wall and 2/18 CPU medians. No signature or generic path sandbox.
+
 ## R22-H · Integrated native networking SDK
 
 [Report](research/R22-H.md) · [Artifacts](r22h/) · [Catalog](r22h/catalog.json). A 6,335-byte immutable v1.0 network catalog integrates three exact frozen public components and five exports, with a 267-byte strict native resolver and 7,999-byte independent static exchange ELF. 815 native metadata/argument rejects, 18 offline integrity negatives, 20 independent resolved-engine checks, 36 native full exchanges; 270 timed launches and 15 live memory observations. Both public engines share one sealed 4 KiB SDK page; no shared user libraries. Prior regressions passed. Metadata-only resolver is not code authenticity or external package loader.
