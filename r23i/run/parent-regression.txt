@@ -1,0 +1,46 @@
+launch.py: OK
+test.py: OK
+verify.sh: OK
+no active state 1
+native storage exact status/output 21
+persistent journal byte identity 2
+target pending removed 1
+native local exchange exact status/output 24
+native invalid input propagated 1
+consumer preserves manager pending 1
+identity conflict 5
+selector/path denied 10
+bad committed pointer 5
+all stage file mutations denied 33
+mode mismatch 5
+extra stage entry 3
+symlink launcher 1
+hardlinked launcher 1
+pinned stage directory inode 1
+launcher six seals 1
+launcher sealed exact digest 1
+launcher sealed write denied 1
+source launcher overwrite after seal retained execution 1
+post-profile-check target corruption refused natively 1
+snapshot creation failure 1
+actual target timeout 1
+failure path FD cleanup 1
+actual native target selected cwd 3
+actual target sealed executable exact digest 3
+actual target empty environment 3
+actual target no-new-privs 3
+extra descriptor closed by target 3
+exclusive manager lock denied while live 1
+competing writers remain blocked 1
+pointer unchanged while target alive 1
+native target completion 3
+live target persistent journal 3
+one writer commits after reader exits 1
+writer exact acknowledgement 1
+active update selected 1
+stale launch after update 1
+rollback selected original 1
+stale launch after rollback 1
+manager state exact after all launches 1
+both stage trees and unrelated sentinel preserved 1
+TOTAL 155 active-launch assertions

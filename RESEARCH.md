@@ -1,5 +1,11 @@
 # Research profile
 
+## R23-I · Native active-stage launch coordinator
+
+[Report](research/R23-I.md) · [Reproduce](r23i/)
+
+13,481-byte direct-authored static native ELF (7,942 B embedded unchanged signed tool references) replaces Python launch hot path for narrower canonical CLI. Exact committed pointer, shared lock, stage/tool identities, six-sealed verifier/launcher and native target timeout/reap. Two 170-assertion suites (340 total), 66 stage mutations, six live targets, four post-seal substitutions and two real timeouts; fresh H regression 155. 60 matched H/I pairs: wall medians 51.610/47.259 vs 1.944/1.946 ms (26.55×/24.29×); 10 live blocked-target pairs coordinator RSS 13,572 vs 48 KiB. No dynamic runtime libraries on native hot path; setup unchanged. Narrower CLI, no physical or production acceptance.
+
 ## R23-H · Verified active-stage static launch
 
 [Report](research/R23-H.md) · [Reproduce](r23h/)

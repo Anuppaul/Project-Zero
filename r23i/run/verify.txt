@@ -1,0 +1,56 @@
+layout.py: OK
+test.py: OK
+verify.sh: OK
+launch-active: OK
+launch-probe: OK
+launch-active.hex: OK
+launch-probe.hex: OK
+13481 11cd93af0a97548272e4115c931a719a398d07af799cffd2dcebccf5f0deba4d
+13511 b08f02e78b5ec1dce068053d700b3a928feac526de567f381498b101f1911eb7
+no active state 1
+native storage exact status/output 21
+persistent journal byte identity 2
+target pending removed 1
+native local exchange exact status/output 24
+native invalid input propagated 1
+consumer preserves manager pending 1
+identity conflict 7
+selector/path denied 10
+storage symlink refused (narrower CLI) 1
+parent symlink refused 1
+bad committed pointer 9
+all stage file mutations denied 33
+mode mismatch 5
+extra stage entry 3
+symlink launcher 1
+hardlinked launcher 1
+wrong state mode 1
+state symlink denied 1
+state FIFO denied 1
+one live launcher snapshot 2
+launcher exact seals and mode 2
+launcher exact embedded digest 2
+launcher sealed mode mutation denied 2
+postseal source substitution result 2
+native timeout status/reap 1
+native timeout bounded observed 1
+timeout pointer unchanged 1
+actual native target selected cwd 3
+actual target sealed executable exact digest 3
+actual target empty environment 3
+actual target no-new-privs 3
+extra descriptor closed by target 3
+exclusive manager lock denied while live 1
+competing writers blocked 1
+pointer unchanged while target alive 1
+native target completion 3
+live target persistent journal 3
+one writer commits after reader exits 1
+writer exact acknowledgement 1
+active update selected 1
+stale launch after update 1
+rollback selected original 1
+stale launch after rollback 1
+manager state exact after all launches 1
+both stage trees and unrelated sentinel preserved 1
+TOTAL 170 native active-launch assertions
