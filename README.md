@@ -9,6 +9,15 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**[R22-D1 · Kernel vDSO clock optimization](research/R22-D1.md)** · [SDK and loader](r22d1/) · [Matched timings](r22d1/run/summary.csv)
+
+| Direct-call median, 4 KiB | Original native | Bound native | Optimized C |
+|---|---:|---:|---:|
+| Repeat 1 | 5.058 µs | 4.427 µs | 4.637 µs |
+| Repeat 2 | 5.048 µs | 4.417 µs | 4.627 µs |
+
+Trusted load-time kernel vDSO binding preserves every deadline check and the 32-byte v1 context. Bound native wins all eight median cells; unbound syscall fallback loses all eight against original native. 1,920 matched four-way groups; standalone native binder remains open.
+
 **[R22-D · Reusable network context](research/R22-D.md)** · [SDK and native fixtures](r22d/) · [Raw timings](r22d/run/samples.csv)
 
 | Direct-call median, 4 KiB | Native | Optimized C |

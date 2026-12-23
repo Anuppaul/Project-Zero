@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added [R22-D1](research/R22-D1.md): direct-byte kernel-vDSO clock adapter, immutable optional load-time binding and raw syscall fallback; same ABI and deadline checks, 1,920 matched four-way groups, bound wins 8/8 median cells against original and C. Unbound losses retained; native standalone binder pending.
+
 - Added [R22-D](research/R22-D.md): reusable 32-byte context and four versioned native calls, guarded buffer and independent native consumers, 960 matched direct-transaction pairs; all eight medians favor optimized C. Retain measured candidate and prior results.
 
 - Preserved independent [R22-C-TCP](research/R22-C-TCP.md) strict versioned TCP alternate experiment: exact IPv4 peer policy, 2,775 final checks, 33 deadline cases, 2,048 timed child launches, retained repeat R22-B wins and no identity/authentication claim. Canonical R22-C Unix-stream work untouched.

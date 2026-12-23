@@ -1,5 +1,9 @@
 # Research profile
 
+## R22-D1 · Kernel vDSO clock optimization
+
+[Report](research/R22-D1.md) · [ABI/loader](r22d1/). Literal clock adapter, optional trusted vDSO binding, unchanged four entry offsets and clock checks. 156 inherited checks across bound/unbound/error modes, 1,920 matched four-way groups: bound wins all eight medians against original and C. Unbound remains slower. Direct native binder next.
+
 ## R22-D · Reusable native network context
 
 [Report](research/R22-D.md) · [ABI and fixtures](r22d/). Compact 32-byte v1 context, four native callable entries, 52 direct tests per build and 20 independent native pairs. 960 matched direct-transaction pairs; C wins all eight medians. Preserve this negative evidence and optimize without reducing validation.

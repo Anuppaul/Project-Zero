@@ -2,6 +2,10 @@
 
 [Research question](RESEARCH.md) · [Protocol](METHODOLOGY.md) · [Evidence](experiments/PZ-001.md)
 
+## R22-D1 · Kernel vDSO clock adapter — bound optimization lab verified
+
+[Report](research/R22-D1.md) · [SDK and loader](r22d1/). Bound native wins all eight median cells against old native and C; unbound fallback loses against old. 1,920 matched four-way groups, original API preserved. Next R22-D2: direct-byte standalone vDSO resolver/bootstrap, RX seal, bound native consumers and fallback. Prior physical and transport gates open.
+
 ## R22-D · Reusable versioned network context — lab verified; optimization open
 
 [Component and independent native fixtures](r22d/) · [Measured report](research/R22-D.md). 32-byte context, version/size, kernel credential, absolute deadline and exact span/EOF wrappers. 52 direct checks per build, 20 native pairs, 960 matched direct-call pairs; C wins all eight median cells. Next R22-D1: profile and reduce direct-call overhead without weakening the contract. Abstract and foreign-UID acceptance and physical gates remain open.
