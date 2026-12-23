@@ -1,5 +1,11 @@
 # Research profile
 
+## R22-M · Signed snapshot activation
+
+[R22-M signed snapshot activation](research/R22-M.md) · [Reproduce](r22m/)
+
+8,368-byte native signed lifecycle ELF, immutable signed source snapshot and staged payload comparison, 3,187 assertions including 1,525 mutation rejects. 180 matched launches; all six signed wall/CPU medians slower. Test keys and cooperative directory only; raw active format retained.
+
 ## R22-L · Signed release verifier
 
 [R22-L signed release manifests](research/R22-L.md) · [Reproduce](r22l/)

@@ -9,6 +9,10 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**[R22-M signed snapshot activation](research/R22-M.md) · [Reproduce](r22m/)**
+
+8,368-byte native signed lifecycle ELF, immutable signed source snapshot and staged payload comparison, 3,187 assertions including 1,525 mutation rejects. 180 matched launches; all six signed wall/CPU medians slower. Test keys and cooperative directory only; raw active format retained.
+
 [R22-L signed release manifests](research/R22-L.md) · [Reproduce](r22l/)
 
 4,272-byte native ELF and 1,326-byte callable verifier. Both test releases passed. All 2,304 message/signature bit flips and 12,670 payload changes were rejected. Public test key only. Uses installed libsodium. Lifecycle integration remains open.

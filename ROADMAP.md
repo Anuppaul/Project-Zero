@@ -2,13 +2,15 @@
 
 [Research question](RESEARCH.md) · [Protocol](METHODOLOGY.md) · [Evidence](experiments/PZ-001.md)
 
-## R22-L · Signed release manifest verifier — next
+## R22-N · Persistent signed active envelope and consumer verification — next
 
-Freeze manifest and public-key trust policy; native verification with independently generated test vectors and malformed signature, key, manifest and version negatives. Test keys only.
+Atomically retain signature and payload together; validate the active snapshot at consumer load. Test substitution and version transitions.
 
-## R22-M · Bind signed verification to confined activation — next
+## R22-M · Signed snapshot activation — lab verified
 
-Stage the exact verified snapshot. Test replacement, signature rejection, version transitions and interruption.
+[R22-M signed snapshot activation](research/R22-M.md) · [Reproduce](r22m/)
+
+8,368-byte native signed lifecycle ELF, immutable signed source snapshot and staged payload comparison, 3,187 assertions including 1,525 mutation rejects. 180 matched launches; all six signed wall/CPU medians slower. Test keys and cooperative directory only; raw active format retained.
 
 ## R22-L · Signed release verifier — lab verified
 

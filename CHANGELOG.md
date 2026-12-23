@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added [R22-M signed snapshot activation](research/R22-M.md) · [Reproduce](r22m/). 8,368-byte native signed lifecycle ELF, immutable signed source snapshot and staged payload comparison, 3,187 assertions including 1,525 mutation rejects. 180 matched launches; all six signed wall/CPU medians slower. Test keys and cooperative directory only; raw active format retained.
+
 - Added [R22-L signed release manifests](research/R22-L.md) · [Reproduce](r22l/). 4,272-byte native ELF and 1,326-byte callable verifier. Both test releases passed. All 2,304 message/signature bit flips and 12,670 payload changes were rejected. Public test key only. Uses installed libsodium. Lifecycle integration remains open.
 
 - Added [R22-K](research/R22-K.md): 3,894-byte native lifecycle ELF and 2,754-byte loader, inherited private dirfd, bounded component names, openat2 O_PATH before readable open, descriptor identity/owner/mode/link checks. 12,788 assertions including 12,670 operation-policy mutation rejects; root and inode replacement, stage negatives and syscall failure injection passed. 90 matched operation pairs; both update wall medians slightly slower, no overall speed claim. Foreign UID and socket inode fixtures blocked; cooperative private directory and trusted procfs only.
