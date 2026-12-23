@@ -2,6 +2,10 @@
 
 [Research question](RESEARCH.md) · [Protocol](METHODOLOGY.md) · [Evidence](experiments/PZ-001.md)
 
+## R22-B · Absolute network transaction deadline — lab verified
+
+[Native apps](r22b/) and [report](research/R22-B.md): one monotonic one-second network budget, nonblocking sockets and remaining-time polling. 136 frozen wire cases, 33 final deadline cases, three R22-A over-budget contrasts, 2,048 timed child launches across four builds. Native wins equivalent C cells; older native CPU overhead retained. Next: R22-C explicit versioned envelope and fail-closed peer/trust policy, then reusable deadline SDK integration. Physical and QEMU power-cut gates remain open.
+
 ## R22-A · Native loopback socket ABI — lab verified
 
 [Native client/server](r22a/) and [research](research/R22-A.md): a synchronous bounded TCP exchange, identical 673-byte reusable ABI, independent protocol and negative tests, 1,024 timed native/dynamic-C and native/static-C child launches. Next: total transaction deadlines and versioned protocol/peer policy, then SDK integration. Not a production networking service. R21-B power-cut gate remains blocked (no VM/block-device facilities in this lab); do not claim multi-object durability before that evidence.

@@ -9,6 +9,17 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**[R22-B · Absolute monotonic transaction deadline](research/R22-B.md)** · [Native client/server](r22b/) · [Deadline cases](r22b/run/deadline.csv) · [Repeat benchmark](r22b/repeat/summary.csv)
+
+| Repeat end-to-end median | Native R22-B | Dynamic C | Static C |
+|---|---:|---:|---:|
+| Empty | 1.060 ms | 3.033 ms | 2.760 ms |
+| 64 B | 0.753 ms | 2.791 ms | 1.483 ms |
+| Random 4 KiB | 1.971 ms | 3.260 ms | 2.270 ms |
+| Text 4 KiB | 1.003 ms | 3.111 ms | 2.375 ms |
+
+One monotonic network budget covers accept/connect, partial I/O and EOF. 2,048 matched timed child launches; new native wins all equivalent C cells in both runs, but added deadline checks cost CPU relative to R22-A. 136 frozen wire cases and independent slow-fragment/stop-resume tests pass. [Checkpoint](RESEARCH-STATE.md).
+
 **[R22-A · Native loopback TCP digest service](research/R22-A.md)** · [Client, server and ABI](r22a/) · [Primary raw pairs](r22a/run/samples.csv) · [Static C pairs](r22a/run/static/samples.csv)
 
 | Random 4 KiB median | Native / Dynamic C | Native / Static C (separate series) |

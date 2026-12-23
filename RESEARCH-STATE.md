@@ -1,22 +1,25 @@
 # Project Zero research checkpoint
 
-Master authority: [GOAL.md](GOAL.md). Last reconciled parent:
-`e273d69ada2580ee64a602d9519034b813fad130` (R21-C; R22-A retained).
-This checkpoint belongs to the R21-C2 publication commit; verify its
+Master authority: [GOAL.md](GOAL.md). Last reconciled verified parent:
+`3ed836bc429a3b08fa90c9e0851ea0acad0cb46d` (R21-C2).
+This checkpoint belongs to the R22-B publication commit; verify its
 commit and file tree against main before advancing.
 
 | Field | State |
 |---|---|
-| Current phase | Phase 2 native SDK and Phase 3 independent application experiments; production acceptance not reached |
-| Latest milestone | R21-C2 static versioned storage |
-| Verified | Five 1,834-byte standalone ELFs; 5,760 checked launches, all four previously losing cells beat both C variants in both runs |
-| Limitations | Bounded R21-C format; SSE4.2; no VM/electrical power-cut claim; static C wall losses retained |
-| Evidence | [Report](research/R21-C2.md), [tests](r21c2/run/tests.txt), [run 1](r21c2/run/summary.csv), [repeat](r21c2/repeat/summary.csv), [hashes](r21c2/SHA256SUMS) |
-| Blocked branch | QEMU power-cut testing: package TLS failure, no hypervisor/guest tools; [setup](r21c2/README.md) |
-| Prior networking | R22-A loopback TCP; total deadline and versioned trust protocol still open |
-| Next executable task | R22-B: implement monotonic absolute transaction deadline including fragmented and stalled network requests, benchmark same optimized C, regression test and publish |
-| Open release gates | SDK integration/ABI, physical Ubuntu and power-loss evidence, AI integration, packaging, isolation, security, signing, accessibility, production acceptance |
-| Long-term | Original binary-first OS only after complete framework acceptance |
+| Current phase | Phase 2 SDK / Phase 3 independent apps; production acceptance not reached |
+| Latest milestone | R22-B absolute monotonic network transaction deadline |
+| Verified | 136 frozen native wire cases, 33 final deadline cases across three builds, three prior over-budget contrasts, two cross-pair exchanges, 2,048 timed child launches |
+| Benchmarks | Both C baselines beaten in 8/8 exchange/end-to-end/child CPU median cells; R22-A weaker-semantics reference wins most CPU and timing cells |
+| Evidence | [Report](research/R22-B.md), [deadline](r22b/run/deadline.csv), [run 1](r22b/run/summary.csv), [repeat](r22b/repeat/summary.csv), [hashes](r22b/SHA256SUMS) |
+| Dependencies | Static Linux x86-64 syscalls, kernel socket and monotonic clock support; no external user-space library |
+| Limitations | One-shot loopback, fixed 1s network budget, local stdin/stdout unbounded, no hard real-time/peer auth/version; new deadline context private |
+| Prior verified | [R21-C2](research/R21-C2.md): static versioned storage, four former benchmark losses reversed, 5,760 verified launches; R22-A original wire and 598 direct-call checks preserved |
+| Blocked branch | Native storage QEMU power-cut: package TLS failure and no guest tools; [setup](r21c2/README.md). Physical power cut/Ubuntu evidence remains open |
+| Next executable task | R22-C: explicit versioned wire envelope and fail-closed version/peer policy, compatibility and negative tests, fair C benchmark, then SDK deadline context integration |
+| Open release gates | SDK stable ABI/integration, physical Ubuntu, data durability, AI integration, packaging, isolation, security, signing, accessibility, production acceptance |
+| Long-term | Original binary-first OS only after framework acceptance |
 
-Neither the master goal nor the production framework is complete.
-Retain all failed experiments, paused research and negative timings.
+Master goal remains incomplete. Preserve all unsuccessful experiments and
+negative benchmark results. Do not bypass power-cut or physical/production
+release gates.

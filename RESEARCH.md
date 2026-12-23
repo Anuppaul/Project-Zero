@@ -1,5 +1,9 @@
 # Research profile
 
+## R22-B · Native absolute transaction deadline
+
+[Report](research/R22-B.md) · [Native apps](r22b/) · [Checkpoint](RESEARCH-STATE.md). Static literal bytes, one shared monotonic network budget, verified rejection of slow fragments across accept, payload and EOF. 2,048 matched child launches; equivalent dynamic/static C medians beaten in both runs; R22-A weaker-semantics timing regressions retained. Protocol version/trust and production gates open.
+
 ## R22-A · Direct-byte loopback TCP service
 
 [Report](research/R22-A.md) · [Native components and protocol](r22a/). 673 identical reusable bytes, two static ELFs with no external user-space shared libraries, 598 direct-call checks, 136 native wire/negative cases, 8 cross-paired exchanges. Separate dynamic and static C comparisons, 1,024 timed child launches and blocked-memory snapshots. No total transaction deadline, peer authentication or OS claim.
