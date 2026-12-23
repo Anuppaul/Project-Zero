@@ -9,6 +9,10 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**[R22-P independent lab anchor](research/R22-P.md) · [Reproduce](r22p/)**
+
+8,368-byte native manager and both consumers use a separately trusted authoritative anchor with cache recovery. 10,200 assertions including 2,229 mutated caches rejected by both consumers and 15 kill checkpoints; full cache restore rejected against unchanged anchor. 180 matched launches, four of six wall/CPU medians slower. Both-state restore still replayable; TPM unavailable.
+
 **[R22-O signed transition counter](research/R22-O.md) · [Reproduce](r22o/)**
 
 8,368-byte native manager and two native consumers; signed monotonic transition ticket persisted atomically with the release. 16,436 assertions including 2,245 malformed records rejected in four contexts; stale/skip/overflow denied and explicit rollback advances sequence. All six wall/CPU medians slower in 180 matched launches. Full trusted-state restoration still permits replay; independent anchor remains open.

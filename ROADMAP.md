@@ -2,9 +2,15 @@
 
 [Research question](RESEARCH.md) · [Protocol](METHODOLOGY.md) · [Evidence](experiments/PZ-001.md)
 
-## R22-P · Independent monotonic anchor and transaction recovery — next
+## R22-Q · Authenticated independent anchor transport — next
 
-Investigate protected or external monotonic state, test full active record restore against an unchanged anchor, and recover interrupted cross-object commits; distinguish a lab anchor from physical hardware.
+Define deployment-bound and nonce-bound authenticated responses, atomic compare-and-advance, uncertain acknowledgement recovery, replay and reconnect checks. Real TPM/administrative isolation remains distinct.
+
+## R22-P · Independent lab anchor and recovery — lab verified
+
+[Report](research/R22-P.md) · [Reproduce](r22p/)
+
+8,368-byte native manager and both consumers use a separately trusted authoritative anchor with cache recovery. 10,200 assertions including 2,229 mutated caches rejected by both consumers and 15 kill checkpoints; full cache restore rejected against unchanged anchor. 180 matched launches, four of six wall/CPU medians slower. Both-state restore still replayable; TPM unavailable.
 
 ## R22-O · Signed transition counter — lab verified
 

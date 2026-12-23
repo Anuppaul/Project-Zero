@@ -1,0 +1,57 @@
+lifecycle: OK
+lifecycle-after: OK
+lifecycle-after.hex: OK
+lifecycle-before: OK
+lifecycle-before.hex: OK
+lifecycle-open: OK
+lifecycle-open.hex: OK
+lifecycle-verified: OK
+lifecycle-verified.hex: OK
+lifecycle.hex: OK
+exchange: OK
+exchange-snapshot: OK
+exchange-snapshot.hex: OK
+exchange.hex: OK
+ping: OK
+ping.hex: OK
+verify: OK
+verify.bin: OK
+verify.bin.hex: OK
+verify.hex: OK
+v0.manifest: OK
+v1.manifest: OK
+../r22i/sha256.bin: OK
+../r22h/network-sdk.bin: OK
+../r22j/network-sdk-v1.1.bin: OK
+lifecycle: OK
+lifecycle-after: OK
+lifecycle-after.hex: OK
+lifecycle-anchor-synced: OK
+lifecycle-anchor-synced.hex: OK
+lifecycle-before: OK
+lifecycle-before.hex: OK
+lifecycle-cache-after: OK
+lifecycle-cache-after.hex: OK
+lifecycle-cache-before: OK
+lifecycle-cache-before.hex: OK
+lifecycle.hex: OK
+exchange: OK
+exchange-snapshot: OK
+exchange-snapshot.hex: OK
+exchange.hex: OK
+ping: OK
+ping.hex: OK
+lifecycle 8368 624cc431a84e0a260ec6785a5fff6d1a5f36b54f73302898d70b53766c6fe099
+lifecycle-before 8368 18ecedf6a3ab2fe0be8a6ea78401c122637a9598275a9c2514e96e83e974184d
+lifecycle-after 8368 f93f4d73df5ff8936e43b417c48ba83dad22e929c3dd8482aba98bbdb9f0057a
+lifecycle-anchor-synced 8368 8a53741cc798b3c4cf8196af1a29d7dd6094066c6ea76d79254ac1793c6bdfde
+lifecycle-cache-before 8368 9c2247a4ace178559015dc0cf05862c65abe215070d4181aa9089157782cbf85
+lifecycle-cache-after 8368 10d70d6095be6e44257c4cd89bbf448b2e07c3c3a2b47468fc79834d735f0e8b
+exchange 8368 5e83d6e61790fb59e83c46f9f66670a6a1535b2dedd5f07320a3414006d52968
+exchange-snapshot 8368 ff192d453fb7e7f424f67d74b16873a45f04283d360003282882b9579a991f5c
+ping 8368 b10a4b8b2a4e3ebe80f7a626c1eaa07918e510bc4b8914121e78ebdc3f28807d
+PASS 824 history, restored-directory and consumer assertions
+OBSERVED LIMITATION: restoring both trusted anchor and cache re-enables replay.
+PASS 9006 cache/anchor rejection and recovery assertions; 2229 bit-mutated caches rejected by both consumers
+PASS 312 15 interruption-boundary assertions
+PASS 58 publication-failure/reader/transfer assertions; 10200 FINAL assertions

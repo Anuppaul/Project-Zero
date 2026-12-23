@@ -1,5 +1,11 @@
 # Research profile
 
+## R22-P · Independent lab anchor and recovery
+
+[Report](research/R22-P.md) · [Reproduce](r22p/)
+
+8,368-byte native manager and both consumers use a separately trusted authoritative anchor with cache recovery. 10,200 assertions including 2,229 mutated caches rejected by both consumers and 15 kill checkpoints; full cache restore rejected against unchanged anchor. 180 matched launches, four of six wall/CPU medians slower. Both-state restore still replayable; TPM unavailable.
+
 ## R22-O · Signed transition counter
 
 [Report](research/R22-O.md) · [Reproduce](r22o/)
