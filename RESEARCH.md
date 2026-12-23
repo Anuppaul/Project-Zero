@@ -1,5 +1,11 @@
 # Research profile
 
+## R22-S3 · Absolute supervisor deadline and parent-death verification
+
+[Report](research/R22-S3.md) · [Reproduce](r22s3/)
+
+Two 12,472-byte native supervisors with absolute monotonic worker expiry and unchanged UID/signed protocol. 625 assertions passed; 12 unexpected supervisor-death trials killed/reaped workers and preserved state. Stopped-worker expiry 6.001 s, expired timer acted 0.271 ms after resume. 180 matched S2/S3 pairs and 40 memory observations; timing lower in this run, no repeatable speed claim. Real listener still blocked by EPERM.
+
 ## R22-S2 · Independent authority roles
 
 [Report](research/R22-S2.md) · [Reproduce](r22s2/)

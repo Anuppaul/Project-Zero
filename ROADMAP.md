@@ -2,9 +2,15 @@
 
 [Research question](RESEARCH.md) · [Protocol](METHODOLOGY.md) · [Evidence](experiments/PZ-001.md)
 
-## R22-S3 · Supervisor death and absolute wait bounds — next
+## R22-S4 · Explicit broker identity and admission policy — next
 
-Test unexpected supervisor death and harden bounded worker wait across EINTR. Preserve listener acceptance pending.
+Pin trusted broker control-channel kernel peer credentials; preserve per-operation transaction UID checks and blocked listener acceptance.
+
+## R22-S3 · Supervisor death and absolute wait bounds — handoff lab verified
+
+[Report](research/R22-S3.md) · [Reproduce](r22s3/)
+
+Two 12,472-byte native supervisors with absolute monotonic worker expiry and unchanged UID/signed protocol. 625 assertions passed; 12 unexpected supervisor-death trials killed/reaped workers and preserved state. Stopped-worker expiry 6.001 s, expired timer acted 0.271 ms after resume. 180 matched S2/S3 pairs and 40 memory observations; timing lower in this run, no repeatable speed claim. Real listener still blocked by EPERM.
 
 ## R22-S2 · Per-operation authority peer policy — handoff lab verified
 
