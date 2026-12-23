@@ -2,9 +2,15 @@
 
 [Research question](RESEARCH.md) · [Protocol](METHODOLOGY.md) · [Evidence](experiments/PZ-001.md)
 
-## R23-C · Native verified static-component launch — next
+## R23-D · Signed laboratory SDK release envelope — next
 
-Design and test a bounded native verified launch from private sealed snapshots for selected static SDK components; eliminate verify-then-execute pathname substitution for those components, not a general installer or runtime sandbox. Preserve security and physical acceptance gates.
+Freeze a signed release envelope with a pinned public lab verification key and exact catalog/archive/launcher identities. Implement native verification and independent mutation fixtures; test-only key is not production signing. Preserve existing embedded pins and physical/security acceptance gates.
+
+## R23-C · Native verified static-component launch — verified
+
+[Report](research/R23-C.md) · [Reproduce](r23c/)
+
+3,065-byte static byte-authored launcher executes six pinned static SDK components by post-seal SHA-256 of an executable memfd then execveat of the same FD. 301 assertions per run, 602 across two runs; 18 controlled post-seal source overwrite/replacement/root-rename trials per run all executed original bytes, 72 direct sealed-FD mutation denials per run. 160 matched direct/sealed pairs; sealed wall median 0.489/0.409 ms vs direct 0.383/0.334 ms (overhead 0.106/0.075 ms). No shared runtime libraries; not an atomic tree snapshot, runtime sandbox or production acceptance.
 
 ## R23-B · Native extracted-profile verifier — verified
 

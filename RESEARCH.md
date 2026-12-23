@@ -1,5 +1,11 @@
 # Research profile
 
+## R23-C · Native verified static-component launch
+
+[Report](research/R23-C.md) · [Reproduce](r23c/)
+
+3,065-byte static byte-authored launcher executes six pinned static SDK components by post-seal SHA-256 of an executable memfd then execveat of the same FD. 301 assertions per run, 602 across two runs; 18 controlled post-seal source overwrite/replacement/root-rename trials per run all executed original bytes, 72 direct sealed-FD mutation denials per run. 160 matched direct/sealed pairs; sealed wall median 0.489/0.409 ms vs direct 0.383/0.334 ms (overhead 0.106/0.075 ms). No shared runtime libraries; not an atomic tree snapshot, runtime sandbox or production acceptance.
+
 ## R23-B · Native extracted-profile verifier
 
 [Report](research/R23-B.md) · [Reproduce](r23b/)

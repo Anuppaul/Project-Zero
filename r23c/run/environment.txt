@@ -1,0 +1,5 @@
+Linux x86-64 kernel 6.18.64; Python 3.12.16; 4 KiB pages. Native executable memfd and execveat supported; six seals mask 63 tested. ELF PT_LOAD RX, GNU_STACK RW, no PT_INTERP or PT_DYNAMIC. No shared runtime libraries. Scratch frame 9216 B plus native hash stack workspace; not measured RSS.
+Remote R23-B parent d0813ad83648a2d8abfe6afde2c87635f1d447e8 matched local identities for six static sources, profile, archive, SHA module, roadmap and checkpoint (11/11).
+Initial native launcher returned 1 while direct check returned 4: argv pointer mistakenly pointed at argv[3] instead of argv[2]. Corrected literal LEA displacement from 0x20 to 0x18; intact check returned 4 exactly.
+First external O_RDWR opening of stopped proc memfd denied EACCES (mode 0500); test-only checkpoint now independently asserts original O_RDWR FD pwrite, shrink, grow, execute-bit removal each fail EPERM, plus external O_RDONLY verification and chmod denial.
+No live RSS, physical Ubuntu, real listener, power-cut or mount-crossing fixture measured.

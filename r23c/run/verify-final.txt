@@ -1,0 +1,314 @@
+PLAN.md: OK
+ABI.md: OK
+README.md: OK
+layout.py: OK
+test.py: OK
+verify.sh: OK
+launch-static: OK
+launch-static.hex: OK
+launch-probe: OK
+launch-probe.hex: OK
+3065 a64cd8b59d5227157433d0abc47a5c5fe5a9a8237779fbc1183f409acb2c719a
+3200 36ec2f3421b79c647a2fbbe9e7cf11e736a39f68495166a06969b5e480d1d1e4
+PASS storage check exact status/output 4
+PASS storage check persistent state parity
+PASS storage recover exact status/output 4
+PASS storage recover persistent state parity
+PASS storage snapshot exact status/output 4
+PASS storage snapshot persistent state parity
+PASS storage get exact status/output 4
+PASS storage get persistent state parity
+PASS storage commit exact status/output 0
+PASS storage commit persistent state parity
+PASS storage check exact status/output 0
+PASS storage check persistent state parity
+PASS storage snapshot exact status/output 0
+PASS storage snapshot persistent state parity
+PASS storage commit exact status/output 0
+PASS storage commit persistent state parity
+PASS storage check exact status/output 0
+PASS storage check persistent state parity
+PASS storage snapshot exact status/output 0
+PASS storage snapshot persistent state parity
+PASS storage get exact status/output 0
+PASS storage get persistent state parity
+PASS storage get exact status/output 0
+PASS storage get persistent state parity
+PASS storage get exact status/output 0
+PASS storage get persistent state parity
+PASS storage get exact status/output 0
+PASS storage get persistent state parity
+PASS storage get exact status/output 0
+PASS storage get persistent state parity
+PASS storage get exact status/output 0
+PASS storage get persistent state parity
+PASS storage get exact status/output 4
+PASS storage get persistent state parity
+PASS storage get exact status/output 4
+PASS storage get persistent state parity
+PASS storage get exact status/output 4
+PASS storage get persistent state parity
+PASS storage get exact status/output 4
+PASS storage get persistent state parity
+PASS storage get exact status/output 4
+PASS storage get persistent state parity
+PASS storage get exact status/output 1
+PASS storage get persistent state parity
+PASS storage commit exact status/output 5
+PASS storage commit persistent state parity
+PASS storage commit exact status/output 5
+PASS storage commit persistent state parity
+PASS storage commit exact status/output 1
+PASS storage commit persistent state parity
+PASS storage commit exact status/output 1
+PASS storage commit persistent state parity
+PASS storage commit exact status/output 1
+PASS storage commit persistent state parity
+PASS storage commit exact status/output 1
+PASS storage commit persistent state parity
+PASS storage recover exact status/output 0
+PASS storage recover persistent state parity
+PASS pending file removed
+PASS local-exchange 1.0 None 0 exact output
+PASS local-exchange 1.0 None 7 exact output
+PASS local-exchange 1.0 None 4096 exact output
+PASS local-exchange 1.0 a 0 exact output
+PASS local-exchange 1.0 a 7 exact output
+PASS local-exchange 1.0 a 4096 exact output
+PASS local-exchange 1.0 b 0 exact output
+PASS local-exchange 1.0 b 7 exact output
+PASS local-exchange 1.0 b 4096 exact output
+PASS local-exchange 1.0 f 0 exact output
+PASS local-exchange 1.0 f 7 exact output
+PASS local-exchange 1.0 f 4096 exact output
+PASS local-exchange 1.1 None 0 exact output
+PASS local-exchange 1.1 None 7 exact output
+PASS local-exchange 1.1 None 4096 exact output
+PASS local-exchange 1.1 a 0 exact output
+PASS local-exchange 1.1 a 7 exact output
+PASS local-exchange 1.1 a 4096 exact output
+PASS local-exchange 1.1 b 0 exact output
+PASS local-exchange 1.1 b 7 exact output
+PASS local-exchange 1.1 b 4096 exact output
+PASS local-exchange 1.1 f 0 exact output
+PASS local-exchange 1.1 f 7 exact output
+PASS local-exchange 1.1 f 4096 exact output
+PASS native target package rejection propagated
+PASS invalid CLI 0
+PASS invalid CLI 1
+PASS invalid CLI 2
+PASS invalid CLI 4
+PASS invalid CLI 3
+PASS invalid CLI 3
+PASS invalid CLI 3
+PASS invalid CLI 3
+PASS invalid CLI 3
+PASS local-exchange mutated byte 0
+PASS local-exchange mutated byte 2065
+PASS local-exchange mutated byte 4130
+PASS local-exchange size mismatch
+PASS local-exchange size mismatch
+PASS local-exchange mode mismatch
+PASS local-exchange setuid rejected
+PASS local-exchange absent
+PASS local-exchange symlink
+PASS local-exchange hardlink
+PASS local-exchange FIFO
+PASS local-exchange directory
+PASS store-check mutated byte 0
+PASS store-check mutated byte 917
+PASS store-check mutated byte 1833
+PASS store-check size mismatch
+PASS store-check size mismatch
+PASS store-check mode mismatch
+PASS store-check setuid rejected
+PASS store-check absent
+PASS store-check symlink
+PASS store-check hardlink
+PASS store-check FIFO
+PASS store-check directory
+PASS store-commit mutated byte 0
+PASS store-commit mutated byte 917
+PASS store-commit mutated byte 1833
+PASS store-commit size mismatch
+PASS store-commit size mismatch
+PASS store-commit mode mismatch
+PASS store-commit setuid rejected
+PASS store-commit absent
+PASS store-commit symlink
+PASS store-commit hardlink
+PASS store-commit FIFO
+PASS store-commit directory
+PASS store-get mutated byte 0
+PASS store-get mutated byte 917
+PASS store-get mutated byte 1833
+PASS store-get size mismatch
+PASS store-get size mismatch
+PASS store-get mode mismatch
+PASS store-get setuid rejected
+PASS store-get absent
+PASS store-get symlink
+PASS store-get hardlink
+PASS store-get FIFO
+PASS store-get directory
+PASS store-recover mutated byte 0
+PASS store-recover mutated byte 917
+PASS store-recover mutated byte 1833
+PASS store-recover size mismatch
+PASS store-recover size mismatch
+PASS store-recover mode mismatch
+PASS store-recover setuid rejected
+PASS store-recover absent
+PASS store-recover symlink
+PASS store-recover hardlink
+PASS store-recover FIFO
+PASS store-recover directory
+PASS store-snapshot mutated byte 0
+PASS store-snapshot mutated byte 917
+PASS store-snapshot mutated byte 1833
+PASS store-snapshot size mismatch
+PASS store-snapshot size mismatch
+PASS store-snapshot mode mismatch
+PASS store-snapshot setuid rejected
+PASS store-snapshot absent
+PASS store-snapshot symlink
+PASS store-snapshot hardlink
+PASS store-snapshot FIFO
+PASS store-snapshot directory
+PASS intermediate symlink rejected
+PASS root symlink
+PASS wrong root mode
+PASS local-exchange overwrite checkpoint (4 direct sealed-FD mutation syscalls denied)
+PASS local-exchange one sealed memfd
+PASS local-exchange all 6 seals independently observed
+PASS local-exchange sealed executable mode
+PASS local-exchange exact sealed bytes
+PASS local-exchange external execute-mode mutation denied
+PASS local-exchange overwrite executed exact sealed original
+PASS local-exchange replace checkpoint (4 direct sealed-FD mutation syscalls denied)
+PASS local-exchange one sealed memfd
+PASS local-exchange all 6 seals independently observed
+PASS local-exchange sealed executable mode
+PASS local-exchange exact sealed bytes
+PASS local-exchange external execute-mode mutation denied
+PASS local-exchange replace executed exact sealed original
+PASS local-exchange root-rename checkpoint (4 direct sealed-FD mutation syscalls denied)
+PASS local-exchange one sealed memfd
+PASS local-exchange all 6 seals independently observed
+PASS local-exchange sealed executable mode
+PASS local-exchange exact sealed bytes
+PASS local-exchange external execute-mode mutation denied
+PASS local-exchange root-rename executed exact sealed original
+PASS store-check overwrite checkpoint (4 direct sealed-FD mutation syscalls denied)
+PASS store-check one sealed memfd
+PASS store-check all 6 seals independently observed
+PASS store-check sealed executable mode
+PASS store-check exact sealed bytes
+PASS store-check external execute-mode mutation denied
+PASS store-check overwrite executed exact sealed original
+PASS store-check replace checkpoint (4 direct sealed-FD mutation syscalls denied)
+PASS store-check one sealed memfd
+PASS store-check all 6 seals independently observed
+PASS store-check sealed executable mode
+PASS store-check exact sealed bytes
+PASS store-check external execute-mode mutation denied
+PASS store-check replace executed exact sealed original
+PASS store-check root-rename checkpoint (4 direct sealed-FD mutation syscalls denied)
+PASS store-check one sealed memfd
+PASS store-check all 6 seals independently observed
+PASS store-check sealed executable mode
+PASS store-check exact sealed bytes
+PASS store-check external execute-mode mutation denied
+PASS store-check root-rename executed exact sealed original
+PASS store-commit overwrite checkpoint (4 direct sealed-FD mutation syscalls denied)
+PASS store-commit one sealed memfd
+PASS store-commit all 6 seals independently observed
+PASS store-commit sealed executable mode
+PASS store-commit exact sealed bytes
+PASS store-commit external execute-mode mutation denied
+PASS store-commit overwrite executed exact sealed original
+PASS sealed commit exact journal
+PASS store-commit replace checkpoint (4 direct sealed-FD mutation syscalls denied)
+PASS store-commit one sealed memfd
+PASS store-commit all 6 seals independently observed
+PASS store-commit sealed executable mode
+PASS store-commit exact sealed bytes
+PASS store-commit external execute-mode mutation denied
+PASS store-commit replace executed exact sealed original
+PASS sealed commit exact journal
+PASS store-commit root-rename checkpoint (4 direct sealed-FD mutation syscalls denied)
+PASS store-commit one sealed memfd
+PASS store-commit all 6 seals independently observed
+PASS store-commit sealed executable mode
+PASS store-commit exact sealed bytes
+PASS store-commit external execute-mode mutation denied
+PASS store-commit root-rename executed exact sealed original
+PASS sealed commit exact journal
+PASS store-get overwrite checkpoint (4 direct sealed-FD mutation syscalls denied)
+PASS store-get one sealed memfd
+PASS store-get all 6 seals independently observed
+PASS store-get sealed executable mode
+PASS store-get exact sealed bytes
+PASS store-get external execute-mode mutation denied
+PASS store-get overwrite executed exact sealed original
+PASS store-get replace checkpoint (4 direct sealed-FD mutation syscalls denied)
+PASS store-get one sealed memfd
+PASS store-get all 6 seals independently observed
+PASS store-get sealed executable mode
+PASS store-get exact sealed bytes
+PASS store-get external execute-mode mutation denied
+PASS store-get replace executed exact sealed original
+PASS store-get root-rename checkpoint (4 direct sealed-FD mutation syscalls denied)
+PASS store-get one sealed memfd
+PASS store-get all 6 seals independently observed
+PASS store-get sealed executable mode
+PASS store-get exact sealed bytes
+PASS store-get external execute-mode mutation denied
+PASS store-get root-rename executed exact sealed original
+PASS store-recover overwrite checkpoint (4 direct sealed-FD mutation syscalls denied)
+PASS store-recover one sealed memfd
+PASS store-recover all 6 seals independently observed
+PASS store-recover sealed executable mode
+PASS store-recover exact sealed bytes
+PASS store-recover external execute-mode mutation denied
+PASS store-recover overwrite executed exact sealed original
+PASS store-recover replace checkpoint (4 direct sealed-FD mutation syscalls denied)
+PASS store-recover one sealed memfd
+PASS store-recover all 6 seals independently observed
+PASS store-recover sealed executable mode
+PASS store-recover exact sealed bytes
+PASS store-recover external execute-mode mutation denied
+PASS store-recover replace executed exact sealed original
+PASS store-recover root-rename checkpoint (4 direct sealed-FD mutation syscalls denied)
+PASS store-recover one sealed memfd
+PASS store-recover all 6 seals independently observed
+PASS store-recover sealed executable mode
+PASS store-recover exact sealed bytes
+PASS store-recover external execute-mode mutation denied
+PASS store-recover root-rename executed exact sealed original
+PASS store-snapshot overwrite checkpoint (4 direct sealed-FD mutation syscalls denied)
+PASS store-snapshot one sealed memfd
+PASS store-snapshot all 6 seals independently observed
+PASS store-snapshot sealed executable mode
+PASS store-snapshot exact sealed bytes
+PASS store-snapshot external execute-mode mutation denied
+PASS store-snapshot overwrite executed exact sealed original
+PASS store-snapshot replace checkpoint (4 direct sealed-FD mutation syscalls denied)
+PASS store-snapshot one sealed memfd
+PASS store-snapshot all 6 seals independently observed
+PASS store-snapshot sealed executable mode
+PASS store-snapshot exact sealed bytes
+PASS store-snapshot external execute-mode mutation denied
+PASS store-snapshot replace executed exact sealed original
+PASS store-snapshot root-rename checkpoint (4 direct sealed-FD mutation syscalls denied)
+PASS store-snapshot one sealed memfd
+PASS store-snapshot all 6 seals independently observed
+PASS store-snapshot sealed executable mode
+PASS store-snapshot exact sealed bytes
+PASS store-snapshot external execute-mode mutation denied
+PASS store-snapshot root-rename executed exact sealed original
+PASS executed target empty environment
+PASS inherited dummy FD closed by exec
+PASS NoNewPrivs active after exec
+PASS production sealed memfd ran commit
+TOTAL 301 assertions
