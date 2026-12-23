@@ -1,0 +1,104 @@
+
+r20c/stats:     file format binary
+
+
+Disassembly of section .data:
+
+00000000000010bc <.data+0x10bc>:
+    10bc:	48 c7 07 00 00 00 00 	movq   $0x0,(%rdi)
+    10c3:	48 c7 47 08 00 00 00 	movq   $0x0,0x8(%rdi)
+    10ca:	00 
+    10cb:	48 c7 47 10 00 00 00 	movq   $0x0,0x10(%rdi)
+    10d2:	00 
+    10d3:	c6 47 18 00          	movb   $0x0,0x18(%rdi)
+    10d7:	c3                   	ret
+    10d8:	48 01 32             	add    %rsi,(%rdx)
+    10db:	48 83 fe 10          	cmp    $0x10,%rsi
+    10df:	0f 82 e0 00 00 00    	jb     0x11c5
+    10e5:	f3 0f 6f 1d 32 01 00 	movdqu 0x132(%rip),%xmm3        # 0x121f
+    10ec:	00 
+    10ed:	f3 0f 6f 25 3a 01 00 	movdqu 0x13a(%rip),%xmm4        # 0x122f
+    10f4:	00 
+    10f5:	f3 0f 6f 2d 42 01 00 	movdqu 0x142(%rip),%xmm5        # 0x123f
+    10fc:	00 
+    10fd:	f3 0f 6f 35 4a 01 00 	movdqu 0x14a(%rip),%xmm6        # 0x124f
+    1104:	00 
+    1105:	44 0f b6 52 18       	movzbl 0x18(%rdx),%r10d
+    110a:	41 83 f2 01          	xor    $0x1,%r10d
+    110e:	45 31 c9             	xor    %r9d,%r9d
+    1111:	45 31 db             	xor    %r11d,%r11d
+    1114:	f3 0f 6f 07          	movdqu (%rdi),%xmm0
+    1118:	66 0f 6f c8          	movdqa %xmm0,%xmm1
+    111c:	66 0f 6f d4          	movdqa %xmm4,%xmm2
+    1120:	66 0f 64 cb          	pcmpgtb %xmm3,%xmm1
+    1124:	66 0f 64 d0          	pcmpgtb %xmm0,%xmm2
+    1128:	66 0f db ca          	pand   %xmm2,%xmm1
+    112c:	66 0f 6f d0          	movdqa %xmm0,%xmm2
+    1130:	66 0f 74 d5          	pcmpeqb %xmm5,%xmm2
+    1134:	66 0f eb ca          	por    %xmm2,%xmm1
+    1138:	66 0f 74 c6          	pcmpeqb %xmm6,%xmm0
+    113c:	66 0f d7 c1          	pmovmskb %xmm1,%eax
+    1140:	66 44 0f d7 c0       	pmovmskb %xmm0,%r8d
+    1145:	89 c1                	mov    %eax,%ecx
+    1147:	d1 e1                	shl    $1,%ecx
+    1149:	44 09 d1             	or     %r10d,%ecx
+    114c:	41 89 c2             	mov    %eax,%r10d
+    114f:	41 c1 ea 0f          	shr    $0xf,%r10d
+    1153:	f7 d0                	not    %eax
+    1155:	21 c1                	and    %eax,%ecx
+    1157:	0f b7 c9             	movzwl %cx,%ecx
+    115a:	41 c1 e0 10          	shl    $0x10,%r8d
+    115e:	44 09 c1             	or     %r8d,%ecx
+    1161:	89 c8                	mov    %ecx,%eax
+    1163:	d1 e8                	shr    $1,%eax
+    1165:	25 55 55 55 55       	and    $0x55555555,%eax
+    116a:	29 c1                	sub    %eax,%ecx
+    116c:	89 c8                	mov    %ecx,%eax
+    116e:	c1 e8 02             	shr    $0x2,%eax
+    1171:	25 33 33 33 33       	and    $0x33333333,%eax
+    1176:	81 e1 33 33 33 33    	and    $0x33333333,%ecx
+    117c:	01 c1                	add    %eax,%ecx
+    117e:	89 c8                	mov    %ecx,%eax
+    1180:	c1 e8 04             	shr    $0x4,%eax
+    1183:	01 c1                	add    %eax,%ecx
+    1185:	81 e1 0f 0f 0f 0f    	and    $0xf0f0f0f,%ecx
+    118b:	89 c8                	mov    %ecx,%eax
+    118d:	c1 e8 08             	shr    $0x8,%eax
+    1190:	01 c1                	add    %eax,%ecx
+    1192:	89 c8                	mov    %ecx,%eax
+    1194:	83 e0 1f             	and    $0x1f,%eax
+    1197:	49 01 c1             	add    %rax,%r9
+    119a:	c1 e9 10             	shr    $0x10,%ecx
+    119d:	83 e1 1f             	and    $0x1f,%ecx
+    11a0:	49 01 cb             	add    %rcx,%r11
+    11a3:	48 83 c7 10          	add    $0x10,%rdi
+    11a7:	48 83 ee 10          	sub    $0x10,%rsi
+    11ab:	48 83 fe 10          	cmp    $0x10,%rsi
+    11af:	0f 83 5f ff ff ff    	jae    0x1114
+    11b5:	41 83 f2 01          	xor    $0x1,%r10d
+    11b9:	44 88 52 18          	mov    %r10b,0x18(%rdx)
+    11bd:	4c 01 5a 08          	add    %r11,0x8(%rdx)
+    11c1:	4c 01 4a 10          	add    %r9,0x10(%rdx)
+    11c5:	48 85 f6             	test   %rsi,%rsi
+    11c8:	0f 84 4e 00 00 00    	je     0x121c
+    11ce:	0f b6 07             	movzbl (%rdi),%eax
+    11d1:	3c 0a                	cmp    $0xa,%al
+    11d3:	0f 85 04 00 00 00    	jne    0x11dd
+    11d9:	48 ff 42 08          	incq   0x8(%rdx)
+    11dd:	3c 20                	cmp    $0x20,%al
+    11df:	0f 84 27 00 00 00    	je     0x120c
+    11e5:	3c 09                	cmp    $0x9,%al
+    11e7:	0f 82 08 00 00 00    	jb     0x11f5
+    11ed:	3c 0d                	cmp    $0xd,%al
+    11ef:	0f 86 17 00 00 00    	jbe    0x120c
+    11f5:	80 7a 18 00          	cmpb   $0x0,0x18(%rdx)
+    11f9:	0f 85 11 00 00 00    	jne    0x1210
+    11ff:	48 ff 42 10          	incq   0x10(%rdx)
+    1203:	c6 42 18 01          	movb   $0x1,0x18(%rdx)
+    1207:	e9 04 00 00 00       	jmp    0x1210
+    120c:	c6 42 18 00          	movb   $0x0,0x18(%rdx)
+    1210:	48 ff c7             	inc    %rdi
+    1213:	48 ff ce             	dec    %rsi
+    1216:	0f 85 b2 ff ff ff    	jne    0x11ce
+    121c:	31 c0                	xor    %eax,%eax
+    121e:	c3                   	ret

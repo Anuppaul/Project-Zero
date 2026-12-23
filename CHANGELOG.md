@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added [R20-C1](research/R20-C1.md), direct SSE2 mask-based statistics component with portable SWAR counting, guarded scalar tails, exhaustive mask and byte tests, 180 matched launches, 96 component observations and 18 blocked-read memory snapshots. Original ABI and R20-B binaries retained; C comparison remains scalar.
+
 - Added [R20-B](research/R20-B.md): independent CLI-only byte resolver, libc-only emitted ELF, unchanged R20-A payloads, runtime and SDK rejection tests, 144 matched launches.
 
 - Added [R20-A](research/R20-A.md), shared streaming byte ABI, CRC-32 and statistics applications, independent oracle tests and matched C baseline.

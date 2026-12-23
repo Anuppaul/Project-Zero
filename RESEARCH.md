@@ -1,5 +1,9 @@
 # Research profile
 
+## R20-C1 · SSE2 statistics hot path
+
+[Report](research/R20-C1.md) · [Reproducible bytes and verification](r20c/). The same streaming ABI and loader, independent direct-call tests, 180 verified process launches and 96 component timings. Random 8 MiB median wall fell from 22.805 to 4.460 ms (C scalar baseline: 15.820 ms). Empty-input startup remained comparable; executable grew by 298 B and the libc-only dependency footprint was unchanged. No general speed or physical-machine claim.
+
 ## R20-B · Minimal CLI loader
 
 [Report](research/R20-B.md) · [Native resolver and verification](r20b/). CLI-only libc dependency, exact payload parity and 144 matched launches. Native startup improved over R20-A; CRC throughput wall time was lower than C in this lab, stats remained slower.

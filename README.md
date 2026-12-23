@@ -9,6 +9,19 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**[R20-C1 · SIMD streaming statistics](research/R20-C1.md)** · [Native bytes and tests](r20c/) · [180 raw launches](r20c/run/samples.csv)
+
+| Matched median | R20-B | R20-C1 | C (-O2 -s) |
+|---|---:|---:|---:|
+| Empty input | 1.156 ms | 0.965 ms | 0.945 ms |
+| Random 8 MiB | 22.805 ms | 4.460 ms | 15.820 ms |
+| Text 8 MiB | 16.020 ms | 4.256 ms | 15.893 ms |
+| Whitespace 8 MiB | 14.302 ms | 4.270 ms | 14.517 ms |
+| Single word 8 MiB | 14.276 ms | 4.075 ms | 10.986 ms |
+| Executable | 4,517 B | 4,815 B | 14,488 B |
+
+R20-C1 retains the native streaming ABI and libc-only loader. In this lab the SSE2 statistics loop reduced median random-input elapsed time by 80.4% versus R20-B and 71.8% versus the unchanged scalar C baseline. [96 isolated component timings](r20c/run/component.csv), exhaustive mask/byte tests and guarded chunk boundaries support the result; physical desktop and production gates remain open.
+
 **[R20-B · Minimal native CLI loader](research/R20-B.md)** · [SDK and applications](r20b/) · [144 raw launches](r20b/run/samples.csv)
 
 | Matched median | R20-A | R20-B | C |

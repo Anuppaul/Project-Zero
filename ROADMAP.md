@@ -10,9 +10,13 @@
 
 [Native CLI resolver](r20b/) preserves the ABI and payloads, reduces direct shared-library dependencies to libc and passes [matched benchmarks](research/R20-B.md). GUI support remains on R11.
 
-## R20-C · Statistics hot path and independent workloads — pending
+## R20-C1 · Statistics hot path — lab verified
 
-Profile the byte/line/word loop, evaluate safe native fast paths, verify chunk equivalence, compare matched throughput and add another independent component consumer. Keep all existing baselines.
+[Native SSE2 component and report](research/R20-C1.md) preserve the R20 v1 context, scalar tail and libc-only SDK. All 48 nonempty matched triples favored C1 over both R20-B and the existing scalar C comparison; the measured random-input median reduction versus B was 80.4%. Exhaustive masks, byte lanes, guarded lengths, split sequences and extended ABI fixture passed. Physical Ubuntu and production gates remain open.
+
+## R20-C2 · Independent streaming consumer — pending
+
+Freeze an independently specified application using the existing stream ABI, including explicit error cases and matched baseline. Measure functional correctness, size, dependencies, startup, CPU and memory. Retain R20-A/B/C1; continue SDK and broader application release gates from [GOAL.md](GOAL.md).
 
 ## R15 · Native performance profiling
 
