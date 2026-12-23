@@ -1,0 +1,2 @@
+# R20-B · Minimal CLI loader
+Freeze R20-A payloads and R11 resolver. Keep the same PZ9A entry convention, import table and state pages. Build an independent CLI-only resolver with libc as the sole direct dependency and no executable GUI bootstrap. Reject GUI objects at emission, retain unknown-import failure at startup. Reproduce the CRC, stats and ABI payloads byte-for-byte. Measure 12 rotated triples against R20-A and the equivalent conventional C baseline. Report startup and throughput separately. No compiler or assembler generates Project Zero instruction bytes.

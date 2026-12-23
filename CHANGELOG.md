@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added [R20-B](research/R20-B.md): independent CLI-only byte resolver, libc-only emitted ELF, unchanged R20-A payloads, runtime and SDK rejection tests, 144 matched launches.
+
 - Added [R20-A](research/R20-A.md), shared streaming byte ABI, CRC-32 and statistics applications, independent oracle tests and matched C baseline.
 
 - Added [R19-B](research/R19-B.md) with native active-view filtering, zero-delay clear, fixed-height process rows, and independent display, model and CPU measurements.

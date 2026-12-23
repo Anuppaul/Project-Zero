@@ -1,5 +1,9 @@
 # Research profile
 
+## R20-B · Minimal CLI loader
+
+[Report](research/R20-B.md) · [Native resolver and verification](r20b/). CLI-only libc dependency, exact payload parity and 144 matched launches. Native startup improved over R20-A; CRC throughput wall time was lower than C in this lab, stats remained slower.
+
 ## R20-A · Reusable streaming ABI
 
 [Research report](research/R20-A.md) · [ABI and independent apps](r20/). Shared native reader, independently verified outputs, 96 measured launches. The desktop loader overhead remains a research issue.

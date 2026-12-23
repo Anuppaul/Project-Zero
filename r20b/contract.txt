@@ -1,0 +1,14 @@
+Project Zero R20-B | Linux x86-64 | zero-cli <app.z >app
+CLI-only R11 byte-reference format. No GUI objects, signals or XML.
+Imports resolve from the loaded libc namespace using dlsym.
+Use ASCII letters or dot plus two ASCII letters for symbols.
++Pname; declares one import. :E binds the required CLI entry.
+:A binds a label. @A emits an absolute u32 address.
+%A emits rel32. /A emits E8 plus rel32. >P calls an import.
+&S denotes state page S. Literal hex emits bytes. Quoted text emits literal bytes.
+All imports precede native fragments. Follow R9 ABI and R20 ABI.
+CLI entry(argc,argv,state,imports) returns status in EAX.
+System V AMD64; preserve callee-saved registers and align stack before calls.
+Native output uses glibc 2.34+ and the system ELF interpreter, no GTK or SQLite.
+Malformed input returns 2. Unresolved runtime imports return 3.
+1 MiB input cap, 256 records. Review trusted code before running.

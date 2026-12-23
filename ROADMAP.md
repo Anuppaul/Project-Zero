@@ -6,9 +6,13 @@
 
 [Two streaming apps](r20/) share an identical native reader and use caller-owned state. [Paired benchmark](research/R20-A.md) records smaller native files but slower execution and a larger dependency footprint.
 
-## R20-B · Minimal CLI loader — pending
+## R20-B · Minimal CLI loader — measured
 
-Preserve the R20 component ABI, remove implicit desktop dependencies for terminal programs, retest error paths, reproduce images and repeat the paired benchmark. Keep GUI compatibility as an independent gate.
+[Native CLI resolver](r20b/) preserves the ABI and payloads, reduces direct shared-library dependencies to libc and passes [matched benchmarks](research/R20-B.md). GUI support remains on R11.
+
+## R20-C · Statistics hot path and independent workloads — pending
+
+Profile the byte/line/word loop, evaluate safe native fast paths, verify chunk equivalence, compare matched throughput and add another independent component consumer. Keep all existing baselines.
 
 ## R15 · Native performance profiling
 
