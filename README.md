@@ -9,6 +9,10 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**[R23-G verified staged activation and rollback](research/R23-G.md) · [Reproduce](r23g/)**
+
+External Python orchestration revalidates staged tools and profile, locks the trusted parent and atomically replaces one generation/current/previous pointer. Two 225-assertion suites (450 total), 36 actual SIGKILL trials, 66 staged file mutations and 24 competing-writer trials; exact prior/next recovery and one-step rollback verified. Fresh R23-F regression 623 + 140 assertions. 60 matched F/G pairs: wall medians 117.718/100.357 vs 215.064/180.917 ms. No new native instructions, physical durability or production acceptance; single pinned release.
+
 **[R23-F authenticated archive private staging](research/R23-F.md) · [Reproduce](r23f/)**
 
 External Python packaging orchestration integrates unchanged R23-E native sealed admission, R23-A parser with authenticated in-memory catalog and R23-B sealed verifier. New private 33-file stage (31 profile + 2 signed tools); no original release path reopen or new native instructions. 623 staging + 140 packaged assertions per run, 1,526 across two runs; all 33 injected partial writes cleaned up per run, explicit cleanup-failure residue reported. 60 matched A/F pairs: wall medians 67.643/63.027 vs 88.882/82.386 ms. No activation, atomic install, production signing or physical durability.

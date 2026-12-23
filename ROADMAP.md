@@ -2,9 +2,15 @@
 
 [Research question](RESEARCH.md) · [Protocol](METHODOLOGY.md) · [Evidence](experiments/PZ-001.md)
 
-## R23-G · Verified staged activation and rollback/recovery — next
+## R23-H · Verified active-stage static launch — next
 
-Reverify authenticated private stage before laboratory activation under a trusted parent, preserve previous stage, exercise interrupted transition and rollback. Do not claim physical durability or production acceptance.
+Integrate active-stage selection with sealed verified static-component launch, verify selected identity and rollback, exercise corruption and launch failure. Preserve production and physical durability gates.
+
+## R23-G · Verified staged activation and rollback — verified
+
+[Report](research/R23-G.md) · [Reproduce](r23g/)
+
+External Python orchestration revalidates staged tools and profile, locks the trusted parent and atomically replaces one generation/current/previous pointer. Two 225-assertion suites (450 total), 36 actual SIGKILL trials, 66 staged file mutations and 24 competing-writer trials; exact prior/next recovery and one-step rollback verified. Fresh R23-F regression 623 + 140 assertions. 60 matched F/G pairs: wall medians 117.718/100.357 vs 215.064/180.917 ms. No new native instructions, physical durability or production acceptance; single pinned release.
 
 ## R23-F · Authenticated archive private staging — verified
 

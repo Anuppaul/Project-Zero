@@ -1,0 +1,47 @@
+activate.py: OK
+test.py: OK
+verify.sh: OK
+initial 1
+no rollback at initial 1
+first activation 1
+upgrade 1
+stale activation 1
+same active 1
+rollback 1
+no repeated rollback 1
+stale rollback 1
+bad candidate name 6
+mutated candidate file 33
+candidate metadata 5
+extra candidate entry 3
+symlink tool 1
+hardlinked tool 1
+symlink stage 1
+valid after restoring mutations 1
+corrupt rollback target 1
+corrupt current status 1
+rollback damaged current 1
+malformed state 14
+bad state mode 1
+state symlink refused 1
+suspicious pending 1
+insecure parent 1
+actual SIGKILL at checkpoint 18
+process death exact committed state 18
+pending phase correct 18
+recover ignores pending 18
+all stages retained 18
+catchable injected failure 5
+catchable failure recovery 5
+file fsync failure 1
+file fsync recovery 1
+rename failure 1
+rename recovery 1
+directory sync uncertainty 1
+postrename failure committed 1
+serialized generation competition 12
+one exact acknowledgement 12
+race exact committed pointer 12
+no leftover pending or deleted stages 1
+final previous stage verified 1
+TOTAL 225 activation assertions
