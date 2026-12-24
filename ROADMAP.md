@@ -2,9 +2,13 @@
 
 [Research question](RESEARCH.md) · [Protocol](METHODOLOGY.md) · [Evidence](experiments/PZ-001.md)
 
-## R23-K-A · Native validated staged activation transaction — next
+## R23-K-B · Native staged status and recover — next
 
-Implement native activation only against frozen R23-G: exact canonical pointer/generation comparison, current/candidate integrity and sealed verification, exclusive admission, safe pending entry, file fsync/atomic rename/directory fsync, prior/next recovery and uncertain acknowledgement. Verify actual process-kill, concurrent reader/writer and malformed stage tests and resource evidence; retain existing external R23-G commands until their own native parity. No physical durability claim.
+Implement native status/recover only against frozen G: exact canonical pointer, active stage integrity, status read-only, safe pending cleanup and parent fsync for recover, appropriate shared/exclusive locking and compatibility with KA/J-C. Real crash and concurrent writer/reader tests, resource evidence. Keep external G rollback until separately verified.
+
+## R23-K-A · Native validated staged activation — lab verified
+
+[Report](research/R23-K-A.md) · [Native](r23ka/). 15,215-byte direct-byte static activation, 7,942 B pinned embedded tool references, zero shared runtime libraries. Two 664-assertion final suites (1,328 total), 20 real SIGKILL publication-boundary trials, 24 competing-writer trials, two real lock timeouts and post-commit stdout failure; unchanged J-C consumer and external recovery/rollback verified. 240 matched timed launches: G first wall medians 122.058/132.010 vs KA 2.956/3.519 ms; replacement 135.295/108.497 vs 6.912/4.535 ms. Held-lock live RSS 13,588 vs 52 KiB. Canonical CLI, trusted namespace, no physical durability or production acceptance.
 
 ## R23-J-C · Native coordinator monotonic admission/operation deadline — lab verified
 

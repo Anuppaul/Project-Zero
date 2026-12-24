@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "<repository>/r23ka/bench.py", line 4, in <module>
+    from test import A,stage,expected
+  File "<repository>/r23ka/test.py", line 5, in <module>
+    T=runpy.run_path(str(R.parent/'r23jc-abs/test.py'))
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen runpy>", line 287, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "<repository>/r23jc-abs/test.py", line 12, in <module>
+    from test import rec,image,query,LATEST
+ImportError: cannot import name 'rec' from partially initialized module 'test' (most likely due to a circular import) (<repository>/r23ka/test.py)
