@@ -27,3 +27,7 @@ This checkpoint belongs to the R23-K-A publication commit; verify its commit and
 
 Master goal remains incomplete. Preserve unsuccessful experiments and
 negative results. Do not bypass power-cut, peer-policy or production gates.
+
+## R23-K-B partial checkpoint
+
+[Canonical native parser](r23kb/README.md) verified in isolation: 959-byte static ELF, 38,558 differential cases. Not a completed status/recovery milestone. Resume with native filesystem/lock/stage-verification integration and pending cleanup; preserve frozen G and K-A. No production or physical acceptance change.
