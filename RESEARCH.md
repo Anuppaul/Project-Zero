@@ -1,5 +1,11 @@
 # Research profile
 
+## R23-K-B · Native staged status/recovery
+
+[Report](research/R23-K-B.md) · [Reproduce](r23kb/)
+
+15,061-byte static literal-byte manager reuses the exact published parser and 7,942 B pinned tool references. Shared status, exclusive recover, canonical active-stage validation, safe pending cleanup and parent sync. Two integrated suites 2,117/2,113 assertions, 664 K-A regression, 38,558 parser cases and 29 independent compatibility assertions; 32 real SIGKILL trials. 480 timed launches: active-status G 50.567/47.186 vs KB 1.898/1.549 ms, active-recover G 47.271/46.511 vs KB 1.725/1.531 ms. Held-lock RSS 13,578 vs 52 KiB. External rollback retained; no physical or production acceptance.
+
 ## R23-K-A · Native validated staged activation
 
 [Report](research/R23-K-A.md) · [Reproduce](r23ka/)
