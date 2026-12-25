@@ -1,0 +1,28 @@
+./ABI.md: OK
+./DEPENDENCIES.md: OK
+./PACKAGE-README.md: OK
+./PLAN.md: OK
+./README.md: OK
+./RELEASE-GATES.md: OK
+./catalog.py: OK
+./dbes-deploy-rc2: OK
+./dbes-recovery-rc2: OK
+./dbes-transition: OK
+./dist/project-zero-dbes-1.0.0-rc.2-lab-linux-x86_64.tar.gz: OK
+./dist/release.json: OK
+./install_layout.py: OK
+./pack.py: OK
+./run/lifecycle-cases.csv: OK
+./run/package-cases.csv: OK
+./test_lifecycle.py: OK
+./test_package.py: OK
+./transition_layout.py: OK
+./verify.sh: OK
+./verify_release.py: OK
+78400 6ff43c5f8f6acadfd893057d9fec659d5f760480eb7047178ae6900eec5f7698
+25787 f094730ade0ade6b8b755a97b38100633eb27fa2f954966cb1f03911d843af70
+51431 c5419acebb6f3dfe1f896440648033ecd888ae784150c7d41388ecc782150fe9
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pydantic_settings/sources/utils.py:47: IncompleteFieldDefinitionWarning: Field 'lifespan' has an incomplete definition: its annotation contains an unresolved forward reference, so settings sources may fail to correctly resolve its value. Call `model_rebuild()` on the model where the field is defined, once all the referenced types are defined.
+  warnings.warn(
+117 RC2 package/SDK functional checks passed
+16 RC2 lifecycle functional checks passed

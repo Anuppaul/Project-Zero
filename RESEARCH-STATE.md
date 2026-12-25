@@ -2,7 +2,9 @@
 
 Master authority: [GOAL.md](GOAL.md). Product name: [Project Zero DBES — Direct Binary Engineering System](DBES.md). SDK is a component of DBES; the OS is a separate acceptance gate. Last reconciled parent:
 `f1e7b53866bc62ca8d200f99d3f1e4a5169c747b` (R28-C authenticated activation).
-This checkpoint belongs to the R28-D publication; verify main before advancing.
+R28-E functional checkpoint follows R28-D commit `610de7474ec5fd4fc0182e3b9d8bc8c9b4940f1d`; verify main before advancing.
+
+**Latest R28-E partial evidence:** [report](research/R28-E.md), 117 package/SDK and 16 normal lifecycle checks passed. Actual RC2 candidate and real RC1 upgrade/rollback tested. Finish remaining interruption/failure and recovery acceptance before closing R28-E or SDK. Earlier R28-D checkpoint below remains historical.
 
 | Field | State |
 |---|---|

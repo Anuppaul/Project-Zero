@@ -1,0 +1,118 @@
+case,result
+deterministic package rebuild,PASS
+exact package inventory,PASS
+installed:DEPENDENCIES.md,PASS
+installed:LICENSE,PASS
+installed:MANIFEST.json,PASS
+installed:NOTICE,PASS
+installed:README.md,PASS
+installed:RELEASE-GATES.md,PASS
+installed:SHA256SUMS,PASS
+installed:brand/README.md,PASS
+installed:framework/PROTOCOL.md,PASS
+installed:host/ABI.md,PASS
+installed:host/SECURITY.md,PASS
+installed:host/author.py,PASS
+installed:host/dbes-host-gate,PASS
+installed:host/host_gate.py,PASS
+installed:host/legacy_contract.py,PASS
+installed:host/optional-mcp-observed-versions.txt,PASS
+installed:host/requirements.txt,PASS
+installed:host/server.py,PASS
+installed:host/transport.py,PASS
+installed:licenses/Apache-2.0.txt,PASS
+installed:licenses/CC-BY-4.0.txt,PASS
+installed:licenses/CC0-1.0.txt,PASS
+installed:licenses/README.md,PASS
+installed:r24a/ABI.md,PASS
+installed:r24a/app/SPEC.md,PASS
+installed:r24a/app/logcount-v2,PASS
+installed:r24a/app/logcount-v2.pzb,PASS
+installed:r24a/pz-decode,PASS
+installed:r24b/app/SPEC.md,PASS
+installed:r24b/app/byteaudit-v2,PASS
+installed:r24b/app/byteaudit-v2.json,PASS
+installed:r24c/app/SPEC.md,PASS
+installed:r24c/app/notevault-v2,PASS
+installed:r24c/app/notevault-v2.json,PASS
+installed:r24d/ABI.md,PASS
+installed:r24d/fixtures/forward.pzp,PASS
+installed:r24d/fixtures/reverse.pzp,PASS
+installed:r24d/fixtures/v1.pzs,PASS
+installed:r24d/fixtures/v2.elf,PASS
+installed:r24d/fixtures/v2.pzs,PASS
+installed:r25b/ABI.md,PASS
+installed:r25c/ABI.md,PASS
+installed:r25d/ABI.md,PASS
+installed:r25g/ABI.md,PASS
+installed:r25g/fixtures/forward.pzir,PASS
+installed:r25g/fixtures/forward.pzp,PASS
+installed:r25g/fixtures/reverse.pzp,PASS
+installed:r25g/fixtures/streamdigest-v2.elf,PASS
+installed:r25g/manifest.json,PASS
+installed:r25g/pz-core,PASS
+installed:r26a/ABI.md,PASS
+installed:r26a/fixtures/catalog.pzc,PASS
+installed:r26a/fixtures/v10.elf,PASS
+installed:r26a/fixtures/v10.pzs,PASS
+installed:r26a/inventory.json,PASS
+installed:r26a/pz-sdk,PASS
+installed:r26b/ABI.md,PASS
+installed:r26b/fixtures/monotonic_ns.bin,PASS
+installed:r26b/fixtures/pread_some.bin,PASS
+installed:r26b/fixtures/pwrite_some.bin,PASS
+installed:r26b/fixtures/read_some.bin,PASS
+installed:r26b/fixtures/relay.elf,PASS
+installed:r26b/fixtures/relay.pzs,PASS
+installed:r26b/fixtures/services.pzc,PASS
+installed:r26b/fixtures/wait_fd_until.bin,PASS
+installed:r26b/fixtures/write_all.bin,PASS
+installed:r26b/services.json,PASS
+installed:r26c/ABI.md,PASS
+installed:r26c/fixtures/mirror.elf,PASS
+installed:r26c/fixtures/mirror.pzs,PASS
+installed:r27a/ABI.md,PASS
+installed:r27a/MODEL.md,PASS
+installed:r27a/fixtures/forward.pzp,PASS
+installed:r27a/fixtures/reverse.pzp,PASS
+installed:r27a/fixtures/v1.pzs,PASS
+installed:r27a/fixtures/v2.elf,PASS
+installed:r27a/fixtures/v2.pzs,PASS
+installed:sdk/ABI.md,PASS
+installed:sdk/DEPENDENCIES.md,PASS
+installed:sdk/bin/local-exchange,PASS
+installed:sdk/bin/store-check,PASS
+installed:sdk/bin/store-commit,PASS
+installed:sdk/bin/store-get,PASS
+installed:sdk/bin/store-recover,PASS
+installed:sdk/bin/store-snapshot,PASS
+installed:sdk/lib/loader.bin,PASS
+installed:sdk/lib/network-sdk-v1.0.bin,PASS
+installed:sdk/lib/network-sdk-v1.1.bin,PASS
+installed:sdk/lib/resolver.bin,PASS
+installed:sdk/lib/sha256.bin,PASS
+installed:sdk/profile.json,PASS
+successor host layout,PASS
+native SDK exact rebuild:r26a/fixtures/v10,PASS
+native SDK exact rebuild:r26b/fixtures/relay,PASS
+native SDK exact rebuild:r26c/fixtures/mirror,PASS
+native SDK exact rebuild:r27a/fixtures/v2,PASS
+native SDK exact rebuild:r24d/fixtures/v2,PASS
+LogCount output,PASS
+ByteAudit output,PASS
+NoteVault persistent round trip,PASS
+packaged CLI contract,PASS
+packaged CLI build,PASS
+packaged CLI validate,PASS
+packaged CLI repair,PASS
+packaged CLI save,PASS
+packaged MCP tool discovery,PASS
+MCP:pz_contract,PASS
+MCP:pz_author_contract,PASS
+MCP:pz_validate,PASS
+MCP:pz_author_validate,PASS
+MCP:pz_author_build,PASS
+MCP:pz_author_repair,PASS
+MCP:pz_save,PASS
+MCP:pz_author_save,PASS
+installed package unchanged after functional tests,PASS
