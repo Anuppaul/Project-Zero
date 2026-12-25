@@ -1,0 +1,176 @@
+case,implementation,result
+two deterministic archive rebuilds match frozen candidate,external packer,PASS
+independent strict USTAR and manifest verification,independent verifier,PASS
+exact payload DEPENDENCIES.md,independent archive byte/mode oracle,PASS
+exact payload LICENSE,independent archive byte/mode oracle,PASS
+exact payload MANIFEST.json,independent archive byte/mode oracle,PASS
+exact payload NOTICE,independent archive byte/mode oracle,PASS
+exact payload README.md,independent archive byte/mode oracle,PASS
+exact payload RELEASE-GATES.md,independent archive byte/mode oracle,PASS
+exact payload SHA256SUMS,independent archive byte/mode oracle,PASS
+exact payload brand/README.md,independent archive byte/mode oracle,PASS
+exact payload framework/PROTOCOL.md,independent archive byte/mode oracle,PASS
+exact payload framework/bridge.py,independent archive byte/mode oracle,PASS
+exact payload licenses/Apache-2.0.txt,independent archive byte/mode oracle,PASS
+exact payload licenses/CC-BY-4.0.txt,independent archive byte/mode oracle,PASS
+exact payload licenses/CC0-1.0.txt,independent archive byte/mode oracle,PASS
+exact payload licenses/README.md,independent archive byte/mode oracle,PASS
+exact payload r24a/ABI.md,independent archive byte/mode oracle,PASS
+exact payload r24a/app/SPEC.md,independent archive byte/mode oracle,PASS
+exact payload r24a/app/logcount-v2,independent archive byte/mode oracle,PASS
+exact payload r24a/app/logcount-v2.pzb,independent archive byte/mode oracle,PASS
+exact payload r24a/pz-decode,independent archive byte/mode oracle,PASS
+exact payload r24a/transport.py,independent archive byte/mode oracle,PASS
+exact payload r24b/app/SPEC.md,independent archive byte/mode oracle,PASS
+exact payload r24b/app/byteaudit-v2,independent archive byte/mode oracle,PASS
+exact payload r24b/app/byteaudit-v2.json,independent archive byte/mode oracle,PASS
+exact payload r24b/client.py,independent archive byte/mode oracle,PASS
+exact payload r24b/requirements.txt,independent archive byte/mode oracle,PASS
+exact payload r24b/server.py,independent archive byte/mode oracle,PASS
+exact payload r24c/app/SPEC.md,independent archive byte/mode oracle,PASS
+exact payload r24c/app/notevault-v2,independent archive byte/mode oracle,PASS
+exact payload r24c/app/notevault-v2.json,independent archive byte/mode oracle,PASS
+exact payload r24d/ABI.md,independent archive byte/mode oracle,PASS
+exact payload r24d/fixtures/forward.pzp,independent archive byte/mode oracle,PASS
+exact payload r24d/fixtures/reverse.pzp,independent archive byte/mode oracle,PASS
+exact payload r24d/fixtures/v1.pzs,independent archive byte/mode oracle,PASS
+exact payload r24d/fixtures/v2.elf,independent archive byte/mode oracle,PASS
+exact payload r24d/fixtures/v2.pzs,independent archive byte/mode oracle,PASS
+exact payload r25b/ABI.md,independent archive byte/mode oracle,PASS
+exact payload r25c/ABI.md,independent archive byte/mode oracle,PASS
+exact payload r25d/ABI.md,independent archive byte/mode oracle,PASS
+exact payload r25g/ABI.md,independent archive byte/mode oracle,PASS
+exact payload r25g/fixtures/forward.pzir,independent archive byte/mode oracle,PASS
+exact payload r25g/fixtures/forward.pzp,independent archive byte/mode oracle,PASS
+exact payload r25g/fixtures/reverse.pzp,independent archive byte/mode oracle,PASS
+exact payload r25g/fixtures/streamdigest-v2.elf,independent archive byte/mode oracle,PASS
+exact payload r25g/manifest.json,independent archive byte/mode oracle,PASS
+exact payload r25g/pz-core,independent archive byte/mode oracle,PASS
+exact payload r26a/ABI.md,independent archive byte/mode oracle,PASS
+exact payload r26a/fixtures/catalog.pzc,independent archive byte/mode oracle,PASS
+exact payload r26a/fixtures/v10.elf,independent archive byte/mode oracle,PASS
+exact payload r26a/fixtures/v10.pzs,independent archive byte/mode oracle,PASS
+exact payload r26a/inventory.json,independent archive byte/mode oracle,PASS
+exact payload r26a/pz-sdk,independent archive byte/mode oracle,PASS
+exact payload r26b/ABI.md,independent archive byte/mode oracle,PASS
+exact payload r26b/fixtures/monotonic_ns.bin,independent archive byte/mode oracle,PASS
+exact payload r26b/fixtures/pread_some.bin,independent archive byte/mode oracle,PASS
+exact payload r26b/fixtures/pwrite_some.bin,independent archive byte/mode oracle,PASS
+exact payload r26b/fixtures/read_some.bin,independent archive byte/mode oracle,PASS
+exact payload r26b/fixtures/relay.elf,independent archive byte/mode oracle,PASS
+exact payload r26b/fixtures/relay.pzs,independent archive byte/mode oracle,PASS
+exact payload r26b/fixtures/services.pzc,independent archive byte/mode oracle,PASS
+exact payload r26b/fixtures/wait_fd_until.bin,independent archive byte/mode oracle,PASS
+exact payload r26b/fixtures/write_all.bin,independent archive byte/mode oracle,PASS
+exact payload r26b/services.json,independent archive byte/mode oracle,PASS
+exact payload r26c/ABI.md,independent archive byte/mode oracle,PASS
+exact payload r26c/fixtures/mirror.elf,independent archive byte/mode oracle,PASS
+exact payload r26c/fixtures/mirror.pzs,independent archive byte/mode oracle,PASS
+exact payload r27a/ABI.md,independent archive byte/mode oracle,PASS
+exact payload r27a/HOSTS.md,independent archive byte/mode oracle,PASS
+exact payload r27a/MODEL.md,independent archive byte/mode oracle,PASS
+exact payload r27a/author.py,independent archive byte/mode oracle,PASS
+exact payload r27a/fixtures/forward.pzp,independent archive byte/mode oracle,PASS
+exact payload r27a/fixtures/reverse.pzp,independent archive byte/mode oracle,PASS
+exact payload r27a/fixtures/v1.pzs,independent archive byte/mode oracle,PASS
+exact payload r27a/fixtures/v2.elf,independent archive byte/mode oracle,PASS
+exact payload r27a/fixtures/v2.pzs,independent archive byte/mode oracle,PASS
+exact payload r27a/server.py,independent archive byte/mode oracle,PASS
+exact payload sdk/ABI.md,independent archive byte/mode oracle,PASS
+exact payload sdk/DEPENDENCIES.md,independent archive byte/mode oracle,PASS
+exact payload sdk/bin/local-exchange,independent archive byte/mode oracle,PASS
+exact payload sdk/bin/store-check,independent archive byte/mode oracle,PASS
+exact payload sdk/bin/store-commit,independent archive byte/mode oracle,PASS
+exact payload sdk/bin/store-get,independent archive byte/mode oracle,PASS
+exact payload sdk/bin/store-recover,independent archive byte/mode oracle,PASS
+exact payload sdk/bin/store-snapshot,independent archive byte/mode oracle,PASS
+exact payload sdk/lib/loader.bin,independent archive byte/mode oracle,PASS
+exact payload sdk/lib/network-sdk-v1.0.bin,independent archive byte/mode oracle,PASS
+exact payload sdk/lib/network-sdk-v1.1.bin,independent archive byte/mode oracle,PASS
+exact payload sdk/lib/resolver.bin,independent archive byte/mode oracle,PASS
+exact payload sdk/lib/sha256.bin,independent archive byte/mode oracle,PASS
+exact payload sdk/profile.json,independent archive byte/mode oracle,PASS
+native and separate dependency-size inventory,manifest oracle,PASS
+wrong independent archive pin,independent verifier negative,PASS
+archive bit flip under retained pin,independent verifier negative,PASS
+truncated archive under retained pin,independent verifier negative,PASS
+repinned malformed gzip,independent verifier negative,PASS
+repinned changed file fails manifest,independent verifier negative,PASS
+repinned changed executable mode,independent verifier negative,PASS
+repinned unexpected file,independent verifier negative,PASS
+repinned missing file,independent verifier negative,PASS
+repinned path traversal,independent verifier negative,PASS
+repinned executable documentation,independent verifier negative,PASS
+repinned checksum index tamper,independent verifier negative,PASS
+repinned manifest total mismatch,independent verifier negative,PASS
+repinned symlink member,independent verifier negative,PASS
+repinned duplicate member,independent verifier negative,PASS
+repinned trailing tar record,independent verifier negative,PASS
+standard tar clean extraction exact tree,installed tree verifier,PASS
+installed independent sha256sum replay,clean deployment,PASS
+installed mode tamper,independent verifier negative,PASS
+installed byte tamper,independent verifier negative,PASS
+installed unexpected files,independent verifier negative,PASS
+installed missing file,independent verifier negative,PASS
+installed symlink replacement,independent verifier negative,PASS
+native Core version isolated,candidate native clean deployment,PASS
+native Core catalog matches packaged manifest,candidate native clean deployment,PASS
+native Core represented flow build,candidate native clean deployment,PASS
+packaged StreamDigest 0,candidate native clean deployment,PASS
+packaged StreamDigest 14,candidate native clean deployment,PASS
+native strict inspect,candidate native clean deployment,PASS
+native selector exact r26b/fixtures/relay.elf,candidate native clean deployment,PASS
+native selector exact r26c/fixtures/mirror.elf,candidate native clean deployment,PASS
+native selector exact r27a/fixtures/v2.elf,candidate native clean deployment,PASS
+native selector exact r24d/fixtures/v2.elf,candidate native clean deployment,PASS
+native selector backward catalog compatibility,candidate native clean deployment,PASS
+native selector wrong pin rejected,candidate native clean deployment,PASS
+packaged native ByteTally,candidate native clean deployment,PASS
+packaged native ByteAudit,candidate native clean deployment,PASS
+packaged native LogCount,candidate native clean deployment,PASS
+packaged NativeRelay positioned data,candidate native clean deployment,PASS
+actual relay output bytes,independent OS oracle,PASS
+packaged NoteVault put,candidate native clean deployment,PASS
+packaged NoteVault historical read,candidate native clean deployment,PASS
+packaged NoteMirror local v1.0,candidate native clean deployment,PASS
+packaged NoteMirror local v1.1,candidate native clean deployment,PASS
+packaged destination historical read,candidate native clean deployment,PASS
+packaged store-check,candidate native clean deployment,PASS
+packaged store-snapshot actual journal,candidate native clean deployment,PASS
+packaged store-recover,candidate native clean deployment,PASS
+packaged direct CLI exact contract,host clean deployment,PASS
+packaged direct CLI build original,host clean deployment,PASS
+packaged direct CLI repair exact,host clean deployment,PASS
+packaged direct CLI native receiver explicit save,host clean deployment,PASS
+packaged actual MCP legacy+new handshake,host clean deployment,PASS
+packaged actual MCP GUI build,host clean deployment,PASS
+packaged actual MCP GUI explicit save,host clean deployment,PASS
+packaged GUI: actual private authenticated Xorg dummy display,actual Xorg/XTest native chroot,PASS
+packaged GUI: real X11 authorization rejection,actual Xorg/XTest native chroot,PASS
+packaged GUI: v1 actual window mapped with title/geometry,actual Xorg/XTest native chroot,PASS
+packaged GUI: v1 real reset defect observed,actual Xorg/XTest native chroot,PASS
+packaged GUI: v1 close actual window,actual Xorg/XTest native chroot,PASS
+packaged GUI: v2 actual repaired window mapped,actual Xorg/XTest native chroot,PASS
+packaged GUI: actual rendered Received digit pixels change,actual Xorg/XTest native chroot,PASS
+packaged GUI: received increment/export,actual Xorg/XTest native chroot,PASS
+"packaged GUI: independent packed/rejected, decrement and zero clamp",actual Xorg/XTest native chroot,PASS
+packaged GUI: decrement each independent counter,actual Xorg/XTest native chroot,PASS
+packaged GUI: outside and right-button ignored,actual Xorg/XTest native chroot,PASS
+packaged GUI: all three distinct values before reset,actual Xorg/XTest native chroot,PASS
+packaged GUI: actual window screenshot captured,actual Xorg/XTest native chroot,PASS
+packaged GUI: v2 repaired reset clears all three,actual Xorg/XTest native chroot,PASS
+packaged GUI: actual rendered reset matches initial digit pixels,actual Xorg/XTest native chroot,PASS
+packaged GUI: real Expose redraw preserves counter pixels/state,actual Xorg/XTest native chroot,PASS
+packaged GUI: actual click sequence batch 0 matches independent state oracle,actual Xorg/XTest native chroot,PASS
+packaged GUI: actual click sequence batch 1 matches independent state oracle,actual Xorg/XTest native chroot,PASS
+packaged GUI: actual click sequence batch 2 matches independent state oracle,actual Xorg/XTest native chroot,PASS
+packaged GUI: actual click sequence batch 3 matches independent state oracle,actual Xorg/XTest native chroot,PASS
+packaged GUI: actual click sequence batch 4 matches independent state oracle,actual Xorg/XTest native chroot,PASS
+packaged GUI: actual click sequence batch 5 matches independent state oracle,actual Xorg/XTest native chroot,PASS
+packaged GUI: actual click sequence batch 6 matches independent state oracle,actual Xorg/XTest native chroot,PASS
+packaged GUI: actual click sequence batch 7 matches independent state oracle,actual Xorg/XTest native chroot,PASS
+packaged GUI: real Shift-click bulk increment saturates maximum,actual Xorg/XTest native chroot,PASS
+packaged GUI: real Shift-click bulk decrement saturates zero,actual Xorg/XTest native chroot,PASS
+packaged GUI: close emits no implicit export and destroys window,actual Xorg/XTest native chroot,PASS
+packaged GUI: real failed export does not terminate GUI,actual Xorg/XTest native chroot,PASS
+installed candidate remains exact after host/native use,installed tree verifier,PASS

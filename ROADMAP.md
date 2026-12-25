@@ -42,7 +42,7 @@ Native NoteMirror (2,551 B ELF) uses R26-B read/write/pread through the unchange
 
 PZ-AUTHOR/1 exposes the unchanged native SDK/Core via a model-neutral direct CLI (standard library only) and actual MCP SDK 1.29.0 stdio extension preserving all three R24-B tools. Contract returns exact pinned catalog bytes and wire metadata; native build, strict inspect, explicit digest-bound patch/inverse and non-executable no-replace save verified. New ByteTally v1/v2 (685 B each) uses R26-B I/O; real CR/LF defect observed before repair, repaired against independent byte-count oracle. 101 case groups passed. Hosted provider and desktop compatibility remain unverified; no new C benchmark.
 
-**R24-D independent practical GUI lab verified. Next: R28-A production distribution integration.** Hosted provider/desktop acceptance remains separately open pending actual client access.
+**R24-D GUI and R28-A production-candidate distribution lab verified. Next: R28-B release admission/security.** Hosted provider/desktop acceptance remains separately open pending actual client access.
 
 ## R25-G · Integrated Core acceptance — lab verified
 
@@ -92,9 +92,15 @@ Core 1.0.0-lab: 27,264-byte self-contained native pz-core dispatches all seven f
 
 Inventory Tally v2 (5,261 B static ELF, raw X11) reuses exact R26-B read_some/write_all via the native selector. Three independent counters, +/- and Shift bulk step with zero/max saturation, reset, explicit CSV export, close and redraw. Actual authenticated loopback-only Xorg dummy display and XTest clicks in private network namespace, native app in no-library/no-procfs chroot. Real v1 reset defect observed before explicit native one-byte repair and inverse through R27-A MCP build/save. 58 case groups passed; actual screenshot retained. Native Unix connection positive acceptance, window-manager/accessibility, physical Ubuntu and hosted provider acceptance remain open; no C benchmark.
 
-## R28-A · DBES production distribution integration — next
+## R28-A · DBES production distribution integration — lab verified
 
-[Functional continuation plan](research/R26-PLAN.md). Assemble a versioned candidate of the accepted native Core/SDK and optional host integration with provenance, dependency/ABI boundaries, deterministic artifact hashes and actual clean deployment/use. Reuse prior installation mechanisms where appropriate; do not duplicate installer variants. Production signing, physical acceptance and hosted support still separate.
+[Report](research/R28-A.md) · [Distribution](r28a/dist/)
+
+Coherent Project Zero DBES 1.0.0-rc.1-lab x86-64 candidate: 119,996 B deterministic USTAR/gzip archive, 89 files / 514,761 installed file bytes, 18 native ELF files totaling 85,058 B (separate from host/data/docs). Exact frozen Core/SDK, static store/local exchange/raw SDK, optional host adapters and independently reviewed apps with manifest mode/hash/provenance/license, upstream license texts, and strict external verifier. 175 case groups passed including clean extraction, actual native chroot builds/storage/network/apps, direct CLI/MCP and real authenticated Xorg GUI. Production signing/admission/activation, physical/hosted/accessibility/durability gates remain open. No C benchmark.
+
+## R28-B · DBES candidate release admission and security — next
+
+[Functional continuation plan](research/R26-PLAN.md). Establish native candidate verification/admission with explicit independently trusted identity and installation authority, controlled deployment/recovery using compatible prior mechanisms. No production-key or production certification claim without actual authority.
 
 ## R24-C · Independent persistent NoteVault application — lab verified
 
