@@ -12,6 +12,10 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**[R23-K-P versioned native lifecycle SDK laboratory kit](research/R23-K-P.md) · [Release kit](r23kp/dist/)**
+
+Versioned native lifecycle lab kit 1.0.0: 146,441-byte reproducible gzip USTAR, 15 files/11 directories; exact 312,559-byte KO facade, 6,526-byte static native installed verifier, capability/provenance manifest, exact ABI docs and existing pinned public lab signed fixture. External release archive checksum/descriptor covers every member; native verifies 14 file hashes and self metadata, not self contents. All 11 commands exercised from extracted kit with empty PATH. 171 KP cases (142 verifier three-way, 16 package, 13 packaged-native), 1 seccomp check, 3,831 regressions (4,003 total). 360 launches; healthy verifier native 4.480/4.495, C -O0 10.523/11.002, C -O3 4.920/4.724 ms; native/C sizes 6,526/14,712/14,688 B. External verified extraction, not native transactional installer or production signoff.
+
 **[R23-K-O native unified SDK lifecycle command surface](research/R23-K-O.md) · [Reproduce](r23ko/)**
 
 312,559-byte static native unified lifecycle CLI with 11 explicit commands, 5 unchanged pinned executables (657,477 B combined), identical 173,631 B suffix deduplicated, selected image sealed and execveat same PID. FD3-only authority, exact arity, separate child policies and outputs, no automatic cleanup/promotion. 127 KO cases (80 direct/three-facade, 36 three-facade, 11 sealed-byte probes), 5 seccomp checks, 3,699 regressions (3,831 total). 480 matched launches; mixed inventory direct 4.436/4.836, native facade 5.006/4.664, C -O0 5.695/5.596, C -O3 5.973/5.630 ms; facade sizes 312,559/325,984/325,920 B. C compares dispatcher with identical native payloads. Production/physical gates open.
