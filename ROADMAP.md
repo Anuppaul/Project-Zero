@@ -4,9 +4,15 @@
 
 Project Zero DBES (Direct Binary Engineering System) is the overall deliverable. Native SDK work is its developer-facing component kit, and Project Zero OS follows DBES production acceptance. Earlier framework terminology and existing milestone IDs remain historical evidence.
 
-## R23-K-O · Native unified SDK lifecycle command surface — next
+## R23-K-P · Versioned native lifecycle kit and release integration — next
 
-Integrate pinned verified install, status, rollback, inventory, quarantine and restoration operations behind one explicit native command surface with strict arguments, FD authority and independent parity tests. Preserve existing executable ABIs and separate mutation policies; no automatic deletion or promotion. Production signing and physical durability remain separate.
+Package the verified native unified CLI and stable component/command contracts into a separate reproducible versioned laboratory lifecycle kit with exact provenance, capabilities and compatibility manifest; preserve frozen R23-A profile and existing signed records. Verify distribution, installation and dispatch from the packaged kit without source tree/runtime tooling. Production signing and physical durability remain separate.
+
+## R23-K-O · Native unified SDK lifecycle command surface — lab verified
+
+[Report](research/R23-K-O.md) · [Reproduce](r23ko/)
+
+312,559-byte static native unified lifecycle CLI with 11 explicit commands, 5 unchanged pinned executables (657,477 B combined), identical 173,631 B suffix deduplicated, selected image sealed and execveat same PID. FD3-only authority, exact arity, separate child policies and outputs, no automatic cleanup/promotion. 127 KO cases (80 direct/three-facade, 36 three-facade, 11 sealed-byte probes), 5 seccomp checks, 3,699 regressions (3,831 total). 480 matched launches; mixed inventory direct 4.436/4.836, native facade 5.006/4.664, C -O0 5.695/5.596, C -O3 5.973/5.630 ms; facade sizes 312,559/325,984/325,920 B. C compares dispatcher with identical native payloads. Production/physical gates open.
 
 ## R23-K-N · Native explicit generation-guarded quarantine restoration — lab verified
 

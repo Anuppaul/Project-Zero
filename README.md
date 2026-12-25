@@ -12,6 +12,10 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**[R23-K-O native unified SDK lifecycle command surface](research/R23-K-O.md) · [Reproduce](r23ko/)**
+
+312,559-byte static native unified lifecycle CLI with 11 explicit commands, 5 unchanged pinned executables (657,477 B combined), identical 173,631 B suffix deduplicated, selected image sealed and execveat same PID. FD3-only authority, exact arity, separate child policies and outputs, no automatic cleanup/promotion. 127 KO cases (80 direct/three-facade, 36 three-facade, 11 sealed-byte probes), 5 seccomp checks, 3,699 regressions (3,831 total). 480 matched launches; mixed inventory direct 4.436/4.836, native facade 5.006/4.664, C -O0 5.695/5.596, C -O3 5.973/5.630 ms; facade sizes 312,559/325,984/325,920 B. C compares dispatcher with identical native payloads. Production/physical gates open.
+
 **[R23-K-N native generation-guarded quarantine restoration](research/R23-K-N.md) · [Reproduce](r23kn/)**
 
 187,676-byte static native restoration under current generation guard, independently validates entire KM-style namespace plus selected retained identity; no-replace transfer to original private stage, parent fsync before acknowledgement. Pair-local read-only inspect; no activation, deletion or automatic retry. 251 KN cases (249 three-way native/C-O0/C-O3, 2 native-only), 2 seccomp authority checks, 3,446 regressions (3,699 total). 360 matched launches; heavy workload native 3.712/3.772, C -O0 3.816/4.438, C -O3 4.153/4.206 ms; executable sizes 187,676/203,152/199,056 B. Physical durability and production gates remain open.

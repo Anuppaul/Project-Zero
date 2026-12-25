@@ -2,6 +2,12 @@
 
 The overall system is now named **Project Zero DBES (Direct Binary Engineering System)**. The native SDK is its developer-facing component kit; Project Zero OS is separately scoped. See [system boundaries](DBES.md). Historical experiment titles remain unchanged.
 
+## R23-K-O · Native unified SDK lifecycle command surface
+
+[Report](research/R23-K-O.md) · [Reproduce](r23ko/)
+
+312,559-byte static native unified lifecycle CLI with 11 explicit commands, 5 unchanged pinned executables (657,477 B combined), identical 173,631 B suffix deduplicated, selected image sealed and execveat same PID. FD3-only authority, exact arity, separate child policies and outputs, no automatic cleanup/promotion. 127 KO cases (80 direct/three-facade, 36 three-facade, 11 sealed-byte probes), 5 seccomp checks, 3,699 regressions (3,831 total). 480 matched launches; mixed inventory direct 4.436/4.836, native facade 5.006/4.664, C -O0 5.695/5.596, C -O3 5.973/5.630 ms; facade sizes 312,559/325,984/325,920 B. C compares dispatcher with identical native payloads. Production/physical gates open.
+
 ## R23-K-N · Native explicit generation-guarded quarantine restoration
 
 [Report](research/R23-K-N.md) · [Reproduce](r23kn/)

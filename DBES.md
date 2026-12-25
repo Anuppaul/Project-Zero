@@ -22,7 +22,7 @@ The intended SDK supplies:
 - Packaging, authenticated admission, installation, lifecycle and recovery interfaces with independently verified acceptance evidence.
 - Model-neutral specifications and examples for integration with AI clients.
 
-Current evidence: [R23-A laboratory SDK profile 1.0.0](research/R23-A.md), [frozen archive and reproduction](r23a/), and the later R23 lifecycle studies in the [roadmap](ROADMAP.md). The laboratory profile is an independently versioned, pinned bundle of selected byte-authored components; complete SDK, physical validation, production signing and universal AI integration remain open. Prior package names, ABIs, signed records, paths and research evidence are preserved.
+Current evidence: [R23-K-O unified native SDK lifecycle interface](r23ko/) integrates existing lab lifecycle components without altering their ABIs. Additional evidence includes [R23-A laboratory SDK profile 1.0.0](research/R23-A.md), [frozen archive and reproduction](r23a/), and the later R23 lifecycle studies in the [roadmap](ROADMAP.md). The laboratory profile is an independently versioned, pinned bundle of selected byte-authored components; complete SDK, physical validation, production signing and universal AI integration remain open. Prior package names, ABIs, signed records, paths and research evidence are preserved.
 
 ## Research governance
 

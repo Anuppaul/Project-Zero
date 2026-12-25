@@ -1,0 +1,128 @@
+case,result,implementations
+empty status,pass,native + C O0 + C O3 + direct
+clean install recovery,pass,native + C O0 + C O3 + direct
+empty inventory,pass,native + C O0 + C O3 + direct
+missing quarantine source,pass,native + C O0 + C O3 + direct
+inspect absent quarantine pair,pass,native + C O0 + C O3 + direct
+missing restore source,pass,native + C O0 + C O3 + direct
+inspect absent restore pair,pass,native + C O0 + C O3 + direct
+arity extra install,pass,native + C O0 + C O3
+arity missing install,pass,native + C O0 + C O3
+arity extra recover-install,pass,native + C O0 + C O3
+arity extra status,pass,native + C O0 + C O3
+arity extra recover-state,pass,native + C O0 + C O3
+arity extra activate,pass,native + C O0 + C O3
+arity missing activate,pass,native + C O0 + C O3
+arity extra rollback,pass,native + C O0 + C O3
+arity missing rollback,pass,native + C O0 + C O3
+arity extra inventory,pass,native + C O0 + C O3
+arity extra quarantine,pass,native + C O0 + C O3
+arity missing quarantine,pass,native + C O0 + C O3
+arity extra inspect-quarantine,pass,native + C O0 + C O3
+arity missing inspect-quarantine,pass,native + C O0 + C O3
+arity extra restore,pass,native + C O0 + C O3
+arity missing restore,pass,native + C O0 + C O3
+arity extra inspect-restore,pass,native + C O0 + C O3
+arity missing inspect-restore,pass,native + C O0 + C O3
+invalid dispatch '',pass,native + C O0 + C O3
+invalid dispatch 'STATUS',pass,native + C O0 + C O3
+invalid dispatch 'statusx',pass,native + C O0 + C O3
+invalid dispatch 'recover',pass,native + C O0 + C O3
+invalid dispatch 'install;touch injected',pass,native + C O0 + C O3
+invalid dispatch '../status',pass,native + C O0 + C O3
+invalid dispatch '--help',pass,native + C O0 + C O3
+invalid dispatch '-h',pass,native + C O0 + C O3
+invalid dispatch 'inventory\n',pass,native + C O0 + C O3
+invalid dispatch 'inspect',pass,native + C O0 + C O3
+invalid dispatch 'xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx',pass,native + C O0 + C O3
+argc one,pass,native + C O0 + C O3
+payload generation rejected install '',pass,native + C O0 + C O3 + direct
+payload generation rejected rollback '',pass,native + C O0 + C O3 + direct
+payload generation rejected activate '',pass,native + C O0 + C O3 + direct
+payload generation rejected quarantine '',pass,native + C O0 + C O3 + direct
+restore expected generation '',pass,native + C O0 + C O3 + direct
+payload generation rejected install '00',pass,native + C O0 + C O3 + direct
+payload generation rejected rollback '00',pass,native + C O0 + C O3 + direct
+payload generation rejected activate '00',pass,native + C O0 + C O3 + direct
+payload generation rejected quarantine '00',pass,native + C O0 + C O3 + direct
+restore expected generation '00',pass,native + C O0 + C O3 + direct
+payload generation rejected install '01',pass,native + C O0 + C O3 + direct
+payload generation rejected rollback '01',pass,native + C O0 + C O3 + direct
+payload generation rejected activate '01',pass,native + C O0 + C O3 + direct
+payload generation rejected quarantine '01',pass,native + C O0 + C O3 + direct
+restore expected generation '01',pass,native + C O0 + C O3 + direct
+payload generation rejected install '-1',pass,native + C O0 + C O3 + direct
+payload generation rejected rollback '-1',pass,native + C O0 + C O3 + direct
+payload generation rejected activate '-1',pass,native + C O0 + C O3 + direct
+payload generation rejected quarantine '-1',pass,native + C O0 + C O3 + direct
+restore expected generation '-1',pass,native + C O0 + C O3 + direct
+payload generation rejected install '+1',pass,native + C O0 + C O3 + direct
+payload generation rejected rollback '+1',pass,native + C O0 + C O3 + direct
+payload generation rejected activate '+1',pass,native + C O0 + C O3 + direct
+payload generation rejected quarantine '+1',pass,native + C O0 + C O3 + direct
+restore expected generation '+1',pass,native + C O0 + C O3 + direct
+payload generation rejected install '1x',pass,native + C O0 + C O3 + direct
+payload generation rejected rollback '1x',pass,native + C O0 + C O3 + direct
+payload generation rejected activate '1x',pass,native + C O0 + C O3 + direct
+payload generation rejected quarantine '1x',pass,native + C O0 + C O3 + direct
+restore expected generation '1x',pass,native + C O0 + C O3 + direct
+payload generation rejected install '9223372036854775808',pass,native + C O0 + C O3 + direct
+payload generation rejected rollback '9223372036854775808',pass,native + C O0 + C O3 + direct
+payload generation rejected activate '9223372036854775808',pass,native + C O0 + C O3 + direct
+payload generation rejected quarantine '9223372036854775808',pass,native + C O0 + C O3 + direct
+restore expected generation '9223372036854775808',pass,native + C O0 + C O3 + direct
+payload generation rejected install '99999999999999999999',pass,native + C O0 + C O3 + direct
+payload generation rejected rollback '99999999999999999999',pass,native + C O0 + C O3 + direct
+payload generation rejected activate '99999999999999999999',pass,native + C O0 + C O3 + direct
+payload generation rejected quarantine '99999999999999999999',pass,native + C O0 + C O3 + direct
+restore expected generation '99999999999999999999',pass,native + C O0 + C O3 + direct
+activation malformed name '',pass,native + C O0 + C O3 + direct
+quarantine malformed name '',pass,native + C O0 + C O3 + direct
+restore malformed name '',pass,native + C O0 + C O3 + direct
+activation malformed name '.',pass,native + C O0 + C O3 + direct
+quarantine malformed name '.',pass,native + C O0 + C O3 + direct
+restore malformed name '.',pass,native + C O0 + C O3 + direct
+activation malformed name '..',pass,native + C O0 + C O3 + direct
+quarantine malformed name '..',pass,native + C O0 + C O3 + direct
+restore malformed name '..',pass,native + C O0 + C O3 + direct
+activation malformed name '../x',pass,native + C O0 + C O3 + direct
+quarantine malformed name '../x',pass,native + C O0 + C O3 + direct
+restore malformed name '../x',pass,native + C O0 + C O3 + direct
+activation malformed name '/tmp/x',pass,native + C O0 + C O3 + direct
+quarantine malformed name '/tmp/x',pass,native + C O0 + C O3 + direct
+restore malformed name '/tmp/x',pass,native + C O0 + C O3 + direct
+activation malformed name '.pz-stage-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA',pass,native + C O0 + C O3 + direct
+quarantine malformed name '.pz-stage-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA',pass,native + C O0 + C O3 + direct
+restore malformed name '.pz-stage-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA',pass,native + C O0 + C O3 + direct
+activation malformed name '.pz-stage-gggggggggggggggggggggggggggggggg',pass,native + C O0 + C O3 + direct
+quarantine malformed name '.pz-stage-gggggggggggggggggggggggggggggggg',pass,native + C O0 + C O3 + direct
+restore malformed name '.pz-stage-gggggggggggggggggggggggggggggggg',pass,native + C O0 + C O3 + direct
+activation malformed name '.pz-stage-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa',pass,native + C O0 + C O3 + direct
+quarantine malformed name '.pz-stage-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa',pass,native + C O0 + C O3 + direct
+restore malformed name '.pz-stage-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa',pass,native + C O0 + C O3 + direct
+complete deterministic activate/status/quarantine/restore/rollback/recover/inventory workflow,pass,native + C O0 + C O3 + direct
+"actual signed installs and journal/active inventory, stale generation refusal",pass,native + C O0 + C O3 + direct
+signed input rejection and explicit journal recovery,pass,native + C O0 + C O3 + direct
+invalid current status stderr parity,pass,native + C O0 + C O3 + direct
+invalid state inventory bytes,pass,native + C O0 + C O3 + direct
+invalid state recovery refusal,pass,native + C O0 + C O3 + direct
+unknown reserved inventory parity,pass,native + C O0 + C O3 + direct
+quarantine ambiguity refusal,pass,native + C O0 + C O3 + direct
+FD3 O_PATH status adapter,pass,native + C O0 + C O3
+FD3 regular file,pass,native + C O0 + C O3
+FD3 wrong mode,pass,native + C O0 + C O3
+FD3 symlink descriptor,pass,native + C O0 + C O3
+missing FD3 refusal,pass,native + C O0 + C O3
+inventory lock contention exact propagation,pass,native + C O0 + C O3 + direct
+failed acknowledgement propagates after quarantine rename,pass,native + C O0 + C O3
+"sealed exact image, CLOEXEC, FD closure install",pass,native probe
+"sealed exact image, CLOEXEC, FD closure recover-install",pass,native probe
+"sealed exact image, CLOEXEC, FD closure status",pass,native probe
+"sealed exact image, CLOEXEC, FD closure recover-state",pass,native probe
+"sealed exact image, CLOEXEC, FD closure activate",pass,native probe
+"sealed exact image, CLOEXEC, FD closure rollback",pass,native probe
+"sealed exact image, CLOEXEC, FD closure inventory",pass,native probe
+"sealed exact image, CLOEXEC, FD closure quarantine",pass,native probe
+"sealed exact image, CLOEXEC, FD closure inspect-quarantine",pass,native probe
+"sealed exact image, CLOEXEC, FD closure restore",pass,native probe
+"sealed exact image, CLOEXEC, FD closure inspect-restore",pass,native probe
