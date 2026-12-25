@@ -2,7 +2,11 @@
 
 The overall system is now named **Project Zero DBES (Direct Binary Engineering System)**. The native SDK is its developer-facing component kit; Project Zero OS is separately scoped. See [system boundaries](DBES.md). Historical experiment titles remain unchanged.
 
-**Main-goal priority:** [DBES Core 100% acceptance roadmap](research/CORE-PLAN.md). All seven measurable Core gates R25-A–R25-G are lab verified. [R26-A SDK stable catalog handoff](research/R26-A.md) and [R26-B native SDK services](research/R26-B.md) lab verified; next [R26-C existing storage/network integration](research/R26-PLAN.md), then hosted AI integration and independent applications including deferred R24-D GUI; R23 installer variants remain frozen unless a concrete blocker requires them. Prioritize functional DBES acceptance; defer new C performance comparisons and optimization until that acceptance is complete.
+**Main-goal priority:** [DBES Core 100% acceptance roadmap](research/CORE-PLAN.md). All seven measurable Core gates R25-A–R25-G are lab verified. [R26-A SDK stable catalog handoff](research/R26-A.md), [R26-B native SDK services](research/R26-B.md) and [R26-C storage/network integration](research/R26-C.md) lab verified; next [R27-A model-neutral AI authoring integration](research/R26-PLAN.md), then independent applications including deferred R24-D GUI; R23 installer variants remain frozen unless a concrete blocker requires them. Prioritize functional DBES acceptance; defer new C performance comparisons and optimization until that acceptance is complete.
+
+**[R26-C native SDK storage/network integration](research/R26-C.md) · [Reproduce](r26c/)**
+
+Native NoteMirror (2,551 B ELF) uses R26-B read/write/pread through the unchanged selector and exact R23-A store-get, local-exchange v1.0/v1.1 and store-commit. Real historical/latest object transfer, receipt length/FNV/byte verification, destination commit and exact-generation readback; explicit trusted paths, private child memfds, closed extra descriptors, checked child exits. 108 case groups passed including both package versions, actual binary/empty data, corrupt image, child failure, generation conflict and a simultaneous destination generation race. No cross-family atomicity or new C benchmark.
 
 **[R26-B native SDK file and event services](research/R26-B.md) · [Reproduce](r26b/)**
 

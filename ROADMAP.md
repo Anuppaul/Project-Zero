@@ -30,9 +30,15 @@ Project Zero DBES (Direct Binary Engineering System) is the overall deliverable.
 
 Six literal native SysV components (969 B total) extend the pinned R26-A catalog to 11 entries: bounded read/write/pread/pwrite, monotonic time and absolute-deadline fd wait. NativeRelay and independent probe (4,096 B ELF each) build byte-identically via the unchanged selector, pass strict Core inspection/representation, and exercise actual inherited file/pipe I/O, EOF/range/timeout/error handling, partial write and EINTR behavior. 150 case groups passed. No new C benchmark; storage/network integration remains next.
 
-## R26-C · SDK existing storage/network integration — next
+## R26-C · SDK existing storage/network integration — lab verified
 
-[Functional continuation plan](research/R26-PLAN.md). Integrate previously verified standalone store and local exchange under their frozen process/FD contracts in a practical native SDK workflow. Preserve prior algorithms and test failure/authority boundaries.
+[Report](research/R26-C.md) · [Reproduce](r26c/)
+
+Native NoteMirror (2,551 B ELF) uses R26-B read/write/pread through the unchanged selector and exact R23-A store-get, local-exchange v1.0/v1.1 and store-commit. Real historical/latest object transfer, receipt length/FNV/byte verification, destination commit and exact-generation readback; explicit trusted paths, private child memfds, closed extra descriptors, checked child exits. 108 case groups passed including both package versions, actual binary/empty data, corrupt image, child failure, generation conflict and a simultaneous destination generation race. No cross-family atomicity or new C benchmark.
+
+## R27-A · Model-neutral AI authoring integration — next
+
+[Functional continuation plan](research/R26-PLAN.md). Reuse the actual R24-B MCP SDK client and native Core/SDK, verify a practical author/validate/repair/save handoff without runtime compiler or silent execution. Document supported host interfaces and actual versus simulated provider use; hosted provider/desktop acceptance requires actual access.
 
 ## R25-G · Integrated Core acceptance — lab verified
 

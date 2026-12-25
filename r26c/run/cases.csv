@@ -1,0 +1,109 @@
+case,implementation,result
+exact independent layout and pinned R26-B catalog,byte oracle,PASS
+exact packaged bin/store-get,R23-A archive hash and mode oracle,PASS
+exact packaged bin/store-commit,R23-A archive hash and mode oracle,PASS
+exact packaged bin/store-check,R23-A archive hash and mode oracle,PASS
+exact packaged bin/store-snapshot,R23-A archive hash and mode oracle,PASS
+exact packaged bin/local-exchange,R23-A archive hash and mode oracle,PASS
+exact packaged lib/network-sdk-v1.0.bin,R23-A archive hash and mode oracle,PASS
+exact packaged lib/network-sdk-v1.1.bin,R23-A archive hash and mode oracle,PASS
+unchanged SDK native build exact,isolated native SDK,PASS
+Core strict inspection,isolated Core,PASS
+Core exact representation,isolated Core,PASS
+round trip generation 1 v1.1,isolated native workflow,PASS
+exact destination journal and historical read 1,independent OS and record oracle,PASS
+round trip generation 2 v1.0,isolated native workflow,PASS
+exact destination journal and historical read 2,independent OS and record oracle,PASS
+round trip generation 3 v1.1,isolated native workflow,PASS
+exact destination journal and historical read 3,independent OS and record oracle,PASS
+round trip generation 4 v1.0,isolated native workflow,PASS
+exact destination journal and historical read 4,independent OS and record oracle,PASS
+round trip generation 5 v1.1,isolated native workflow,PASS
+exact destination journal and historical read 5,independent OS and record oracle,PASS
+round trip generation 6 v1.0,isolated native workflow,PASS
+exact destination journal and historical read 6,independent OS and record oracle,PASS
+round trip generation 7 v1.1,isolated native workflow,PASS
+exact destination journal and historical read 7,independent OS and record oracle,PASS
+round trip generation 8 v1.0,isolated native workflow,PASS
+exact destination journal and historical read 8,independent OS and record oracle,PASS
+round trip generation 9 v1.1,isolated native workflow,PASS
+exact destination journal and historical read 9,independent OS and record oracle,PASS
+round trip generation 10 v1.0,isolated native workflow,PASS
+exact destination journal and historical read 10,independent OS and record oracle,PASS
+round trip generation 11 v1.1,isolated native workflow,PASS
+exact destination journal and historical read 11,independent OS and record oracle,PASS
+round trip generation 12 v1.0,isolated native workflow,PASS
+exact destination journal and historical read 12,independent OS and record oracle,PASS
+round trip generation 13 v1.1,isolated native workflow,PASS
+exact destination journal and historical read 13,independent OS and record oracle,PASS
+round trip generation 14 v1.0,isolated native workflow,PASS
+exact destination journal and historical read 14,independent OS and record oracle,PASS
+round trip generation 15 v1.1,isolated native workflow,PASS
+exact destination journal and historical read 15,independent OS and record oracle,PASS
+round trip generation 16 v1.0,isolated native workflow,PASS
+exact destination journal and historical read 16,independent OS and record oracle,PASS
+round trip generation 17 v1.1,isolated native workflow,PASS
+exact destination journal and historical read 17,independent OS and record oracle,PASS
+round trip generation 18 v1.0,isolated native workflow,PASS
+exact destination journal and historical read 18,independent OS and record oracle,PASS
+round trip generation 19 v1.1,isolated native workflow,PASS
+exact destination journal and historical read 19,independent OS and record oracle,PASS
+round trip generation 20 v1.0,isolated native workflow,PASS
+exact destination journal and historical read 20,independent OS and record oracle,PASS
+round trip generation 21 v1.1,isolated native workflow,PASS
+exact destination journal and historical read 21,independent OS and record oracle,PASS
+round trip generation 22 v1.0,isolated native workflow,PASS
+exact destination journal and historical read 22,independent OS and record oracle,PASS
+round trip generation 23 v1.1,isolated native workflow,PASS
+exact destination journal and historical read 23,independent OS and record oracle,PASS
+round trip generation 24 v1.0,isolated native workflow,PASS
+exact destination journal and historical read 24,independent OS and record oracle,PASS
+round trip generation 25 v1.1,isolated native workflow,PASS
+exact destination journal and historical read 25,independent OS and record oracle,PASS
+source journal never modified,byte oracle,PASS
+select historical/latest 26,isolated native workflow,PASS
+select historical/latest 27,isolated native workflow,PASS
+select historical/latest 28,isolated native workflow,PASS
+truncated,isolated native workflow,PASS
+trailing,isolated native workflow,PASS
+bad magic,isolated native workflow,PASS
+source zero,isolated native workflow,PASS
+source oversized,isolated native workflow,PASS
+dest zero,isolated native workflow,PASS
+dest oversized,isolated native workflow,PASS
+zero id,isolated native workflow,PASS
+wrong argc,isolated native workflow,PASS
+relative path refused,isolated native workflow,PASS
+same directory identity refused,isolated native workflow,PASS
+alias identity refused,isolated native workflow,PASS
+missing source directory,isolated native workflow,PASS
+missing destination directory,isolated native workflow,PASS
+missing source object,isolated native workflow,PASS
+empty source store,isolated native workflow,PASS
+latest tombstone missing,isolated native workflow,PASS
+corrupt source refused,isolated native workflow,PASS
+mutated network image refused,isolated native workflow,PASS
+missing network image refused,isolated native workflow,PASS
+source exec failure,isolated native workflow,PASS
+network exec failure,isolated native workflow,PASS
+commit exec failure,isolated native workflow,PASS
+network child signal,isolated native workflow,PASS
+network malformed success,isolated native workflow,PASS
+test stub output exact wronghash,isolated test fixture oracle,PASS
+test stub output exact wrongbody,isolated test fixture oracle,PASS
+test stub output exact overreceipt,isolated test fixture oracle,PASS
+test stub output exact oversource,isolated test fixture oracle,PASS
+receipt hash mismatch,isolated native workflow,PASS
+receipt body mismatch,isolated native workflow,PASS
+receipt trailing bytes refused,isolated native workflow,PASS
+source output above 240 refused,isolated native workflow,PASS
+commit falsely reports success; readback refuses,isolated native workflow,PASS
+destination generation conflict,isolated native workflow,PASS
+destination future generation conflict,isolated native workflow,PASS
+corrupt destination refused,isolated native workflow,PASS
+all rejected workflows preserve existing destination,independent byte oracle,PASS
+child extra FD closed before exec,isolated native workflow,PASS
+retry after errors,isolated native workflow,PASS
+real simultaneous destination generation race,native independent child processes,PASS
+final source and destination exact snapshots,independent record oracle,PASS
+R26-B relay exact compatibility,frozen selector,PASS
