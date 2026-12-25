@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added [R25-G integrated Core acceptance](research/R25-G.md). Core 1.0.0-lab: 27,264-byte self-contained native pz-core dispatches all seven frozen tools and integrates representation decode → native authoring flow. New StreamDigest CLI v1 empty-input defect repaired through native digest-bound patch and exact inverse; v2 verified 0..65,536 B. 182 integrated case groups, all eight native executables rebuilt byte-identical, no-library/no-procfs isolated acceptance. Core gate 7/7 (100% of bounded acceptance), not full DBES. No new C comparison or performance benchmark.
+
 - Added [R25-F native instruction-aware lossless representation](research/R25-F.md). 3,586-byte static native pz-repr (PZIRP01) encodes/decodes exact bytes with 54 fixed instruction byte forms, literal and zero-run records, native SHA-256, 1 MiB expanded bound. 1,046 case groups including exact 4,194,352-byte wire, real native decoded authoring flow and isolated reviewed execution. Workflow representation 25,225→18,365 B; some inputs expand. No semantic instruction inference, hosted token claim or new C benchmark. Core gate 6/7.
 
 - Added [R25-E native component catalog and authoring orchestration](research/R25-E.md). 10,344-byte static native pz-flow (PZFLOW1) selects digest-pinned SHA-256 and write32 ABI v1 components, constructs explicit layout, and runs four exact embedded native tools via sealed memfd: linker, inspector, patcher and receiver. Actual two-component app upgrade/rollback and independent receiver output match in isolation. 950 case groups, 270 retained matched launches; native 44.65% smaller than optimized C, faster in two of six wall median cells. Core gate 5/7. Further C comparisons and optimization deferred until DBES functional acceptance.

@@ -15,12 +15,16 @@ Two calculators, a three-tab editor and a task board run on Linux x86-64. The ap
 ## Development progress
 
 <p align="center">
-  <img src="brand/development-progress.svg" width="760" alt="DBES Core 80%; SDK and reusable components 70%; independent applications 60%; universal AI integration 40%; production-ready release 25%; binary-authored OS 5%." />
+  <img src="brand/development-progress.svg" width="760" alt="DBES Core 100% bounded lab acceptance; SDK and reusable components 70%; independent applications 60%; universal AI integration 40%; production-ready release 25%; binary-authored OS 5%." />
 </p>
 
-**Engineering estimates at R24-C (25 December 2026), not acceptance-test completion percentages.** The OS estimate reflects architecture research only; implementation has not started. See the [roadmap](ROADMAP.md) and [verified checkpoint](RESEARCH-STATE.md) for actual acceptance evidence.
+**DBES Core: 100% of the seven frozen Linux x86-64 lab acceptance gates at R25-G.** Remaining percentages are unchanged historical engineering estimates at R24-C (25 December 2026), not acceptance-test completion percentages. This is not full DBES completion. The OS estimate reflects architecture research only; implementation has not started. See the [roadmap](ROADMAP.md) and [verified checkpoint](RESEARCH-STATE.md) for actual acceptance evidence.
 
-**Main-goal priority:** [DBES Core 100% acceptance roadmap](research/CORE-PLAN.md). Complete measurable Core gates R25-A–R25-G before expanding SDK, hosted AI integration or independent applications. R24-D GUI work is deferred, not completed; R23 installer variants remain frozen unless a concrete blocker requires them. Prioritize functional DBES acceptance; defer new C performance comparisons and optimization until that acceptance is complete.
+**Main-goal priority:** [DBES Core 100% acceptance roadmap](research/CORE-PLAN.md). All seven measurable Core gates R25-A–R25-G are lab verified. Next [R26-A SDK stable ABI/catalog handoff](research/R26-PLAN.md), then hosted AI integration and independent applications including deferred R24-D GUI; R23 installer variants remain frozen unless a concrete blocker requires them. Prioritize functional DBES acceptance; defer new C performance comparisons and optimization until that acceptance is complete.
+
+**[R25-G integrated Core acceptance — Core 1.0.0-lab](research/R25-G.md) · [Native toolset](r25g/)**
+
+Core 1.0.0-lab: 27,264-byte self-contained native pz-core dispatches all seven frozen tools and integrates representation decode → native authoring flow. New StreamDigest CLI v1 empty-input defect repaired through native digest-bound patch and exact inverse; v2 verified 0..65,536 B. 182 integrated case groups, all eight native executables rebuilt byte-identical, no-library/no-procfs isolated acceptance. Core gate 7/7 (100% of bounded acceptance), not full DBES. No new C comparison or performance benchmark.
 
 **[R25-F native instruction-aware lossless representation](research/R25-F.md) · [Reproduce](r25f/)**
 

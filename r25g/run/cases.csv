@@ -1,0 +1,183 @@
+case,implementation,result
+frozen fixture streamdigest-v1.pzl,independent record oracle,PASS
+frozen fixture streamdigest-v2.pzl,independent record oracle,PASS
+frozen fixture streamdigest-v1.elf,independent record oracle,PASS
+frozen fixture streamdigest-v2.elf,independent record oracle,PASS
+frozen fixture forward.pzp,independent record oracle,PASS
+frozen fixture reverse.pzp,independent record oracle,PASS
+frozen fixture forward.pzf,independent record oracle,PASS
+frozen fixture reverse.pzf,independent record oracle,PASS
+frozen fixture v2.pzb,independent record oracle,PASS
+frozen representation forward,independent byte oracle,PASS
+frozen representation reverse,independent byte oracle,PASS
+version,native core + independent expected bytes/behavior,PASS
+catalog,native core + independent expected bytes/behavior,PASS
+link1 historical fixture,native core + independent expected bytes/behavior,PASS
+link v1,native core + independent expected bytes/behavior,PASS
+raw inspect v1,native core + independent expected bytes/behavior,PASS
+explicit relocation inspection v1,native core + independent expected bytes/behavior,PASS
+relocation corruption v1,native core + independent expected bytes/behavior,PASS
+link v2,native core + independent expected bytes/behavior,PASS
+raw inspect v2,native core + independent expected bytes/behavior,PASS
+explicit relocation inspection v2,native core + independent expected bytes/behavior,PASS
+relocation corruption v2,native core + independent expected bytes/behavior,PASS
+forward patch,native core + independent expected bytes/behavior,PASS
+forward encode request,native core + independent expected bytes/behavior,PASS
+forward decode request,native core + independent expected bytes/behavior,PASS
+forward raw workflow,native core + independent expected bytes/behavior,PASS
+forward represented workflow,native core + independent expected bytes/behavior,PASS
+forward output representation,native core + independent expected bytes/behavior,PASS
+reverse patch,native core + independent expected bytes/behavior,PASS
+reverse encode request,native core + independent expected bytes/behavior,PASS
+reverse decode request,native core + independent expected bytes/behavior,PASS
+reverse raw workflow,native core + independent expected bytes/behavior,PASS
+reverse represented workflow,native core + independent expected bytes/behavior,PASS
+reverse output representation,native core + independent expected bytes/behavior,PASS
+receiver fresh path,native core + independent expected bytes/behavior,PASS
+receiver exact bytes/mode,isolated,PASS
+receiver rejects existing,native core + independent expected bytes/behavior,PASS
+receiver rejects symlink,native core + independent expected bytes/behavior,PASS
+usage [],native core + independent expected bytes/behavior,PASS
+usage [''],native core + independent expected bytes/behavior,PASS
+usage ['unknown'],native core + independent expected bytes/behavior,PASS
+"usage ['link', 'extra']",native core + independent expected bytes/behavior,PASS
+"usage ['version', 'extra']",native core + independent expected bytes/behavior,PASS
+"usage ['encode', 'extra']",native core + independent expected bytes/behavior,PASS
+usage ['receive'],native core + independent expected bytes/behavior,PASS
+"usage ['receive', 'x', 'y']",native core + independent expected bytes/behavior,PASS
+"usage ['build', 'x']",native core + independent expected bytes/behavior,PASS
+link1 malformed,native core + independent expected bytes/behavior,PASS
+link malformed,native core + independent expected bytes/behavior,PASS
+patch malformed,native core + independent expected bytes/behavior,PASS
+decode malformed,native core + independent expected bytes/behavior,PASS
+flow malformed,native core + independent expected bytes/behavior,PASS
+inspect malformed,native core + independent expected bytes/behavior,PASS
+receive malformed,native core + independent expected bytes/behavior,PASS
+build malformed representation,native core + independent expected bytes/behavior,PASS
+build wrong expansion digest,native core + independent expected bytes/behavior,PASS
+build valid representation invalid flow,native core + independent expected bytes/behavior,PASS
+raw refusal catalog ID,native core + independent expected bytes/behavior,PASS
+represented refusal catalog ID,native core + independent expected bytes/behavior,PASS
+raw refusal catalog ABI,native core + independent expected bytes/behavior,PASS
+represented refusal catalog ABI,native core + independent expected bytes/behavior,PASS
+raw refusal component SHA,native core + independent expected bytes/behavior,PASS
+represented refusal component SHA,native core + independent expected bytes/behavior,PASS
+raw refusal invalid entry,native core + independent expected bytes/behavior,PASS
+represented refusal invalid entry,native core + independent expected bytes/behavior,PASS
+raw refusal patch digest,native core + independent expected bytes/behavior,PASS
+represented refusal patch digest,native core + independent expected bytes/behavior,PASS
+raw refusal receiver magic,native core + independent expected bytes/behavior,PASS
+represented refusal receiver magic,native core + independent expected bytes/behavior,PASS
+raw refusal trailing bytes,native core + independent expected bytes/behavior,PASS
+represented refusal trailing bytes,native core + independent expected bytes/behavior,PASS
+direct patch before digest,native core + independent expected bytes/behavior,PASS
+direct patch after digest,native core + independent expected bytes/behavior,PASS
+direct decode digest mismatch,native core + independent expected bytes/behavior,PASS
+structurally invalid update,native core + independent expected bytes/behavior,PASS
+unrelated patch original,native core + independent expected bytes/behavior,PASS
+receiver valid but different,native core + independent expected bytes/behavior,PASS
+faulting input never executed,native core + independent expected bytes/behavior,PASS
+build stale receiver scratch,native core + independent expected bytes/behavior,PASS
+build scratch symlink,native core + independent expected bytes/behavior,PASS
+all isolated native tool commands clean,"no libraries/procfs, no residue",PASS
+actual rollback image,native core + independent expected bytes/behavior,PASS
+actual repaired image,native core + independent expected bytes/behavior,PASS
+observed v1 empty contract defect,isolated reviewed native application,PASS
+v1 nonempty correct,isolated reviewed native application,PASS
+v2 stream 0 (0 bytes),isolated reviewed native application,PASS
+v2 stream 1 (3 bytes),isolated reviewed native application,PASS
+v2 stream 2 (4 bytes),isolated reviewed native application,PASS
+v2 stream 3 (256 bytes),isolated reviewed native application,PASS
+v2 stream 4 (65536 bytes),isolated reviewed native application,PASS
+v2 stream 5 (65535 bytes),isolated reviewed native application,PASS
+v2 stream 6 (65537 bytes),isolated reviewed native application,PASS
+v2 stream 7 (131072 bytes),isolated reviewed native application,PASS
+v2 stream 8 (15253 bytes),isolated reviewed native application,PASS
+v2 stream 9 (33334 bytes),isolated reviewed native application,PASS
+v2 stream 10 (3654 bytes),isolated reviewed native application,PASS
+v2 stream 11 (18235 bytes),isolated reviewed native application,PASS
+v2 stream 12 (17865 bytes),isolated reviewed native application,PASS
+v2 stream 13 (8377 bytes),isolated reviewed native application,PASS
+v2 stream 14 (39581 bytes),isolated reviewed native application,PASS
+v2 stream 15 (26861 bytes),isolated reviewed native application,PASS
+v2 stream 16 (42351 bytes),isolated reviewed native application,PASS
+v2 stream 17 (19874 bytes),isolated reviewed native application,PASS
+v2 stream 18 (65042 bytes),isolated reviewed native application,PASS
+v2 stream 19 (43337 bytes),isolated reviewed native application,PASS
+v2 stream 20 (31651 bytes),isolated reviewed native application,PASS
+v2 stream 21 (60840 bytes),isolated reviewed native application,PASS
+v2 stream 22 (8200 bytes),isolated reviewed native application,PASS
+v2 stream 23 (23636 bytes),isolated reviewed native application,PASS
+v2 stream 24 (50656 bytes),isolated reviewed native application,PASS
+v2 stream 25 (39908 bytes),isolated reviewed native application,PASS
+v2 stream 26 (53646 bytes),isolated reviewed native application,PASS
+v2 stream 27 (56682 bytes),isolated reviewed native application,PASS
+v2 stream 28 (51852 bytes),isolated reviewed native application,PASS
+v2 stream 29 (20866 bytes),isolated reviewed native application,PASS
+v2 stream 30 (60244 bytes),isolated reviewed native application,PASS
+v2 stream 31 (49278 bytes),isolated reviewed native application,PASS
+v2 stream 32 (45751 bytes),isolated reviewed native application,PASS
+v2 stream 33 (60367 bytes),isolated reviewed native application,PASS
+v2 stream 34 (48100 bytes),isolated reviewed native application,PASS
+v2 stream 35 (5284 bytes),isolated reviewed native application,PASS
+v2 stream 36 (776 bytes),isolated reviewed native application,PASS
+v2 stream 37 (62441 bytes),isolated reviewed native application,PASS
+v2 stream 38 (59126 bytes),isolated reviewed native application,PASS
+v2 stream 39 (34906 bytes),isolated reviewed native application,PASS
+v2 stream 40 (27787 bytes),isolated reviewed native application,PASS
+v2 stream 41 (11893 bytes),isolated reviewed native application,PASS
+v2 stream 42 (46155 bytes),isolated reviewed native application,PASS
+v2 stream 43 (57517 bytes),isolated reviewed native application,PASS
+v2 stream 44 (4483 bytes),isolated reviewed native application,PASS
+v2 stream 45 (34802 bytes),isolated reviewed native application,PASS
+v2 stream 46 (14223 bytes),isolated reviewed native application,PASS
+v2 stream 47 (15698 bytes),isolated reviewed native application,PASS
+v2 stream 48 (40795 bytes),isolated reviewed native application,PASS
+v2 stream 49 (39743 bytes),isolated reviewed native application,PASS
+v2 stream 50 (43960 bytes),isolated reviewed native application,PASS
+v2 stream 51 (2306 bytes),isolated reviewed native application,PASS
+v2 stream 52 (39576 bytes),isolated reviewed native application,PASS
+v2 stream 53 (30665 bytes),isolated reviewed native application,PASS
+v2 stream 54 (26695 bytes),isolated reviewed native application,PASS
+v2 stream 55 (17505 bytes),isolated reviewed native application,PASS
+v2 stream 56 (6581 bytes),isolated reviewed native application,PASS
+v2 stream 57 (57097 bytes),isolated reviewed native application,PASS
+v2 stream 58 (64625 bytes),isolated reviewed native application,PASS
+v2 stream 59 (37652 bytes),isolated reviewed native application,PASS
+v2 stream 60 (28072 bytes),isolated reviewed native application,PASS
+v2 stream 61 (13553 bytes),isolated reviewed native application,PASS
+v2 stream 62 (9314 bytes),isolated reviewed native application,PASS
+v2 stream 63 (33472 bytes),isolated reviewed native application,PASS
+v2 stream 64 (41172 bytes),isolated reviewed native application,PASS
+v2 stream 65 (57491 bytes),isolated reviewed native application,PASS
+v2 stream 66 (47356 bytes),isolated reviewed native application,PASS
+v2 stream 67 (16998 bytes),isolated reviewed native application,PASS
+v2 stream 68 (39693 bytes),isolated reviewed native application,PASS
+v2 stream 69 (55116 bytes),isolated reviewed native application,PASS
+v2 stream 70 (61786 bytes),isolated reviewed native application,PASS
+v2 stream 71 (7685 bytes),isolated reviewed native application,PASS
+v2 stream 72 (58008 bytes),isolated reviewed native application,PASS
+v2 stream 73 (2956 bytes),isolated reviewed native application,PASS
+v2 stream 74 (11401 bytes),isolated reviewed native application,PASS
+v2 stream 75 (5471 bytes),isolated reviewed native application,PASS
+v2 stream 76 (59233 bytes),isolated reviewed native application,PASS
+v2 stream 77 (37706 bytes),isolated reviewed native application,PASS
+v2 stream 78 (1499 bytes),isolated reviewed native application,PASS
+v2 stream 79 (34242 bytes),isolated reviewed native application,PASS
+v2 stream 80 (11655 bytes),isolated reviewed native application,PASS
+v2 stream 81 (63855 bytes),isolated reviewed native application,PASS
+v2 stream 82 (54205 bytes),isolated reviewed native application,PASS
+v2 stream 83 (64293 bytes),isolated reviewed native application,PASS
+v2 stream 84 (44241 bytes),isolated reviewed native application,PASS
+v2 stream 85 (38338 bytes),isolated reviewed native application,PASS
+v2 stream 86 (63259 bytes),isolated reviewed native application,PASS
+v2 stream 87 (40797 bytes),isolated reviewed native application,PASS
+v2 arity,isolated reviewed native application,PASS
+v2 directory read failure,native reviewed app,PASS
+v2 output failure,native reviewed app,PASS
+v2 fragmented pipe,native reviewed app,PASS
+rollback restores observed v1 empty defect,isolated reviewed native application,PASS
+rollback nonempty correct,isolated reviewed native application,PASS
+closed standard fd refused,native dispatcher,PASS
+build output failure cleans receiver scratch,native,PASS
+originals preserved,native,PASS

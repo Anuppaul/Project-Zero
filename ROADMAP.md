@@ -6,7 +6,7 @@ Project Zero DBES (Direct Binary Engineering System) is the overall deliverable.
 
 ## Priority reset — DBES Core first
 
-[Core roadmap and measurable completion gates](research/CORE-PLAN.md). Core 100% means seven bounded Linux x86-64 gates verified; this does not mean universal program synthesis or production/OS acceptance. SDK and hosted AI integration follow Core, then independent application validation, production release and OS. The README's prior 80% is a historical engineering estimate, not a gate count. User priority: complete DBES functional acceptance (Core, SDK, AI integration, independent applications and production acceptance requirements), then perform final C/optimized C benchmark and optimization. Retain existing evidence; correctness and required functional/resource acceptance tests continue. The future OS is a separate goal.
+[Core roadmap and measurable completion gates](research/CORE-PLAN.md). Core 100% means seven bounded Linux x86-64 gates verified; this does not mean universal program synthesis or production/OS acceptance. SDK and hosted AI integration follow Core, then independent application validation, production release and OS. The README's Core bar is now 100% of frozen bounded lab gates; other bars remain historical engineering estimates. User priority: complete DBES functional acceptance (Core, SDK, AI integration, independent applications and production acceptance requirements), then perform final C/optimized C benchmark and optimization. Retain existing evidence; correctness and required functional/resource acceptance tests continue. The future OS is a separate goal.
 
 | Gate | Scope | Status |
 |---|---|---|
@@ -16,17 +16,23 @@ Project Zero DBES (Direct Binary Engineering System) is the overall deliverable.
 | R25-D | Digest-bound binary maintenance | Lab verified |
 | R25-E | Component catalog and native orchestration | Lab verified |
 | R25-F | Instruction-aware lossless representation | Lab verified |
-| R25-G | Integrated Core acceptance | Next |
+| R25-G | Integrated Core acceptance | Lab verified (7/7) |
+
+## R25-G · Integrated Core acceptance — lab verified
+
+[Report](research/R25-G.md) · [Toolset](r25g/)
+
+Core 1.0.0-lab: 27,264-byte self-contained native pz-core dispatches all seven frozen tools and integrates representation decode → native authoring flow. New StreamDigest CLI v1 empty-input defect repaired through native digest-bound patch and exact inverse; v2 verified 0..65,536 B. 182 integrated case groups, all eight native executables rebuilt byte-identical, no-library/no-procfs isolated acceptance. Core gate 7/7 (100% of bounded acceptance), not full DBES. No new C comparison or performance benchmark.
+
+## R26-A · SDK stable ABI/catalog handoff — next
+
+[Functional continuation plan](research/R26-PLAN.md). Reuse verified existing SDK artifacts and extend native component consumption; strict ABI/version/target/digest acceptance and independent native caller.
 
 ## R25-F · Native instruction-aware lossless representation — lab verified
 
 [Report](research/R25-F.md) · [Reproduce](r25f/)
 
 3,586-byte static native pz-repr (PZIRP01) encodes/decodes exact bytes with 54 fixed instruction byte forms, literal and zero-run records, native SHA-256, 1 MiB expanded bound. 1,046 case groups including exact 4,194,352-byte wire, real native decoded authoring flow and isolated reviewed execution. Workflow representation 25,225→18,365 B; some inputs expand. No semantic instruction inference, hosted token claim or new C benchmark. Core gate 6/7.
-
-## R25-G · Integrated Core acceptance — next
-
-Versioned native tool set, new multi-component fixture with real repair, strict end-to-end refusal, deterministic builds, dependency inventory and isolated execution. No new comparative performance work until DBES functional acceptance.
 
 ## R25-E · Native component catalog and authoring orchestration — lab verified
 
@@ -58,7 +64,7 @@ Versioned native tool set, new multi-component fixture with real repair, strict 
 
 1,221-byte static native pz-link builds deterministic Linux x86-64 ELF from explicit opaque byte components, alignments and REL32/ABS64 relocation records (32 components, 256 relocations, 1 MiB ELF). Reused exact R23-A SHA-256 component with new caller and actual MCP save; three fixtures ran isolated. 735 case groups, 270 matched launches; C -O0/-O3 14,504 B, native 91.58% smaller and faster in measured medians. Single RX segment only; Core gate 1/7.
 
-## R24-D · Independent practical GUI application — deferred until Core completion
+## R24-D · Independent practical GUI application — pending after SDK/AI integration
 
 Retain original scope: reusable native components and actual authoring protocol, GUI interaction and feature maintenance. Physical Ubuntu and hosted model gates remain separate.
 
