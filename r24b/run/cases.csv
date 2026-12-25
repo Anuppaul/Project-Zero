@@ -1,0 +1,731 @@
+case,implementation,result
+MCP initialize 2025-11-25,SDK stdio,PASS
+MCP tools list,SDK stdio,PASS
+contract,SDK stdio,PASS
+v1 validate without persistence,MCP/native,PASS
+v1 length mismatch,MCP/native,PASS
+v1 non ELF,MCP/native,PASS
+v1 malformed,MCP/native,PASS
+v1 wrong target,MCP/native,PASS
+v1 bool size,MCP/native,PASS
+v1 newline injection,MCP/native,PASS
+v1 digest refusal 00000000,MCP/native,PASS
+v1 digest refusal ../bad,MCP/native,PASS
+v1 digest refusal AAAAAAAA,MCP/native,PASS
+v1 symlink refusal,MCP/native,PASS
+v1 explicit save,MCP/native,PASS
+v1 duplicate refusal,MCP/native,PASS
+v1 native corpus 0,native,PASS
+v1 native corpus 1,native,PASS
+v1 native corpus 2,native,PASS
+v1 native corpus 3,native,PASS
+v1 native corpus 4,native,PASS
+v1 native corpus 5,native,PASS
+v1 native corpus 6,native,PASS
+v1 native corpus 7,native,PASS
+v1 native corpus 8,native,PASS
+v1 native corpus 9,native,PASS
+v1 native corpus 10,native,PASS
+v1 native corpus 11,native,PASS
+v1 native corpus 12,native,PASS
+v1 native corpus 13,native,PASS
+v1 native corpus 14,native,PASS
+v1 native corpus 15,native,PASS
+v1 native corpus 16,native,PASS
+v1 native corpus 17,native,PASS
+v1 native corpus 18,native,PASS
+v1 native corpus 19,native,PASS
+v1 native corpus 20,native,PASS
+v1 native corpus 21,native,PASS
+v1 native corpus 22,native,PASS
+v1 native corpus 23,native,PASS
+v1 native corpus 24,native,PASS
+v1 native corpus 25,native,PASS
+v1 native corpus 26,native,PASS
+v1 native corpus 27,native,PASS
+v1 native corpus 28,native,PASS
+v1 native corpus 29,native,PASS
+v1 native corpus 30,native,PASS
+v1 native corpus 31,native,PASS
+v1 native corpus 32,native,PASS
+v1 native corpus 33,native,PASS
+v1 native corpus 34,native,PASS
+v1 native corpus 35,native,PASS
+v1 native corpus 36,native,PASS
+v1 native corpus 37,native,PASS
+v1 native corpus 38,native,PASS
+v1 native corpus 39,native,PASS
+v1 native corpus 40,native,PASS
+v1 native corpus 41,native,PASS
+v1 native corpus 42,native,PASS
+v1 native corpus 43,native,PASS
+v1 native corpus 44,native,PASS
+v1 native corpus 45,native,PASS
+v1 native corpus 46,native,PASS
+v1 native corpus 47,native,PASS
+v1 native corpus 48,native,PASS
+v1 native corpus 49,native,PASS
+v1 native corpus 50,native,PASS
+v1 native corpus 51,native,PASS
+v1 native corpus 52,native,PASS
+v1 native corpus 53,native,PASS
+v1 native corpus 54,native,PASS
+v1 native corpus 55,native,PASS
+v1 native corpus 56,native,PASS
+v1 native corpus 57,native,PASS
+v1 native corpus 58,native,PASS
+v1 native corpus 59,native,PASS
+v1 native corpus 60,native,PASS
+v1 native corpus 61,native,PASS
+v1 native corpus 62,native,PASS
+v1 native corpus 63,native,PASS
+v1 native corpus 64,native,PASS
+v1 native corpus 65,native,PASS
+v1 native corpus 66,native,PASS
+v1 native corpus 67,native,PASS
+v1 native corpus 68,native,PASS
+v1 native corpus 69,native,PASS
+v1 native corpus 70,native,PASS
+v1 native corpus 71,native,PASS
+v1 native corpus 72,native,PASS
+v1 native corpus 73,native,PASS
+v1 native corpus 74,native,PASS
+v1 native corpus 75,native,PASS
+v1 native corpus 76,native,PASS
+v1 native corpus 77,native,PASS
+v1 native corpus 78,native,PASS
+v1 native corpus 79,native,PASS
+v1 native corpus 80,native,PASS
+v1 native corpus 81,native,PASS
+v1 native corpus 82,native,PASS
+v1 native corpus 83,native,PASS
+v1 native corpus 84,native,PASS
+v1 native corpus 85,native,PASS
+v1 native corpus 86,native,PASS
+v1 native corpus 87,native,PASS
+v1 native corpus 88,native,PASS
+v1 native corpus 89,native,PASS
+v1 native corpus 90,native,PASS
+v1 native corpus 91,native,PASS
+v1 native corpus 92,native,PASS
+v1 native corpus 93,native,PASS
+v1 native corpus 94,native,PASS
+v1 native corpus 95,native,PASS
+v1 native corpus 96,native,PASS
+v1 native corpus 97,native,PASS
+v1 native corpus 98,native,PASS
+v1 native corpus 99,native,PASS
+v1 native corpus 100,native,PASS
+v1 native corpus 101,native,PASS
+v1 native corpus 102,native,PASS
+v1 native corpus 103,native,PASS
+v1 native corpus 104,native,PASS
+v1 native corpus 105,native,PASS
+v1 native corpus 106,native,PASS
+v1 native corpus 107,native,PASS
+v1 native corpus 108,native,PASS
+v1 native corpus 109,native,PASS
+v1 isolated corpus 0,MCP output/chroot,PASS
+v1 isolated corpus 1,MCP output/chroot,PASS
+v1 isolated corpus 2,MCP output/chroot,PASS
+v1 isolated corpus 3,MCP output/chroot,PASS
+v1 isolated corpus 4,MCP output/chroot,PASS
+v1 isolated corpus 5,MCP output/chroot,PASS
+v1 isolated corpus 6,MCP output/chroot,PASS
+v1 isolated corpus 7,MCP output/chroot,PASS
+v1 isolated corpus 8,MCP output/chroot,PASS
+v1 isolated corpus 9,MCP output/chroot,PASS
+v1 C O0 corpus 0,C,PASS
+v1 C O0 corpus 1,C,PASS
+v1 C O0 corpus 2,C,PASS
+v1 C O0 corpus 3,C,PASS
+v1 C O0 corpus 4,C,PASS
+v1 C O0 corpus 5,C,PASS
+v1 C O0 corpus 6,C,PASS
+v1 C O0 corpus 7,C,PASS
+v1 C O0 corpus 8,C,PASS
+v1 C O0 corpus 9,C,PASS
+v1 C O0 corpus 10,C,PASS
+v1 C O0 corpus 11,C,PASS
+v1 C O0 corpus 12,C,PASS
+v1 C O0 corpus 13,C,PASS
+v1 C O0 corpus 14,C,PASS
+v1 C O0 corpus 15,C,PASS
+v1 C O0 corpus 16,C,PASS
+v1 C O0 corpus 17,C,PASS
+v1 C O0 corpus 18,C,PASS
+v1 C O0 corpus 19,C,PASS
+v1 C O0 corpus 20,C,PASS
+v1 C O0 corpus 21,C,PASS
+v1 C O0 corpus 22,C,PASS
+v1 C O0 corpus 23,C,PASS
+v1 C O0 corpus 24,C,PASS
+v1 C O0 corpus 25,C,PASS
+v1 C O0 corpus 26,C,PASS
+v1 C O0 corpus 27,C,PASS
+v1 C O0 corpus 28,C,PASS
+v1 C O0 corpus 29,C,PASS
+v1 C O0 corpus 30,C,PASS
+v1 C O0 corpus 31,C,PASS
+v1 C O0 corpus 32,C,PASS
+v1 C O0 corpus 33,C,PASS
+v1 C O0 corpus 34,C,PASS
+v1 C O0 corpus 35,C,PASS
+v1 C O0 corpus 36,C,PASS
+v1 C O0 corpus 37,C,PASS
+v1 C O0 corpus 38,C,PASS
+v1 C O0 corpus 39,C,PASS
+v1 C O0 corpus 40,C,PASS
+v1 C O0 corpus 41,C,PASS
+v1 C O0 corpus 42,C,PASS
+v1 C O0 corpus 43,C,PASS
+v1 C O0 corpus 44,C,PASS
+v1 C O0 corpus 45,C,PASS
+v1 C O0 corpus 46,C,PASS
+v1 C O0 corpus 47,C,PASS
+v1 C O0 corpus 48,C,PASS
+v1 C O0 corpus 49,C,PASS
+v1 C O0 corpus 50,C,PASS
+v1 C O0 corpus 51,C,PASS
+v1 C O0 corpus 52,C,PASS
+v1 C O0 corpus 53,C,PASS
+v1 C O0 corpus 54,C,PASS
+v1 C O0 corpus 55,C,PASS
+v1 C O0 corpus 56,C,PASS
+v1 C O0 corpus 57,C,PASS
+v1 C O0 corpus 58,C,PASS
+v1 C O0 corpus 59,C,PASS
+v1 C O0 corpus 60,C,PASS
+v1 C O0 corpus 61,C,PASS
+v1 C O0 corpus 62,C,PASS
+v1 C O0 corpus 63,C,PASS
+v1 C O0 corpus 64,C,PASS
+v1 C O0 corpus 65,C,PASS
+v1 C O0 corpus 66,C,PASS
+v1 C O0 corpus 67,C,PASS
+v1 C O0 corpus 68,C,PASS
+v1 C O0 corpus 69,C,PASS
+v1 C O0 corpus 70,C,PASS
+v1 C O0 corpus 71,C,PASS
+v1 C O0 corpus 72,C,PASS
+v1 C O0 corpus 73,C,PASS
+v1 C O0 corpus 74,C,PASS
+v1 C O0 corpus 75,C,PASS
+v1 C O0 corpus 76,C,PASS
+v1 C O0 corpus 77,C,PASS
+v1 C O0 corpus 78,C,PASS
+v1 C O0 corpus 79,C,PASS
+v1 C O0 corpus 80,C,PASS
+v1 C O0 corpus 81,C,PASS
+v1 C O0 corpus 82,C,PASS
+v1 C O0 corpus 83,C,PASS
+v1 C O0 corpus 84,C,PASS
+v1 C O0 corpus 85,C,PASS
+v1 C O0 corpus 86,C,PASS
+v1 C O0 corpus 87,C,PASS
+v1 C O0 corpus 88,C,PASS
+v1 C O0 corpus 89,C,PASS
+v1 C O0 corpus 90,C,PASS
+v1 C O0 corpus 91,C,PASS
+v1 C O0 corpus 92,C,PASS
+v1 C O0 corpus 93,C,PASS
+v1 C O0 corpus 94,C,PASS
+v1 C O0 corpus 95,C,PASS
+v1 C O0 corpus 96,C,PASS
+v1 C O0 corpus 97,C,PASS
+v1 C O0 corpus 98,C,PASS
+v1 C O0 corpus 99,C,PASS
+v1 C O0 corpus 100,C,PASS
+v1 C O0 corpus 101,C,PASS
+v1 C O0 corpus 102,C,PASS
+v1 C O0 corpus 103,C,PASS
+v1 C O0 corpus 104,C,PASS
+v1 C O0 corpus 105,C,PASS
+v1 C O0 corpus 106,C,PASS
+v1 C O0 corpus 107,C,PASS
+v1 C O0 corpus 108,C,PASS
+v1 C O0 corpus 109,C,PASS
+v1 C O3 corpus 0,C,PASS
+v1 C O3 corpus 1,C,PASS
+v1 C O3 corpus 2,C,PASS
+v1 C O3 corpus 3,C,PASS
+v1 C O3 corpus 4,C,PASS
+v1 C O3 corpus 5,C,PASS
+v1 C O3 corpus 6,C,PASS
+v1 C O3 corpus 7,C,PASS
+v1 C O3 corpus 8,C,PASS
+v1 C O3 corpus 9,C,PASS
+v1 C O3 corpus 10,C,PASS
+v1 C O3 corpus 11,C,PASS
+v1 C O3 corpus 12,C,PASS
+v1 C O3 corpus 13,C,PASS
+v1 C O3 corpus 14,C,PASS
+v1 C O3 corpus 15,C,PASS
+v1 C O3 corpus 16,C,PASS
+v1 C O3 corpus 17,C,PASS
+v1 C O3 corpus 18,C,PASS
+v1 C O3 corpus 19,C,PASS
+v1 C O3 corpus 20,C,PASS
+v1 C O3 corpus 21,C,PASS
+v1 C O3 corpus 22,C,PASS
+v1 C O3 corpus 23,C,PASS
+v1 C O3 corpus 24,C,PASS
+v1 C O3 corpus 25,C,PASS
+v1 C O3 corpus 26,C,PASS
+v1 C O3 corpus 27,C,PASS
+v1 C O3 corpus 28,C,PASS
+v1 C O3 corpus 29,C,PASS
+v1 C O3 corpus 30,C,PASS
+v1 C O3 corpus 31,C,PASS
+v1 C O3 corpus 32,C,PASS
+v1 C O3 corpus 33,C,PASS
+v1 C O3 corpus 34,C,PASS
+v1 C O3 corpus 35,C,PASS
+v1 C O3 corpus 36,C,PASS
+v1 C O3 corpus 37,C,PASS
+v1 C O3 corpus 38,C,PASS
+v1 C O3 corpus 39,C,PASS
+v1 C O3 corpus 40,C,PASS
+v1 C O3 corpus 41,C,PASS
+v1 C O3 corpus 42,C,PASS
+v1 C O3 corpus 43,C,PASS
+v1 C O3 corpus 44,C,PASS
+v1 C O3 corpus 45,C,PASS
+v1 C O3 corpus 46,C,PASS
+v1 C O3 corpus 47,C,PASS
+v1 C O3 corpus 48,C,PASS
+v1 C O3 corpus 49,C,PASS
+v1 C O3 corpus 50,C,PASS
+v1 C O3 corpus 51,C,PASS
+v1 C O3 corpus 52,C,PASS
+v1 C O3 corpus 53,C,PASS
+v1 C O3 corpus 54,C,PASS
+v1 C O3 corpus 55,C,PASS
+v1 C O3 corpus 56,C,PASS
+v1 C O3 corpus 57,C,PASS
+v1 C O3 corpus 58,C,PASS
+v1 C O3 corpus 59,C,PASS
+v1 C O3 corpus 60,C,PASS
+v1 C O3 corpus 61,C,PASS
+v1 C O3 corpus 62,C,PASS
+v1 C O3 corpus 63,C,PASS
+v1 C O3 corpus 64,C,PASS
+v1 C O3 corpus 65,C,PASS
+v1 C O3 corpus 66,C,PASS
+v1 C O3 corpus 67,C,PASS
+v1 C O3 corpus 68,C,PASS
+v1 C O3 corpus 69,C,PASS
+v1 C O3 corpus 70,C,PASS
+v1 C O3 corpus 71,C,PASS
+v1 C O3 corpus 72,C,PASS
+v1 C O3 corpus 73,C,PASS
+v1 C O3 corpus 74,C,PASS
+v1 C O3 corpus 75,C,PASS
+v1 C O3 corpus 76,C,PASS
+v1 C O3 corpus 77,C,PASS
+v1 C O3 corpus 78,C,PASS
+v1 C O3 corpus 79,C,PASS
+v1 C O3 corpus 80,C,PASS
+v1 C O3 corpus 81,C,PASS
+v1 C O3 corpus 82,C,PASS
+v1 C O3 corpus 83,C,PASS
+v1 C O3 corpus 84,C,PASS
+v1 C O3 corpus 85,C,PASS
+v1 C O3 corpus 86,C,PASS
+v1 C O3 corpus 87,C,PASS
+v1 C O3 corpus 88,C,PASS
+v1 C O3 corpus 89,C,PASS
+v1 C O3 corpus 90,C,PASS
+v1 C O3 corpus 91,C,PASS
+v1 C O3 corpus 92,C,PASS
+v1 C O3 corpus 93,C,PASS
+v1 C O3 corpus 94,C,PASS
+v1 C O3 corpus 95,C,PASS
+v1 C O3 corpus 96,C,PASS
+v1 C O3 corpus 97,C,PASS
+v1 C O3 corpus 98,C,PASS
+v1 C O3 corpus 99,C,PASS
+v1 C O3 corpus 100,C,PASS
+v1 C O3 corpus 101,C,PASS
+v1 C O3 corpus 102,C,PASS
+v1 C O3 corpus 103,C,PASS
+v1 C O3 corpus 104,C,PASS
+v1 C O3 corpus 105,C,PASS
+v1 C O3 corpus 106,C,PASS
+v1 C O3 corpus 107,C,PASS
+v1 C O3 corpus 108,C,PASS
+v1 C O3 corpus 109,C,PASS
+v1 arity byteaudit-v1,failure,PASS
+v1 read error byteaudit-v1,failure,PASS
+v1 write error byteaudit-v1,failure,PASS
+v1 arity c-1-O0,failure,PASS
+v1 read error c-1-O0,failure,PASS
+v1 write error c-1-O0,failure,PASS
+v1 arity c-1-O3,failure,PASS
+v1 read error c-1-O3,failure,PASS
+v1 write error c-1-O3,failure,PASS
+v2 validate without persistence,MCP/native,PASS
+v2 length mismatch,MCP/native,PASS
+v2 non ELF,MCP/native,PASS
+v2 malformed,MCP/native,PASS
+v2 wrong target,MCP/native,PASS
+v2 bool size,MCP/native,PASS
+v2 newline injection,MCP/native,PASS
+v2 digest refusal 00000000,MCP/native,PASS
+v2 digest refusal ../bad,MCP/native,PASS
+v2 digest refusal AAAAAAAA,MCP/native,PASS
+v2 symlink refusal,MCP/native,PASS
+v2 explicit save,MCP/native,PASS
+v2 duplicate refusal,MCP/native,PASS
+v2 native corpus 0,native,PASS
+v2 native corpus 1,native,PASS
+v2 native corpus 2,native,PASS
+v2 native corpus 3,native,PASS
+v2 native corpus 4,native,PASS
+v2 native corpus 5,native,PASS
+v2 native corpus 6,native,PASS
+v2 native corpus 7,native,PASS
+v2 native corpus 8,native,PASS
+v2 native corpus 9,native,PASS
+v2 native corpus 10,native,PASS
+v2 native corpus 11,native,PASS
+v2 native corpus 12,native,PASS
+v2 native corpus 13,native,PASS
+v2 native corpus 14,native,PASS
+v2 native corpus 15,native,PASS
+v2 native corpus 16,native,PASS
+v2 native corpus 17,native,PASS
+v2 native corpus 18,native,PASS
+v2 native corpus 19,native,PASS
+v2 native corpus 20,native,PASS
+v2 native corpus 21,native,PASS
+v2 native corpus 22,native,PASS
+v2 native corpus 23,native,PASS
+v2 native corpus 24,native,PASS
+v2 native corpus 25,native,PASS
+v2 native corpus 26,native,PASS
+v2 native corpus 27,native,PASS
+v2 native corpus 28,native,PASS
+v2 native corpus 29,native,PASS
+v2 native corpus 30,native,PASS
+v2 native corpus 31,native,PASS
+v2 native corpus 32,native,PASS
+v2 native corpus 33,native,PASS
+v2 native corpus 34,native,PASS
+v2 native corpus 35,native,PASS
+v2 native corpus 36,native,PASS
+v2 native corpus 37,native,PASS
+v2 native corpus 38,native,PASS
+v2 native corpus 39,native,PASS
+v2 native corpus 40,native,PASS
+v2 native corpus 41,native,PASS
+v2 native corpus 42,native,PASS
+v2 native corpus 43,native,PASS
+v2 native corpus 44,native,PASS
+v2 native corpus 45,native,PASS
+v2 native corpus 46,native,PASS
+v2 native corpus 47,native,PASS
+v2 native corpus 48,native,PASS
+v2 native corpus 49,native,PASS
+v2 native corpus 50,native,PASS
+v2 native corpus 51,native,PASS
+v2 native corpus 52,native,PASS
+v2 native corpus 53,native,PASS
+v2 native corpus 54,native,PASS
+v2 native corpus 55,native,PASS
+v2 native corpus 56,native,PASS
+v2 native corpus 57,native,PASS
+v2 native corpus 58,native,PASS
+v2 native corpus 59,native,PASS
+v2 native corpus 60,native,PASS
+v2 native corpus 61,native,PASS
+v2 native corpus 62,native,PASS
+v2 native corpus 63,native,PASS
+v2 native corpus 64,native,PASS
+v2 native corpus 65,native,PASS
+v2 native corpus 66,native,PASS
+v2 native corpus 67,native,PASS
+v2 native corpus 68,native,PASS
+v2 native corpus 69,native,PASS
+v2 native corpus 70,native,PASS
+v2 native corpus 71,native,PASS
+v2 native corpus 72,native,PASS
+v2 native corpus 73,native,PASS
+v2 native corpus 74,native,PASS
+v2 native corpus 75,native,PASS
+v2 native corpus 76,native,PASS
+v2 native corpus 77,native,PASS
+v2 native corpus 78,native,PASS
+v2 native corpus 79,native,PASS
+v2 native corpus 80,native,PASS
+v2 native corpus 81,native,PASS
+v2 native corpus 82,native,PASS
+v2 native corpus 83,native,PASS
+v2 native corpus 84,native,PASS
+v2 native corpus 85,native,PASS
+v2 native corpus 86,native,PASS
+v2 native corpus 87,native,PASS
+v2 native corpus 88,native,PASS
+v2 native corpus 89,native,PASS
+v2 native corpus 90,native,PASS
+v2 native corpus 91,native,PASS
+v2 native corpus 92,native,PASS
+v2 native corpus 93,native,PASS
+v2 native corpus 94,native,PASS
+v2 native corpus 95,native,PASS
+v2 native corpus 96,native,PASS
+v2 native corpus 97,native,PASS
+v2 native corpus 98,native,PASS
+v2 native corpus 99,native,PASS
+v2 native corpus 100,native,PASS
+v2 native corpus 101,native,PASS
+v2 native corpus 102,native,PASS
+v2 native corpus 103,native,PASS
+v2 native corpus 104,native,PASS
+v2 native corpus 105,native,PASS
+v2 native corpus 106,native,PASS
+v2 native corpus 107,native,PASS
+v2 native corpus 108,native,PASS
+v2 native corpus 109,native,PASS
+v2 isolated corpus 0,MCP output/chroot,PASS
+v2 isolated corpus 1,MCP output/chroot,PASS
+v2 isolated corpus 2,MCP output/chroot,PASS
+v2 isolated corpus 3,MCP output/chroot,PASS
+v2 isolated corpus 4,MCP output/chroot,PASS
+v2 isolated corpus 5,MCP output/chroot,PASS
+v2 isolated corpus 6,MCP output/chroot,PASS
+v2 isolated corpus 7,MCP output/chroot,PASS
+v2 isolated corpus 8,MCP output/chroot,PASS
+v2 isolated corpus 9,MCP output/chroot,PASS
+v2 C O0 corpus 0,C,PASS
+v2 C O0 corpus 1,C,PASS
+v2 C O0 corpus 2,C,PASS
+v2 C O0 corpus 3,C,PASS
+v2 C O0 corpus 4,C,PASS
+v2 C O0 corpus 5,C,PASS
+v2 C O0 corpus 6,C,PASS
+v2 C O0 corpus 7,C,PASS
+v2 C O0 corpus 8,C,PASS
+v2 C O0 corpus 9,C,PASS
+v2 C O0 corpus 10,C,PASS
+v2 C O0 corpus 11,C,PASS
+v2 C O0 corpus 12,C,PASS
+v2 C O0 corpus 13,C,PASS
+v2 C O0 corpus 14,C,PASS
+v2 C O0 corpus 15,C,PASS
+v2 C O0 corpus 16,C,PASS
+v2 C O0 corpus 17,C,PASS
+v2 C O0 corpus 18,C,PASS
+v2 C O0 corpus 19,C,PASS
+v2 C O0 corpus 20,C,PASS
+v2 C O0 corpus 21,C,PASS
+v2 C O0 corpus 22,C,PASS
+v2 C O0 corpus 23,C,PASS
+v2 C O0 corpus 24,C,PASS
+v2 C O0 corpus 25,C,PASS
+v2 C O0 corpus 26,C,PASS
+v2 C O0 corpus 27,C,PASS
+v2 C O0 corpus 28,C,PASS
+v2 C O0 corpus 29,C,PASS
+v2 C O0 corpus 30,C,PASS
+v2 C O0 corpus 31,C,PASS
+v2 C O0 corpus 32,C,PASS
+v2 C O0 corpus 33,C,PASS
+v2 C O0 corpus 34,C,PASS
+v2 C O0 corpus 35,C,PASS
+v2 C O0 corpus 36,C,PASS
+v2 C O0 corpus 37,C,PASS
+v2 C O0 corpus 38,C,PASS
+v2 C O0 corpus 39,C,PASS
+v2 C O0 corpus 40,C,PASS
+v2 C O0 corpus 41,C,PASS
+v2 C O0 corpus 42,C,PASS
+v2 C O0 corpus 43,C,PASS
+v2 C O0 corpus 44,C,PASS
+v2 C O0 corpus 45,C,PASS
+v2 C O0 corpus 46,C,PASS
+v2 C O0 corpus 47,C,PASS
+v2 C O0 corpus 48,C,PASS
+v2 C O0 corpus 49,C,PASS
+v2 C O0 corpus 50,C,PASS
+v2 C O0 corpus 51,C,PASS
+v2 C O0 corpus 52,C,PASS
+v2 C O0 corpus 53,C,PASS
+v2 C O0 corpus 54,C,PASS
+v2 C O0 corpus 55,C,PASS
+v2 C O0 corpus 56,C,PASS
+v2 C O0 corpus 57,C,PASS
+v2 C O0 corpus 58,C,PASS
+v2 C O0 corpus 59,C,PASS
+v2 C O0 corpus 60,C,PASS
+v2 C O0 corpus 61,C,PASS
+v2 C O0 corpus 62,C,PASS
+v2 C O0 corpus 63,C,PASS
+v2 C O0 corpus 64,C,PASS
+v2 C O0 corpus 65,C,PASS
+v2 C O0 corpus 66,C,PASS
+v2 C O0 corpus 67,C,PASS
+v2 C O0 corpus 68,C,PASS
+v2 C O0 corpus 69,C,PASS
+v2 C O0 corpus 70,C,PASS
+v2 C O0 corpus 71,C,PASS
+v2 C O0 corpus 72,C,PASS
+v2 C O0 corpus 73,C,PASS
+v2 C O0 corpus 74,C,PASS
+v2 C O0 corpus 75,C,PASS
+v2 C O0 corpus 76,C,PASS
+v2 C O0 corpus 77,C,PASS
+v2 C O0 corpus 78,C,PASS
+v2 C O0 corpus 79,C,PASS
+v2 C O0 corpus 80,C,PASS
+v2 C O0 corpus 81,C,PASS
+v2 C O0 corpus 82,C,PASS
+v2 C O0 corpus 83,C,PASS
+v2 C O0 corpus 84,C,PASS
+v2 C O0 corpus 85,C,PASS
+v2 C O0 corpus 86,C,PASS
+v2 C O0 corpus 87,C,PASS
+v2 C O0 corpus 88,C,PASS
+v2 C O0 corpus 89,C,PASS
+v2 C O0 corpus 90,C,PASS
+v2 C O0 corpus 91,C,PASS
+v2 C O0 corpus 92,C,PASS
+v2 C O0 corpus 93,C,PASS
+v2 C O0 corpus 94,C,PASS
+v2 C O0 corpus 95,C,PASS
+v2 C O0 corpus 96,C,PASS
+v2 C O0 corpus 97,C,PASS
+v2 C O0 corpus 98,C,PASS
+v2 C O0 corpus 99,C,PASS
+v2 C O0 corpus 100,C,PASS
+v2 C O0 corpus 101,C,PASS
+v2 C O0 corpus 102,C,PASS
+v2 C O0 corpus 103,C,PASS
+v2 C O0 corpus 104,C,PASS
+v2 C O0 corpus 105,C,PASS
+v2 C O0 corpus 106,C,PASS
+v2 C O0 corpus 107,C,PASS
+v2 C O0 corpus 108,C,PASS
+v2 C O0 corpus 109,C,PASS
+v2 C O3 corpus 0,C,PASS
+v2 C O3 corpus 1,C,PASS
+v2 C O3 corpus 2,C,PASS
+v2 C O3 corpus 3,C,PASS
+v2 C O3 corpus 4,C,PASS
+v2 C O3 corpus 5,C,PASS
+v2 C O3 corpus 6,C,PASS
+v2 C O3 corpus 7,C,PASS
+v2 C O3 corpus 8,C,PASS
+v2 C O3 corpus 9,C,PASS
+v2 C O3 corpus 10,C,PASS
+v2 C O3 corpus 11,C,PASS
+v2 C O3 corpus 12,C,PASS
+v2 C O3 corpus 13,C,PASS
+v2 C O3 corpus 14,C,PASS
+v2 C O3 corpus 15,C,PASS
+v2 C O3 corpus 16,C,PASS
+v2 C O3 corpus 17,C,PASS
+v2 C O3 corpus 18,C,PASS
+v2 C O3 corpus 19,C,PASS
+v2 C O3 corpus 20,C,PASS
+v2 C O3 corpus 21,C,PASS
+v2 C O3 corpus 22,C,PASS
+v2 C O3 corpus 23,C,PASS
+v2 C O3 corpus 24,C,PASS
+v2 C O3 corpus 25,C,PASS
+v2 C O3 corpus 26,C,PASS
+v2 C O3 corpus 27,C,PASS
+v2 C O3 corpus 28,C,PASS
+v2 C O3 corpus 29,C,PASS
+v2 C O3 corpus 30,C,PASS
+v2 C O3 corpus 31,C,PASS
+v2 C O3 corpus 32,C,PASS
+v2 C O3 corpus 33,C,PASS
+v2 C O3 corpus 34,C,PASS
+v2 C O3 corpus 35,C,PASS
+v2 C O3 corpus 36,C,PASS
+v2 C O3 corpus 37,C,PASS
+v2 C O3 corpus 38,C,PASS
+v2 C O3 corpus 39,C,PASS
+v2 C O3 corpus 40,C,PASS
+v2 C O3 corpus 41,C,PASS
+v2 C O3 corpus 42,C,PASS
+v2 C O3 corpus 43,C,PASS
+v2 C O3 corpus 44,C,PASS
+v2 C O3 corpus 45,C,PASS
+v2 C O3 corpus 46,C,PASS
+v2 C O3 corpus 47,C,PASS
+v2 C O3 corpus 48,C,PASS
+v2 C O3 corpus 49,C,PASS
+v2 C O3 corpus 50,C,PASS
+v2 C O3 corpus 51,C,PASS
+v2 C O3 corpus 52,C,PASS
+v2 C O3 corpus 53,C,PASS
+v2 C O3 corpus 54,C,PASS
+v2 C O3 corpus 55,C,PASS
+v2 C O3 corpus 56,C,PASS
+v2 C O3 corpus 57,C,PASS
+v2 C O3 corpus 58,C,PASS
+v2 C O3 corpus 59,C,PASS
+v2 C O3 corpus 60,C,PASS
+v2 C O3 corpus 61,C,PASS
+v2 C O3 corpus 62,C,PASS
+v2 C O3 corpus 63,C,PASS
+v2 C O3 corpus 64,C,PASS
+v2 C O3 corpus 65,C,PASS
+v2 C O3 corpus 66,C,PASS
+v2 C O3 corpus 67,C,PASS
+v2 C O3 corpus 68,C,PASS
+v2 C O3 corpus 69,C,PASS
+v2 C O3 corpus 70,C,PASS
+v2 C O3 corpus 71,C,PASS
+v2 C O3 corpus 72,C,PASS
+v2 C O3 corpus 73,C,PASS
+v2 C O3 corpus 74,C,PASS
+v2 C O3 corpus 75,C,PASS
+v2 C O3 corpus 76,C,PASS
+v2 C O3 corpus 77,C,PASS
+v2 C O3 corpus 78,C,PASS
+v2 C O3 corpus 79,C,PASS
+v2 C O3 corpus 80,C,PASS
+v2 C O3 corpus 81,C,PASS
+v2 C O3 corpus 82,C,PASS
+v2 C O3 corpus 83,C,PASS
+v2 C O3 corpus 84,C,PASS
+v2 C O3 corpus 85,C,PASS
+v2 C O3 corpus 86,C,PASS
+v2 C O3 corpus 87,C,PASS
+v2 C O3 corpus 88,C,PASS
+v2 C O3 corpus 89,C,PASS
+v2 C O3 corpus 90,C,PASS
+v2 C O3 corpus 91,C,PASS
+v2 C O3 corpus 92,C,PASS
+v2 C O3 corpus 93,C,PASS
+v2 C O3 corpus 94,C,PASS
+v2 C O3 corpus 95,C,PASS
+v2 C O3 corpus 96,C,PASS
+v2 C O3 corpus 97,C,PASS
+v2 C O3 corpus 98,C,PASS
+v2 C O3 corpus 99,C,PASS
+v2 C O3 corpus 100,C,PASS
+v2 C O3 corpus 101,C,PASS
+v2 C O3 corpus 102,C,PASS
+v2 C O3 corpus 103,C,PASS
+v2 C O3 corpus 104,C,PASS
+v2 C O3 corpus 105,C,PASS
+v2 C O3 corpus 106,C,PASS
+v2 C O3 corpus 107,C,PASS
+v2 C O3 corpus 108,C,PASS
+v2 C O3 corpus 109,C,PASS
+v2 arity byteaudit-v2,failure,PASS
+v2 read error byteaudit-v2,failure,PASS
+v2 write error byteaudit-v2,failure,PASS
+v2 arity c-2-O0,failure,PASS
+v2 read error c-2-O0,failure,PASS
+v2 write error c-2-O0,failure,PASS
+v2 arity c-2-O3,failure,PASS
+v2 read error c-2-O3,failure,PASS
+v2 write error c-2-O3,failure,PASS
+unknown tool refused,SDK stdio,PASS
+no temporary residue,MCP/native,PASS
+restart validates saved artifact,SDK stdio,PASS

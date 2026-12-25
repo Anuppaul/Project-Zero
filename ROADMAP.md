@@ -4,9 +4,15 @@
 
 Project Zero DBES (Direct Binary Engineering System) is the overall deliverable. Native SDK work is its developer-facing component kit, and Project Zero OS follows DBES production acceptance. Earlier framework terminology and existing milestone IDs remain historical evidence.
 
-## R24-B · Native authoring client integration and independent application — next
+## R24-C · Independent practical persistent or GUI application — next
 
-Use the native receiver via a model-neutral client adapter; exercise actual protocol handshake, explicit isolated execution and maintenance on an independent practical app. No new installer variants unless a concrete blocker requires them. Production and OS gates remain.
+Use existing native SDK components and actual R24-B authoring protocol for a new practical application with maintenance and recovery. Test available configured client/provider compatibility separately. Preserve production and OS gates; no unnecessary installer variants.
+
+## R24-B · Native authoring client integration and independent application — lab verified
+
+[Report](research/R24-B.md) · [Reproduce](r24b/)
+
+Actual MCP 1.29.0 SDK client/server stdio initialization, tool discovery, native validation and explicit digest-checked save via pinned R24-A receiver. New ByteAudit v1/v2 (657/715 B); 368 v1 groups before CR-count maintenance, 730 final groups, 360 matched app launches and 44 protocol operations. v2 95.07% smaller than optimized C (14,496 B); small-input faster, large-input slower than C -O3. No hosted model/desktop client or production claim.
 
 ## R24-A · Direct native AI authoring and working independent application — lab verified
 

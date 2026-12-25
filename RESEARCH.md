@@ -4,6 +4,10 @@ The overall system is now named **Project Zero DBES (Direct Binary Engineering S
 
 **Main-goal priority:** [R24 direct binary AI authoring and independent application workflow](research/R24-PLAN.md). The R23 installer branch is frozen as verified lab infrastructure; further variants are not the default. Focus on native model-neutral authoring, genuinely new working applications, maintenance, client integration and production/OS gates.
 
+**[R24-B actual MCP integration and ByteAudit](research/R24-B.md) · [Reproduce](r24b/)**
+
+Actual MCP 1.29.0 SDK client/server stdio initialization, tool discovery, native validation and explicit digest-checked save via pinned R24-A receiver. New ByteAudit v1/v2 (657/715 B); 368 v1 groups before CR-count maintenance, 730 final groups, 360 matched app launches and 44 protocol operations. v2 95.07% smaller than optimized C (14,496 B); small-input faster, large-input slower than C -O3. No hosted model/desktop client or production claim.
+
 **[R24-A native AI authoring and LogCount](research/R24-A.md) · [Reproduce](r24a/)**
 
 1,526-byte static native PZ-BGF/1 receiver; genuinely new LogCount v1/v2 (806/877 B) from assistant-authored literal machine bytes and explicit layout fixups. 858 case groups passed, including real no-procfs/no-library network-isolated chroot decode and execution; 360 matched timed launches. v2 is 93.95% smaller than stripped optimized C (14,496 B), faster in all measured median cells. External host adapter only frames JSON; no provider token/client integration or production claim. Next: R24-B actual client integration and independent application.
