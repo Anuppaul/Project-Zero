@@ -9,6 +9,10 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**[R23-K-C native validated rollback](research/R23-K-C.md) · [Reproduce](r23kc/)**
+
+15,405-byte static literal-byte rollback reuses exact KB parser and 7,942 B pinned tool references. Exclusive CAS, verified previous independent of corrupt/missing current, generation increment and previous clear, safe atomic publication. Two 2,460-assertion suites (4,920), 664 K-A and 2,111 K-B regressions, 38,558 parser cases, 30 independent consumer assertions. 20 real rollback SIGKILL trials. 360 timed launches: healthy G 49.620/48.138 vs KC 1.664/1.604 ms; missing current G 46.810/47.980 vs KC 1.547/1.705 ms. Held-lock manager RSS 13,576 vs 52 KiB. No physical or production acceptance.
+
 **[R23-K-B native staged status/recovery](research/R23-K-B.md) · [Reproduce](r23kb/)**
 
 15,061-byte static literal-byte manager reuses the exact published parser and 7,942 B pinned tool references. Shared status, exclusive recover, canonical active-stage validation, safe pending cleanup and parent sync. Two integrated suites 2,117/2,113 assertions, 664 K-A regression, 38,558 parser cases and 29 independent compatibility assertions; 32 real SIGKILL trials. 480 timed launches: active-status G 50.567/47.186 vs KB 1.898/1.549 ms, active-recover G 47.271/46.511 vs KB 1.725/1.531 ms. Held-lock RSS 13,578 vs 52 KiB. External rollback retained; no physical or production acceptance.

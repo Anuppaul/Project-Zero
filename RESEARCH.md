@@ -1,5 +1,11 @@
 # Research profile
 
+## R23-K-C · Native validated rollback
+
+[Report](research/R23-K-C.md) · [Reproduce](r23kc/)
+
+15,405-byte static literal-byte rollback reuses exact KB parser and 7,942 B pinned tool references. Exclusive CAS, verified previous independent of corrupt/missing current, generation increment and previous clear, safe atomic publication. Two 2,460-assertion suites (4,920), 664 K-A and 2,111 K-B regressions, 38,558 parser cases, 30 independent consumer assertions. 20 real rollback SIGKILL trials. 360 timed launches: healthy G 49.620/48.138 vs KC 1.664/1.604 ms; missing current G 46.810/47.980 vs KC 1.547/1.705 ms. Held-lock manager RSS 13,576 vs 52 KiB. No physical or production acceptance.
+
 ## R23-K-B · Native staged status/recovery
 
 [Report](research/R23-K-B.md) · [Reproduce](r23kb/)

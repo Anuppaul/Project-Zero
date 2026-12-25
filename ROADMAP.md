@@ -2,9 +2,15 @@
 
 [Research question](RESEARCH.md) · [Protocol](METHODOLOGY.md) · [Evidence](experiments/PZ-001.md)
 
-## R23-K-C · Native validated rollback — next
+## R23-K-D · Consolidated native lifecycle CLI — next
 
-Implement native expected-generation rollback to independently verified previous stage; allow corrupt current, reject stale/overflow/no previous; atomic canonical pointer publication, crash/recovery/concurrency/consumer tests and resource evidence. Preserve external G rollback until verified.
+Unify native activate/status/recover/rollback using shared canonical parser, pinned stage verifier, lock and atomic publication machinery; preserve frozen independent tools. Test full parity, refusals, crash/recovery, concurrency and J-C consumer integration; measure total binary/runtime footprint, timing and dependencies before selecting a consolidated candidate. External signed staging remains separate.
+
+## R23-K-C · Native validated rollback — lab verified
+
+[Report](research/R23-K-C.md) · [Reproduce](r23kc/)
+
+15,405-byte static literal-byte rollback reuses exact KB parser and 7,942 B pinned tool references. Exclusive CAS, verified previous independent of corrupt/missing current, generation increment and previous clear, safe atomic publication. Two 2,460-assertion suites (4,920), 664 K-A and 2,111 K-B regressions, 38,558 parser cases, 30 independent consumer assertions. 20 real rollback SIGKILL trials. 360 timed launches: healthy G 49.620/48.138 vs KC 1.664/1.604 ms; missing current G 46.810/47.980 vs KC 1.547/1.705 ms. Held-lock manager RSS 13,576 vs 52 KiB. No physical or production acceptance.
 
 ## R23-K-B · Native staged status and recover — lab verified
 
