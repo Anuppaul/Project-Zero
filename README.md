@@ -12,6 +12,10 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**[R23-K-U procfs-independent native private stage](research/R23-K-U.md) · [Reproduce](r23ku/)**
+
+53,123-byte static native private-stage coordinator uses a separately sealed KT verifier with held FD3; exact signed 33-file stage and installed B/C tools unchanged. Actual no-procfs chroot succeeds with inherited signature libraries; frozen KH refuses. 578 KU case groups, 7 syscall checks, 5,450 prior checks (6,035 total). 320 matched launches; KH/KU/C -O0/-O3 sizes 46,509/53,123/68,080/68,064 B. Healthy KH 12.414/12.620, KU 13.505/12.707, C -O0 16.445/15.498, C -O3 13.724/14.359 ms. Trusted stable namespace and KT second-name-open limitation remain; downstream lifecycle, sync, signature dependencies and production gates open.
+
 **[R23-K-T native FD-based profile verification](research/R23-K-T.md) · [Reproduce](r23kt/)**
 
 6,605-byte static FD-native profile verifier (31 files/7 directories), openat2 confinement and exact identity/metadata/hash/EOF with post-name/directory rechecks; actual minimal chroot without procfs passes while frozen R23-B refuses. 483 KT case groups, 7 syscall checks, 4,960 prior checks (5,450 total). 480 matched launches; B/native/C -O0/-O3 sizes 4,877/6,605/18,736/14,640 B. Healthy native 2.786/2.442, B 2.862/2.547, C -O0 5.555/6.659, C -O3 3.727/2.846 ms. Standalone only; stable trusted namespace required, second name-open lacks R23-B atomic O_PATH reopen property. Lifecycle integration, inherited signature dependencies and production gates open.

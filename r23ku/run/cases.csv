@@ -1,0 +1,579 @@
+case,status,implementations
+valid signed stage 0,pass,frozen KH
+valid signed stage 1,pass,frozen KH
+valid signed stage 2,pass,frozen KH
+umask 0o0,pass,frozen KH
+umask 0o777,pass,frozen KH
+umask 0o22,pass,frozen KH
+umask 0o77,pass,frozen KH
+O_PATH authority,pass,frozen KH
+missing FD3,pass,frozen KH
+regular FD3,pass,frozen KH
+bad parent mode 0o755,pass,frozen KH
+bad parent mode 0o500,pass,frozen KH
+bad parent mode 0o777,pass,frozen KH
+ENOSPC output,pass,frozen KH
+EPIPE output,pass,frozen KH
+valid signed stage 0,pass,KU production
+valid signed stage 1,pass,KU production
+valid signed stage 2,pass,KU production
+umask 0o0,pass,KU production
+umask 0o777,pass,KU production
+umask 0o22,pass,KU production
+umask 0o77,pass,KU production
+O_PATH authority,pass,KU production
+missing FD3,pass,KU production
+regular FD3,pass,KU production
+bad parent mode 0o755,pass,KU production
+bad parent mode 0o500,pass,KU production
+bad parent mode 0o777,pass,KU production
+ENOSPC output,pass,KU production
+EPIPE output,pass,KU production
+valid signed stage 0,pass,stage-c-O0
+valid signed stage 1,pass,stage-c-O0
+valid signed stage 2,pass,stage-c-O0
+umask 0o0,pass,stage-c-O0
+umask 0o777,pass,stage-c-O0
+umask 0o22,pass,stage-c-O0
+umask 0o77,pass,stage-c-O0
+O_PATH authority,pass,stage-c-O0
+missing FD3,pass,stage-c-O0
+regular FD3,pass,stage-c-O0
+bad parent mode 0o755,pass,stage-c-O0
+bad parent mode 0o500,pass,stage-c-O0
+bad parent mode 0o777,pass,stage-c-O0
+ENOSPC output,pass,stage-c-O0
+EPIPE output,pass,stage-c-O0
+valid signed stage 0,pass,stage-c-O3
+valid signed stage 1,pass,stage-c-O3
+valid signed stage 2,pass,stage-c-O3
+umask 0o0,pass,stage-c-O3
+umask 0o777,pass,stage-c-O3
+umask 0o22,pass,stage-c-O3
+umask 0o77,pass,stage-c-O3
+O_PATH authority,pass,stage-c-O3
+missing FD3,pass,stage-c-O3
+regular FD3,pass,stage-c-O3
+bad parent mode 0o755,pass,stage-c-O3
+bad parent mode 0o500,pass,stage-c-O3
+bad parent mode 0o777,pass,stage-c-O3
+ENOSPC output,pass,stage-c-O3
+EPIPE output,pass,stage-c-O3
+hostile environment ignored by native children,pass,KU production
+envelope byte 0,pass,KH + KU + C O0 + C O3
+envelope byte 1,pass,KH + KU + C O0 + C O3
+envelope byte 2,pass,KH + KU + C O0 + C O3
+envelope byte 3,pass,KH + KU + C O0 + C O3
+envelope byte 4,pass,KH + KU + C O0 + C O3
+envelope byte 5,pass,KH + KU + C O0 + C O3
+envelope byte 6,pass,KH + KU + C O0 + C O3
+envelope byte 7,pass,KH + KU + C O0 + C O3
+envelope byte 8,pass,KH + KU + C O0 + C O3
+envelope byte 9,pass,KH + KU + C O0 + C O3
+envelope byte 10,pass,KH + KU + C O0 + C O3
+envelope byte 11,pass,KH + KU + C O0 + C O3
+envelope byte 12,pass,KH + KU + C O0 + C O3
+envelope byte 13,pass,KH + KU + C O0 + C O3
+envelope byte 14,pass,KH + KU + C O0 + C O3
+envelope byte 15,pass,KH + KU + C O0 + C O3
+envelope byte 16,pass,KH + KU + C O0 + C O3
+envelope byte 17,pass,KH + KU + C O0 + C O3
+envelope byte 18,pass,KH + KU + C O0 + C O3
+envelope byte 19,pass,KH + KU + C O0 + C O3
+envelope byte 20,pass,KH + KU + C O0 + C O3
+envelope byte 21,pass,KH + KU + C O0 + C O3
+envelope byte 22,pass,KH + KU + C O0 + C O3
+envelope byte 23,pass,KH + KU + C O0 + C O3
+envelope byte 24,pass,KH + KU + C O0 + C O3
+envelope byte 25,pass,KH + KU + C O0 + C O3
+envelope byte 26,pass,KH + KU + C O0 + C O3
+envelope byte 27,pass,KH + KU + C O0 + C O3
+envelope byte 28,pass,KH + KU + C O0 + C O3
+envelope byte 29,pass,KH + KU + C O0 + C O3
+envelope byte 30,pass,KH + KU + C O0 + C O3
+envelope byte 31,pass,KH + KU + C O0 + C O3
+envelope byte 32,pass,KH + KU + C O0 + C O3
+envelope byte 33,pass,KH + KU + C O0 + C O3
+envelope byte 34,pass,KH + KU + C O0 + C O3
+envelope byte 35,pass,KH + KU + C O0 + C O3
+envelope byte 36,pass,KH + KU + C O0 + C O3
+envelope byte 37,pass,KH + KU + C O0 + C O3
+envelope byte 38,pass,KH + KU + C O0 + C O3
+envelope byte 39,pass,KH + KU + C O0 + C O3
+envelope byte 40,pass,KH + KU + C O0 + C O3
+envelope byte 41,pass,KH + KU + C O0 + C O3
+envelope byte 42,pass,KH + KU + C O0 + C O3
+envelope byte 43,pass,KH + KU + C O0 + C O3
+envelope byte 44,pass,KH + KU + C O0 + C O3
+envelope byte 45,pass,KH + KU + C O0 + C O3
+envelope byte 46,pass,KH + KU + C O0 + C O3
+envelope byte 47,pass,KH + KU + C O0 + C O3
+envelope byte 48,pass,KH + KU + C O0 + C O3
+envelope byte 49,pass,KH + KU + C O0 + C O3
+envelope byte 50,pass,KH + KU + C O0 + C O3
+envelope byte 51,pass,KH + KU + C O0 + C O3
+envelope byte 52,pass,KH + KU + C O0 + C O3
+envelope byte 53,pass,KH + KU + C O0 + C O3
+envelope byte 54,pass,KH + KU + C O0 + C O3
+envelope byte 55,pass,KH + KU + C O0 + C O3
+envelope byte 56,pass,KH + KU + C O0 + C O3
+envelope byte 57,pass,KH + KU + C O0 + C O3
+envelope byte 58,pass,KH + KU + C O0 + C O3
+envelope byte 59,pass,KH + KU + C O0 + C O3
+envelope byte 60,pass,KH + KU + C O0 + C O3
+envelope byte 61,pass,KH + KU + C O0 + C O3
+envelope byte 62,pass,KH + KU + C O0 + C O3
+envelope byte 63,pass,KH + KU + C O0 + C O3
+envelope byte 64,pass,KH + KU + C O0 + C O3
+envelope byte 65,pass,KH + KU + C O0 + C O3
+envelope byte 66,pass,KH + KU + C O0 + C O3
+envelope byte 67,pass,KH + KU + C O0 + C O3
+envelope byte 68,pass,KH + KU + C O0 + C O3
+envelope byte 69,pass,KH + KU + C O0 + C O3
+envelope byte 70,pass,KH + KU + C O0 + C O3
+envelope byte 71,pass,KH + KU + C O0 + C O3
+envelope byte 72,pass,KH + KU + C O0 + C O3
+envelope byte 73,pass,KH + KU + C O0 + C O3
+envelope byte 74,pass,KH + KU + C O0 + C O3
+envelope byte 75,pass,KH + KU + C O0 + C O3
+envelope byte 76,pass,KH + KU + C O0 + C O3
+envelope byte 77,pass,KH + KU + C O0 + C O3
+envelope byte 78,pass,KH + KU + C O0 + C O3
+envelope byte 79,pass,KH + KU + C O0 + C O3
+envelope byte 80,pass,KH + KU + C O0 + C O3
+envelope byte 81,pass,KH + KU + C O0 + C O3
+envelope byte 82,pass,KH + KU + C O0 + C O3
+envelope byte 83,pass,KH + KU + C O0 + C O3
+envelope byte 84,pass,KH + KU + C O0 + C O3
+envelope byte 85,pass,KH + KU + C O0 + C O3
+envelope byte 86,pass,KH + KU + C O0 + C O3
+envelope byte 87,pass,KH + KU + C O0 + C O3
+envelope byte 88,pass,KH + KU + C O0 + C O3
+envelope byte 89,pass,KH + KU + C O0 + C O3
+envelope byte 90,pass,KH + KU + C O0 + C O3
+envelope byte 91,pass,KH + KU + C O0 + C O3
+envelope byte 92,pass,KH + KU + C O0 + C O3
+envelope byte 93,pass,KH + KU + C O0 + C O3
+envelope byte 94,pass,KH + KU + C O0 + C O3
+envelope byte 95,pass,KH + KU + C O0 + C O3
+envelope byte 96,pass,KH + KU + C O0 + C O3
+envelope byte 97,pass,KH + KU + C O0 + C O3
+envelope byte 98,pass,KH + KU + C O0 + C O3
+envelope byte 99,pass,KH + KU + C O0 + C O3
+envelope byte 100,pass,KH + KU + C O0 + C O3
+envelope byte 101,pass,KH + KU + C O0 + C O3
+envelope byte 102,pass,KH + KU + C O0 + C O3
+envelope byte 103,pass,KH + KU + C O0 + C O3
+envelope byte 104,pass,KH + KU + C O0 + C O3
+envelope byte 105,pass,KH + KU + C O0 + C O3
+envelope byte 106,pass,KH + KU + C O0 + C O3
+envelope byte 107,pass,KH + KU + C O0 + C O3
+envelope byte 108,pass,KH + KU + C O0 + C O3
+envelope byte 109,pass,KH + KU + C O0 + C O3
+envelope byte 110,pass,KH + KU + C O0 + C O3
+envelope byte 111,pass,KH + KU + C O0 + C O3
+envelope byte 112,pass,KH + KU + C O0 + C O3
+envelope byte 113,pass,KH + KU + C O0 + C O3
+envelope byte 114,pass,KH + KU + C O0 + C O3
+envelope byte 115,pass,KH + KU + C O0 + C O3
+envelope byte 116,pass,KH + KU + C O0 + C O3
+envelope byte 117,pass,KH + KU + C O0 + C O3
+envelope byte 118,pass,KH + KU + C O0 + C O3
+envelope byte 119,pass,KH + KU + C O0 + C O3
+envelope byte 120,pass,KH + KU + C O0 + C O3
+envelope byte 121,pass,KH + KU + C O0 + C O3
+envelope byte 122,pass,KH + KU + C O0 + C O3
+envelope byte 123,pass,KH + KU + C O0 + C O3
+envelope byte 124,pass,KH + KU + C O0 + C O3
+envelope byte 125,pass,KH + KU + C O0 + C O3
+envelope byte 126,pass,KH + KU + C O0 + C O3
+envelope byte 127,pass,KH + KU + C O0 + C O3
+envelope byte 128,pass,KH + KU + C O0 + C O3
+envelope byte 129,pass,KH + KU + C O0 + C O3
+envelope byte 130,pass,KH + KU + C O0 + C O3
+envelope byte 131,pass,KH + KU + C O0 + C O3
+envelope byte 132,pass,KH + KU + C O0 + C O3
+envelope byte 133,pass,KH + KU + C O0 + C O3
+envelope byte 134,pass,KH + KU + C O0 + C O3
+envelope byte 135,pass,KH + KU + C O0 + C O3
+envelope byte 136,pass,KH + KU + C O0 + C O3
+envelope byte 137,pass,KH + KU + C O0 + C O3
+envelope byte 138,pass,KH + KU + C O0 + C O3
+envelope byte 139,pass,KH + KU + C O0 + C O3
+envelope byte 140,pass,KH + KU + C O0 + C O3
+envelope byte 141,pass,KH + KU + C O0 + C O3
+envelope byte 142,pass,KH + KU + C O0 + C O3
+envelope byte 143,pass,KH + KU + C O0 + C O3
+envelope byte 144,pass,KH + KU + C O0 + C O3
+envelope byte 145,pass,KH + KU + C O0 + C O3
+envelope byte 146,pass,KH + KU + C O0 + C O3
+envelope byte 147,pass,KH + KU + C O0 + C O3
+envelope byte 148,pass,KH + KU + C O0 + C O3
+envelope byte 149,pass,KH + KU + C O0 + C O3
+envelope byte 150,pass,KH + KU + C O0 + C O3
+envelope byte 151,pass,KH + KU + C O0 + C O3
+envelope byte 152,pass,KH + KU + C O0 + C O3
+envelope byte 153,pass,KH + KU + C O0 + C O3
+envelope byte 154,pass,KH + KU + C O0 + C O3
+envelope byte 155,pass,KH + KU + C O0 + C O3
+envelope byte 156,pass,KH + KU + C O0 + C O3
+envelope byte 157,pass,KH + KU + C O0 + C O3
+envelope byte 158,pass,KH + KU + C O0 + C O3
+envelope byte 159,pass,KH + KU + C O0 + C O3
+envelope byte 160,pass,KH + KU + C O0 + C O3
+envelope byte 161,pass,KH + KU + C O0 + C O3
+envelope byte 162,pass,KH + KU + C O0 + C O3
+envelope byte 163,pass,KH + KU + C O0 + C O3
+envelope byte 164,pass,KH + KU + C O0 + C O3
+envelope byte 165,pass,KH + KU + C O0 + C O3
+envelope byte 166,pass,KH + KU + C O0 + C O3
+envelope byte 167,pass,KH + KU + C O0 + C O3
+envelope byte 168,pass,KH + KU + C O0 + C O3
+envelope byte 169,pass,KH + KU + C O0 + C O3
+envelope byte 170,pass,KH + KU + C O0 + C O3
+envelope byte 171,pass,KH + KU + C O0 + C O3
+envelope byte 172,pass,KH + KU + C O0 + C O3
+envelope byte 173,pass,KH + KU + C O0 + C O3
+envelope byte 174,pass,KH + KU + C O0 + C O3
+envelope byte 175,pass,KH + KU + C O0 + C O3
+envelope byte 176,pass,KH + KU + C O0 + C O3
+envelope byte 177,pass,KH + KU + C O0 + C O3
+envelope byte 178,pass,KH + KU + C O0 + C O3
+envelope byte 179,pass,KH + KU + C O0 + C O3
+envelope byte 180,pass,KH + KU + C O0 + C O3
+envelope byte 181,pass,KH + KU + C O0 + C O3
+envelope byte 182,pass,KH + KU + C O0 + C O3
+envelope byte 183,pass,KH + KU + C O0 + C O3
+envelope byte 184,pass,KH + KU + C O0 + C O3
+envelope byte 185,pass,KH + KU + C O0 + C O3
+envelope byte 186,pass,KH + KU + C O0 + C O3
+envelope byte 187,pass,KH + KU + C O0 + C O3
+envelope byte 188,pass,KH + KU + C O0 + C O3
+envelope byte 189,pass,KH + KU + C O0 + C O3
+envelope byte 190,pass,KH + KU + C O0 + C O3
+envelope byte 191,pass,KH + KU + C O0 + C O3
+envelope byte 192,pass,KH + KU + C O0 + C O3
+envelope byte 193,pass,KH + KU + C O0 + C O3
+envelope byte 194,pass,KH + KU + C O0 + C O3
+envelope byte 195,pass,KH + KU + C O0 + C O3
+envelope byte 196,pass,KH + KU + C O0 + C O3
+envelope byte 197,pass,KH + KU + C O0 + C O3
+envelope byte 198,pass,KH + KU + C O0 + C O3
+envelope byte 199,pass,KH + KU + C O0 + C O3
+envelope byte 200,pass,KH + KU + C O0 + C O3
+envelope byte 201,pass,KH + KU + C O0 + C O3
+envelope byte 202,pass,KH + KU + C O0 + C O3
+envelope byte 203,pass,KH + KU + C O0 + C O3
+envelope byte 204,pass,KH + KU + C O0 + C O3
+envelope byte 205,pass,KH + KU + C O0 + C O3
+envelope byte 206,pass,KH + KU + C O0 + C O3
+envelope byte 207,pass,KH + KU + C O0 + C O3
+envelope byte 208,pass,KH + KU + C O0 + C O3
+envelope byte 209,pass,KH + KU + C O0 + C O3
+envelope byte 210,pass,KH + KU + C O0 + C O3
+envelope byte 211,pass,KH + KU + C O0 + C O3
+envelope byte 212,pass,KH + KU + C O0 + C O3
+envelope byte 213,pass,KH + KU + C O0 + C O3
+envelope byte 214,pass,KH + KU + C O0 + C O3
+envelope byte 215,pass,KH + KU + C O0 + C O3
+envelope byte 216,pass,KH + KU + C O0 + C O3
+envelope byte 217,pass,KH + KU + C O0 + C O3
+envelope byte 218,pass,KH + KU + C O0 + C O3
+envelope byte 219,pass,KH + KU + C O0 + C O3
+envelope byte 220,pass,KH + KU + C O0 + C O3
+envelope byte 221,pass,KH + KU + C O0 + C O3
+envelope byte 222,pass,KH + KU + C O0 + C O3
+envelope byte 223,pass,KH + KU + C O0 + C O3
+envelope byte 224,pass,KH + KU + C O0 + C O3
+envelope byte 225,pass,KH + KU + C O0 + C O3
+envelope byte 226,pass,KH + KU + C O0 + C O3
+envelope byte 227,pass,KH + KU + C O0 + C O3
+envelope byte 228,pass,KH + KU + C O0 + C O3
+envelope byte 229,pass,KH + KU + C O0 + C O3
+envelope byte 230,pass,KH + KU + C O0 + C O3
+envelope byte 231,pass,KH + KU + C O0 + C O3
+envelope byte 232,pass,KH + KU + C O0 + C O3
+envelope byte 233,pass,KH + KU + C O0 + C O3
+envelope byte 234,pass,KH + KU + C O0 + C O3
+envelope byte 235,pass,KH + KU + C O0 + C O3
+envelope byte 236,pass,KH + KU + C O0 + C O3
+envelope byte 237,pass,KH + KU + C O0 + C O3
+envelope byte 238,pass,KH + KU + C O0 + C O3
+envelope byte 239,pass,KH + KU + C O0 + C O3
+envelope byte 240,pass,KH + KU + C O0 + C O3
+envelope byte 241,pass,KH + KU + C O0 + C O3
+envelope byte 242,pass,KH + KU + C O0 + C O3
+envelope byte 243,pass,KH + KU + C O0 + C O3
+envelope byte 244,pass,KH + KU + C O0 + C O3
+envelope byte 245,pass,KH + KU + C O0 + C O3
+envelope byte 246,pass,KH + KU + C O0 + C O3
+envelope byte 247,pass,KH + KU + C O0 + C O3
+envelope byte 248,pass,KH + KU + C O0 + C O3
+envelope byte 249,pass,KH + KU + C O0 + C O3
+envelope byte 250,pass,KH + KU + C O0 + C O3
+envelope byte 251,pass,KH + KU + C O0 + C O3
+envelope byte 252,pass,KH + KU + C O0 + C O3
+envelope byte 253,pass,KH + KU + C O0 + C O3
+envelope byte 254,pass,KH + KU + C O0 + C O3
+envelope byte 255,pass,KH + KU + C O0 + C O3
+payload bit sample 0,pass,KH + KU + C O0 + C O3
+payload bit sample 1,pass,KH + KU + C O0 + C O3
+payload bit sample 2,pass,KH + KU + C O0 + C O3
+payload bit sample 3,pass,KH + KU + C O0 + C O3
+payload bit sample 4,pass,KH + KU + C O0 + C O3
+payload bit sample 5,pass,KH + KU + C O0 + C O3
+payload bit sample 6,pass,KH + KU + C O0 + C O3
+payload bit sample 7,pass,KH + KU + C O0 + C O3
+payload bit sample 8,pass,KH + KU + C O0 + C O3
+payload bit sample 9,pass,KH + KU + C O0 + C O3
+payload bit sample 10,pass,KH + KU + C O0 + C O3
+payload bit sample 11,pass,KH + KU + C O0 + C O3
+payload bit sample 12,pass,KH + KU + C O0 + C O3
+payload bit sample 13,pass,KH + KU + C O0 + C O3
+payload bit sample 14,pass,KH + KU + C O0 + C O3
+payload bit sample 15,pass,KH + KU + C O0 + C O3
+payload bit sample 16,pass,KH + KU + C O0 + C O3
+payload bit sample 17,pass,KH + KU + C O0 + C O3
+payload bit sample 18,pass,KH + KU + C O0 + C O3
+payload bit sample 19,pass,KH + KU + C O0 + C O3
+payload bit sample 20,pass,KH + KU + C O0 + C O3
+payload bit sample 21,pass,KH + KU + C O0 + C O3
+payload bit sample 22,pass,KH + KU + C O0 + C O3
+payload bit sample 23,pass,KH + KU + C O0 + C O3
+payload bit sample 24,pass,KH + KU + C O0 + C O3
+payload bit sample 25,pass,KH + KU + C O0 + C O3
+payload bit sample 26,pass,KH + KU + C O0 + C O3
+payload bit sample 27,pass,KH + KU + C O0 + C O3
+payload bit sample 28,pass,KH + KU + C O0 + C O3
+payload bit sample 29,pass,KH + KU + C O0 + C O3
+payload bit sample 30,pass,KH + KU + C O0 + C O3
+payload bit sample 31,pass,KH + KU + C O0 + C O3
+payload bit sample 32,pass,KH + KU + C O0 + C O3
+payload bit sample 33,pass,KH + KU + C O0 + C O3
+payload bit sample 34,pass,KH + KU + C O0 + C O3
+payload bit sample 35,pass,KH + KU + C O0 + C O3
+payload bit sample 36,pass,KH + KU + C O0 + C O3
+payload bit sample 37,pass,KH + KU + C O0 + C O3
+payload bit sample 38,pass,KH + KU + C O0 + C O3
+payload bit sample 39,pass,KH + KU + C O0 + C O3
+payload bit sample 40,pass,KH + KU + C O0 + C O3
+payload bit sample 41,pass,KH + KU + C O0 + C O3
+payload bit sample 42,pass,KH + KU + C O0 + C O3
+payload bit sample 43,pass,KH + KU + C O0 + C O3
+payload bit sample 44,pass,KH + KU + C O0 + C O3
+payload bit sample 45,pass,KH + KU + C O0 + C O3
+payload bit sample 46,pass,KH + KU + C O0 + C O3
+payload bit sample 47,pass,KH + KU + C O0 + C O3
+payload bit sample 48,pass,KH + KU + C O0 + C O3
+payload bit sample 49,pass,KH + KU + C O0 + C O3
+payload bit sample 50,pass,KH + KU + C O0 + C O3
+payload bit sample 51,pass,KH + KU + C O0 + C O3
+payload bit sample 52,pass,KH + KU + C O0 + C O3
+payload bit sample 53,pass,KH + KU + C O0 + C O3
+payload bit sample 54,pass,KH + KU + C O0 + C O3
+payload bit sample 55,pass,KH + KU + C O0 + C O3
+payload bit sample 56,pass,KH + KU + C O0 + C O3
+payload bit sample 57,pass,KH + KU + C O0 + C O3
+payload bit sample 58,pass,KH + KU + C O0 + C O3
+payload bit sample 59,pass,KH + KU + C O0 + C O3
+payload bit sample 60,pass,KH + KU + C O0 + C O3
+payload bit sample 61,pass,KH + KU + C O0 + C O3
+payload bit sample 62,pass,KH + KU + C O0 + C O3
+payload bit sample 63,pass,KH + KU + C O0 + C O3
+payload bit sample 64,pass,KH + KU + C O0 + C O3
+payload bit sample 65,pass,KH + KU + C O0 + C O3
+payload bit sample 66,pass,KH + KU + C O0 + C O3
+payload bit sample 67,pass,KH + KU + C O0 + C O3
+payload bit sample 68,pass,KH + KU + C O0 + C O3
+payload bit sample 69,pass,KH + KU + C O0 + C O3
+payload bit sample 70,pass,KH + KU + C O0 + C O3
+payload bit sample 71,pass,KH + KU + C O0 + C O3
+payload bit sample 72,pass,KH + KU + C O0 + C O3
+payload bit sample 73,pass,KH + KU + C O0 + C O3
+payload bit sample 74,pass,KH + KU + C O0 + C O3
+payload bit sample 75,pass,KH + KU + C O0 + C O3
+payload bit sample 76,pass,KH + KU + C O0 + C O3
+payload bit sample 77,pass,KH + KU + C O0 + C O3
+payload bit sample 78,pass,KH + KU + C O0 + C O3
+payload bit sample 79,pass,KH + KU + C O0 + C O3
+payload bit sample 80,pass,KH + KU + C O0 + C O3
+payload bit sample 81,pass,KH + KU + C O0 + C O3
+payload bit sample 82,pass,KH + KU + C O0 + C O3
+payload bit sample 83,pass,KH + KU + C O0 + C O3
+payload bit sample 84,pass,KH + KU + C O0 + C O3
+payload bit sample 85,pass,KH + KU + C O0 + C O3
+payload bit sample 86,pass,KH + KU + C O0 + C O3
+payload bit sample 87,pass,KH + KU + C O0 + C O3
+payload bit sample 88,pass,KH + KU + C O0 + C O3
+payload bit sample 89,pass,KH + KU + C O0 + C O3
+payload bit sample 90,pass,KH + KU + C O0 + C O3
+payload bit sample 91,pass,KH + KU + C O0 + C O3
+payload bit sample 92,pass,KH + KU + C O0 + C O3
+payload bit sample 93,pass,KH + KU + C O0 + C O3
+payload bit sample 94,pass,KH + KU + C O0 + C O3
+payload bit sample 95,pass,KH + KU + C O0 + C O3
+payload bit sample 96,pass,KH + KU + C O0 + C O3
+payload bit sample 97,pass,KH + KU + C O0 + C O3
+payload bit sample 98,pass,KH + KU + C O0 + C O3
+payload bit sample 99,pass,KH + KU + C O0 + C O3
+payload bit sample 100,pass,KH + KU + C O0 + C O3
+payload bit sample 101,pass,KH + KU + C O0 + C O3
+payload bit sample 102,pass,KH + KU + C O0 + C O3
+payload bit sample 103,pass,KH + KU + C O0 + C O3
+payload bit sample 104,pass,KH + KU + C O0 + C O3
+payload bit sample 105,pass,KH + KU + C O0 + C O3
+payload bit sample 106,pass,KH + KU + C O0 + C O3
+payload bit sample 107,pass,KH + KU + C O0 + C O3
+payload bit sample 108,pass,KH + KU + C O0 + C O3
+payload bit sample 109,pass,KH + KU + C O0 + C O3
+payload bit sample 110,pass,KH + KU + C O0 + C O3
+payload bit sample 111,pass,KH + KU + C O0 + C O3
+payload bit sample 112,pass,KH + KU + C O0 + C O3
+payload bit sample 113,pass,KH + KU + C O0 + C O3
+payload bit sample 114,pass,KH + KU + C O0 + C O3
+payload bit sample 115,pass,KH + KU + C O0 + C O3
+payload bit sample 116,pass,KH + KU + C O0 + C O3
+payload bit sample 117,pass,KH + KU + C O0 + C O3
+payload bit sample 118,pass,KH + KU + C O0 + C O3
+payload bit sample 119,pass,KH + KU + C O0 + C O3
+payload bit sample 120,pass,KH + KU + C O0 + C O3
+payload bit sample 121,pass,KH + KU + C O0 + C O3
+payload bit sample 122,pass,KH + KU + C O0 + C O3
+payload bit sample 123,pass,KH + KU + C O0 + C O3
+payload bit sample 124,pass,KH + KU + C O0 + C O3
+payload bit sample 125,pass,KH + KU + C O0 + C O3
+payload bit sample 126,pass,KH + KU + C O0 + C O3
+payload bit sample 127,pass,KH + KU + C O0 + C O3
+truncated 0,pass,KH + KU + C O0 + C O3
+truncated 1,pass,KH + KU + C O0 + C O3
+truncated 47,pass,KH + KU + C O0 + C O3
+truncated 48,pass,KH + KU + C O0 + C O3
+truncated 191,pass,KH + KU + C O0 + C O3
+truncated 192,pass,KH + KU + C O0 + C O3
+truncated 255,pass,KH + KU + C O0 + C O3
+truncated 256,pass,KH + KU + C O0 + C O3
+truncated 10372,pass,KH + KU + C O0 + C O3
+truncated 51384,pass,KH + KU + C O0 + C O3
+truncated 56261,pass,KH + KU + C O0 + C O3
+truncated 59325,pass,KH + KU + C O0 + C O3
+surplus 1 b'\x00',pass,KH + KU + C O0 + C O3
+surplus 1 b'x',pass,KH + KU + C O0 + C O3
+surplus 4096 b'\x00',pass,KH + KU + C O0 + C O3
+surplus 59326 b'P',pass,KH + KU + C O0 + C O3
+multi bit 0,pass,KH + KU + C O0 + C O3
+multi bit 1,pass,KH + KU + C O0 + C O3
+multi bit 2,pass,KH + KU + C O0 + C O3
+multi bit 3,pass,KH + KU + C O0 + C O3
+multi bit 4,pass,KH + KU + C O0 + C O3
+multi bit 5,pass,KH + KU + C O0 + C O3
+multi bit 6,pass,KH + KU + C O0 + C O3
+multi bit 7,pass,KH + KU + C O0 + C O3
+multi bit 8,pass,KH + KU + C O0 + C O3
+multi bit 9,pass,KH + KU + C O0 + C O3
+multi bit 10,pass,KH + KU + C O0 + C O3
+multi bit 11,pass,KH + KU + C O0 + C O3
+multi bit 12,pass,KH + KU + C O0 + C O3
+multi bit 13,pass,KH + KU + C O0 + C O3
+multi bit 14,pass,KH + KU + C O0 + C O3
+multi bit 15,pass,KH + KU + C O0 + C O3
+multi bit 16,pass,KH + KU + C O0 + C O3
+multi bit 17,pass,KH + KU + C O0 + C O3
+multi bit 18,pass,KH + KU + C O0 + C O3
+multi bit 19,pass,KH + KU + C O0 + C O3
+cleanup after-root,pass,KU probe
+cleanup dir-1,pass,KU probe
+cleanup dir-2,pass,KU probe
+cleanup dir-3,pass,KU probe
+cleanup dir-4,pass,KU probe
+cleanup dir-5,pass,KU probe
+cleanup dir-6,pass,KU probe
+cleanup dir-7,pass,KU probe
+cleanup dir-8,pass,KU probe
+cleanup after-dirs,pass,KU probe
+cleanup partial-1,pass,KU probe
+cleanup partial-2,pass,KU probe
+cleanup partial-3,pass,KU probe
+cleanup partial-4,pass,KU probe
+cleanup partial-5,pass,KU probe
+cleanup partial-6,pass,KU probe
+cleanup partial-7,pass,KU probe
+cleanup partial-8,pass,KU probe
+cleanup partial-9,pass,KU probe
+cleanup partial-10,pass,KU probe
+cleanup partial-11,pass,KU probe
+cleanup partial-12,pass,KU probe
+cleanup partial-13,pass,KU probe
+cleanup partial-14,pass,KU probe
+cleanup partial-15,pass,KU probe
+cleanup partial-16,pass,KU probe
+cleanup partial-17,pass,KU probe
+cleanup partial-18,pass,KU probe
+cleanup partial-19,pass,KU probe
+cleanup partial-20,pass,KU probe
+cleanup partial-21,pass,KU probe
+cleanup partial-22,pass,KU probe
+cleanup partial-23,pass,KU probe
+cleanup partial-24,pass,KU probe
+cleanup partial-25,pass,KU probe
+cleanup partial-26,pass,KU probe
+cleanup partial-27,pass,KU probe
+cleanup partial-28,pass,KU probe
+cleanup partial-29,pass,KU probe
+cleanup partial-30,pass,KU probe
+cleanup partial-31,pass,KU probe
+cleanup partial-32,pass,KU probe
+cleanup partial-33,pass,KU probe
+cleanup file-1,pass,KU probe
+cleanup file-2,pass,KU probe
+cleanup file-3,pass,KU probe
+cleanup file-4,pass,KU probe
+cleanup file-5,pass,KU probe
+cleanup file-6,pass,KU probe
+cleanup file-7,pass,KU probe
+cleanup file-8,pass,KU probe
+cleanup file-9,pass,KU probe
+cleanup file-10,pass,KU probe
+cleanup file-11,pass,KU probe
+cleanup file-12,pass,KU probe
+cleanup file-13,pass,KU probe
+cleanup file-14,pass,KU probe
+cleanup file-15,pass,KU probe
+cleanup file-16,pass,KU probe
+cleanup file-17,pass,KU probe
+cleanup file-18,pass,KU probe
+cleanup file-19,pass,KU probe
+cleanup file-20,pass,KU probe
+cleanup file-21,pass,KU probe
+cleanup file-22,pass,KU probe
+cleanup file-23,pass,KU probe
+cleanup file-24,pass,KU probe
+cleanup file-25,pass,KU probe
+cleanup file-26,pass,KU probe
+cleanup file-27,pass,KU probe
+cleanup file-28,pass,KU probe
+cleanup file-29,pass,KU probe
+cleanup file-30,pass,KU probe
+cleanup file-31,pass,KU probe
+cleanup file-32,pass,KU probe
+cleanup file-33,pass,KU probe
+cleanup before-verifier,pass,KU probe
+cleanup verifier-fail,pass,KU probe
+untracked cleanup residue reported,pass,KU probe
+native RLIMIT_NOFILE 10,pass,KU production
+native RLIMIT_NOFILE 12,pass,KU production
+native RLIMIT_NOFILE 14,pass,KU production
+native RLIMIT_NOFILE 16,pass,KU production
+native RLIMIT_NOFILE 18,pass,KU production
+native RLIMIT_NOFILE 20,pass,KU production
+native RLIMIT_NOFILE 24,pass,KU production
+native RLIMIT_NOFILE 32,pass,KU production
+real SIGKILL leaves unacknowledged private residue,pass,KU probe
+exact sealed KT and stop-verifier-sealed,pass,KU probe
+exact sealed KT and stop-verifier-child,pass,KU probe
+post-write profile corruption independently refused,pass,KU probe
+minimal chroot no signature libraries refused,pass,KU chroot
+frozen KH no-procfs refusal,pass,KH chroot
+no-procfs stage success 1,pass,KU/C chroot
+no-procfs stage success 2,pass,KU/C chroot
+no-procfs stage success 3,pass,KU/C chroot
+no procfs in chroot,pass,external fixture
