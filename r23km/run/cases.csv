@@ -1,0 +1,206 @@
+case,result,implementations
+empty,pass,native + C O0 + C O3
+v1 original executable and decoder,pass,compatibility
+real KL generation 0,pass,native + C O0 + C O3
+real KL generation 1,pass,native + C O0 + C O3
+real KL generation 2,pass,native + C O0 + C O3
+real KL generation 9223372036854775807,pass,native + C O0 + C O3
+valid retained,pass,native + C O0 + C O3
+independent orphan,pass,native + C O0 + C O3
+same source exists,pass,native + C O0 + C O3
+duplicate nonce source plus future,pass,native + C O0 + C O3
+duplicate retained only,pass,native + C O0 + C O3
+current reference missing source,pass,native + C O0 + C O3
+previous reference missing source,pass,native + C O0 + C O3
+receipt points to retained only,pass,native + C O0 + C O3
+receipt multiple quarantine matches,pass,native + C O0 + C O3
+receipt stage and multiple retained,pass,native + C O0 + C O3
+unknown state,pass,native + C O0 + C O3
+future in empty state,pass,native + C O0 + C O3
+malformed generation '',pass,native + C O0 + C O3
+malformed generation '00',pass,native + C O0 + C O3
+malformed generation '01',pass,native + C O0 + C O3
+malformed generation '-1',pass,native + C O0 + C O3
+malformed generation '+1',pass,native + C O0 + C O3
+malformed generation '1x',pass,native + C O0 + C O3
+malformed generation '9223372036854775808',pass,native + C O0 + C O3
+malformed generation '18446744073709551615',pass,native + C O0 + C O3
+malformed generation '99999999999999999999',pass,native + C O0 + C O3
+malformed name '.pz-kl-q-AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA-0',pass,native + C O0 + C O3
+malformed name '.pz-kl-q-gggggggggggggggggggggggggggggggg-0',pass,native + C O0 + C O3
+malformed name '.pz-kl-q-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa-0',pass,native + C O0 + C O3
+malformed name '.pz-kl-q-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa-0',pass,native + C O0 + C O3
+malformed name '.pz-kl-q-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa+0',pass,native + C O0 + C O3
+malformed name '.pz-kl-q-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa-0\n',pass,native + C O0 + C O3
+retained byte profile/ABI.md,pass,native + C O0 + C O3
+retained size profile/ABI.md,pass,native + C O0 + C O3
+retained mode profile/ABI.md,pass,native + C O0 + C O3
+retained missing profile/ABI.md,pass,native + C O0 + C O3
+retained byte profile/DEPENDENCIES.md,pass,native + C O0 + C O3
+retained size profile/DEPENDENCIES.md,pass,native + C O0 + C O3
+retained mode profile/DEPENDENCIES.md,pass,native + C O0 + C O3
+retained missing profile/DEPENDENCIES.md,pass,native + C O0 + C O3
+retained byte profile/LICENSE,pass,native + C O0 + C O3
+retained size profile/LICENSE,pass,native + C O0 + C O3
+retained mode profile/LICENSE,pass,native + C O0 + C O3
+retained missing profile/LICENSE,pass,native + C O0 + C O3
+retained byte profile/NOTICE,pass,native + C O0 + C O3
+retained size profile/NOTICE,pass,native + C O0 + C O3
+retained mode profile/NOTICE,pass,native + C O0 + C O3
+retained missing profile/NOTICE,pass,native + C O0 + C O3
+retained byte profile/README.md,pass,native + C O0 + C O3
+retained size profile/README.md,pass,native + C O0 + C O3
+retained mode profile/README.md,pass,native + C O0 + C O3
+retained missing profile/README.md,pass,native + C O0 + C O3
+retained byte profile/bin/authority-handoff,pass,native + C O0 + C O3
+retained size profile/bin/authority-handoff,pass,native + C O0 + C O3
+retained mode profile/bin/authority-handoff,pass,native + C O0 + C O3
+retained missing profile/bin/authority-handoff,pass,native + C O0 + C O3
+retained byte profile/bin/cache,pass,native + C O0 + C O3
+retained size profile/bin/cache,pass,native + C O0 + C O3
+retained mode profile/bin/cache,pass,native + C O0 + C O3
+retained missing profile/bin/cache,pass,native + C O0 + C O3
+retained byte profile/bin/client,pass,native + C O0 + C O3
+retained size profile/bin/client,pass,native + C O0 + C O3
+retained mode profile/bin/client,pass,native + C O0 + C O3
+retained missing profile/bin/client,pass,native + C O0 + C O3
+retained byte profile/bin/exchange,pass,native + C O0 + C O3
+retained size profile/bin/exchange,pass,native + C O0 + C O3
+retained mode profile/bin/exchange,pass,native + C O0 + C O3
+retained missing profile/bin/exchange,pass,native + C O0 + C O3
+retained byte profile/bin/local-exchange,pass,native + C O0 + C O3
+retained size profile/bin/local-exchange,pass,native + C O0 + C O3
+retained mode profile/bin/local-exchange,pass,native + C O0 + C O3
+retained missing profile/bin/local-exchange,pass,native + C O0 + C O3
+retained byte profile/bin/ping,pass,native + C O0 + C O3
+retained size profile/bin/ping,pass,native + C O0 + C O3
+retained mode profile/bin/ping,pass,native + C O0 + C O3
+retained missing profile/bin/ping,pass,native + C O0 + C O3
+retained byte profile/bin/store-check,pass,native + C O0 + C O3
+retained size profile/bin/store-check,pass,native + C O0 + C O3
+retained mode profile/bin/store-check,pass,native + C O0 + C O3
+retained missing profile/bin/store-check,pass,native + C O0 + C O3
+retained byte profile/bin/store-commit,pass,native + C O0 + C O3
+retained size profile/bin/store-commit,pass,native + C O0 + C O3
+retained mode profile/bin/store-commit,pass,native + C O0 + C O3
+retained missing profile/bin/store-commit,pass,native + C O0 + C O3
+retained byte profile/bin/store-get,pass,native + C O0 + C O3
+retained size profile/bin/store-get,pass,native + C O0 + C O3
+retained mode profile/bin/store-get,pass,native + C O0 + C O3
+retained missing profile/bin/store-get,pass,native + C O0 + C O3
+retained byte profile/bin/store-recover,pass,native + C O0 + C O3
+retained size profile/bin/store-recover,pass,native + C O0 + C O3
+retained mode profile/bin/store-recover,pass,native + C O0 + C O3
+retained missing profile/bin/store-recover,pass,native + C O0 + C O3
+retained byte profile/bin/store-snapshot,pass,native + C O0 + C O3
+retained size profile/bin/store-snapshot,pass,native + C O0 + C O3
+retained mode profile/bin/store-snapshot,pass,native + C O0 + C O3
+retained missing profile/bin/store-snapshot,pass,native + C O0 + C O3
+retained byte profile/data/v0.manifest,pass,native + C O0 + C O3
+retained size profile/data/v0.manifest,pass,native + C O0 + C O3
+retained mode profile/data/v0.manifest,pass,native + C O0 + C O3
+retained missing profile/data/v0.manifest,pass,native + C O0 + C O3
+retained byte profile/data/v1.manifest,pass,native + C O0 + C O3
+retained size profile/data/v1.manifest,pass,native + C O0 + C O3
+retained mode profile/data/v1.manifest,pass,native + C O0 + C O3
+retained missing profile/data/v1.manifest,pass,native + C O0 + C O3
+retained byte profile/lib/loader.bin,pass,native + C O0 + C O3
+retained size profile/lib/loader.bin,pass,native + C O0 + C O3
+retained mode profile/lib/loader.bin,pass,native + C O0 + C O3
+retained missing profile/lib/loader.bin,pass,native + C O0 + C O3
+retained byte profile/lib/network-sdk-v1.0.bin,pass,native + C O0 + C O3
+retained size profile/lib/network-sdk-v1.0.bin,pass,native + C O0 + C O3
+retained mode profile/lib/network-sdk-v1.0.bin,pass,native + C O0 + C O3
+retained missing profile/lib/network-sdk-v1.0.bin,pass,native + C O0 + C O3
+retained byte profile/lib/network-sdk-v1.1.bin,pass,native + C O0 + C O3
+retained size profile/lib/network-sdk-v1.1.bin,pass,native + C O0 + C O3
+retained mode profile/lib/network-sdk-v1.1.bin,pass,native + C O0 + C O3
+retained missing profile/lib/network-sdk-v1.1.bin,pass,native + C O0 + C O3
+retained byte profile/lib/resolver.bin,pass,native + C O0 + C O3
+retained size profile/lib/resolver.bin,pass,native + C O0 + C O3
+retained mode profile/lib/resolver.bin,pass,native + C O0 + C O3
+retained missing profile/lib/resolver.bin,pass,native + C O0 + C O3
+retained byte profile/lib/sha256.bin,pass,native + C O0 + C O3
+retained size profile/lib/sha256.bin,pass,native + C O0 + C O3
+retained mode profile/lib/sha256.bin,pass,native + C O0 + C O3
+retained missing profile/lib/sha256.bin,pass,native + C O0 + C O3
+retained byte profile/licenses/CC-BY-4.0.txt,pass,native + C O0 + C O3
+retained size profile/licenses/CC-BY-4.0.txt,pass,native + C O0 + C O3
+retained mode profile/licenses/CC-BY-4.0.txt,pass,native + C O0 + C O3
+retained missing profile/licenses/CC-BY-4.0.txt,pass,native + C O0 + C O3
+retained byte profile/licenses/README.md,pass,native + C O0 + C O3
+retained size profile/licenses/README.md,pass,native + C O0 + C O3
+retained mode profile/licenses/README.md,pass,native + C O0 + C O3
+retained missing profile/licenses/README.md,pass,native + C O0 + C O3
+retained byte profile/profile.json,pass,native + C O0 + C O3
+retained size profile/profile.json,pass,native + C O0 + C O3
+retained mode profile/profile.json,pass,native + C O0 + C O3
+retained missing profile/profile.json,pass,native + C O0 + C O3
+retained byte profile/reference/r21c-ABI.md,pass,native + C O0 + C O3
+retained size profile/reference/r21c-ABI.md,pass,native + C O0 + C O3
+retained mode profile/reference/r21c-ABI.md,pass,native + C O0 + C O3
+retained missing profile/reference/r21c-ABI.md,pass,native + C O0 + C O3
+retained byte profile/reference/r22h-ABI.md,pass,native + C O0 + C O3
+retained size profile/reference/r22h-ABI.md,pass,native + C O0 + C O3
+retained mode profile/reference/r22h-ABI.md,pass,native + C O0 + C O3
+retained missing profile/reference/r22h-ABI.md,pass,native + C O0 + C O3
+retained byte profile/reference/r22j-ABI.md,pass,native + C O0 + C O3
+retained size profile/reference/r22j-ABI.md,pass,native + C O0 + C O3
+retained mode profile/reference/r22j-ABI.md,pass,native + C O0 + C O3
+retained missing profile/reference/r22j-ABI.md,pass,native + C O0 + C O3
+retained byte profile/reference/r22q-README.md,pass,native + C O0 + C O3
+retained size profile/reference/r22q-README.md,pass,native + C O0 + C O3
+retained mode profile/reference/r22q-README.md,pass,native + C O0 + C O3
+retained missing profile/reference/r22q-README.md,pass,native + C O0 + C O3
+retained byte profile/tools/smoke.py,pass,native + C O0 + C O3
+retained size profile/tools/smoke.py,pass,native + C O0 + C O3
+retained mode profile/tools/smoke.py,pass,native + C O0 + C O3
+retained missing profile/tools/smoke.py,pass,native + C O0 + C O3
+retained byte tools/verify-profile,pass,native + C O0 + C O3
+retained size tools/verify-profile,pass,native + C O0 + C O3
+retained mode tools/verify-profile,pass,native + C O0 + C O3
+retained missing tools/verify-profile,pass,native + C O0 + C O3
+retained byte tools/launch-static,pass,native + C O0 + C O3
+retained size tools/launch-static,pass,native + C O0 + C O3
+retained mode tools/launch-static,pass,native + C O0 + C O3
+retained missing tools/launch-static,pass,native + C O0 + C O3
+retained dir mode ,pass,native + C O0 + C O3
+retained dir extra ,pass,native + C O0 + C O3
+retained dir mode profile,pass,native + C O0 + C O3
+retained dir extra profile,pass,native + C O0 + C O3
+retained dir mode tools,pass,native + C O0 + C O3
+retained dir extra tools,pass,native + C O0 + C O3
+retained dir mode profile/bin,pass,native + C O0 + C O3
+retained dir extra profile/bin,pass,native + C O0 + C O3
+retained dir mode profile/data,pass,native + C O0 + C O3
+retained dir extra profile/data,pass,native + C O0 + C O3
+retained dir mode profile/lib,pass,native + C O0 + C O3
+retained dir extra profile/lib,pass,native + C O0 + C O3
+retained dir mode profile/licenses,pass,native + C O0 + C O3
+retained dir extra profile/licenses,pass,native + C O0 + C O3
+retained dir mode profile/reference,pass,native + C O0 + C O3
+retained dir extra profile/reference,pass,native + C O0 + C O3
+retained dir mode profile/tools,pass,native + C O0 + C O3
+retained dir extra profile/tools,pass,native + C O0 + C O3
+retained hardlink,pass,native + C O0 + C O3
+retained symlink child,pass,native + C O0 + C O3
+retained FIFO child,pass,native + C O0 + C O3
+retained root symlink,pass,native + C O0 + C O3
+retained root FIFO,pass,native + C O0 + C O3
+retained root regular,pass,native + C O0 + C O3
+retained restored exact fixture,pass,native + C O0 + C O3
+current previous exact,pass,native + C O0 + C O3
+missing previous ambiguity,pass,native + C O0 + C O3
+missing receipt no retained,pass,native + C O0 + C O3
+unidentified journal global ambiguity,pass,native + C O0 + C O3
+busy journal global ambiguity,pass,native + C O0 + C O3
+real KL lock before-rename,pass,native + C O0 + C O3
+real KL killed before-rename,pass,native + C O0 + C O3
+real KL lock after-rename,pass,native + C O0 + C O3
+real KL killed after-rename,pass,native + C O0 + C O3
+real KL lock after-sync,pass,native + C O0 + C O3
+real KL killed after-sync,pass,native + C O0 + C O3
+maximum 256 records,pass,native + C O0 + C O3
+257 entries refused,pass,native + C O0 + C O3
+parent busy,pass,native + C O0 + C O3
+regular fd3,pass,native + C O0 + C O3

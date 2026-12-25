@@ -2,6 +2,12 @@
 
 The overall system is now named **Project Zero DBES (Direct Binary Engineering System)**. The native SDK is its developer-facing component kit; Project Zero OS is separately scoped. See [system boundaries](DBES.md). Historical experiment titles remain unchanged.
 
+## R23-K-M · Native quarantine-aware reconciliation and inventory
+
+[Report](research/R23-K-M.md) · [Reproduce](r23km/)
+
+186,612-byte static native read-only quarantine-aware inventory, ABI v2 alongside unchanged KK v1. Exact retained catalog validation, original-stage/duplicate nonce/current/previous/receipt/future-generation/unknown-state flags; explicit missing and ambiguous evidence; no mutation or promotion. 205 KM cases (204 three-way native/C-O0/C-O3 + 1 v1 compatibility), 1 seccomp read-only check, 3,240 regressions (3,446 total). 360 matched launches; heavy workload native 3.758/4.280, C -O0 4.312/3.917, C -O3 3.749/4.277 ms; executable sizes 186,612/203,136/199,040 B. No universal speed or RSS claim. Production signing and physical durability remain open.
+
 ## R23-K-L · Explicit native generation-guarded stage quarantine
 
 [Report](research/R23-K-L.md) · [Reproduce](r23kl/)
