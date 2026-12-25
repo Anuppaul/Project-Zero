@@ -57,6 +57,7 @@ static int parse(int len){
  while(p<end&&*p>='0'&&*p<='9'){unsigned d=*p++-'0';if(gen>((uint64_t)INT64_MAX-d)/10u)return 0;gen=gen*10+d;}
  if(!consume(&p,end,",\"previous\":"))return 0;
  if(!consume(&p,end,"null")){
+  if(gen<2)return 0;
   if(!consume(&p,end,"\"")||end-p<42||!stageref(p)||!memcmp(p,c,42))return 0;
   memcpy(v,p,42);p+=42;if(!consume(&p,end,"\""))return 0;
  }

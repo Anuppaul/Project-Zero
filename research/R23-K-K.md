@@ -30,34 +30,38 @@ Each embeds 173,021 identical frozen fixture bytes (31 R23-A profile files plus 
  
 | Suite | Passed |
 |---|---:|
-| KK native/C-O0/C-O3 exact report parity | 361 |
+| KK native/C-O0/C-O3 exact report parity | 362 |
 | Seccomp allowlist read-only check (native) | 1 |
 | Frozen KJ functional/interruption | 83 |
 | Frozen KJ signed mutation/refusal/recovery | 2,368 |
 | Frozen KI functional/interruption/integration | 164 |
-| **Total** | **2,977** |
+| **Total** | **2,978** |
  
-361 distinct fixtures tested with all three implementations (1,083 execution checks, not counted as 1,083 distinct cases). Actual KJ three installs and KD rollback, orphan and valid receipt cases; byte flips, size/mode/missing per 33 files, directory mode/extra per nine directories, link/FIFO refusals, state malformed/128 sampled bit flips, missing current/previous, intent identity and nonce, malformed/missing receipts, journal link/mode, actual KJ SIGSTOP and SIGKILL boundaries and explicit recovery. Busy live journal and parent lock, O_PATH/invalid authority, residue and newline/long unknown names, exact 256-entry output and 257 refusal, actual /dev/full. Every parity case checks no unexpected filesystem content/metadata changes (excluding atime and ctime; atime may change as kernel read bookkeeping). Initial native scanner copied names after its zeroed buffer; fixed by restoring destination before enumeration and reran all suites. Initial C strict warnings caught a signedness comparison, corrected before benchmarks.
+362 distinct fixtures tested with all three implementations (1,086 execution checks, not counted as 1,086 distinct cases). Actual KJ three installs and KD rollback, orphan and valid receipt cases; byte flips, size/mode/missing per 33 files, directory mode/extra per nine directories, link/FIFO refusals, state malformed/128 sampled bit flips, missing current/previous, intent identity and nonce, malformed/missing receipts, journal link/mode, actual KJ SIGSTOP and SIGKILL boundaries and explicit recovery. Busy live journal and parent lock, O_PATH/invalid authority, residue and newline/long unknown names, exact 256-entry output and 257 refusal, actual /dev/full. Every parity case checks no unexpected filesystem content/metadata changes (excluding atime and ctime; atime may change as kernel read bookkeeping). Initial native scanner copied names after its zeroed buffer; fixed by restoring destination before enumeration and reran all suites. Initial C strict warnings caught a signedness comparison, corrected before benchmarks.
  
 Seccomp external test proved mkdir and writable-open denied and exact native report under allowlist that disallows filesystem mutation and restricts writes to stdout. strace ptrace denied in this lab; no tracing claim. [Cases](../r23kk/run/cases.csv) · [Verify](../r23kk/run/verify.txt) · [Read-only evidence](../r23kk/run/readonly.txt) · [Trace blocker](../r23kk/run/trace-blocked.txt).
  
+## R23-K-L correction (C comparison only)
+
+Generation 1 with non-null previous was wrongly accepted by original C parser but correctly refused by pinned KB native parser; found while adding KL cases. C parser now requires generation >=2 when previous exists, regression added and all 362 KK cases repeated. Native binary unchanged. Benchmark below rerun with corrected C binaries; original [timing](../r23kk/run/benchmark-original.csv), [summary](../r23kk/run/benchmark-original-summary.txt) and [build](../r23kk/run/comparison-build-original.txt) retained.
+
 ## Matched three-way performance
  
 Linux 6.18.64 x86-64 lab. Two repeats × three frozen workloads × 20 matched groups × three implementations = 360 timed fresh launches. Empty parent, two stages with two receipts, twelve stages with ten done receipts, one unidentified recovered journal and one KI residue. Preconditioning outside timing; rotating/reversed implementation order, exact report checked on every launch. Native/C both perform independent exact file and directory checks, C uses conventional libc directory enumeration; baseline dynamic loader startup included. Fresh process launch wrapper included in all. Numbers are medians (repeat 1 / repeat 2).
  
 | Workload | Native wall ms | C -O0 wall ms | C -O3 wall ms |
 |---|---:|---:|---:|
-| Empty | 2.066 / 1.979 | 2.530 / 2.674 | 2.610 / 3.238 |
-| Two stages | 2.075 / 2.126 | 2.615 / 2.975 | 2.861 / 3.089 |
-| Twelve stages | 3.433 / 2.978 | 3.808 / 3.448 | 3.842 / 3.371 |
+| Empty | 1.785 / 1.702 | 2.218 / 2.381 | 2.298 / 2.267 |
+| Two stages | 1.770 / 1.881 | 2.460 / 2.529 | 2.388 / 2.394 |
+| Twelve stages | 3.248 / 3.081 | 3.500 / 3.525 | 3.506 / 3.454 |
  
 | Workload | Native wait4 CPU ms | C -O0 CPU ms | C -O3 CPU ms |
 |---|---:|---:|---:|
-| Empty | 1.393 / 1.254 | 1.849 / 1.852 | 1.946 / 2.324 |
-| Two stages | 1.388 / 1.622 | 1.950 / 2.372 | 2.028 / 2.423 |
-| Twelve stages | 2.908 / 2.601 | 3.255 / 2.962 | 3.249 / 3.046 |
+| Empty | 1.257 / 1.179 | 1.712 / 1.835 | 1.892 / 1.766 |
+| Two stages | 1.382 / 1.424 | 2.124 / 2.093 | 2.033 / 1.954 |
+| Twelve stages | 2.683 / 2.652 | 2.959 / 2.975 | 2.948 / 2.901 |
  
-Native lower median wall/CPU in all matched cells, not universal performance claim. Optimized C was not consistently faster than unoptimized C on these short kernel-I/O-heavy workloads; comparison kept as measured. wait4 maxRSS medians about 15,172–15,240 KiB identical within matched workload, launch ancestry contamination; no memory advantage claimed. [Raw timing](../r23kk/run/benchmark.csv) · [Summary](../r23kk/run/benchmark-summary.txt).
+Native lower median wall/CPU in all matched cells, not universal performance claim. Optimized C was not consistently faster than unoptimized C on these short kernel-I/O-heavy workloads; comparison kept as measured. wait4 maxRSS medians about 15,146–15,224 KiB identical within matched workload, launch ancestry contamination; no memory advantage claimed. [Raw timing](../r23kk/run/benchmark.csv) · [Summary](../r23kk/run/benchmark-summary.txt).
  
 ## Limitations and next
  

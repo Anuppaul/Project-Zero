@@ -1,0 +1,262 @@
+case,result,implementations
+healthy generation 0 and observation/retry,pass,native + C O0 + C O3
+healthy generation 1 and observation/retry,pass,native + C O0 + C O3
+healthy generation 5 and observation/retry,pass,native + C O0 + C O3
+healthy generation 9223372036854775807 and observation/retry,pass,native + C O0 + C O3
+"two distinct explicit quarantines, prior evidence retained",pass,native + C O0 + C O3
+current protected,pass,native + C O0 + C O3
+previous protected,pass,native + C O0 + C O3
+source observation,pass,native + C O0 + C O3
+stale or invalid generation '0',pass,native + C O0 + C O3
+stale or invalid generation '1',pass,native + C O0 + C O3
+stale or invalid generation '3',pass,native + C O0 + C O3
+stale or invalid generation '00',pass,native + C O0 + C O3
+stale or invalid generation '02',pass,native + C O0 + C O3
+stale or invalid generation '-1',pass,native + C O0 + C O3
+stale or invalid generation '+2',pass,native + C O0 + C O3
+stale or invalid generation '2x',pass,native + C O0 + C O3
+stale or invalid generation '',pass,native + C O0 + C O3
+stale or invalid generation '9223372036854775808',pass,native + C O0 + C O3
+stale or invalid generation '18446744073709551615',pass,native + C O0 + C O3
+stale or invalid generation '22222222222222222222222222222222',pass,native + C O0 + C O3
+invalid name '',pass,native + C O0 + C O3
+invalid name '.',pass,native + C O0 + C O3
+invalid name '..',pass,native + C O0 + C O3
+invalid name '../.pz-stage-00000000000000000000000000000003',pass,native + C O0 + C O3
+invalid name '.pz-stage-00000000000000000000000000000003/',pass,native + C O0 + C O3
+invalid name '.PZ-STAGE-00000000000000000000000000000003',pass,native + C O0 + C O3
+invalid name '.pz-stage-0000000000000000000000000000000',pass,native + C O0 + C O3
+invalid name '.pz-stage-00000000000000000000000000000003a',pass,native + C O0 + C O3
+invalid name '.pz-stage-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx',pass,native + C O0 + C O3
+invalid name '/tmp/.pz-stage-00000000000000000000000000000003',pass,native + C O0 + C O3
+invalid argc (),pass,native + C O0 + C O3
+"invalid argc (2,)",pass,native + C O0 + C O3
+"invalid argc ('inspect', 2)",pass,native + C O0 + C O3
+"invalid argc ('quarantine', 2, '.pz-stage-00000000000000000000000000000003')",pass,native + C O0 + C O3
+"invalid argc (2, '.pz-stage-00000000000000000000000000000003', 'extra')",pass,native + C O0 + C O3
+done receipt protected,pass,native + C O0 + C O3
+recovered receipt protected,pass,native + C O0 + C O3
+live journal protected,pass,native + C O0 + C O3
+live no receipt protected,pass,native + C O0 + C O3
+retired unidentified protected,pass,native + C O0 + C O3
+missing receipt stage,pass,native + C O0 + C O3
+invalid retained marker 0,pass,native + C O0 + C O3
+invalid retained marker 8,pass,native + C O0 + C O3
+invalid retained marker 16,pass,native + C O0 + C O3
+invalid retained marker 24,pass,native + C O0 + C O3
+invalid retained marker 32,pass,native + C O0 + C O3
+invalid retained marker 63,pass,native + C O0 + C O3
+malformed retained receipt b''0,pass,native + C O0 + C O3
+malformed retained receipt b'.pz-stag'42,pass,native + C O0 + C O3
+malformed retained receipt b'.pz-stag'44,pass,native + C O0 + C O3
+malformed retained receipt b'.PZ-STAG'43,pass,native + C O0 + C O3
+retired nonce mismatch,pass,native + C O0 + C O3
+busy retained receipt,pass,native + C O0 + C O3
+residue .pz-active.pending,pass,native + C O0 + C O3
+residue .pz-ki-work,pass,native + C O0 + C O3
+residue .pz-ki-retired-00000000000000000000000000000000,pass,native + C O0 + C O3
+residue .pz-ki-quarantine-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa,pass,native + C O0 + C O3
+residue .pz-unknown,pass,native + C O0 + C O3
+residue .pz-stage-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx,pass,native + C O0 + C O3
+residue .pz-kl-q-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa-00,pass,native + C O0 + C O3
+residue .pz-kl-q-aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa-9223372036854775808,pass,native + C O0 + C O3
+destination collision existing file,pass,native + C O0 + C O3
+future generation retained evidence,pass,native + C O0 + C O3
+duplicate nonce old generation,pass,native + C O0 + C O3
+malformed active 0,pass,native + C O0 + C O3
+malformed active 8,pass,native + C O0 + C O3
+malformed active 129,pass,native + C O0 + C O3
+malformed active 128,pass,native + C O0 + C O3
+malformed active 129,pass,native + C O0 + C O3
+malformed active 146,pass,native + C O0 + C O3
+active mode,pass,native + C O0 + C O3
+active symlink,pass,native + C O0 + C O3
+missing previous,pass,native + C O0 + C O3
+missing current,pass,native + C O0 + C O3
+candidate content profile/ABI.md,pass,native + C O0 + C O3
+candidate size profile/ABI.md,pass,native + C O0 + C O3
+candidate mode profile/ABI.md,pass,native + C O0 + C O3
+candidate missing profile/ABI.md,pass,native + C O0 + C O3
+candidate content profile/DEPENDENCIES.md,pass,native + C O0 + C O3
+candidate size profile/DEPENDENCIES.md,pass,native + C O0 + C O3
+candidate mode profile/DEPENDENCIES.md,pass,native + C O0 + C O3
+candidate missing profile/DEPENDENCIES.md,pass,native + C O0 + C O3
+candidate content profile/LICENSE,pass,native + C O0 + C O3
+candidate size profile/LICENSE,pass,native + C O0 + C O3
+candidate mode profile/LICENSE,pass,native + C O0 + C O3
+candidate missing profile/LICENSE,pass,native + C O0 + C O3
+candidate content profile/NOTICE,pass,native + C O0 + C O3
+candidate size profile/NOTICE,pass,native + C O0 + C O3
+candidate mode profile/NOTICE,pass,native + C O0 + C O3
+candidate missing profile/NOTICE,pass,native + C O0 + C O3
+candidate content profile/README.md,pass,native + C O0 + C O3
+candidate size profile/README.md,pass,native + C O0 + C O3
+candidate mode profile/README.md,pass,native + C O0 + C O3
+candidate missing profile/README.md,pass,native + C O0 + C O3
+candidate content profile/bin/authority-handoff,pass,native + C O0 + C O3
+candidate size profile/bin/authority-handoff,pass,native + C O0 + C O3
+candidate mode profile/bin/authority-handoff,pass,native + C O0 + C O3
+candidate missing profile/bin/authority-handoff,pass,native + C O0 + C O3
+candidate content profile/bin/cache,pass,native + C O0 + C O3
+candidate size profile/bin/cache,pass,native + C O0 + C O3
+candidate mode profile/bin/cache,pass,native + C O0 + C O3
+candidate missing profile/bin/cache,pass,native + C O0 + C O3
+candidate content profile/bin/client,pass,native + C O0 + C O3
+candidate size profile/bin/client,pass,native + C O0 + C O3
+candidate mode profile/bin/client,pass,native + C O0 + C O3
+candidate missing profile/bin/client,pass,native + C O0 + C O3
+candidate content profile/bin/exchange,pass,native + C O0 + C O3
+candidate size profile/bin/exchange,pass,native + C O0 + C O3
+candidate mode profile/bin/exchange,pass,native + C O0 + C O3
+candidate missing profile/bin/exchange,pass,native + C O0 + C O3
+candidate content profile/bin/local-exchange,pass,native + C O0 + C O3
+candidate size profile/bin/local-exchange,pass,native + C O0 + C O3
+candidate mode profile/bin/local-exchange,pass,native + C O0 + C O3
+candidate missing profile/bin/local-exchange,pass,native + C O0 + C O3
+candidate content profile/bin/ping,pass,native + C O0 + C O3
+candidate size profile/bin/ping,pass,native + C O0 + C O3
+candidate mode profile/bin/ping,pass,native + C O0 + C O3
+candidate missing profile/bin/ping,pass,native + C O0 + C O3
+candidate content profile/bin/store-check,pass,native + C O0 + C O3
+candidate size profile/bin/store-check,pass,native + C O0 + C O3
+candidate mode profile/bin/store-check,pass,native + C O0 + C O3
+candidate missing profile/bin/store-check,pass,native + C O0 + C O3
+candidate content profile/bin/store-commit,pass,native + C O0 + C O3
+candidate size profile/bin/store-commit,pass,native + C O0 + C O3
+candidate mode profile/bin/store-commit,pass,native + C O0 + C O3
+candidate missing profile/bin/store-commit,pass,native + C O0 + C O3
+candidate content profile/bin/store-get,pass,native + C O0 + C O3
+candidate size profile/bin/store-get,pass,native + C O0 + C O3
+candidate mode profile/bin/store-get,pass,native + C O0 + C O3
+candidate missing profile/bin/store-get,pass,native + C O0 + C O3
+candidate content profile/bin/store-recover,pass,native + C O0 + C O3
+candidate size profile/bin/store-recover,pass,native + C O0 + C O3
+candidate mode profile/bin/store-recover,pass,native + C O0 + C O3
+candidate missing profile/bin/store-recover,pass,native + C O0 + C O3
+candidate content profile/bin/store-snapshot,pass,native + C O0 + C O3
+candidate size profile/bin/store-snapshot,pass,native + C O0 + C O3
+candidate mode profile/bin/store-snapshot,pass,native + C O0 + C O3
+candidate missing profile/bin/store-snapshot,pass,native + C O0 + C O3
+candidate content profile/data/v0.manifest,pass,native + C O0 + C O3
+candidate size profile/data/v0.manifest,pass,native + C O0 + C O3
+candidate mode profile/data/v0.manifest,pass,native + C O0 + C O3
+candidate missing profile/data/v0.manifest,pass,native + C O0 + C O3
+candidate content profile/data/v1.manifest,pass,native + C O0 + C O3
+candidate size profile/data/v1.manifest,pass,native + C O0 + C O3
+candidate mode profile/data/v1.manifest,pass,native + C O0 + C O3
+candidate missing profile/data/v1.manifest,pass,native + C O0 + C O3
+candidate content profile/lib/loader.bin,pass,native + C O0 + C O3
+candidate size profile/lib/loader.bin,pass,native + C O0 + C O3
+candidate mode profile/lib/loader.bin,pass,native + C O0 + C O3
+candidate missing profile/lib/loader.bin,pass,native + C O0 + C O3
+candidate content profile/lib/network-sdk-v1.0.bin,pass,native + C O0 + C O3
+candidate size profile/lib/network-sdk-v1.0.bin,pass,native + C O0 + C O3
+candidate mode profile/lib/network-sdk-v1.0.bin,pass,native + C O0 + C O3
+candidate missing profile/lib/network-sdk-v1.0.bin,pass,native + C O0 + C O3
+candidate content profile/lib/network-sdk-v1.1.bin,pass,native + C O0 + C O3
+candidate size profile/lib/network-sdk-v1.1.bin,pass,native + C O0 + C O3
+candidate mode profile/lib/network-sdk-v1.1.bin,pass,native + C O0 + C O3
+candidate missing profile/lib/network-sdk-v1.1.bin,pass,native + C O0 + C O3
+candidate content profile/lib/resolver.bin,pass,native + C O0 + C O3
+candidate size profile/lib/resolver.bin,pass,native + C O0 + C O3
+candidate mode profile/lib/resolver.bin,pass,native + C O0 + C O3
+candidate missing profile/lib/resolver.bin,pass,native + C O0 + C O3
+candidate content profile/lib/sha256.bin,pass,native + C O0 + C O3
+candidate size profile/lib/sha256.bin,pass,native + C O0 + C O3
+candidate mode profile/lib/sha256.bin,pass,native + C O0 + C O3
+candidate missing profile/lib/sha256.bin,pass,native + C O0 + C O3
+candidate content profile/licenses/CC-BY-4.0.txt,pass,native + C O0 + C O3
+candidate size profile/licenses/CC-BY-4.0.txt,pass,native + C O0 + C O3
+candidate mode profile/licenses/CC-BY-4.0.txt,pass,native + C O0 + C O3
+candidate missing profile/licenses/CC-BY-4.0.txt,pass,native + C O0 + C O3
+candidate content profile/licenses/README.md,pass,native + C O0 + C O3
+candidate size profile/licenses/README.md,pass,native + C O0 + C O3
+candidate mode profile/licenses/README.md,pass,native + C O0 + C O3
+candidate missing profile/licenses/README.md,pass,native + C O0 + C O3
+candidate content profile/profile.json,pass,native + C O0 + C O3
+candidate size profile/profile.json,pass,native + C O0 + C O3
+candidate mode profile/profile.json,pass,native + C O0 + C O3
+candidate missing profile/profile.json,pass,native + C O0 + C O3
+candidate content profile/reference/r21c-ABI.md,pass,native + C O0 + C O3
+candidate size profile/reference/r21c-ABI.md,pass,native + C O0 + C O3
+candidate mode profile/reference/r21c-ABI.md,pass,native + C O0 + C O3
+candidate missing profile/reference/r21c-ABI.md,pass,native + C O0 + C O3
+candidate content profile/reference/r22h-ABI.md,pass,native + C O0 + C O3
+candidate size profile/reference/r22h-ABI.md,pass,native + C O0 + C O3
+candidate mode profile/reference/r22h-ABI.md,pass,native + C O0 + C O3
+candidate missing profile/reference/r22h-ABI.md,pass,native + C O0 + C O3
+candidate content profile/reference/r22j-ABI.md,pass,native + C O0 + C O3
+candidate size profile/reference/r22j-ABI.md,pass,native + C O0 + C O3
+candidate mode profile/reference/r22j-ABI.md,pass,native + C O0 + C O3
+candidate missing profile/reference/r22j-ABI.md,pass,native + C O0 + C O3
+candidate content profile/reference/r22q-README.md,pass,native + C O0 + C O3
+candidate size profile/reference/r22q-README.md,pass,native + C O0 + C O3
+candidate mode profile/reference/r22q-README.md,pass,native + C O0 + C O3
+candidate missing profile/reference/r22q-README.md,pass,native + C O0 + C O3
+candidate content profile/tools/smoke.py,pass,native + C O0 + C O3
+candidate size profile/tools/smoke.py,pass,native + C O0 + C O3
+candidate mode profile/tools/smoke.py,pass,native + C O0 + C O3
+candidate missing profile/tools/smoke.py,pass,native + C O0 + C O3
+candidate content tools/verify-profile,pass,native + C O0 + C O3
+candidate size tools/verify-profile,pass,native + C O0 + C O3
+candidate mode tools/verify-profile,pass,native + C O0 + C O3
+candidate missing tools/verify-profile,pass,native + C O0 + C O3
+candidate content tools/launch-static,pass,native + C O0 + C O3
+candidate size tools/launch-static,pass,native + C O0 + C O3
+candidate mode tools/launch-static,pass,native + C O0 + C O3
+candidate missing tools/launch-static,pass,native + C O0 + C O3
+directory mode ,pass,native + C O0 + C O3
+directory extra ,pass,native + C O0 + C O3
+directory mode profile,pass,native + C O0 + C O3
+directory extra profile,pass,native + C O0 + C O3
+directory mode tools,pass,native + C O0 + C O3
+directory extra tools,pass,native + C O0 + C O3
+directory mode profile/bin,pass,native + C O0 + C O3
+directory extra profile/bin,pass,native + C O0 + C O3
+directory mode profile/data,pass,native + C O0 + C O3
+directory extra profile/data,pass,native + C O0 + C O3
+directory mode profile/lib,pass,native + C O0 + C O3
+directory extra profile/lib,pass,native + C O0 + C O3
+directory mode profile/licenses,pass,native + C O0 + C O3
+directory extra profile/licenses,pass,native + C O0 + C O3
+directory mode profile/reference,pass,native + C O0 + C O3
+directory extra profile/reference,pass,native + C O0 + C O3
+directory mode profile/tools,pass,native + C O0 + C O3
+directory extra profile/tools,pass,native + C O0 + C O3
+candidate hardlink,pass,native + C O0 + C O3
+candidate symlink,pass,native + C O0 + C O3
+candidate FIFO,pass,native + C O0 + C O3
+unrelated invalid stage conservative,pass,native + C O0 + C O3
+stage symlink,pass,native + C O0 + C O3
+invalid earlier quarantine,pass,native + C O0 + C O3
+inspect source + dest ambiguous,pass,native + C O0 + C O3
+inspect exact retained evidence,pass,native + C O0 + C O3
+inspect wrong destination integrity,pass,native + C O0 + C O3
+inspect neither,pass,native + C O0 + C O3
+entry bound 257,pass,native + C O0 + C O3
+inspect bounded direct target (no enumerator),pass,native + C O0 + C O3
+parent shared lock,pass,native + C O0 + C O3
+parent wrong mode,pass,native + C O0 + C O3
+regular fd3,pass,native + C O0 + C O3
+O_PATH explicit parent,pass,native + C O0 + C O3
+256 entry mutation succeeds,pass,native + C O0 + C O3
+real KJ stage protected 0,pass,native + C O0 + C O3
+real KJ stage protected 1,pass,native + C O0 + C O3
+real KJ stage protected 2,pass,native + C O0 + C O3
+real retained receipt after rollback 0,pass,native + C O0 + C O3
+real retained receipt after rollback 1,pass,native + C O0 + C O3
+real retained receipt after rollback 2,pass,native + C O0 + C O3
+"actual KI orphan, real KJ/KD protected",pass,native
+locked while before-rename,pass,native + C O0 + C O3
+actual kill before-rename,pass,native + C O0 + C O3
+locked while after-rename,pass,native + C O0 + C O3
+actual kill after-rename,pass,native + C O0 + C O3
+locked while after-sync,pass,native + C O0 + C O3
+actual kill after-sync,pass,native + C O0 + C O3
+actual no-replace collision after preflight,pass,native
+"injected fsync EBADF, observed retained stage",pass,native + C O0 + C O3
+ack failure retains destination on all three,pass,native + C O0 + C O3
+closed reader EPIPE retains destination on all three,pass,native + C O0 + C O3
+actual live KJ stage transfer pending receipt,pass,native + C O0 + C O3
+actual killed KJ unresolved journal,pass,native + C O0 + C O3
+actual recovered unidentified journal,pass,native + C O0 + C O3

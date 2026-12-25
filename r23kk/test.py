@@ -80,7 +80,7 @@ def main(out,baseline):
   shutil.rmtree(b);run(p,'missing previous',lambda d:d['flags']==1 and d['previous']==b.name)
   shutil.rmtree(a);run(p,'missing current and previous',lambda d:d['flags']==0 and d['current']==a.name)
   a=make_stage(p,1);f=p/'.pz-active';valid=f.read_bytes()
-  for data in [b'',b'garbage',valid+b'\n',valid.replace(b'2,',b'02,'),valid.replace(b'2,',b'0,'),valid.replace(b'2,',b'9223372036854775808,'),valid.replace(b.name.encode(),a.name.encode()),valid.replace(b'.pz-stage-',b'.pz-LINK--',1),b' '*513]:
+  for data in [b'',b'garbage',valid+b'\n',valid.replace(b'2,',b'1,'),valid.replace(b'2,',b'02,'),valid.replace(b'2,',b'0,'),valid.replace(b'2,',b'9223372036854775808,'),valid.replace(b.name.encode(),a.name.encode()),valid.replace(b'.pz-stage-',b'.pz-LINK--',1),b' '*513]:
    f.write_bytes(data);run(p,'invalid state '+str(len(data))+' '+str(data[:40]),lambda d:d['state']==2 and item(d,a.name)['role']==5)
   import random
   rng=random.Random(2311)

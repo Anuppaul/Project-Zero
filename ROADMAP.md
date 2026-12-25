@@ -2,15 +2,21 @@
 
 [Research question](RESEARCH.md) · [Protocol](METHODOLOGY.md) · [Evidence](experiments/PZ-001.md)
 
-## R23-K-L · Explicit native generation-guarded stage quarantine — next
+## R23-K-M · Native quarantine-aware reconciliation and inventory — next
 
-Authorize a selected verified orphan by explicit generation and basename, revalidate under lifecycle lock, protect current/previous and journal receipts, no-replace quarantine with retained evidence and crash/acknowledgement tests. No automatic deletion/promotion; production signing and physical durability remain separate.
+Extend independent read-only inventory to recognize and validate KL generation-bound retained names; distinguish missing/ambiguous receipt evidence, active references, duplicate source nonce and valid quarantine. Stable versioned ABI and compatibility tests; no automatic deletion/promotion. Production signing and physical durability remain separate.
+
+## R23-K-L · Explicit native generation-guarded stage quarantine — lab verified
+
+[Report](research/R23-K-L.md) · [Reproduce](r23kl/)
+
+187,164-byte static native explicit generation-guarded quarantine; complete exact verification, current/previous and every receipt protected, live/ambiguous residue refused, selected root identity retained, no-replace rename to generation-bound destination then parent fsync and acknowledgement. Read-only inspect, no automatic deletion/promotion. 261 KL cases, 1 seccomp guarded-mutation check, 2,978 corrected KK/KJ/KI regressions (3,240 total). 360 matched launches: twelve stages native 3.831/3.746, C -O0 4.191/4.081, C -O3 4.315/4.265 ms. C sizes 203,152/199,056 B, native 187,164 B; no RSS advantage claim. Physical durability/production gates remain open.
 
 ## R23-K-K · Native installation reconciliation and inventory — lab verified
 
 [Report](research/R23-K-K.md) · [Reproduce](r23kk/)
 
-185,076-byte static native read-only inventory validates KJ intent/receipt identity and independently compares all 33 frozen stage files and 9 directory nodes; explicit current/previous/referenced/orphan/unresolved, missing and ambiguous states. 361 three-way native/C-O0/C-O3 parity cases, 1 seccomp read-only check, 2,615 KJ/KI regressions (2,977 total). 360 matched fresh launches: twelve stages native 3.433/2.978, C -O0 3.808/3.448, C -O3 3.842/3.371 ms. C binaries 199,040 B each; dynamic dependency footprint 2,220,888 B; no RSS advantage claim. No stage execution, implicit purge/promotion or physical acceptance.
+185,076-byte static native read-only inventory validates KJ intent/receipt identity and independently compares all 33 frozen stage files and 9 directory nodes; explicit current/previous/referenced/orphan/unresolved, missing and ambiguous states. 362 three-way native/C-O0/C-O3 parity cases (C generation-one correction during KL), 1 seccomp read-only check, 2,615 KJ/KI regressions (2,978 total). Corrected 360 matched fresh launches: twelve stages native 3.248/3.081, C -O0 3.500/3.525, C -O3 3.506/3.454 ms. C binaries 199,040 B each; dynamic dependency footprint 2,220,888 B; no RSS advantage claim. No stage execution, implicit purge/promotion or physical acceptance.
 
 ## R23-K-J · Native end-to-end synchronized installation and guarded activation — lab verified
 
