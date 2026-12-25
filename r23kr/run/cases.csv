@@ -1,0 +1,225 @@
+case,status,implementations
+empty namespace,pass,native + C O0 + C O3
+bad argv [],pass,native + C O0 + C O3
+bad argv ['bad'],pass,native + C O0 + C O3
+bad argv ['retain-3'],pass,native + C O0 + C O3
+bad argv ['restore-00'],pass,native + C O0 + C O3
+"bad argv ['inventory', 'extra']",pass,native + C O0 + C O3
+missing retain 0,pass,native + C O0 + C O3
+missing restore 0,pass,native + C O0 + C O3
+missing retain 1,pass,native + C O0 + C O3
+missing restore 1,pass,native + C O0 + C O3
+missing retain 2,pass,native + C O0 + C O3
+missing restore 2,pass,native + C O0 + C O3
+retain/restore slot 0 exact=False,pass,recover-native
+retain/restore slot 0 exact=True,pass,recover-native
+retain/restore slot 1 exact=False,pass,recover-native
+retain/restore slot 1 exact=True,pass,recover-native
+retain/restore slot 2 exact=False,pass,recover-native
+retain/restore slot 2 exact=True,pass,recover-native
+retain/restore slot 0 exact=False,pass,recover-c-O0
+retain/restore slot 0 exact=True,pass,recover-c-O0
+retain/restore slot 1 exact=False,pass,recover-c-O0
+retain/restore slot 1 exact=True,pass,recover-c-O0
+retain/restore slot 2 exact=False,pass,recover-c-O0
+retain/restore slot 2 exact=True,pass,recover-c-O0
+retain/restore slot 0 exact=False,pass,recover-c-O3
+retain/restore slot 0 exact=True,pass,recover-c-O3
+retain/restore slot 1 exact=False,pass,recover-c-O3
+retain/restore slot 1 exact=True,pass,recover-c-O3
+retain/restore slot 2 exact=False,pass,recover-c-O3
+retain/restore slot 2 exact=True,pass,recover-c-O3
+.pz-kq-stage-1.0.0 exact,pass,native + C O0 + C O3
+.pz-kq-stage-1.0.0 partial,pass,native + C O0 + C O3
+.pz-kq-stage-1.0.0 file,pass,native + C O0 + C O3
+.pz-kq-stage-1.0.0 symlink,pass,native + C O0 + C O3
+.pz-kq-stage-1.0.0 fifo,pass,native + C O0 + C O3
+.pz-kq-stage-1.0.0 wrong-mode,pass,native + C O0 + C O3
+project-zero-sdk-lifecycle-lab-1.0.0-linux-x86_64 exact,pass,native + C O0 + C O3
+project-zero-sdk-lifecycle-lab-1.0.0-linux-x86_64 partial,pass,native + C O0 + C O3
+project-zero-sdk-lifecycle-lab-1.0.0-linux-x86_64 file,pass,native + C O0 + C O3
+project-zero-sdk-lifecycle-lab-1.0.0-linux-x86_64 symlink,pass,native + C O0 + C O3
+project-zero-sdk-lifecycle-lab-1.0.0-linux-x86_64 fifo,pass,native + C O0 + C O3
+project-zero-sdk-lifecycle-lab-1.0.0-linux-x86_64 wrong-mode,pass,native + C O0 + C O3
+.pz-kr-retained-0 exact,pass,native + C O0 + C O3
+.pz-kr-retained-0 partial,pass,native + C O0 + C O3
+.pz-kr-retained-0 file,pass,native + C O0 + C O3
+.pz-kr-retained-0 symlink,pass,native + C O0 + C O3
+.pz-kr-retained-0 fifo,pass,native + C O0 + C O3
+.pz-kr-retained-0 wrong-mode,pass,native + C O0 + C O3
+.pz-kr-retained-1 exact,pass,native + C O0 + C O3
+.pz-kr-retained-1 partial,pass,native + C O0 + C O3
+.pz-kr-retained-1 file,pass,native + C O0 + C O3
+.pz-kr-retained-1 symlink,pass,native + C O0 + C O3
+.pz-kr-retained-1 fifo,pass,native + C O0 + C O3
+.pz-kr-retained-1 wrong-mode,pass,native + C O0 + C O3
+.pz-kr-retained-2 exact,pass,native + C O0 + C O3
+.pz-kr-retained-2 partial,pass,native + C O0 + C O3
+.pz-kr-retained-2 file,pass,native + C O0 + C O3
+.pz-kr-retained-2 symlink,pass,native + C O0 + C O3
+.pz-kr-retained-2 fifo,pass,native + C O0 + C O3
+.pz-kr-retained-2 wrong-mode,pass,native + C O0 + C O3
+unrelated entry ignored,pass,native + C O0 + C O3
+invalid guard 0,pass,native + C O0 + C O3
+invalid guard 1,pass,native + C O0 + C O3
+invalid guard 2,pass,native + C O0 + C O3
+invalid guard 3,pass,native + C O0 + C O3
+invalid guard 4,pass,native + C O0 + C O3
+guard from different existing root,pass,native + C O0 + C O3
+O_PATH authority,pass,native + C O0 + C O3
+external decoder exact guard,pass,external decoder
+external decoder refusal 0,pass,external decoder
+external decoder refusal 1,pass,external decoder
+external decoder refusal 2,pass,external decoder
+external decoder refusal 3,pass,external decoder
+external decoder refusal 4,pass,external decoder
+LICENSE content,pass,native + C O0 + C O3
+LICENSE size,pass,native + C O0 + C O3
+LICENSE mode,pass,native + C O0 + C O3
+LICENSE missing,pass,native + C O0 + C O3
+LICENSE symlink,pass,native + C O0 + C O3
+LICENSE hardlink,pass,native + C O0 + C O3
+NOTICE content,pass,native + C O0 + C O3
+NOTICE size,pass,native + C O0 + C O3
+NOTICE mode,pass,native + C O0 + C O3
+NOTICE missing,pass,native + C O0 + C O3
+NOTICE symlink,pass,native + C O0 + C O3
+NOTICE hardlink,pass,native + C O0 + C O3
+README.md content,pass,native + C O0 + C O3
+README.md size,pass,native + C O0 + C O3
+README.md mode,pass,native + C O0 + C O3
+README.md missing,pass,native + C O0 + C O3
+README.md symlink,pass,native + C O0 + C O3
+README.md hardlink,pass,native + C O0 + C O3
+bin/sdk-native content,pass,native + C O0 + C O3
+bin/sdk-native size,pass,native + C O0 + C O3
+bin/sdk-native mode,pass,native + C O0 + C O3
+bin/sdk-native missing,pass,native + C O0 + C O3
+bin/sdk-native symlink,pass,native + C O0 + C O3
+bin/sdk-native hardlink,pass,native + C O0 + C O3
+bin/verify-kit content,pass,native + C O0 + C O3
+bin/verify-kit size,pass,native + C O0 + C O3
+bin/verify-kit mode,pass,native + C O0 + C O3
+bin/verify-kit missing,pass,native + C O0 + C O3
+bin/verify-kit symlink,pass,native + C O0 + C O3
+bin/verify-kit hardlink,pass,native + C O0 + C O3
+docs/r23kd/ABI.md content,pass,native + C O0 + C O3
+docs/r23kd/ABI.md size,pass,native + C O0 + C O3
+docs/r23kd/ABI.md mode,pass,native + C O0 + C O3
+docs/r23kd/ABI.md missing,pass,native + C O0 + C O3
+docs/r23kd/ABI.md symlink,pass,native + C O0 + C O3
+docs/r23kd/ABI.md hardlink,pass,native + C O0 + C O3
+docs/r23kj/ABI.md content,pass,native + C O0 + C O3
+docs/r23kj/ABI.md size,pass,native + C O0 + C O3
+docs/r23kj/ABI.md mode,pass,native + C O0 + C O3
+docs/r23kj/ABI.md missing,pass,native + C O0 + C O3
+docs/r23kj/ABI.md symlink,pass,native + C O0 + C O3
+docs/r23kj/ABI.md hardlink,pass,native + C O0 + C O3
+docs/r23kl/ABI.md content,pass,native + C O0 + C O3
+docs/r23kl/ABI.md size,pass,native + C O0 + C O3
+docs/r23kl/ABI.md mode,pass,native + C O0 + C O3
+docs/r23kl/ABI.md missing,pass,native + C O0 + C O3
+docs/r23kl/ABI.md symlink,pass,native + C O0 + C O3
+docs/r23kl/ABI.md hardlink,pass,native + C O0 + C O3
+docs/r23km/ABI.md content,pass,native + C O0 + C O3
+docs/r23km/ABI.md size,pass,native + C O0 + C O3
+docs/r23km/ABI.md mode,pass,native + C O0 + C O3
+docs/r23km/ABI.md missing,pass,native + C O0 + C O3
+docs/r23km/ABI.md symlink,pass,native + C O0 + C O3
+docs/r23km/ABI.md hardlink,pass,native + C O0 + C O3
+docs/r23kn/ABI.md content,pass,native + C O0 + C O3
+docs/r23kn/ABI.md size,pass,native + C O0 + C O3
+docs/r23kn/ABI.md mode,pass,native + C O0 + C O3
+docs/r23kn/ABI.md missing,pass,native + C O0 + C O3
+docs/r23kn/ABI.md symlink,pass,native + C O0 + C O3
+docs/r23kn/ABI.md hardlink,pass,native + C O0 + C O3
+docs/r23ko/ABI.md content,pass,native + C O0 + C O3
+docs/r23ko/ABI.md size,pass,native + C O0 + C O3
+docs/r23ko/ABI.md mode,pass,native + C O0 + C O3
+docs/r23ko/ABI.md missing,pass,native + C O0 + C O3
+docs/r23ko/ABI.md symlink,pass,native + C O0 + C O3
+docs/r23ko/ABI.md hardlink,pass,native + C O0 + C O3
+fixtures/r23a-lab-release.pzsdk content,pass,native + C O0 + C O3
+fixtures/r23a-lab-release.pzsdk size,pass,native + C O0 + C O3
+fixtures/r23a-lab-release.pzsdk mode,pass,native + C O0 + C O3
+fixtures/r23a-lab-release.pzsdk missing,pass,native + C O0 + C O3
+fixtures/r23a-lab-release.pzsdk symlink,pass,native + C O0 + C O3
+fixtures/r23a-lab-release.pzsdk hardlink,pass,native + C O0 + C O3
+licenses/CC-BY-4.0.txt content,pass,native + C O0 + C O3
+licenses/CC-BY-4.0.txt size,pass,native + C O0 + C O3
+licenses/CC-BY-4.0.txt mode,pass,native + C O0 + C O3
+licenses/CC-BY-4.0.txt missing,pass,native + C O0 + C O3
+licenses/CC-BY-4.0.txt symlink,pass,native + C O0 + C O3
+licenses/CC-BY-4.0.txt hardlink,pass,native + C O0 + C O3
+licenses/README.md content,pass,native + C O0 + C O3
+licenses/README.md size,pass,native + C O0 + C O3
+licenses/README.md mode,pass,native + C O0 + C O3
+licenses/README.md missing,pass,native + C O0 + C O3
+licenses/README.md symlink,pass,native + C O0 + C O3
+licenses/README.md hardlink,pass,native + C O0 + C O3
+manifest.json content,pass,native + C O0 + C O3
+manifest.json size,pass,native + C O0 + C O3
+manifest.json mode,pass,native + C O0 + C O3
+manifest.json missing,pass,native + C O0 + C O3
+manifest.json symlink,pass,native + C O0 + C O3
+manifest.json hardlink,pass,native + C O0 + C O3
+unlisted ,pass,native + C O0 + C O3
+bad directory mode bin,pass,native + C O0 + C O3
+unlisted bin,pass,native + C O0 + C O3
+bad directory mode docs,pass,native + C O0 + C O3
+unlisted docs,pass,native + C O0 + C O3
+bad directory mode fixtures,pass,native + C O0 + C O3
+unlisted fixtures,pass,native + C O0 + C O3
+bad directory mode licenses,pass,native + C O0 + C O3
+unlisted licenses,pass,native + C O0 + C O3
+bad directory mode docs/r23kd,pass,native + C O0 + C O3
+unlisted docs/r23kd,pass,native + C O0 + C O3
+bad directory mode docs/r23kj,pass,native + C O0 + C O3
+unlisted docs/r23kj,pass,native + C O0 + C O3
+bad directory mode docs/r23kl,pass,native + C O0 + C O3
+unlisted docs/r23kl,pass,native + C O0 + C O3
+bad directory mode docs/r23km,pass,native + C O0 + C O3
+unlisted docs/r23km,pass,native + C O0 + C O3
+bad directory mode docs/r23kn,pass,native + C O0 + C O3
+unlisted docs/r23kn,pass,native + C O0 + C O3
+bad directory mode docs/r23ko,pass,native + C O0 + C O3
+unlisted docs/r23ko,pass,native + C O0 + C O3
+occupied slot 0,pass,native + C O0 + C O3
+occupied slot 1,pass,native + C O0 + C O3
+occupied slot 2,pass,native + C O0 + C O3
+all slots exhausted,pass,native + C O0 + C O3
+final blocks retain exact,pass,native + C O0 + C O3
+final blocks retain partial,pass,native + C O0 + C O3
+final blocks retain unsafe,pass,native + C O0 + C O3
+unsafe other slot blocks retain,pass,native + C O0 + C O3
+existing stage blocks restore,pass,native + C O0 + C O3
+restore blocked bad-guard,pass,native + C O0 + C O3
+restore blocked final,pass,native + C O0 + C O3
+restore blocked unsafe,pass,native + C O0 + C O3
+restore blocked corrupt,pass,native + C O0 + C O3
+wrong parent mode,pass,native + C O0 + C O3
+non-directory fd,pass,native + C O0 + C O3
+parent lock busy,pass,native + C O0 + C O3
+ack failure leaves transfer observable,pass,recover-native
+ack failure leaves transfer observable,pass,recover-c-O0
+ack failure leaves transfer observable,pass,recover-c-O3
+KQ interrupted stage-created,pass,native + C O0 + C O3
+KQ restart after retention stage-created,pass,native + C O0 + C O3
+KQ interrupted file-1,pass,native + C O0 + C O3
+KQ restart after retention file-1,pass,native + C O0 + C O3
+KQ interrupted file-7,pass,native + C O0 + C O3
+KQ restart after retention file-7,pass,native + C O0 + C O3
+KQ interrupted files-complete,pass,native + C O0 + C O3
+KQ restart after retention files-complete,pass,native + C O0 + C O3
+KQ interrupted stage-synced,pass,native + C O0 + C O3
+KQ restart after retention stage-synced,pass,native + C O0 + C O3
+retain before-rename,pass,native probe
+retain after-rename,pass,native probe
+retain after-sync,pass,native probe
+retain fail-sync,pass,native probe
+retain late-collision,pass,native probe
+restore before-rename,pass,native probe
+restore after-rename,pass,native probe
+restore after-sync,pass,native probe
+restore fail-sync,pass,native probe
+restore late-collision,pass,native probe

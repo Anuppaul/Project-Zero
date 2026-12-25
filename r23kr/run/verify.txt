@@ -1,0 +1,127 @@
+PLAN.md: OK
+ABI.md: OK
+README.md: OK
+catalog.py: OK
+layout.py: OK
+recover-native: OK
+recover-native.hex: OK
+baseline.c: OK
+build_baseline.py: OK
+test.py: OK
+authority.py: OK
+bench.py: OK
+decode.py: OK
+verify.sh: OK
+run/cases.csv: OK
+run/benchmark.csv: OK
+run/benchmark-summary.txt: OK
+9100 5a052e9680d4179d5f174af3a63e6af89d03cad5fb4c17fd98ed395521958071
+224 case groups passed
+8 syscall authority/denial checks passed
+PLAN.md: OK
+README.md: OK
+ABI.md: OK
+catalog.py: OK
+layout.py: OK
+kit-install-native: OK
+kit-install-native.hex: OK
+baseline.c: OK
+build_baseline.py: OK
+test.py: OK
+authority.py: OK
+bench.py: OK
+verify.sh: OK
+run/cases.csv: OK
+26273 eca4c4e940a89d30e8b42e4a447d1efc40411164c9cdccafa5bb686899222baa
+423 case groups passed
+7 syscall authority/denial checks passed
+verify-kit: OK
+verify-kit.hex: OK
+layout.py: OK
+catalog.py: OK
+pack.py: OK
+baseline.c: OK
+build_baseline.py: OK
+test.py: OK
+authority.py: OK
+bench.py: OK
+verify.sh: OK
+KIT-README.md: OK
+inputs/LICENSE: OK
+inputs/NOTICE: OK
+dist/SHA256SUMS: OK
+dist/project-zero-sdk-lifecycle-lab-1.0.0-linux-x86_64.tar.gz: OK
+dist/release.json: OK
+run/cases.csv: OK
+run/benchmark.csv: OK
+6526 8984f6f067433a0fbe71ee2314a741f6745a1c39118c1e5453f400a62f619e97
+build OK 146441 455838925bbe7f7b96d13e8ac15a618f622cc38992ce284ec20db4e358542dbc
+verify OK 146441 455838925bbe7f7b96d13e8ac15a618f622cc38992ce284ec20db4e358542dbc
+171 versioned kit checks passed
+Native installed verifier seccomp: read-only file opens, stdout only; mkdir, writable open, rename denied.
+sdk-native: OK
+sdk-native.hex: OK
+layout.py: OK
+baseline.c: OK
+build_baseline.py: OK
+test.py: OK
+authority.py: OK
+bench.py: OK
+verify.sh: OK
+run/cases.csv: OK
+run/benchmark.csv: OK
+312559 650c73597db9823d964e6c5138ce5c96e5bb3c3730385341110e590314ae43e2
+127 unified lifecycle checks passed
+Seccomp: facade+inventory only read-only filesystem opens, sealed executable memfd; mkdir, writable open, rename denied.
+Injected memfd denial: fail closed with no namespace mutation or fallback.
+Injected seal denial: fail closed with no namespace mutation or fallback.
+Injected execveat denial: fail closed with no namespace mutation or fallback.
+Injected close-range denial: fail closed with no namespace mutation or fallback.
+restore-native: OK
+restore-native.hex: OK
+layout.py: OK
+baseline.c: OK
+build_baseline.py: OK
+test.py: OK
+authority.py: OK
+bench.py: OK
+verify.sh: OK
+run/cases.csv: OK
+run/benchmark.csv: OK
+187676 9231a60de7acd2197dfe257cd42af6510c5c862b986a631171ca6715e9b0ed85
+251 guarded restoration cases passed
+Seccomp allowlist: mkdir, writable open, overwrite rename and unlink denied; exact native no-replace restoration succeeded.
+Independent inspect seccomp: even no-replace rename and fsync denied, exact observation and unchanged snapshot.
+inventory-native: OK
+inventory-native.hex: OK
+layout.py: OK
+baseline.c: OK
+build_baseline.py: OK
+decode.py: OK
+test.py: OK
+readonly.py: OK
+bench.py: OK
+verify.sh: OK
+run/cases.csv: OK
+run/benchmark.csv: OK
+186612 3079ff279aa9f98150d71bda6629ac8d93c77bb378be6bdcdb22256ecd9afba5
+205 KM cases passed
+Seccomp allowlist: exact report, all filesystem mutation syscalls denied; openat read-only, write stdout only.
+quarantine-native: OK
+quarantine-native.hex: OK
+187164 8d158ed579a278621d7f8913b1d1e48254bc595653be3bc1b1f09349e9611bd1
+261 guarded quarantine cases passed
+Seccomp allowlist: mkdir, writable open, overwrite rename and unlink denied; exact native no-replace quarantine succeeded.
+inventory-native: OK
+inventory-native.hex: OK
+185076 1797016edf0802cdd53595d438b76119ddc22291b42e1d2eae69759c42451ce6
+362 native/C/C optimized parity cases passed
+Seccomp allowlist: exact report, all filesystem mutation syscalls denied; openat read-only, write stdout only.
+install-native: OK
+install-native.hex: OK
+79772 ab645295ac9189a99ae7dd6fe679ae9414a846b03b1b204a42af0b2b900f508f
+83 functional/interruption checks passed
+2368 signed mutation/refusal/recovery cases passed
+72 transaction/recovery assertions passed
+60 interruption/no-replace trials passed; production death and separate probe kills labeled
+32 lifecycle/consumer and explicit fsync error assertions passed

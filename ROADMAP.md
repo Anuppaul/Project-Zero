@@ -4,9 +4,15 @@
 
 Project Zero DBES (Direct Binary Engineering System) is the overall deliverable. Native SDK work is its developer-facing component kit, and Project Zero OS follows DBES production acceptance. Earlier framework terminology and existing milestone IDs remain historical evidence.
 
-## R23-K-R · Explicit interrupted kit installation residue inventory and recovery — next
+## R23-K-S · Native installation/recovery tool distribution and clean-host acceptance — next
 
-Investigate bounded retained-residue inventory, explicit recovery and evidence retention without implicit deletion or publication. Preserve KQ and KP frozen interfaces.
+Integrate the frozen KQ/KR tools into a separately versioned native deployment command distribution with documented recovery operations and clean-host end-to-end acceptance. Preserve frozen KP, KQ and KR; production signing and physical validation remain separate.
+
+## R23-K-R · Explicit interrupted kit installation residue inventory and recovery — lab verified
+
+[Report](research/R23-K-R.md) · [Reproduce](r23kr/)
+
+9,100-byte static native residue inventory and explicit identity-guarded retention/restoration: 5 fixed names, 3 retained slots, all 15 member hashes, exact/absent/unverified/unsafe observations, no-replace transfer, parent fsync, no deletion or publication. 224 KR case groups, 8 syscall checks, 4,433 prior checks (4,665 total). 360 matched launches; native/C -O0/-O3 sizes 9,100/18,880/18,816 B. Inventory native 12.135/9.051, C -O0 30.743/26.332, C -O3 11.211/9.339 ms; optimized C restore faster in both repeats. Physical and production gates open.
 
 ## R23-K-Q · Native lifecycle kit admission and private staged installation — lab verified
 

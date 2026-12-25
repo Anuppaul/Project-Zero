@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added [R23-K-R native interrupted kit installation recovery](research/R23-K-R.md). 9,100-byte static native residue inventory and explicit identity-guarded retention/restoration: 5 fixed names, 3 retained slots, all 15 member hashes, exact/absent/unverified/unsafe observations, no-replace transfer, parent fsync, no deletion or publication. 224 KR case groups, 8 syscall checks, 4,433 prior checks (4,665 total). 360 matched launches; native/C -O0/-O3 sizes 9,100/18,880/18,816 B. Inventory native 12.135/9.051, C -O0 30.743/26.332, C -O3 11.211/9.339 ms; optimized C restore faster in both repeats. Physical and production gates open.
+
 - Added [R23-K-Q native lifecycle kit installation](research/R23-K-Q.md). 26,273-byte static native exact-kit installer: pinned gzip and expanded hash before writes, exclusive private stage, independent sealed installed-kit verification including verifier bytes, synchronized explicit no-replace publication, read-only inspect. 423 KQ case groups, 7 syscall checks, 4,003 prior checks (4,433 total). 360 matched launches against C -O0/-O3; native/C sizes 26,273/31,224/31,216 B. Stage native 16.631/18.002, C -O0 18.792/22.750, C -O3 12.777/13.490 ms; optimized C stage faster, native publish faster in both observed repeats. No automatic promotion/deletion; physical and production gates open.
 
 - Named the overall system **Project Zero DBES (Direct Binary Engineering System)** and documented the [SDK and OS boundaries](DBES.md). Documentation-only change: frozen SDK package, existing milestone evidence, acceptance gates and next executable task unchanged.

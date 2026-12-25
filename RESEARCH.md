@@ -2,6 +2,12 @@
 
 The overall system is now named **Project Zero DBES (Direct Binary Engineering System)**. The native SDK is its developer-facing component kit; Project Zero OS is separately scoped. See [system boundaries](DBES.md). Historical experiment titles remain unchanged.
 
+## R23-K-R · Native interrupted kit installation recovery
+
+[Report](research/R23-K-R.md) · [Reproduce](r23kr/)
+
+9,100-byte static native residue inventory and explicit identity-guarded retention/restoration: 5 fixed names, 3 retained slots, all 15 member hashes, exact/absent/unverified/unsafe observations, no-replace transfer, parent fsync, no deletion or publication. 224 KR case groups, 8 syscall checks, 4,433 prior checks (4,665 total). 360 matched launches; native/C -O0/-O3 sizes 9,100/18,880/18,816 B. Inventory native 12.135/9.051, C -O0 30.743/26.332, C -O3 11.211/9.339 ms; optimized C restore faster in both repeats. Physical and production gates open.
+
 ## R23-K-Q · Native lifecycle kit staging and publication
 
 [Report](research/R23-K-Q.md) · [Reproduce](r23kq/)
