@@ -12,6 +12,10 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**[R23-K-N native generation-guarded quarantine restoration](research/R23-K-N.md) · [Reproduce](r23kn/)**
+
+187,676-byte static native restoration under current generation guard, independently validates entire KM-style namespace plus selected retained identity; no-replace transfer to original private stage, parent fsync before acknowledgement. Pair-local read-only inspect; no activation, deletion or automatic retry. 251 KN cases (249 three-way native/C-O0/C-O3, 2 native-only), 2 seccomp authority checks, 3,446 regressions (3,699 total). 360 matched launches; heavy workload native 3.712/3.772, C -O0 3.816/4.438, C -O3 4.153/4.206 ms; executable sizes 187,676/203,152/199,056 B. Physical durability and production gates remain open.
+
 **[R23-K-M native quarantine-aware reconciliation and inventory](research/R23-K-M.md) · [Reproduce](r23km/)**
 
 186,612-byte static native read-only quarantine-aware inventory, ABI v2 alongside unchanged KK v1. Exact retained catalog validation, original-stage/duplicate nonce/current/previous/receipt/future-generation/unknown-state flags; explicit missing and ambiguous evidence; no mutation or promotion. 205 KM cases (204 three-way native/C-O0/C-O3 + 1 v1 compatibility), 1 seccomp read-only check, 3,240 regressions (3,446 total). 360 matched launches; heavy workload native 3.758/4.280, C -O0 4.312/3.917, C -O3 3.749/4.277 ms; executable sizes 186,612/203,136/199,040 B. No universal speed or RSS claim. Production signing and physical durability remain open.

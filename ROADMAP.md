@@ -4,9 +4,15 @@
 
 Project Zero DBES (Direct Binary Engineering System) is the overall deliverable. Native SDK work is its developer-facing component kit, and Project Zero OS follows DBES production acceptance. Earlier framework terminology and existing milestone IDs remain historical evidence.
 
-## R23-K-N · Native explicit generation-guarded quarantine restoration — next
+## R23-K-O · Native unified SDK lifecycle command surface — next
 
-Investigate explicit restoration of a verified, nonconflicting retained stage to its original private stage basename under a current generation guard; integrate retained evidence, no-replace transfer and synchronization. No activation, deletion or automatic promotion. Production signing and physical durability remain separate.
+Integrate pinned verified install, status, rollback, inventory, quarantine and restoration operations behind one explicit native command surface with strict arguments, FD authority and independent parity tests. Preserve existing executable ABIs and separate mutation policies; no automatic deletion or promotion. Production signing and physical durability remain separate.
+
+## R23-K-N · Native explicit generation-guarded quarantine restoration — lab verified
+
+[Report](research/R23-K-N.md) · [Reproduce](r23kn/)
+
+187,676-byte static native restoration under current generation guard, independently validates entire KM-style namespace plus selected retained identity; no-replace transfer to original private stage, parent fsync before acknowledgement. Pair-local read-only inspect; no activation, deletion or automatic retry. 251 KN cases (249 three-way native/C-O0/C-O3, 2 native-only), 2 seccomp authority checks, 3,446 regressions (3,699 total). 360 matched launches; heavy workload native 3.712/3.772, C -O0 3.816/4.438, C -O3 4.153/4.206 ms; executable sizes 187,676/203,152/199,056 B. Physical durability and production gates remain open.
 
 ## R23-K-M · Native quarantine-aware reconciliation and inventory — lab verified
 

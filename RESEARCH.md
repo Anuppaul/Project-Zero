@@ -2,6 +2,12 @@
 
 The overall system is now named **Project Zero DBES (Direct Binary Engineering System)**. The native SDK is its developer-facing component kit; Project Zero OS is separately scoped. See [system boundaries](DBES.md). Historical experiment titles remain unchanged.
 
+## R23-K-N · Native explicit generation-guarded quarantine restoration
+
+[Report](research/R23-K-N.md) · [Reproduce](r23kn/)
+
+187,676-byte static native restoration under current generation guard, independently validates entire KM-style namespace plus selected retained identity; no-replace transfer to original private stage, parent fsync before acknowledgement. Pair-local read-only inspect; no activation, deletion or automatic retry. 251 KN cases (249 three-way native/C-O0/C-O3, 2 native-only), 2 seccomp authority checks, 3,446 regressions (3,699 total). 360 matched launches; heavy workload native 3.712/3.772, C -O0 3.816/4.438, C -O3 4.153/4.206 ms; executable sizes 187,676/203,152/199,056 B. Physical durability and production gates remain open.
+
 ## R23-K-M · Native quarantine-aware reconciliation and inventory
 
 [Report](research/R23-K-M.md) · [Reproduce](r23km/)
