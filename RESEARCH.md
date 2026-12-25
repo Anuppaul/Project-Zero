@@ -2,7 +2,11 @@
 
 The overall system is now named **Project Zero DBES (Direct Binary Engineering System)**. The native SDK is its developer-facing component kit; Project Zero OS is separately scoped. See [system boundaries](DBES.md). Historical experiment titles remain unchanged.
 
-**Main-goal priority:** [R24 direct binary AI authoring and independent application workflow](research/R24-PLAN.md). The R23 installer branch is frozen as verified lab infrastructure; further variants are not the default. Focus on native model-neutral authoring, genuinely new working applications, maintenance, client integration and production/OS gates.
+**Main-goal priority:** [DBES Core 100% acceptance roadmap](research/CORE-PLAN.md). Complete measurable Core gates R25-A–R25-G before expanding SDK, hosted AI integration or independent applications. R24-D GUI work is deferred, not completed; R23 installer variants remain frozen unless a concrete blocker requires them.
+
+**[R25-A native multi-component layout and relocation](research/R25-A.md) · [Reproduce](r25a/)**
+
+1,221-byte static native pz-link builds deterministic Linux x86-64 ELF from explicit opaque byte components, alignments and REL32/ABS64 relocation records (32 components, 256 relocations, 1 MiB ELF). Reused exact R23-A SHA-256 component with new caller and actual MCP save; three fixtures ran isolated. 735 case groups, 270 matched launches; C -O0/-O3 14,504 B, native 91.58% smaller and faster in measured medians. Single RX segment only; Core gate 1/7.
 
 **[R24-C independent persistent NoteVault](research/R24-C.md) · [Reproduce](r24c/)**
 

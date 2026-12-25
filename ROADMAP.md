@@ -4,9 +4,33 @@
 
 Project Zero DBES (Direct Binary Engineering System) is the overall deliverable. Native SDK work is its developer-facing component kit, and Project Zero OS follows DBES production acceptance. Earlier framework terminology and existing milestone IDs remain historical evidence.
 
-## R24-D · Independent practical GUI application — next
+## Priority reset — DBES Core first
 
-Use existing native components and the R24-B actual authoring protocol for a new practical GUI application, independent interaction tests and feature maintenance. Track physical Ubuntu and configured hosted AI client acceptance separately. Preserve production and eventual OS gates.
+[Core roadmap and measurable completion gates](research/CORE-PLAN.md). Core 100% means seven bounded Linux x86-64 gates verified; this does not mean universal program synthesis or production/OS acceptance. SDK and hosted AI integration follow Core, then independent application validation, production release and OS. The README's prior 80% is a historical engineering estimate, not a gate count.
+
+| Gate | Scope | Status |
+|---|---|---|
+| R25-A | Explicit multi-component layout/relocation | Lab verified |
+| R25-B | RX/R/RW/BSS generalized layout | Next |
+| R25-C | Native binary inspection and diagnostics | Pending |
+| R25-D | Digest-bound binary maintenance | Pending |
+| R25-E | Component catalog and native orchestration | Pending |
+| R25-F | Instruction-aware lossless representation | Pending |
+| R25-G | Integrated Core acceptance | Pending |
+
+## R25-A · Native multi-component layout and relocation — lab verified
+
+[Report](research/R25-A.md) · [Reproduce](r25a/)
+
+1,221-byte static native pz-link builds deterministic Linux x86-64 ELF from explicit opaque byte components, alignments and REL32/ABS64 relocation records (32 components, 256 relocations, 1 MiB ELF). Reused exact R23-A SHA-256 component with new caller and actual MCP save; three fixtures ran isolated. 735 case groups, 270 matched launches; C -O0/-O3 14,504 B, native 91.58% smaller and faster in measured medians. Single RX segment only; Core gate 1/7.
+
+## R25-B · Generalized native executable layout — next
+
+Separate RX/R/RW segments, BSS, entry and cross-segment relocation checks with deterministic ELF; independent differential tests and actual execution without RWX.
+
+## R24-D · Independent practical GUI application — deferred until Core completion
+
+Retain original scope: reusable native components and actual authoring protocol, GUI interaction and feature maintenance. Physical Ubuntu and hosted model gates remain separate.
 
 ## R24-C · Independent persistent NoteVault application — lab verified
 
