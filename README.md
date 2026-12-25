@@ -12,6 +12,10 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**[R23-K-W procfs-independent native lifecycle verification](research/R23-K-W.md) · [Reproduce](r23kw/)**
+
+22,915-byte static native lifecycle coordinator retains KD canonical state/lock/status/activate/recover/rollback policy, exact signed B/C tool checks, separately sealed KT held FD3 verification without cwd/procfs. Actual no-procfs/no-library chroot full lifecycle passes on genuine KV-created stages, KD activation refuses. 2,090 new milestone groups/assertions plus 5,237 separate replay assertions; prior 8,654 (10,744 cumulative excluding replay). 480 matched launches; KD/KW/C -O0/-O3 sizes 16,253/22,915/43,472/35,272 B. Replacement KD 3.106/3.482, KW 3.066/3.409, C -O0 3.840/3.951, C -O3 4.434/4.430 ms. Trusted namespace, KT second-name-open, downstream launch migration, upstream signature dependencies and production gates open.
+
 **[R23-K-V procfs-independent synchronized native staging](research/R23-K-V.md) · [Reproduce](r23kv/)**
 
 61,816-byte static native synchronized private-stage coordinator replaces KH with exact KU in the KI transaction protocol; frozen signed tools unchanged, compatible marker/lock/recovery, 33 files and eight child directories synchronized before no-replace transfer. Actual no-procfs chroot create/recover passes with inherited signature libraries; KI create refuses. 2,619 new case groups/assertions, 6,035 prior (8,654 total). 480 matched launches; KI/KV/C -O0/-O3 sizes 55,202/61,816/76,264/76,264 B. Healthy KI 13.576/13.641, KV 13.320/15.794, C -O0 13.987/13.645, C -O3 14.390/13.894 ms; mixed healthy speed. Trusted stable namespace, KT second-name-open, downstream procfs, signature dependencies and production gates remain.

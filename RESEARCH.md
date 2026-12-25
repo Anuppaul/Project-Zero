@@ -2,6 +2,12 @@
 
 The overall system is now named **Project Zero DBES (Direct Binary Engineering System)**. The native SDK is its developer-facing component kit; Project Zero OS is separately scoped. See [system boundaries](DBES.md). Historical experiment titles remain unchanged.
 
+## R23-K-W · Procfs-independent native lifecycle verification
+
+[Report](research/R23-K-W.md) · [Reproduce](r23kw/)
+
+22,915-byte static native lifecycle coordinator retains KD canonical state/lock/status/activate/recover/rollback policy, exact signed B/C tool checks, separately sealed KT held FD3 verification without cwd/procfs. Actual no-procfs/no-library chroot full lifecycle passes on genuine KV-created stages, KD activation refuses. 2,090 new milestone groups/assertions plus 5,237 separate replay assertions; prior 8,654 (10,744 cumulative excluding replay). 480 matched launches; KD/KW/C -O0/-O3 sizes 16,253/22,915/43,472/35,272 B. Replacement KD 3.106/3.482, KW 3.066/3.409, C -O0 3.840/3.951, C -O3 4.434/4.430 ms. Trusted namespace, KT second-name-open, downstream launch migration, upstream signature dependencies and production gates open.
+
 ## R23-K-V · Procfs-independent synchronized native stage
 
 [Report](research/R23-K-V.md) · [Reproduce](r23kv/)

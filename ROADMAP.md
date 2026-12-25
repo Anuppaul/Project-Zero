@@ -4,9 +4,15 @@
 
 Project Zero DBES (Direct Binary Engineering System) is the overall deliverable. Native SDK work is its developer-facing component kit, and Project Zero OS follows DBES production acceptance. Earlier framework terminology and existing milestone IDs remain historical evidence.
 
-## R23-K-W · Procfs-independent native lifecycle stage verification — next
+## R23-K-X · Procfs-independent native guarded signed install — next
 
-Isolate KD-derived lifecycle variant using FD-native verifier while retaining exact signed installed tools and canonical status/activate/recover/rollback rules; verify actual no-procfs chroot before KJ-derived install integration. Preserve frozen KD/KJ; signature dependency retirement separate.
+Integrate KV synchronized staging and KW lifecycle into KJ-derived guarded install; preserve journal protocol, two ACK boundaries, explicit recovery and generation checks. Actual no-procfs chroot with separately provisioned signature libraries. Preserve frozen KJ; downstream launch migration and signature dependency retirement separate.
+
+## R23-K-W · Procfs-independent native lifecycle stage verification — lab verified
+
+[Report](research/R23-K-W.md) · [Reproduce](r23kw/)
+
+22,915-byte static native lifecycle coordinator retains KD canonical state/lock/status/activate/recover/rollback policy, exact signed B/C tool checks, separately sealed KT held FD3 verification without cwd/procfs. Actual no-procfs/no-library chroot full lifecycle passes on genuine KV-created stages, KD activation refuses. 2,090 new milestone groups/assertions plus 5,237 separate replay assertions; prior 8,654 (10,744 cumulative excluding replay). 480 matched launches; KD/KW/C -O0/-O3 sizes 16,253/22,915/43,472/35,272 B. Replacement KD 3.106/3.482, KW 3.066/3.409, C -O0 3.840/3.951, C -O3 4.434/4.430 ms. Trusted namespace, KT second-name-open, downstream launch migration, upstream signature dependencies and production gates open.
 
 ## R23-K-V · Procfs-independent synchronized native staging — lab verified
 
