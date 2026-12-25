@@ -15,18 +15,24 @@ Project Zero DBES (Direct Binary Engineering System) is the overall deliverable.
 | R25-C | Native binary inspection and diagnostics | Lab verified |
 | R25-D | Digest-bound binary maintenance | Lab verified |
 | R25-E | Component catalog and native orchestration | Lab verified |
-| R25-F | Instruction-aware lossless representation | Next |
-| R25-G | Integrated Core acceptance | Pending |
+| R25-F | Instruction-aware lossless representation | Lab verified |
+| R25-G | Integrated Core acceptance | Next |
+
+## R25-F · Native instruction-aware lossless representation — lab verified
+
+[Report](research/R25-F.md) · [Reproduce](r25f/)
+
+3,586-byte static native pz-repr (PZIRP01) encodes/decodes exact bytes with 54 fixed instruction byte forms, literal and zero-run records, native SHA-256, 1 MiB expanded bound. 1,046 case groups including exact 4,194,352-byte wire, real native decoded authoring flow and isolated reviewed execution. Workflow representation 25,225→18,365 B; some inputs expand. No semantic instruction inference, hosted token claim or new C benchmark. Core gate 6/7.
+
+## R25-G · Integrated Core acceptance — next
+
+Versioned native tool set, new multi-component fixture with real repair, strict end-to-end refusal, deterministic builds, dependency inventory and isolated execution. No new comparative performance work until DBES functional acceptance.
 
 ## R25-E · Native component catalog and authoring orchestration — lab verified
 
 [Report](research/R25-E.md) · [Reproduce](r25e/)
 
 10,344-byte static native pz-flow (PZFLOW1) selects digest-pinned SHA-256 and write32 ABI v1 components, constructs explicit layout, and runs four exact embedded native tools via sealed memfd: linker, inspector, patcher and receiver. Actual two-component app upgrade/rollback and independent receiver output match in isolation. 950 case groups, 270 retained matched launches; native 44.65% smaller than optimized C, faster in two of six wall median cells. Core gate 5/7. Further C comparisons and optimization deferred until DBES functional acceptance.
-
-## R25-F · Instruction-aware lossless representation — next
-
-Bounded reversible representation and exact byte equivalence without opcode inference. Functional correctness first; defer C performance comparison and optimization until DBES functional acceptance.
 
 ## R25-D · Digest-bound native binary maintenance — lab verified
 

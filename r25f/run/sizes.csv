@@ -1,0 +1,21 @@
+workload,raw_bytes,represented_bytes
+empty,0,48
+all byte values,256,307
+zeros 65535,65535,51
+zeros 1048576,1048576,99
+literal length 1048576,1048576,1048675
+random max 1 MiB,1048576,1049253
+r24a/pz-decode,1526,1575
+r25a/pz-link,1221,1178
+r25b/pz-link2,1625,1466
+r25c/pz-inspect,1784,1806
+r25d/pz-patch,1925,1956
+r25e/pz-flow,10344,10003
+r25e/fixtures/original.elf,8192,1391
+r25e/fixtures/updated.elf,8192,1391
+r25e/fixtures/workflow.pzf,25225,18365
+r25d/fixtures/byteaudit-forward.pzp,1379,1325
+r25b/fixtures/all-segments.elf,12288,368
+r24b/app/byteaudit-v1,657,643
+r24b/app/byteaudit-v2,715,704
+SDK exact SHA-256 component,965,1034

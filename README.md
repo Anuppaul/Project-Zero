@@ -22,6 +22,10 @@ Two calculators, a three-tab editor and a task board run on Linux x86-64. The ap
 
 **Main-goal priority:** [DBES Core 100% acceptance roadmap](research/CORE-PLAN.md). Complete measurable Core gates R25-A–R25-G before expanding SDK, hosted AI integration or independent applications. R24-D GUI work is deferred, not completed; R23 installer variants remain frozen unless a concrete blocker requires them. Prioritize functional DBES acceptance; defer new C performance comparisons and optimization until that acceptance is complete.
 
+**[R25-F native instruction-aware lossless representation](research/R25-F.md) · [Reproduce](r25f/)**
+
+3,586-byte static native pz-repr (PZIRP01) encodes/decodes exact bytes with 54 fixed instruction byte forms, literal and zero-run records, native SHA-256, 1 MiB expanded bound. 1,046 case groups including exact 4,194,352-byte wire, real native decoded authoring flow and isolated reviewed execution. Workflow representation 25,225→18,365 B; some inputs expand. No semantic instruction inference, hosted token claim or new C benchmark. Core gate 6/7.
+
 **[R25-E native component catalog and authoring orchestration](research/R25-E.md) · [Reproduce](r25e/)**
 
 10,344-byte static native pz-flow (PZFLOW1) selects digest-pinned SHA-256 and write32 ABI v1 components, constructs explicit layout, and runs four exact embedded native tools via sealed memfd: linker, inspector, patcher and receiver. Actual two-component app upgrade/rollback and independent receiver output match in isolation. 950 case groups, 270 retained matched launches; native 44.65% smaller than optimized C, faster in two of six wall median cells. Core gate 5/7. Further C comparisons and optimization deferred until DBES functional acceptance.
