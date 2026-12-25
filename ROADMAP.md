@@ -42,7 +42,7 @@ Native NoteMirror (2,551 B ELF) uses R26-B read/write/pread through the unchange
 
 PZ-AUTHOR/1 exposes the unchanged native SDK/Core via a model-neutral direct CLI (standard library only) and actual MCP SDK 1.29.0 stdio extension preserving all three R24-B tools. Contract returns exact pinned catalog bytes and wire metadata; native build, strict inspect, explicit digest-bound patch/inverse and non-executable no-replace save verified. New ByteTally v1/v2 (685 B each) uses R26-B I/O; real CR/LF defect observed before repair, repaired against independent byte-count oracle. 101 case groups passed. Hosted provider and desktop compatibility remain unverified; no new C benchmark.
 
-**R24-D GUI, R28-A production-candidate distribution and R28-B native admission/deployment lab verified. Next: R28-C activation/rollback and authenticated release trust.** Hosted provider/desktop acceptance remains separately open pending actual client access.
+**R24-D GUI, R28-A distribution, R28-B native admission/deployment and R28-C authenticated activation lab verified. Next: R28-D production security/dependency and compatibility acceptance.** Hosted provider/desktop acceptance remains separately open pending actual client access.
 
 ## R25-G · Integrated Core acceptance — lab verified
 
@@ -104,9 +104,15 @@ Coherent Project Zero DBES 1.0.0-rc.1-lab x86-64 candidate: 119,996 B determinis
 
 Native admission/deployment and guarded recovery for the exact unchanged R28-A candidate: two static literal machine-code ELFs (76,724 B + 25,216 B), pinned compressed/expanded SHA-256, sealed native decoder, strict 89-file/28-directory verification, private FD3 stage/publish and identity-guarded retain/restore. 175 case groups passed, including all file mutations, actual SIGKILL and syscall-denial checks, and native-published Core/app execution in isolated chroot. Production signing, activation/rollback, physical/hosted/accessibility/durability remain open; no C benchmark.
 
-## R28-C · Candidate activation/rollback and authenticated trust — next
+## R28-C · Candidate activation/rollback and authenticated trust — lab verified
 
-Reuse compatible prior native lifecycle/trust mechanisms for the exact candidate. Lab trust is distinct from production authority; no production signing without independently trusted credentials.
+[Report](research/R28-C.md) · [Reproduce](r28c/)
+
+Native authenticated activation/rollback and sealed Core admission for the exact R28-A/R28-B candidate: 27,584 B static literal machine-code ELF; independent sealed lab HMAC authority, parent/target identity and next generation checks, atomic fsynced state, native active Core version/catalog/build/inspect, rollback to inactive even with missing/corrupt target. 421 case groups passed, including 240 record byte mutations, 89 installed-file mutations, actual SIGKILL/syscall refusals and sealed chroot execution; R28-B full replay matched. Symmetric lab trust only; public-key production signing, two-version rollback, external monotonic trust and physical/hosted/accessibility remain open. No C benchmark.
+
+## R28-D · Production security/dependency and compatibility acceptance — next
+
+Consolidate actual distribution and native lifecycle threat model, dependency/licensing audit and compatibility acceptance. Fix concrete release blockers. Production signing authority and physical/hosted/accessibility remain separately gated; no invented credentials or versions.
 
 ## R24-C · Independent persistent NoteVault application — lab verified
 

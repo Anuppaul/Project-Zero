@@ -1,0 +1,7 @@
+# R28-C frozen acceptance plan
+Parent c4be52cd2828d0d12ad0834efa6bb7a03095113c. Preserve R28-A archive and R28-B deployment. Implement single native authenticated activation state manager for the exact published RC1, reusing R28-B tree verifier and prior generation-guarded atomic pointer pattern.
+- Independent caller-provided 32-byte symmetric lab authority in sealed memfd; HMAC-SHA256 on exact versioned state/transition record incl. parent identity, generation, active flag, candidate/archive and root identity. Neither key nor production signing credentials in repo.
+- Native state/status, explicit activation and rollback to inactive (only one released version exists), no implicit execution or deletion of release.
+- Exact state/metadata and prior generation; no overwrite on invalid token, invalid previous state, wrong key, unsafe scratch, invalid target; rollback permitted when active content corrupt.
+- Exclusive private FD3 lock, safe bounded pending cleanup, fsync file, atomic rename, fsync directory. Actual process kills and syscall refusal, stale/replay and wrong-key/field/MAC tests, exact 89 file checks, independent HMAC oracle, native-published candidate verification.
+- Explicit symmetric trust limits: key holder can authenticate, no public-key production signing, external monotonic anchor or hostile namespace guarantee. Two-version rollback remains a later gate, not simulated. No C benchmark.

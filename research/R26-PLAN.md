@@ -43,6 +43,12 @@ Establish native release admission/verification of the coherent R28-A candidate 
 
 [R28-B result](R28-B.md). Native admission/deployment and guarded recovery for the exact unchanged R28-A candidate: two static literal machine-code ELFs (76,724 B + 25,216 B), pinned compressed/expanded SHA-256, sealed native decoder, strict 89-file/28-directory verification, private FD3 stage/publish and identity-guarded retain/restore. 175 case groups passed, including all file mutations, actual SIGKILL and syscall-denial checks, and native-published Core/app execution in isolated chroot. Production signing, activation/rollback, physical/hosted/accessibility/durability remain open; no C benchmark.
 
-## R28-C — next: candidate activation/rollback and authenticated release trust
+## R28-C — lab verified: candidate activation/rollback and authenticated release trust
 
 Reuse compatible prior native mechanisms for explicit activation/rollback and verifiable lab trust. Production signing authority, physical and hosted acceptance remain separate; C comparison follows functional acceptance.
+
+[R28-C result](R28-C.md). Native authenticated activation/rollback and sealed Core admission for the exact R28-A/R28-B candidate: 27,584 B static literal machine-code ELF; independent sealed lab HMAC authority, parent/target identity and next generation checks, atomic fsynced state, native active Core version/catalog/build/inspect, rollback to inactive even with missing/corrupt target. 421 case groups passed, including 240 record byte mutations, 89 installed-file mutations, actual SIGKILL/syscall refusals and sealed chroot execution; R28-B full replay matched. Symmetric lab trust only; public-key production signing, two-version rollback, external monotonic trust and physical/hosted/accessibility remain open. No C benchmark.
+
+## R28-D — next: production security/dependency and compatibility acceptance
+
+Consolidate actual candidate threat model, dependency/licensing audit and compatibility evidence; fix concrete blockers and inventory external signing/physical/hosted prerequisites. No new C comparison before functional acceptance.
