@@ -2,9 +2,15 @@
 
 [Research question](RESEARCH.md) · [Protocol](METHODOLOGY.md) · [Evidence](experiments/PZ-001.md)
 
-## R23-K-D · Consolidated native lifecycle CLI — next
+## R23-K-E · Native signed-stage archive decoding foundation — next
 
-Unify native activate/status/recover/rollback using shared canonical parser, pinned stage verifier, lock and atomic publication machinery; preserve frozen independent tools. Test full parity, refusals, crash/recovery, concurrency and J-C consumer integration; measure total binary/runtime footprint, timing and dependencies before selecting a consolidated candidate. External signed staging remains separate.
+Implement isolated native bounded gzip/DEFLATE decoding against frozen authenticated archive bytes, strict compressed/expanded budgets, checksum/length and malformed input checks, exact oracle output and resource evidence. No filesystem extraction/publication until separately verified. Preserve external R23-F staging and authenticated R23-E admission.
+
+## R23-K-D · Consolidated native lifecycle CLI — lab verified
+
+[Report](research/R23-K-D.md) · [Reproduce](r23kd/)
+
+16,253-byte consolidated static native lifecycle CLI replaces 45,681 B combined independent KA/KB/KC distribution (64.42% smaller); all three retained as frozen evidence. Exact KB parser, 7,942 B pinned tool references shared once, four operations with common atomic publisher. Two replay suites 5,237 assertions each plus 1,230 direct native parity/consumer assertions each and 38,558 isolated parser cases. 52 actual KD SIGKILL trials, 720 paired timed launches: mixed wall/CPU results, held-lock RSS 52 KiB both. Selected for footprint and parity, no speed, physical or production acceptance claim.
 
 ## R23-K-C · Native validated rollback — lab verified
 

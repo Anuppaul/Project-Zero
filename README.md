@@ -9,6 +9,10 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**[R23-K-D consolidated native lifecycle CLI](research/R23-K-D.md) · [Reproduce](r23kd/)**
+
+16,253-byte consolidated static native lifecycle CLI replaces 45,681 B combined independent KA/KB/KC distribution (64.42% smaller); all three retained as frozen evidence. Exact KB parser, 7,942 B pinned tool references shared once, four operations with common atomic publisher. Two replay suites 5,237 assertions each plus 1,230 direct native parity/consumer assertions each and 38,558 isolated parser cases. 52 actual KD SIGKILL trials, 720 paired timed launches: mixed wall/CPU results, held-lock RSS 52 KiB both. Selected for footprint and parity, no speed, physical or production acceptance claim.
+
 **[R23-K-C native validated rollback](research/R23-K-C.md) · [Reproduce](r23kc/)**
 
 15,405-byte static literal-byte rollback reuses exact KB parser and 7,942 B pinned tool references. Exclusive CAS, verified previous independent of corrupt/missing current, generation increment and previous clear, safe atomic publication. Two 2,460-assertion suites (4,920), 664 K-A and 2,111 K-B regressions, 38,558 parser cases, 30 independent consumer assertions. 20 real rollback SIGKILL trials. 360 timed launches: healthy G 49.620/48.138 vs KC 1.664/1.604 ms; missing current G 46.810/47.980 vs KC 1.547/1.705 ms. Held-lock manager RSS 13,576 vs 52 KiB. No physical or production acceptance.

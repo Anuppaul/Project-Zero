@@ -1,0 +1,12 @@
+# R23-K-D native lifecycle CLI (lab v1)
+All four operations share one static Linux x86-64 executable and the same directory lock and canonical state contract.
+```
+lifecycle-native PARENT activate EXPECTED STAGE_BASENAME
+lifecycle-native PARENT status
+lifecycle-native PARENT recover
+lifecycle-native PARENT rollback EXPECTED
+```
+Exact native argc/ASCII decimal rules from KA/KC. EXPECTED 0..2^63-2 for mutations. PARENT caller-owned mode 0700, relative or absolute with no symlink/magiclink path walk. stdin/out/err must be open. Stable private namespace and quiescent stages required.
+Status shared lock; other operations exclusive lock. Same absolute 10-second monotonic admission/verifier budget; no whole arbitrary-I/O or stdout deadline. Committed state canonical and metadata checked, directly reuse 604-byte pinned parser body. Empty status/recover returns canonical generation 0 without creating pointer. Status ignores pending, performs no explicit writes; recover validates current then removes only safe owned scratch, fsyncs parent even if absent. Activation verifies current (unless absent) and independently verifies candidate and ensures it differs from current; increments generation, retains old current as previous. Rollback requires non-null previous and matching generation; verifies previous only, allows missing/corrupt current, increments generation, clears previous.
+Both mutations share safe scratch cleanup, create exclusive pending, fchmod, write, fsync, close, renameat over pointer and parent fsync. No stage deletion, promotion of pending, implicit rollback or retry. Canonical exact stdout JSON+LF, exit 0 success, 1 refusal or uncertain acknowledgement; fixed diagnostics deliberately identify lifecycle rather than individual prior binary. No arbitrary argument echo. On failed acknowledgement or crash after rename, consult status and match generation/current before retry. Prior tools remain available.
+Same pinned frozen lab profile and sealed native tool verification, direct-child lifecycle and Linux kernel interfaces (openat2, memfd seals including F_SEAL_EXEC, pidfd, timerfd, close_range, execveat). No dynamic runtime shared library. Python is external layout/test/fixture tooling only; signed staging is not yet native. No authenticated monotonic state across whole trusted namespace restore, hostile same-UID namespace, physical power-cut or production acceptance.

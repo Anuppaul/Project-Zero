@@ -1,5 +1,11 @@
 # Research profile
 
+## R23-K-D · Consolidated native lifecycle CLI
+
+[Report](research/R23-K-D.md) · [Reproduce](r23kd/)
+
+16,253-byte consolidated static native lifecycle CLI replaces 45,681 B combined independent KA/KB/KC distribution (64.42% smaller); all three retained as frozen evidence. Exact KB parser, 7,942 B pinned tool references shared once, four operations with common atomic publisher. Two replay suites 5,237 assertions each plus 1,230 direct native parity/consumer assertions each and 38,558 isolated parser cases. 52 actual KD SIGKILL trials, 720 paired timed launches: mixed wall/CPU results, held-lock RSS 52 KiB both. Selected for footprint and parity, no speed, physical or production acceptance claim.
+
 ## R23-K-C · Native validated rollback
 
 [Report](research/R23-K-C.md) · [Reproduce](r23kc/)

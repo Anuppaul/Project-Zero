@@ -1,0 +1,5 @@
+# R23-K-D — Consolidated native lifecycle CLI
+[Report](../research/R23-K-D.md) · [CLI](ABI.md) · [Plan](PLAN.md)
+`lifecycle-native` provides activate/status/recover/rollback in one static direct-machine-byte Linux x86-64 executable. Reuses the exact canonical parser, pinned stage verification, admission and atomic publication machinery. No Python runtime or shared libraries for these operations.
+`layout.py` packs literal instruction bytes, relative offsets and ELF headers. Eight test-only SIGSTOP checkpoint executables exercise publication and recovery. `verify.sh` verifies hashes, executable and hex reproduction, and reruns frozen suites with the new binary at the operation boundary, plus independent native parity. `python3 bench.py` is external matched native-v-native comparison. Use a disposable private parent, pinned quiescent stages and specified kernel interfaces; external fixture tooling needs Python cryptography.
+Frozen independent KA/KB/KC tools remain unchanged. No physical power-loss or production acceptance.
