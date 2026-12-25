@@ -1,0 +1,357 @@
+case,implementation,result
+frozen catalog.pzc,independent fixture oracle,PASS
+frozen v10.pzs,independent fixture oracle,PASS
+frozen v10.elf,independent fixture oracle,PASS
+frozen v11.pzs,independent fixture oracle,PASS
+frozen v11.elf,independent fixture oracle,PASS
+frozen extended.pzc,independent fixture oracle,PASS
+frozen extended.pzs,independent fixture oracle,PASS
+frozen extended.elf,independent fixture oracle,PASS
+v10 build,native + independent SHA/layout oracle,PASS
+v11 build,native + independent SHA/layout oracle,PASS
+extended build,native + independent SHA/layout oracle,PASS
+new catalog under old trust pin,native + independent SHA/layout oracle,PASS
+incorrect trusted digest,native + independent SHA/layout oracle,PASS
+invalid pin syntax '',native + independent SHA/layout oracle,PASS
+invalid pin syntax 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa',native + independent SHA/layout oracle,PASS
+invalid pin syntax 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa',native + independent SHA/layout oracle,PASS
+invalid pin syntax 'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA',native + independent SHA/layout oracle,PASS
+invalid pin syntax 'gggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggggg',native + independent SHA/layout oracle,PASS
+invalid pin syntax '000000000000000000000000000000000000000000000000000000000000000G',native + independent SHA/layout oracle,PASS
+arity [],native,PASS
+"arity ['x', 'y']",native,PASS
+truncated request header 0,native + independent SHA/layout oracle,PASS
+truncated request header 1,native + independent SHA/layout oracle,PASS
+truncated request header 2,native + independent SHA/layout oracle,PASS
+truncated request header 3,native + independent SHA/layout oracle,PASS
+truncated request header 4,native + independent SHA/layout oracle,PASS
+truncated request header 5,native + independent SHA/layout oracle,PASS
+truncated request header 6,native + independent SHA/layout oracle,PASS
+truncated request header 7,native + independent SHA/layout oracle,PASS
+truncated request header 8,native + independent SHA/layout oracle,PASS
+truncated request header 9,native + independent SHA/layout oracle,PASS
+truncated request header 10,native + independent SHA/layout oracle,PASS
+truncated request header 11,native + independent SHA/layout oracle,PASS
+truncated request header 12,native + independent SHA/layout oracle,PASS
+truncated request header 13,native + independent SHA/layout oracle,PASS
+truncated request header 14,native + independent SHA/layout oracle,PASS
+truncated request header 15,native + independent SHA/layout oracle,PASS
+truncated request header 16,native + independent SHA/layout oracle,PASS
+truncated request header 17,native + independent SHA/layout oracle,PASS
+truncated request header 18,native + independent SHA/layout oracle,PASS
+truncated request header 19,native + independent SHA/layout oracle,PASS
+truncated request header 20,native + independent SHA/layout oracle,PASS
+truncated request header 21,native + independent SHA/layout oracle,PASS
+truncated request header 22,native + independent SHA/layout oracle,PASS
+truncated request header 23,native + independent SHA/layout oracle,PASS
+truncated request header 24,native + independent SHA/layout oracle,PASS
+truncated request header 25,native + independent SHA/layout oracle,PASS
+truncated request header 26,native + independent SHA/layout oracle,PASS
+truncated request header 27,native + independent SHA/layout oracle,PASS
+truncated request header 28,native + independent SHA/layout oracle,PASS
+truncated request header 29,native + independent SHA/layout oracle,PASS
+truncated request header 30,native + independent SHA/layout oracle,PASS
+truncated request header 31,native + independent SHA/layout oracle,PASS
+truncated request header 32,native + independent SHA/layout oracle,PASS
+truncated request header 33,native + independent SHA/layout oracle,PASS
+truncated request header 34,native + independent SHA/layout oracle,PASS
+truncated request header 35,native + independent SHA/layout oracle,PASS
+truncated request header 36,native + independent SHA/layout oracle,PASS
+truncated request header 37,native + independent SHA/layout oracle,PASS
+truncated request header 38,native + independent SHA/layout oracle,PASS
+truncated request header 39,native + independent SHA/layout oracle,PASS
+request field 8=0,native + independent SHA/layout oracle,PASS
+request field 8=2,native + independent SHA/layout oracle,PASS
+request field 8=4294967295,native + independent SHA/layout oracle,PASS
+request field 12=0,native + independent SHA/layout oracle,PASS
+request field 12=23,native + independent SHA/layout oracle,PASS
+request field 12=4294967295,native + independent SHA/layout oracle,PASS
+request field 16=0,native + independent SHA/layout oracle,PASS
+request field 16=33,native + independent SHA/layout oracle,PASS
+request field 16=4294967295,native + independent SHA/layout oracle,PASS
+request field 20=257,native + independent SHA/layout oracle,PASS
+request field 20=4294967295,native + independent SHA/layout oracle,PASS
+request field 32=1048577,native + independent SHA/layout oracle,PASS
+request field 32=4294967295,native + independent SHA/layout oracle,PASS
+request field 36=1,native + independent SHA/layout oracle,PASS
+request magic flip 0,native + independent SHA/layout oracle,PASS
+request magic flip 1,native + independent SHA/layout oracle,PASS
+request magic flip 2,native + independent SHA/layout oracle,PASS
+request magic flip 3,native + independent SHA/layout oracle,PASS
+request magic flip 4,native + independent SHA/layout oracle,PASS
+request magic flip 5,native + independent SHA/layout oracle,PASS
+request magic flip 6,native + independent SHA/layout oracle,PASS
+request magic flip 7,native + independent SHA/layout oracle,PASS
+catalog header byte flip 0,native + independent SHA/layout oracle,PASS
+catalog header byte flip 1,native + independent SHA/layout oracle,PASS
+catalog header byte flip 2,native + independent SHA/layout oracle,PASS
+catalog header byte flip 3,native + independent SHA/layout oracle,PASS
+catalog header byte flip 4,native + independent SHA/layout oracle,PASS
+catalog header byte flip 5,native + independent SHA/layout oracle,PASS
+catalog header byte flip 6,native + independent SHA/layout oracle,PASS
+catalog header byte flip 7,native + independent SHA/layout oracle,PASS
+catalog header byte flip 8,native + independent SHA/layout oracle,PASS
+catalog header byte flip 9,native + independent SHA/layout oracle,PASS
+catalog header byte flip 10,native + independent SHA/layout oracle,PASS
+catalog header byte flip 11,native + independent SHA/layout oracle,PASS
+catalog header byte flip 12,native + independent SHA/layout oracle,PASS
+catalog header byte flip 13,native + independent SHA/layout oracle,PASS
+catalog header byte flip 14,native + independent SHA/layout oracle,PASS
+catalog header byte flip 15,native + independent SHA/layout oracle,PASS
+catalog header byte flip 16,native + independent SHA/layout oracle,PASS
+catalog header byte flip 17,native + independent SHA/layout oracle,PASS
+catalog header byte flip 18,native + independent SHA/layout oracle,PASS
+catalog header byte flip 19,native + independent SHA/layout oracle,PASS
+catalog header byte flip 20,native + independent SHA/layout oracle,PASS
+catalog header byte flip 21,native + independent SHA/layout oracle,PASS
+catalog header byte flip 22,native + independent SHA/layout oracle,PASS
+catalog header byte flip 23,native + independent SHA/layout oracle,PASS
+catalog field 24=0,native + independent SHA/layout oracle,PASS
+catalog field 24=2,native + independent SHA/layout oracle,PASS
+catalog field 24=4294967295,native + independent SHA/layout oracle,PASS
+catalog field 28=0,native + independent SHA/layout oracle,PASS
+catalog field 32=0,native + independent SHA/layout oracle,PASS
+catalog field 32=1048577,native + independent SHA/layout oracle,PASS
+catalog field 32=4294967295,native + independent SHA/layout oracle,PASS
+catalog field 36=0,native + independent SHA/layout oracle,PASS
+catalog field 36=3,native + independent SHA/layout oracle,PASS
+catalog field 36=8192,native + independent SHA/layout oracle,PASS
+catalog field 40=2,native + independent SHA/layout oracle,PASS
+catalog field 40=4294967295,native + independent SHA/layout oracle,PASS
+catalog field 44=1,native + independent SHA/layout oracle,PASS
+catalog entry 0 digest byte 24,native + independent SHA/layout oracle,PASS
+catalog entry 0 digest byte 31,native + independent SHA/layout oracle,PASS
+catalog entry 0 digest byte 55,native + independent SHA/layout oracle,PASS
+catalog entry 1 digest byte 24,native + independent SHA/layout oracle,PASS
+catalog entry 1 digest byte 31,native + independent SHA/layout oracle,PASS
+catalog entry 1 digest byte 55,native + independent SHA/layout oracle,PASS
+catalog entry 2 digest byte 24,native + independent SHA/layout oracle,PASS
+catalog entry 2 digest byte 31,native + independent SHA/layout oracle,PASS
+catalog entry 2 digest byte 55,native + independent SHA/layout oracle,PASS
+catalog entry 3 digest byte 24,native + independent SHA/layout oracle,PASS
+catalog entry 3 digest byte 31,native + independent SHA/layout oracle,PASS
+catalog entry 3 digest byte 55,native + independent SHA/layout oracle,PASS
+catalog entry 4 digest byte 24,native + independent SHA/layout oracle,PASS
+catalog entry 4 digest byte 31,native + independent SHA/layout oracle,PASS
+catalog entry 4 digest byte 55,native + independent SHA/layout oracle,PASS
+duplicate catalog IDs,native + independent SHA/layout oracle,PASS
+catalog unused final data corrupted,native + independent SHA/layout oracle,PASS
+catalog outer pin refusal first,native + independent SHA/layout oracle,PASS
+selected request field 0=999,native + independent SHA/layout oracle,PASS
+selected request field 0=4294967295,native + independent SHA/layout oracle,PASS
+selected request field 4=0,native + independent SHA/layout oracle,PASS
+selected request field 4=2,native + independent SHA/layout oracle,PASS
+selected request field 4=4294967295,native + independent SHA/layout oracle,PASS
+selected request field 8=0,native + independent SHA/layout oracle,PASS
+selected request field 8=1,native + independent SHA/layout oracle,PASS
+selected request field 8=4294967295,native + independent SHA/layout oracle,PASS
+selected request field 12=0,native + independent SHA/layout oracle,PASS
+selected request field 12=1,native + independent SHA/layout oracle,PASS
+selected request field 12=4294967295,native + independent SHA/layout oracle,PASS
+selected request field 16=1,native + independent SHA/layout oracle,PASS
+selected request field 16=2,native + independent SHA/layout oracle,PASS
+selected request field 16=4096,native + independent SHA/layout oracle,PASS
+selected request field 20=1,native + independent SHA/layout oracle,PASS
+selected request field 20=2,native + independent SHA/layout oracle,PASS
+selected digest mismatch 0,native + independent SHA/layout oracle,PASS
+selected digest mismatch 1,native + independent SHA/layout oracle,PASS
+selected digest mismatch 2,native + independent SHA/layout oracle,PASS
+selected digest mismatch 3,native + independent SHA/layout oracle,PASS
+selected digest mismatch 4,native + independent SHA/layout oracle,PASS
+selected digest mismatch 5,native + independent SHA/layout oracle,PASS
+selected digest mismatch 6,native + independent SHA/layout oracle,PASS
+selected digest mismatch 7,native + independent SHA/layout oracle,PASS
+selected digest mismatch 8,native + independent SHA/layout oracle,PASS
+selected digest mismatch 9,native + independent SHA/layout oracle,PASS
+selected digest mismatch 10,native + independent SHA/layout oracle,PASS
+selected digest mismatch 11,native + independent SHA/layout oracle,PASS
+selected digest mismatch 12,native + independent SHA/layout oracle,PASS
+selected digest mismatch 13,native + independent SHA/layout oracle,PASS
+selected digest mismatch 14,native + independent SHA/layout oracle,PASS
+selected digest mismatch 15,native + independent SHA/layout oracle,PASS
+selected digest mismatch 16,native + independent SHA/layout oracle,PASS
+selected digest mismatch 17,native + independent SHA/layout oracle,PASS
+selected digest mismatch 18,native + independent SHA/layout oracle,PASS
+selected digest mismatch 19,native + independent SHA/layout oracle,PASS
+selected digest mismatch 20,native + independent SHA/layout oracle,PASS
+selected digest mismatch 21,native + independent SHA/layout oracle,PASS
+selected digest mismatch 22,native + independent SHA/layout oracle,PASS
+selected digest mismatch 23,native + independent SHA/layout oracle,PASS
+selected digest mismatch 24,native + independent SHA/layout oracle,PASS
+selected digest mismatch 25,native + independent SHA/layout oracle,PASS
+selected digest mismatch 26,native + independent SHA/layout oracle,PASS
+selected digest mismatch 27,native + independent SHA/layout oracle,PASS
+selected digest mismatch 28,native + independent SHA/layout oracle,PASS
+selected digest mismatch 29,native + independent SHA/layout oracle,PASS
+selected digest mismatch 30,native + independent SHA/layout oracle,PASS
+selected digest mismatch 31,native + independent SHA/layout oracle,PASS
+literal ABI mismatch,native + independent SHA/layout oracle,PASS
+literal digest mismatch 0,native + independent SHA/layout oracle,PASS
+literal digest mismatch 1,native + independent SHA/layout oracle,PASS
+literal digest mismatch 2,native + independent SHA/layout oracle,PASS
+literal digest mismatch 3,native + independent SHA/layout oracle,PASS
+literal digest mismatch 4,native + independent SHA/layout oracle,PASS
+literal digest mismatch 5,native + independent SHA/layout oracle,PASS
+literal digest mismatch 6,native + independent SHA/layout oracle,PASS
+literal digest mismatch 7,native + independent SHA/layout oracle,PASS
+literal digest mismatch 8,native + independent SHA/layout oracle,PASS
+literal digest mismatch 9,native + independent SHA/layout oracle,PASS
+literal digest mismatch 10,native + independent SHA/layout oracle,PASS
+literal digest mismatch 11,native + independent SHA/layout oracle,PASS
+literal digest mismatch 12,native + independent SHA/layout oracle,PASS
+literal digest mismatch 13,native + independent SHA/layout oracle,PASS
+literal digest mismatch 14,native + independent SHA/layout oracle,PASS
+literal digest mismatch 15,native + independent SHA/layout oracle,PASS
+literal digest mismatch 16,native + independent SHA/layout oracle,PASS
+literal digest mismatch 17,native + independent SHA/layout oracle,PASS
+literal digest mismatch 18,native + independent SHA/layout oracle,PASS
+literal digest mismatch 19,native + independent SHA/layout oracle,PASS
+literal digest mismatch 20,native + independent SHA/layout oracle,PASS
+literal digest mismatch 21,native + independent SHA/layout oracle,PASS
+literal digest mismatch 22,native + independent SHA/layout oracle,PASS
+literal digest mismatch 23,native + independent SHA/layout oracle,PASS
+literal digest mismatch 24,native + independent SHA/layout oracle,PASS
+literal digest mismatch 25,native + independent SHA/layout oracle,PASS
+literal digest mismatch 26,native + independent SHA/layout oracle,PASS
+literal digest mismatch 27,native + independent SHA/layout oracle,PASS
+literal digest mismatch 28,native + independent SHA/layout oracle,PASS
+literal digest mismatch 29,native + independent SHA/layout oracle,PASS
+literal digest mismatch 30,native + independent SHA/layout oracle,PASS
+literal digest mismatch 31,native + independent SHA/layout oracle,PASS
+literal byte corruption,native + independent SHA/layout oracle,PASS
+literal size too large,native + independent SHA/layout oracle,PASS
+literal trailing byte,native + independent SHA/layout oracle,PASS
+literal truncated,native + independent SHA/layout oracle,PASS
+bad entry component,native + independent SHA/layout oracle,PASS
+bad entry offset,native + independent SHA/layout oracle,PASS
+relocation field 0,native + independent SHA/layout oracle,PASS
+relocation field 4,native + independent SHA/layout oracle,PASS
+relocation field 8,native + independent SHA/layout oracle,PASS
+relocation field 12,native + independent SHA/layout oracle,PASS
+relocation field 16,native + independent SHA/layout oracle,PASS
+relocation field 20,native + independent SHA/layout oracle,PASS
+overlapping relocation,native + independent SHA/layout oracle,PASS
+"64 catalog entries 1MiB catalog wire 32 components 256 relocs 1MiB ELF, faulting entry not executed",native + independent SHA/layout oracle,PASS
+catalog wire exceeds pinned SHA input bound,native + independent SHA/layout oracle,PASS
+expanded payload over bound,native + independent SHA/layout oracle,PASS
+"exact maximum literal input, linker extent refusal",native + independent SHA/layout oracle,PASS
+wire capacity refusal,native + independent SHA/layout oracle,PASS
+random external catalog 0,native + independent SHA/layout oracle,PASS
+random external catalog 1,native + independent SHA/layout oracle,PASS
+random external catalog 2,native + independent SHA/layout oracle,PASS
+random external catalog 3,native + independent SHA/layout oracle,PASS
+random external catalog 4,native + independent SHA/layout oracle,PASS
+random external catalog 5,native + independent SHA/layout oracle,PASS
+random external catalog 6,native + independent SHA/layout oracle,PASS
+random external catalog 7,native + independent SHA/layout oracle,PASS
+random external catalog 8,native + independent SHA/layout oracle,PASS
+random external catalog 9,native + independent SHA/layout oracle,PASS
+random external catalog 10,native + independent SHA/layout oracle,PASS
+random external catalog 11,native + independent SHA/layout oracle,PASS
+random external catalog 12,native + independent SHA/layout oracle,PASS
+random external catalog 13,native + independent SHA/layout oracle,PASS
+random external catalog 14,native + independent SHA/layout oracle,PASS
+random external catalog 15,native + independent SHA/layout oracle,PASS
+random external catalog 16,native + independent SHA/layout oracle,PASS
+random external catalog 17,native + independent SHA/layout oracle,PASS
+random external catalog 18,native + independent SHA/layout oracle,PASS
+random external catalog 19,native + independent SHA/layout oracle,PASS
+random external catalog 20,native + independent SHA/layout oracle,PASS
+random external catalog 21,native + independent SHA/layout oracle,PASS
+random external catalog 22,native + independent SHA/layout oracle,PASS
+random external catalog 23,native + independent SHA/layout oracle,PASS
+random external catalog 24,native + independent SHA/layout oracle,PASS
+random external catalog 25,native + independent SHA/layout oracle,PASS
+random external catalog 26,native + independent SHA/layout oracle,PASS
+random external catalog 27,native + independent SHA/layout oracle,PASS
+random external catalog 28,native + independent SHA/layout oracle,PASS
+random external catalog 29,native + independent SHA/layout oracle,PASS
+random external catalog 30,native + independent SHA/layout oracle,PASS
+random external catalog 31,native + independent SHA/layout oracle,PASS
+random external catalog 32,native + independent SHA/layout oracle,PASS
+random external catalog 33,native + independent SHA/layout oracle,PASS
+random external catalog 34,native + independent SHA/layout oracle,PASS
+random external catalog 35,native + independent SHA/layout oracle,PASS
+random external catalog 36,native + independent SHA/layout oracle,PASS
+random external catalog 37,native + independent SHA/layout oracle,PASS
+random external catalog 38,native + independent SHA/layout oracle,PASS
+random external catalog 39,native + independent SHA/layout oracle,PASS
+max unsigned ID/ABI,native + independent SHA/layout oracle,PASS
+v10 isolated SDK build,native no-library/no-procfs,PASS
+v10 Core inspect,frozen native Core,PASS
+v10 Core representation,frozen native Core,PASS
+v10 resolver/SHA/writer export 1,isolated actual caller,PASS
+v10 resolver/SHA/writer export 2,isolated actual caller,PASS
+v10 resolver/SHA/writer export 3,isolated actual caller,PASS
+v10 resolver/SHA/writer export 4,isolated actual caller,PASS
+v10 resolver/SHA/writer export 5,isolated actual caller,PASS
+v10 invalid export 0/1,isolated actual caller,PASS
+v10 invalid export 6/1,isolated actual caller,PASS
+v10 invalid export 4294967295/1,isolated actual caller,PASS
+v10 invalid export 1/0,isolated actual caller,PASS
+v10 invalid export 1/2,isolated actual caller,PASS
+v10 invalid export 1/4294967295,isolated actual caller,PASS
+v10 invalid input 0,isolated actual caller,PASS
+v10 invalid input 7,isolated actual caller,PASS
+v10 invalid input 9,isolated actual caller,PASS
+v10 invalid input 100,isolated actual caller,PASS
+v11 isolated SDK build,native no-library/no-procfs,PASS
+v11 Core inspect,frozen native Core,PASS
+v11 Core representation,frozen native Core,PASS
+v11 resolver/SHA/writer export 1,isolated actual caller,PASS
+v11 resolver/SHA/writer export 2,isolated actual caller,PASS
+v11 resolver/SHA/writer export 3,isolated actual caller,PASS
+v11 resolver/SHA/writer export 4,isolated actual caller,PASS
+v11 resolver/SHA/writer export 5,isolated actual caller,PASS
+v11 invalid export 0/1,isolated actual caller,PASS
+v11 invalid export 6/1,isolated actual caller,PASS
+v11 invalid export 4294967295/1,isolated actual caller,PASS
+v11 invalid export 1/0,isolated actual caller,PASS
+v11 invalid export 1/2,isolated actual caller,PASS
+v11 invalid export 1/4294967295,isolated actual caller,PASS
+v11 invalid input 0,isolated actual caller,PASS
+v11 invalid input 7,isolated actual caller,PASS
+v11 invalid input 9,isolated actual caller,PASS
+v11 invalid input 100,isolated actual caller,PASS
+extended isolated SDK build,native no-library/no-procfs,PASS
+extended Core inspect,frozen native Core,PASS
+extended Core representation,frozen native Core,PASS
+external new add64 0,isolated actual caller,PASS
+external new add64 1,isolated actual caller,PASS
+external new add64 2,isolated actual caller,PASS
+external new add64 3,isolated actual caller,PASS
+external new add64 4,isolated actual caller,PASS
+external new add64 5,isolated actual caller,PASS
+external new add64 6,isolated actual caller,PASS
+external new add64 7,isolated actual caller,PASS
+external new add64 8,isolated actual caller,PASS
+external new add64 9,isolated actual caller,PASS
+external new add64 10,isolated actual caller,PASS
+external new add64 11,isolated actual caller,PASS
+external new add64 12,isolated actual caller,PASS
+external new add64 13,isolated actual caller,PASS
+external new add64 14,isolated actual caller,PASS
+external new add64 15,isolated actual caller,PASS
+external new add64 16,isolated actual caller,PASS
+external new add64 17,isolated actual caller,PASS
+external new add64 18,isolated actual caller,PASS
+external new add64 19,isolated actual caller,PASS
+external new add64 20,isolated actual caller,PASS
+external new add64 21,isolated actual caller,PASS
+external new add64 22,isolated actual caller,PASS
+external new add64 23,isolated actual caller,PASS
+external new add64 24,isolated actual caller,PASS
+external new add64 25,isolated actual caller,PASS
+external new add64 26,isolated actual caller,PASS
+external new add64 27,isolated actual caller,PASS
+external new add64 28,isolated actual caller,PASS
+external new add64 29,isolated actual caller,PASS
+add64 invalid 0,isolated actual caller,PASS
+add64 invalid 15,isolated actual caller,PASS
+add64 invalid 17,isolated actual caller,PASS
+frozen Core PZFLOW1 compatibility,native,PASS
+no SDK filesystem residue,native isolated,PASS
+read failure,native,PASS
+write failure,native,PASS
+closed standard fd,native,PASS
+fragmented SDK input,native,PASS

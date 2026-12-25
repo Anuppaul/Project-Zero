@@ -1,0 +1,301 @@
+{
+  "profile": "R23-A lab 1.0.0 plus exact R25-E write32",
+  "source_archive": "r23a/dist/project-zero-sdk-lab-1.0.0-linux-x86_64.tar.gz",
+  "target": "Linux x86-64 4 KiB pages/SysV",
+  "artifacts": [
+    {
+      "path": "bin/authority-handoff",
+      "size": 12472,
+      "sha256": "ac1bcb39c873cdd3d83f6e3a979c4db23d3e10936592e9082e4ce362ff1cf59a",
+      "kind": "standalone native ELF",
+      "dependencies": "system glibc loader/libc, libsodium.so.23, kernel ABI; authenticated lab scope",
+      "admission": "not raw callable catalog; preserve standalone ABI",
+      "profile_abi": "PZANCQ01/PZANCR01; PZE1 where applicable",
+      "profile_dependencies": [
+        "linux-x86_64",
+        "glibc-loader",
+        "libsodium.so.23",
+        "libc.so.6"
+      ],
+      "profile_source": "r22s6/authority-handoff"
+    },
+    {
+      "path": "bin/cache",
+      "size": 12464,
+      "sha256": "63ec5af1fc3b31664d0a9974d48fe33fd55fdb018663c510be252ad2def725c8",
+      "kind": "standalone native ELF",
+      "dependencies": "system glibc loader/libc, libsodium.so.23, kernel ABI; authenticated lab scope",
+      "admission": "not raw callable catalog; preserve standalone ABI",
+      "profile_abi": "PZANCQ01/PZANCR01; PZE1 where applicable",
+      "profile_dependencies": [
+        "linux-x86_64",
+        "glibc-loader",
+        "libsodium.so.23",
+        "libc.so.6"
+      ],
+      "profile_source": "r22r/cache"
+    },
+    {
+      "path": "bin/client",
+      "size": 8368,
+      "sha256": "dee22cab008a7161789e1c5772948e3ef2af9e5ae2c8d2bf1058d368dbc04610",
+      "kind": "standalone native ELF",
+      "dependencies": "system glibc loader/libc, libsodium.so.23, kernel ABI; authenticated lab scope",
+      "admission": "not raw callable catalog; preserve standalone ABI",
+      "profile_abi": "PZANCQ01/PZANCR01; PZE1 where applicable",
+      "profile_dependencies": [
+        "linux-x86_64",
+        "glibc-loader",
+        "libsodium.so.23",
+        "libc.so.6"
+      ],
+      "profile_source": "r22q/client"
+    },
+    {
+      "path": "bin/exchange",
+      "size": 12464,
+      "sha256": "9503bf2252dc71a50b5dc9a5a8a1da5dd5ebb5b58b308da513a86476db8026a3",
+      "kind": "standalone native ELF",
+      "dependencies": "system glibc loader/libc, libsodium.so.23, kernel ABI; authenticated lab scope",
+      "admission": "not raw callable catalog; preserve standalone ABI",
+      "profile_abi": "PZANCQ01/PZANCR01; PZE1 where applicable",
+      "profile_dependencies": [
+        "linux-x86_64",
+        "glibc-loader",
+        "libsodium.so.23",
+        "libc.so.6"
+      ],
+      "profile_source": "r22r2/exchange"
+    },
+    {
+      "path": "bin/local-exchange",
+      "size": 4131,
+      "sha256": "1b70e23ba20f8d53f5eeeac173689977ae8de7342f8276be6b418596816ba61c",
+      "kind": "standalone native ELF",
+      "dependencies": "Linux syscalls; storage SSE4.2 / network 4 KiB page and Unix stream",
+      "admission": "not raw callable catalog; preserve standalone ABI",
+      "profile_abi": "PZNETSDK 1.0/1.1 pinned; PZE1",
+      "profile_dependencies": [
+        "linux-x86_64",
+        "4KiB-pages"
+      ],
+      "profile_source": "r22j/exchange"
+    },
+    {
+      "path": "bin/ping",
+      "size": 12464,
+      "sha256": "5e23bbfbed1f87a79139bd5d97e252b880daf06bb92100e5029f7db0038528f8",
+      "kind": "standalone native ELF",
+      "dependencies": "system glibc loader/libc, libsodium.so.23, kernel ABI; authenticated lab scope",
+      "admission": "not raw callable catalog; preserve standalone ABI",
+      "profile_abi": "PZANCQ01/PZANCR01; PZE1 where applicable",
+      "profile_dependencies": [
+        "linux-x86_64",
+        "glibc-loader",
+        "libsodium.so.23",
+        "libc.so.6"
+      ],
+      "profile_source": "r22r2/ping"
+    },
+    {
+      "path": "bin/store-check",
+      "size": 1834,
+      "sha256": "ba8c08a6c33a4dbcc5d73134afc42dc29b3beb45969c937df01093545aa68e7e",
+      "kind": "standalone native ELF",
+      "dependencies": "Linux syscalls; storage SSE4.2 / network 4 KiB page and Unix stream",
+      "admission": "not raw callable catalog; preserve standalone ABI",
+      "profile_abi": "PZTV1",
+      "profile_dependencies": [
+        "linux-x86_64",
+        "SSE4.2"
+      ],
+      "profile_source": "r21c2/check"
+    },
+    {
+      "path": "bin/store-commit",
+      "size": 1834,
+      "sha256": "a4e6c1da0240b8b3f96510185121e49f11485dec1513d31e1fdc50bd68489da4",
+      "kind": "standalone native ELF",
+      "dependencies": "Linux syscalls; storage SSE4.2 / network 4 KiB page and Unix stream",
+      "admission": "not raw callable catalog; preserve standalone ABI",
+      "profile_abi": "PZTV1",
+      "profile_dependencies": [
+        "linux-x86_64",
+        "SSE4.2"
+      ],
+      "profile_source": "r21c2/commit"
+    },
+    {
+      "path": "bin/store-get",
+      "size": 1834,
+      "sha256": "10291948be286fb028a9ac6263199d72957810eef142e60cf6bc74f77954ee56",
+      "kind": "standalone native ELF",
+      "dependencies": "Linux syscalls; storage SSE4.2 / network 4 KiB page and Unix stream",
+      "admission": "not raw callable catalog; preserve standalone ABI",
+      "profile_abi": "PZTV1",
+      "profile_dependencies": [
+        "linux-x86_64",
+        "SSE4.2"
+      ],
+      "profile_source": "r21c2/get"
+    },
+    {
+      "path": "bin/store-recover",
+      "size": 1834,
+      "sha256": "8ad79fb8ff1fcfcadb2632734c9ed2b6113be5ae6e86deb90293e716ec692361",
+      "kind": "standalone native ELF",
+      "dependencies": "Linux syscalls; storage SSE4.2 / network 4 KiB page and Unix stream",
+      "admission": "not raw callable catalog; preserve standalone ABI",
+      "profile_abi": "PZTV1",
+      "profile_dependencies": [
+        "linux-x86_64",
+        "SSE4.2"
+      ],
+      "profile_source": "r21c2/recover"
+    },
+    {
+      "path": "bin/store-snapshot",
+      "size": 1834,
+      "sha256": "9a9cd168afb6774511a0e8edb8f73c77b6f53cecceb82fcd1e58281aef1bc55a",
+      "kind": "standalone native ELF",
+      "dependencies": "Linux syscalls; storage SSE4.2 / network 4 KiB page and Unix stream",
+      "admission": "not raw callable catalog; preserve standalone ABI",
+      "profile_abi": "PZTV1",
+      "profile_dependencies": [
+        "linux-x86_64",
+        "SSE4.2"
+      ],
+      "profile_source": "r21c2/snapshot"
+    },
+    {
+      "path": "lib/loader.bin",
+      "size": 2121,
+      "sha256": "335c9095eaf4de91793ce945f6c69dde9decab779fbd03e873972d4f0609d02e",
+      "kind": "SysV raw callable",
+      "dependencies": "trusted path, exact image pin, mmap/munmap and Linux VM contract",
+      "admission": "not admitted in this catalog; path/mapping lifecycle remains separate",
+      "profile_abi": "SysV/PZNETSDK ABI 1",
+      "profile_dependencies": [
+        "linux-x86_64",
+        "4KiB-pages"
+      ],
+      "profile_source": "r22j/loader.bin"
+    },
+    {
+      "path": "lib/network-sdk-v1.0.bin",
+      "size": 6335,
+      "sha256": "a6c3d2b09f394f52b06ba9b422c570506c627a3c4a6f06b2e84a8fb6da85d290",
+      "kind": "versioned network image",
+      "dependencies": "4 KiB page profile, documented export/VM contracts",
+      "admission": "admitted only as R read-only data, not executable exports",
+      "profile_abi": "SysV/PZNETSDK ABI 1",
+      "profile_dependencies": [
+        "linux-x86_64",
+        "4KiB-pages"
+      ],
+      "profile_source": "r22h/network-sdk.bin"
+    },
+    {
+      "path": "lib/network-sdk-v1.1.bin",
+      "size": 6335,
+      "sha256": "f05bb7c70dd09cab494415b4d87d36ff6ea9ff3ed3e68e3370de33ef5a862cd6",
+      "kind": "versioned network image",
+      "dependencies": "4 KiB page profile, documented export/VM contracts",
+      "admission": "admitted only as R read-only data, not executable exports",
+      "profile_abi": "SysV/PZNETSDK ABI 1",
+      "profile_dependencies": [
+        "linux-x86_64",
+        "4KiB-pages"
+      ],
+      "profile_source": "r22j/network-sdk-v1.1.bin"
+    },
+    {
+      "path": "lib/resolver.bin",
+      "size": 591,
+      "sha256": "cf5522427d99ffc22d1032fed745385b69951d32e5e65da3a01ff9b6cad5a76e",
+      "kind": "SysV raw callable",
+      "dependencies": "valid caller pointers, exact documented ABI; no shared libraries",
+      "admission": "admitted exact pinned bytes",
+      "profile_abi": "SysV/PZNETSDK ABI 1",
+      "profile_dependencies": [
+        "linux-x86_64",
+        "4KiB-pages"
+      ],
+      "profile_source": "r22j/resolver.bin"
+    },
+    {
+      "path": "lib/sha256.bin",
+      "size": 965,
+      "sha256": "e75ff9cb9dd3f8da829c9e31624561cd99e8bf40fc3018a8b50ea81a949af000",
+      "kind": "SysV raw callable",
+      "dependencies": "valid caller pointers, exact documented ABI; no shared libraries",
+      "admission": "admitted exact pinned bytes",
+      "profile_abi": "SysV/PZNETSDK ABI 1",
+      "profile_dependencies": [
+        "linux-x86_64",
+        "4KiB-pages"
+      ],
+      "profile_source": "r22i/sha256.bin"
+    }
+  ],
+  "initial_catalog": [
+    {
+      "id": 1,
+      "name": "sha256",
+      "abi_version": 1,
+      "size": 965,
+      "sha256": "e75ff9cb9dd3f8da829c9e31624561cd99e8bf40fc3018a8b50ea81a949af000",
+      "alignment": 64,
+      "section": "RX"
+    },
+    {
+      "id": 2,
+      "name": "write32",
+      "abi_version": 1,
+      "size": 48,
+      "sha256": "19e961146f1e71dbc13de2f83c9f35c4845c9692fcaa8fd03f606a4e8d78e11a",
+      "alignment": 16,
+      "section": "RX"
+    },
+    {
+      "id": 3,
+      "name": "resolver",
+      "abi_version": 1,
+      "size": 591,
+      "sha256": "cf5522427d99ffc22d1032fed745385b69951d32e5e65da3a01ff9b6cad5a76e",
+      "alignment": 16,
+      "section": "RX"
+    },
+    {
+      "id": 4,
+      "name": "network-sdk-v1.0-data",
+      "abi_version": 1,
+      "size": 6335,
+      "sha256": "a6c3d2b09f394f52b06ba9b422c570506c627a3c4a6f06b2e84a8fb6da85d290",
+      "alignment": 4096,
+      "section": "R"
+    },
+    {
+      "id": 5,
+      "name": "network-sdk-v1.1-data",
+      "abi_version": 1,
+      "size": 6335,
+      "sha256": "f05bb7c70dd09cab494415b4d87d36ff6ea9ff3ed3e68e3370de33ef5a862cd6",
+      "alignment": 4096,
+      "section": "R"
+    }
+  ],
+  "catalog_sha256": "f15162054c7418f592916ae4386881cceeaad1fd1c2e8b816d9ab51fb9d83c50",
+  "extension_fixture": {
+    "id": 77,
+    "name": "add64",
+    "abi_version": 1,
+    "abi": "u64 add64(u64,u64) modulo 2^64, SysV",
+    "size": 5,
+    "sha256": "d9cf89c572e9a193175b8735a341790208fabfe36d704868ed206cb6a85af1ba",
+    "alignment": 16,
+    "section": "RX"
+  },
+  "abi_reference": "r23a archive ABI.md and DEPENDENCIES.md; R25-E ABI.md",
+  "limitations": "Bounded independently trusted catalog pin; no signature or arbitrary caller safety. Raw loader and executable network exports not admitted by initial catalog."
+}

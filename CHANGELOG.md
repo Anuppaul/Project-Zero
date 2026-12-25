@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added [R26-A native SDK stable catalog handoff](research/R26-A.md). 7,037-byte static native pz-sdk accepts independently digest-pinned external PZCAT01/PZSDK01 catalog and requests, verifies target/ABI/size/alignment/class/digest, native link and strict inspect. All 16 R23-A artifacts inventoried; actual ExportQuery reuses R23-A resolver/SHA and writer for two SDK image versions. New add64 ID 77 selected without selector rebuild. 356 case groups including exact 64-entry/1 MiB catalog, 32 components/256 relocations/1 MiB ELF; isolated caller and unchanged Core compatibility. No new C benchmark; full SDK still open.
+
 - Added [R25-G integrated Core acceptance](research/R25-G.md). Core 1.0.0-lab: 27,264-byte self-contained native pz-core dispatches all seven frozen tools and integrates representation decode → native authoring flow. New StreamDigest CLI v1 empty-input defect repaired through native digest-bound patch and exact inverse; v2 verified 0..65,536 B. 182 integrated case groups, all eight native executables rebuilt byte-identical, no-library/no-procfs isolated acceptance. Core gate 7/7 (100% of bounded acceptance), not full DBES. No new C comparison or performance benchmark.
 
 - Added [R25-F native instruction-aware lossless representation](research/R25-F.md). 3,586-byte static native pz-repr (PZIRP01) encodes/decodes exact bytes with 54 fixed instruction byte forms, literal and zero-run records, native SHA-256, 1 MiB expanded bound. 1,046 case groups including exact 4,194,352-byte wire, real native decoded authoring flow and isolated reviewed execution. Workflow representation 25,225→18,365 B; some inputs expand. No semantic instruction inference, hosted token claim or new C benchmark. Core gate 6/7.

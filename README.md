@@ -20,7 +20,11 @@ Two calculators, a three-tab editor and a task board run on Linux x86-64. The ap
 
 **DBES Core: 100% of the seven frozen Linux x86-64 lab acceptance gates at R25-G.** Remaining percentages are unchanged historical engineering estimates at R24-C (25 December 2026), not acceptance-test completion percentages. This is not full DBES completion. The OS estimate reflects architecture research only; implementation has not started. See the [roadmap](ROADMAP.md) and [verified checkpoint](RESEARCH-STATE.md) for actual acceptance evidence.
 
-**Main-goal priority:** [DBES Core 100% acceptance roadmap](research/CORE-PLAN.md). All seven measurable Core gates R25-A–R25-G are lab verified. Next [R26-A SDK stable ABI/catalog handoff](research/R26-PLAN.md), then hosted AI integration and independent applications including deferred R24-D GUI; R23 installer variants remain frozen unless a concrete blocker requires them. Prioritize functional DBES acceptance; defer new C performance comparisons and optimization until that acceptance is complete.
+**Main-goal priority:** [DBES Core 100% acceptance roadmap](research/CORE-PLAN.md). All seven measurable Core gates R25-A–R25-G are lab verified. [R26-A SDK stable catalog handoff](research/R26-A.md) lab verified; next [R26-B SDK native service component contracts](research/R26-PLAN.md), then hosted AI integration and independent applications including deferred R24-D GUI; R23 installer variants remain frozen unless a concrete blocker requires them. Prioritize functional DBES acceptance; defer new C performance comparisons and optimization until that acceptance is complete.
+
+**[R26-A native SDK stable catalog handoff](research/R26-A.md) · [Reproduce](r26a/)**
+
+7,037-byte static native pz-sdk accepts independently digest-pinned external PZCAT01/PZSDK01 catalog and requests, verifies target/ABI/size/alignment/class/digest, native link and strict inspect. All 16 R23-A artifacts inventoried; actual ExportQuery reuses R23-A resolver/SHA and writer for two SDK image versions. New add64 ID 77 selected without selector rebuild. 356 case groups including exact 64-entry/1 MiB catalog, 32 components/256 relocations/1 MiB ELF; isolated caller and unchanged Core compatibility. No new C benchmark; full SDK still open.
 
 **[R25-G integrated Core acceptance — Core 1.0.0-lab](research/R25-G.md) · [Native toolset](r25g/)**
 
