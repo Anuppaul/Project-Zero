@@ -31,7 +31,7 @@ Assemble a coherent versioned DBES candidate with the exact accepted native Core
 
 [Result and limitations](R28-A.md). Coherent Project Zero DBES 1.0.0-rc.1-lab x86-64 candidate: 119,996 B deterministic USTAR/gzip archive, 89 files / 514,761 installed file bytes, 18 native ELF files totaling 85,058 B (separate from host/data/docs). Exact frozen Core/SDK, static store/local exchange/raw SDK, optional host adapters and independently reviewed apps with manifest mode/hash/provenance/license, upstream license texts, and strict external verifier. 175 case groups passed including clean extraction, actual native chroot builds/storage/network/apps, direct CLI/MCP and real authenticated Xorg GUI. Production signing/admission/activation, physical/hosted/accessibility/durability gates remain open. No C benchmark.
 
-## R28-B — next executable task: candidate release admission and security
+## R28-B — lab verified: candidate release admission and security
 Establish native release admission/verification of the coherent R28-A candidate with explicit independently trusted identity, provenance and bounded validation; validate controlled deployment/recovery authority using compatible earlier mechanisms. Prior R23-K-S deployer pins a different KP archive, so do not repurpose it without evidence. Preserve existing signed lifecycle, separate actual production signing authority and credentials from lab checks, and retain physical/hosted/accessibility blockers. Avoid unnecessary installer variants and defer C comparisons.
 
 ## Remaining high-level functional gates (refine against verified evidence)
@@ -40,3 +40,9 @@ Establish native release admission/verification of the coherent R28-A candidate 
 - Independent practical applications: bounded CLI/storage/network and R24-D GUI lab acceptance achieved; physical desktop/accessibility and production compatibility remain open. Verify features rather than artificial microbenchmarks.
 - Production DBES: dependency/licensing and threat-model audit, support/installation/status/rollback, accessibility and physical Ubuntu 26.04 evidence, signed release/reproducible acceptance. Hardware/credential blockers remain explicit.
 - After functional DBES acceptance, final fair C/optimized C performance comparison and necessary optimization, with regression verification. Then original binary-authored OS is a separate program as specified in GOAL.md.
+
+[R28-B result](R28-B.md). Native admission/deployment and guarded recovery for the exact unchanged R28-A candidate: two static literal machine-code ELFs (76,724 B + 25,216 B), pinned compressed/expanded SHA-256, sealed native decoder, strict 89-file/28-directory verification, private FD3 stage/publish and identity-guarded retain/restore. 175 case groups passed, including all file mutations, actual SIGKILL and syscall-denial checks, and native-published Core/app execution in isolated chroot. Production signing, activation/rollback, physical/hosted/accessibility/durability remain open; no C benchmark.
+
+## R28-C — next: candidate activation/rollback and authenticated release trust
+
+Reuse compatible prior native mechanisms for explicit activation/rollback and verifiable lab trust. Production signing authority, physical and hosted acceptance remain separate; C comparison follows functional acceptance.

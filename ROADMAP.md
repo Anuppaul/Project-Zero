@@ -42,7 +42,7 @@ Native NoteMirror (2,551 B ELF) uses R26-B read/write/pread through the unchange
 
 PZ-AUTHOR/1 exposes the unchanged native SDK/Core via a model-neutral direct CLI (standard library only) and actual MCP SDK 1.29.0 stdio extension preserving all three R24-B tools. Contract returns exact pinned catalog bytes and wire metadata; native build, strict inspect, explicit digest-bound patch/inverse and non-executable no-replace save verified. New ByteTally v1/v2 (685 B each) uses R26-B I/O; real CR/LF defect observed before repair, repaired against independent byte-count oracle. 101 case groups passed. Hosted provider and desktop compatibility remain unverified; no new C benchmark.
 
-**R24-D GUI and R28-A production-candidate distribution lab verified. Next: R28-B release admission/security.** Hosted provider/desktop acceptance remains separately open pending actual client access.
+**R24-D GUI, R28-A production-candidate distribution and R28-B native admission/deployment lab verified. Next: R28-C activation/rollback and authenticated release trust.** Hosted provider/desktop acceptance remains separately open pending actual client access.
 
 ## R25-G · Integrated Core acceptance — lab verified
 
@@ -98,9 +98,15 @@ Inventory Tally v2 (5,261 B static ELF, raw X11) reuses exact R26-B read_some/wr
 
 Coherent Project Zero DBES 1.0.0-rc.1-lab x86-64 candidate: 119,996 B deterministic USTAR/gzip archive, 89 files / 514,761 installed file bytes, 18 native ELF files totaling 85,058 B (separate from host/data/docs). Exact frozen Core/SDK, static store/local exchange/raw SDK, optional host adapters and independently reviewed apps with manifest mode/hash/provenance/license, upstream license texts, and strict external verifier. 175 case groups passed including clean extraction, actual native chroot builds/storage/network/apps, direct CLI/MCP and real authenticated Xorg GUI. Production signing/admission/activation, physical/hosted/accessibility/durability gates remain open. No C benchmark.
 
-## R28-B · DBES candidate release admission and security — next
+## R28-B · DBES candidate release admission and security — lab verified
 
-[Functional continuation plan](research/R26-PLAN.md). Establish native candidate verification/admission with explicit independently trusted identity and installation authority, controlled deployment/recovery using compatible prior mechanisms. No production-key or production certification claim without actual authority.
+[Report](research/R28-B.md) · [Reproduce](r28b/)
+
+Native admission/deployment and guarded recovery for the exact unchanged R28-A candidate: two static literal machine-code ELFs (76,724 B + 25,216 B), pinned compressed/expanded SHA-256, sealed native decoder, strict 89-file/28-directory verification, private FD3 stage/publish and identity-guarded retain/restore. 175 case groups passed, including all file mutations, actual SIGKILL and syscall-denial checks, and native-published Core/app execution in isolated chroot. Production signing, activation/rollback, physical/hosted/accessibility/durability remain open; no C benchmark.
+
+## R28-C · Candidate activation/rollback and authenticated trust — next
+
+Reuse compatible prior native lifecycle/trust mechanisms for the exact candidate. Lab trust is distinct from production authority; no production signing without independently trusted credentials.
 
 ## R24-C · Independent persistent NoteVault application — lab verified
 

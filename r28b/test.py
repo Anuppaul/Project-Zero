@@ -1,0 +1,174 @@
+"""External independent acceptance tests for exact native candidate lifecycle."""
+import csv,fcntl,os,pathlib,shutil,signal,stat,struct,subprocess as sp,sys,tempfile,time
+from catalog import *
+from deploy_layout import layout as deploy_layout
+from recovery_layout import layout as recovery_layout
+NATIVE=R/'dbes-recovery';INSTALL=R/'dbes-deploy'
+COMP,PLAIN,DIRS,FILES=bundle()
+def invoke(p,exe,args,data=b'',fd=None,stdout=sp.PIPE,pre=None):
+ own=fd is None;fd=os.open(p,os.O_RDONLY|os.O_DIRECTORY) if own else fd;dummy=None
+ try:
+  try:os.fstat(3)
+  except OSError:dummy=os.open('/dev/null',os.O_RDONLY);assert dummy==3
+  def setup():
+   os.dup2(fd,3,inheritable=True)
+   if pre:pre()
+  return sp.run([exe,*args],input=data,stdout=stdout,stderr=sp.PIPE,pass_fds=tuple({fd,3}),preexec_fn=setup,env={'PATH':''},timeout=35)
+ finally:
+  if own:os.close(fd)
+  if dummy is not None:os.close(dummy)
+def check(r,want):
+ assert (r.returncode,r.stdout,r.stderr)==(0 if want else 1,want,b''),(r,want)
+def snap(p):
+ result={}
+ for q in p.rglob('*'):
+  s=q.lstat();typ=stat.S_IFMT(s.st_mode)
+  result[str(q.relative_to(p))]=(s.st_mode,s.st_uid,s.st_ino,s.st_nlink,s.st_mtime_ns,q.read_bytes() if typ==stat.S_IFREG else os.readlink(q) if typ==stat.S_IFLNK else None)
+ return result
+def exact(p):
+ p.mkdir(mode=0o700)
+ for d in DIRS[1:]:(p/d).mkdir(mode=0o755)
+ for n,(off,size,mode,d) in FILES.items():q=p/n;q.write_bytes(PLAIN[off:off+size]);q.chmod(mode)
+def token(p):
+ s=p.lstat();return struct.pack('<QQ',s.st_dev,s.st_ino)
+def report(p,states):
+ assert len(states)==3
+ b=bytearray(MAGIC)
+ for n,st in zip(NAMES,states):
+  q=p/n
+  if not st:assert not q.exists() and not q.is_symlink();b.extend(bytes(32))
+  else:
+   s=q.lstat();b.extend(struct.pack('<IIQQII',st,0,s.st_dev,s.st_ino,s.st_mode,s.st_uid))
+ return bytes(b)
+import ctypes as C
+class Filter(C.Structure):_fields_=[('code',C.c_ushort),('jt',C.c_ubyte),('jf',C.c_ubyte),('k',C.c_uint32)]
+class Prog(C.Structure):_fields_=[('len',C.c_ushort),('filter',C.POINTER(Filter))]
+def install(deny=(),readonly=False):
+ LD,JEQ,JSET,RET=0x20,0x15,0x45,0x06;ALLOW,DENY=0x7fff0000,0x00050001
+ ins=[(LD,0,0,4),(JEQ,1,0,0xc000003e),(RET,0,0,DENY),(LD,0,0,0)]
+ if readonly:
+  deny=(*deny,74,83,84,87,82,258,263,264,316,85,86,88,265,266,76,77,90,91,268,322,319)
+  ins += [(JEQ,0,4,257),(LD,0,0,32),(JSET,0,1,0x400000|0x400|0x200|0x40|3),(RET,0,0,DENY),(RET,0,0,ALLOW)]
+ for n in deny:ins += [(JEQ,0,1,n),(RET,0,0,DENY)]
+ ins.append((RET,0,0,ALLOW));arr=(Filter*len(ins))(*(Filter(*i) for i in ins));p=Prog(len(ins),arr);libc=C.CDLL(None,use_errno=True)
+ if libc.prctl(38,1,0,0,0) or libc.prctl(22,2,C.byref(p),0,0):os._exit(77)
+cases=[]
+def case(name):cases.append((name,'PASS'))
+def inv(p,states):check(invoke(p,NATIVE,['inventory']),report(p,states))
+def cmd(p,c,data=b'',want=b'',exe=INSTALL):check(invoke(p,exe,[c],data),want)
+ADMIT=('ADMITTED '+CHASH+'\n').encode()
+STAGED=('STAGED '+STAGE+'\n').encode()
+PUBLISHED=('PUBLISHED '+DEST+'\n').encode()
+OBS_STAGE=('OBSERVED_STAGE '+STAGE+'\n').encode()
+OBS_DEST=('OBSERVED_PUBLISHED '+DEST+'\n').encode()
+def probe(p,kind,point,command,data):
+ e=p.parent/(kind+'-'+point);e.write_bytes((deploy_layout if kind=='deploy' else recovery_layout)(point));e.chmod(0o755)
+ fd=os.open(p,os.O_RDONLY|os.O_DIRECTORY)
+ assert fd==3
+ with tempfile.TemporaryFile() as inp:
+  inp.write(data);inp.seek(0)
+  child=sp.Popen([e,command],stdin=inp,stdout=sp.PIPE,stderr=sp.PIPE,pass_fds=(fd,),env={'PATH':''})
+  try:
+   deadline=time.monotonic()+15
+   while time.monotonic()<deadline:
+    pid,st=os.waitpid(child.pid,os.WUNTRACED|os.WNOHANG)
+    if pid:
+     assert os.WIFSTOPPED(st),(point,st);break
+    time.sleep(.005)
+   else:raise AssertionError('probe did not stop '+point)
+   cmd(p,'inspect');cmd(p,'inventory',exe=NATIVE)
+   child.kill();assert child.wait(timeout=5)==-signal.SIGKILL
+  finally:
+   if child.poll() is None:child.kill();child.wait()
+   child.stdout.close();child.stderr.close();os.close(fd)
+def main():
+ verifier=load('r28a/verify_release.py','verify_test')
+ filedata,ds,_=verifier.check_archive(COMP,CHASH)
+ with tempfile.TemporaryDirectory() as td:
+  base=pathlib.Path(td);p=base/'parent';p.mkdir(mode=0o700);s=p/STAGE;d=p/DEST;r=p/RETAINED
+  cmd(p,'inspect',want=b'EMPTY\n');inv(p,[0,0,0]);case('empty')
+  cmd(p,'admit',COMP,ADMIT);assert not list(p.iterdir());case('read-only-admission')
+  for name,b in [('empty',b''),('short',COMP[:-1]),('extra',COMP+b'x')]+[(f'flip-{i}',COMP[:i]+bytes([COMP[i]^1])+COMP[i+1:]) for i in (0,1,len(COMP)//2,len(COMP)-1)]:
+   for c in ('admit','stage'):
+    cmd(p,c,b);assert not list(p.iterdir());case(c+'-bad-'+name)
+  for c in ('publish','unknown','retain','restore'):
+   cmd(p,c,exe=NATIVE if c in ('retain','restore') else INSTALL);case('empty-refuse-'+c)
+  p.chmod(0o755);cmd(p,'stage',COMP);cmd(p,'inventory',exe=NATIVE);p.chmod(0o700);case('parent-mode')
+  fd=os.open(p,os.O_DIRECTORY);fcntl.flock(fd,fcntl.LOCK_EX|fcntl.LOCK_NB)
+  try:cmd(p,'stage',COMP);cmd(p,'inventory',exe=NATIVE);assert not list(p.iterdir())
+  finally:os.close(fd)
+  case('lock-contention')
+  cmd(p,'stage',COMP,STAGED);verifier.check_tree(s,filedata,ds);case('stage-exact-external')
+  cmd(p,'inspect',want=OBS_STAGE);inv(p,[1,0,0]);case('stage-native-exact')
+  cmd(p,'stage',COMP);cmd(p,'admit',COMP,ADMIT);case('stage-no-overwrite-admit-still-valid')
+  for n,(off,size,mode,digest) in FILES.items():
+   q=s/n;b=q.read_bytes()
+   if b:q.write_bytes(bytes([b[0]^1])+b[1:])
+   else:q.write_bytes(b'x')
+   cmd(p,'inspect');cmd(p,'publish');inv(p,[2,0,0]);assert not d.exists()
+   q.write_bytes(b);case('file-mutation-'+n)
+  for n in DIRS[1:]:
+   q=s/n;q.chmod(0o700);cmd(p,'inspect');cmd(p,'publish');inv(p,[2,0,0]);q.chmod(0o755);case('dir-mode-'+n)
+  q=s/next(iter(FILES));b=q.read_bytes();mode=stat.S_IMODE(q.stat().st_mode)
+  q.chmod(0o600);cmd(p,'publish');inv(p,[2,0,0]);q.chmod(mode);case('file-mode')
+  q.unlink();cmd(p,'publish');inv(p,[2,0,0]);q.write_bytes(b);q.chmod(mode);case('missing-file')
+  for typ in ('symlink','hardlink','fifo','directory'):
+   q.unlink();outside=base/'outside';outside.write_bytes(b);outside.chmod(mode)
+   if typ=='symlink':q.symlink_to(outside)
+   elif typ=='hardlink':os.link(outside,q)
+   elif typ=='fifo':os.mkfifo(q,mode)
+   else:q.mkdir()
+   cmd(p,'publish');inv(p,[2,0,0]);assert outside.read_bytes()==b
+   if typ=='directory':q.rmdir()
+   else:q.unlink()
+   q.write_bytes(b);q.chmod(mode);outside.unlink();case('bad-member-'+typ)
+  (s/'extra').write_text('foreign');cmd(p,'publish');inv(p,[2,0,0]);(s/'extra').unlink();case('extra-member')
+  tk=token(s);cmd(p,'retain',b'0'*16,exe=NATIVE);cmd(p,'retain',tk+b'x',exe=NATIVE);assert s.exists();case('invalid-guard')
+  cmd(p,'retain',tk,b'RETAINED\n',NATIVE);assert token(r)==tk;inv(p,[0,0,1]);case('retain-exact')
+  cmd(p,'restore',tk,b'RESTORED\n',NATIVE);assert token(s)==tk;inv(p,[1,0,0]);case('restore-exact')
+  d.mkdir(mode=0o700);cmd(p,'publish');cmd(p,'inspect');cmd(p,'retain',tk,exe=NATIVE);d.rmdir();case('final-collision')
+  cmd(p,'publish',want=PUBLISHED);assert token(d)==tk and not s.exists();verifier.check_tree(d,filedata,ds);cmd(p,'inspect',want=OBS_DEST);inv(p,[0,1,0]);case('publish-exact')
+  cmd(p,'publish');cmd(p,'stage',COMP);cmd(p,'retain',tk,exe=NATIVE);case('published-no-overwrite')
+  # Actual native execution from published bytes inside isolated root.
+  def iso(path,args,data=b''):
+   return sp.run(['unshare','-Urnpf','--kill-child','chroot',d,'/'+path,*args],input=data,capture_output=True,timeout=20)
+  result=iso('r25g/pz-core',['version']);assert result.returncode==0 and b'1.0.0-lab' in result.stdout;case('published-core-version-chroot')
+  result=iso('r25g/pz-core',['build'],(d/'r25g/fixtures/forward.pzir').read_bytes());assert result.returncode==0 and result.stdout==(d/'r25g/fixtures/streamdigest-v2.elf').read_bytes();case('published-core-build-chroot')
+  result=iso('r27a/fixtures/v2.elf',[],b'A\n\x00\rB\n');assert result.returncode==0 and result.stdout==struct.pack('<QQ',6,2);case('published-app-chroot')
+  verifier.check_tree(d,filedata,ds);case('published-after-run-exact')
+  shutil.rmtree(d)
+  for point in ('stage-created','file-1','files-complete','before-rename','after-rename'):
+   if 'rename' in point:cmd(p,'stage',COMP,STAGED)
+   probe(p,'deploy',point,'publish' if 'rename' in point else 'stage',b'' if 'rename' in point else COMP)
+   if point=='after-rename':inv(p,[0,1,0]);cmd(p,'inspect',want=OBS_DEST);shutil.rmtree(d)
+   else:
+    status=2 if point in ('stage-created','file-1') else 1
+    inv(p,[status,0,0]);tk=token(s);cmd(p,'retain',tk,b'RETAINED\n',NATIVE);inv(p,[0,0,status])
+    if status==1:cmd(p,'restore',tk,b'RESTORED\n',NATIVE);cmd(p,'publish',want=PUBLISHED);shutil.rmtree(d)
+    else:cmd(p,'restore',tk,exe=NATIVE);assert token(r)==tk;shutil.rmtree(r)
+   case('SIGKILL-'+point)
+  for point in ('before-rename','after-rename'):
+   cmd(p,'stage',COMP,STAGED);tk=token(s);probe(p,'recovery',point,'retain',tk)
+   if point=='before-rename':inv(p,[1,0,0]);cmd(p,'retain',tk,b'RETAINED\n',NATIVE)
+   else:inv(p,[0,0,1])
+   cmd(p,'restore',tk,b'RESTORED\n',NATIVE);shutil.rmtree(s);case('recovery-SIGKILL-'+point)
+  for point,cmdname,result in [('fail-file-sync','stage',[2,0,0]),('fail-stage-sync','stage',[1,0,0]),('fail-publish-sync','publish',[0,1,0])]:
+   e=base/point;e.write_bytes(deploy_layout(point));e.chmod(0o755)
+   if cmdname=='publish':cmd(p,'stage',COMP,STAGED)
+   cmd(p,cmdname,COMP if cmdname=='stage' else b'',exe=e);inv(p,result)
+   shutil.rmtree(s if result[0] else d);case(point)
+  cmd(p,'stage',COMP,STAGED);tk=token(s);before=snap(p)
+  check(invoke(p,NATIVE,['inventory'],pre=lambda:install(readonly=True)),report(p,[1,0,0]));assert snap(p)==before;case('inventory-read-only-syscall-filter')
+  check(invoke(p,INSTALL,['publish'],pre=lambda:install((316,))),b'');assert snap(p)==before;case('publish-rename-denied')
+  check(invoke(p,NATIVE,['retain'],tk,pre=lambda:install((316,))),b'');assert snap(p)==before;case('retain-rename-denied')
+  check(invoke(p,NATIVE,['inventory'],pre=lambda:install((17,))),report(p,[2,0,0]));assert snap(p)==before;case('inventory-read-denied')
+  check(invoke(p,NATIVE,['retain'],tk,pre=lambda:install((74,))),b'');assert token(r)==tk and not s.exists();case('retain-parent-sync-denied')
+  check(invoke(p,NATIVE,['restore'],tk,pre=lambda:install((17,))),b'');assert token(r)==tk and not s.exists();case('restore-read-denied')
+  cmd(p,'restore',tk,b'RESTORED\n',NATIVE);shutil.rmtree(s)
+  # Unsafe roots: refusal without following or mutating.
+  s.symlink_to(base);cmd(p,'inspect');inv(p,[3,0,0]);cmd(p,'retain',token(s),exe=NATIVE);assert s.is_symlink();s.unlink();case('unsafe-root')
+  assert not list(p.iterdir())
+ with (pathlib.Path(sys.argv[1]) if len(sys.argv)>1 else R/'run/cases.csv').open('w',newline='') as f:
+  w=csv.writer(f);w.writerow(['case','result']);w.writerows(cases)
+ print(f'{len(cases)} native lifecycle case groups passed')
+if __name__=='__main__':main()
