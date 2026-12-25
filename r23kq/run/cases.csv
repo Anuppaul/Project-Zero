@@ -1,0 +1,424 @@
+case,status,implementations
+empty inspect,pass,native + C O0 + C O3
+empty publish,pass,native + C O0 + C O3
+exact stage/publish/inspect under hostile umask,pass,kit-install-native
+exact stage/publish/inspect under hostile umask,pass,install-c-O0
+exact stage/publish/inspect under hostile umask,pass,install-c-O3
+argument [],pass,native + C O0 + C O3
+argument ['unknown'],pass,native + C O0 + C O3
+"argument ['stage', 'extra']",pass,native + C O0 + C O3
+"argument ['publish', 'extra']",pass,native + C O0 + C O3
+"argument ['inspect', 'extra']",pass,native + C O0 + C O3
+invalid archive 0,pass,native + C O0 + C O3
+invalid archive 1,pass,native + C O0 + C O3
+invalid archive 2,pass,native + C O0 + C O3
+invalid archive 3,pass,native + C O0 + C O3
+invalid archive 4,pass,native + C O0 + C O3
+invalid archive 5,pass,native + C O0 + C O3
+invalid archive 6,pass,native + C O0 + C O3
+archive mutation 0,pass,native + C O0 + C O3
+archive mutation 1,pass,native + C O0 + C O3
+archive mutation 9,pass,native + C O0 + C O3
+archive mutation 2112,pass,native + C O0 + C O3
+archive mutation 2264,pass,native + C O0 + C O3
+archive mutation 2513,pass,native + C O0 + C O3
+archive mutation 7369,pass,native + C O0 + C O3
+archive mutation 7826,pass,native + C O0 + C O3
+archive mutation 8154,pass,native + C O0 + C O3
+archive mutation 8939,pass,native + C O0 + C O3
+archive mutation 9947,pass,native + C O0 + C O3
+archive mutation 12605,pass,native + C O0 + C O3
+archive mutation 12811,pass,native + C O0 + C O3
+archive mutation 14272,pass,native + C O0 + C O3
+archive mutation 15064,pass,native + C O0 + C O3
+archive mutation 16184,pass,native + C O0 + C O3
+archive mutation 21817,pass,native + C O0 + C O3
+archive mutation 23862,pass,native + C O0 + C O3
+archive mutation 28126,pass,native + C O0 + C O3
+archive mutation 30337,pass,native + C O0 + C O3
+archive mutation 31270,pass,native + C O0 + C O3
+archive mutation 32613,pass,native + C O0 + C O3
+archive mutation 33015,pass,native + C O0 + C O3
+archive mutation 33931,pass,native + C O0 + C O3
+archive mutation 34875,pass,native + C O0 + C O3
+archive mutation 35698,pass,native + C O0 + C O3
+archive mutation 37049,pass,native + C O0 + C O3
+archive mutation 37901,pass,native + C O0 + C O3
+archive mutation 38361,pass,native + C O0 + C O3
+archive mutation 39276,pass,native + C O0 + C O3
+archive mutation 40009,pass,native + C O0 + C O3
+archive mutation 41032,pass,native + C O0 + C O3
+archive mutation 41537,pass,native + C O0 + C O3
+archive mutation 42313,pass,native + C O0 + C O3
+archive mutation 44453,pass,native + C O0 + C O3
+archive mutation 45759,pass,native + C O0 + C O3
+archive mutation 46584,pass,native + C O0 + C O3
+archive mutation 48224,pass,native + C O0 + C O3
+archive mutation 49429,pass,native + C O0 + C O3
+archive mutation 50715,pass,native + C O0 + C O3
+archive mutation 52769,pass,native + C O0 + C O3
+archive mutation 53941,pass,native + C O0 + C O3
+archive mutation 54113,pass,native + C O0 + C O3
+archive mutation 55373,pass,native + C O0 + C O3
+archive mutation 55794,pass,native + C O0 + C O3
+archive mutation 56257,pass,native + C O0 + C O3
+archive mutation 56261,pass,native + C O0 + C O3
+archive mutation 56313,pass,native + C O0 + C O3
+archive mutation 56865,pass,native + C O0 + C O3
+archive mutation 58640,pass,native + C O0 + C O3
+archive mutation 59387,pass,native + C O0 + C O3
+archive mutation 65173,pass,native + C O0 + C O3
+archive mutation 66274,pass,native + C O0 + C O3
+archive mutation 66679,pass,native + C O0 + C O3
+archive mutation 66862,pass,native + C O0 + C O3
+archive mutation 66960,pass,native + C O0 + C O3
+archive mutation 67801,pass,native + C O0 + C O3
+archive mutation 68381,pass,native + C O0 + C O3
+archive mutation 68860,pass,native + C O0 + C O3
+archive mutation 69683,pass,native + C O0 + C O3
+archive mutation 71572,pass,native + C O0 + C O3
+archive mutation 72523,pass,native + C O0 + C O3
+archive mutation 76472,pass,native + C O0 + C O3
+archive mutation 77023,pass,native + C O0 + C O3
+archive mutation 77034,pass,native + C O0 + C O3
+archive mutation 78336,pass,native + C O0 + C O3
+archive mutation 79076,pass,native + C O0 + C O3
+archive mutation 79826,pass,native + C O0 + C O3
+archive mutation 82115,pass,native + C O0 + C O3
+archive mutation 82338,pass,native + C O0 + C O3
+archive mutation 82416,pass,native + C O0 + C O3
+archive mutation 84880,pass,native + C O0 + C O3
+archive mutation 86444,pass,native + C O0 + C O3
+archive mutation 87346,pass,native + C O0 + C O3
+archive mutation 89048,pass,native + C O0 + C O3
+archive mutation 89260,pass,native + C O0 + C O3
+archive mutation 89616,pass,native + C O0 + C O3
+archive mutation 89846,pass,native + C O0 + C O3
+archive mutation 92230,pass,native + C O0 + C O3
+archive mutation 92702,pass,native + C O0 + C O3
+archive mutation 93002,pass,native + C O0 + C O3
+archive mutation 93871,pass,native + C O0 + C O3
+archive mutation 93987,pass,native + C O0 + C O3
+archive mutation 95210,pass,native + C O0 + C O3
+archive mutation 100415,pass,native + C O0 + C O3
+archive mutation 102313,pass,native + C O0 + C O3
+archive mutation 102779,pass,native + C O0 + C O3
+archive mutation 104551,pass,native + C O0 + C O3
+archive mutation 106482,pass,native + C O0 + C O3
+archive mutation 107006,pass,native + C O0 + C O3
+archive mutation 107721,pass,native + C O0 + C O3
+archive mutation 108302,pass,native + C O0 + C O3
+archive mutation 109465,pass,native + C O0 + C O3
+archive mutation 110283,pass,native + C O0 + C O3
+archive mutation 110356,pass,native + C O0 + C O3
+archive mutation 112318,pass,native + C O0 + C O3
+archive mutation 113617,pass,native + C O0 + C O3
+archive mutation 114514,pass,native + C O0 + C O3
+archive mutation 117406,pass,native + C O0 + C O3
+archive mutation 117519,pass,native + C O0 + C O3
+archive mutation 117761,pass,native + C O0 + C O3
+archive mutation 120142,pass,native + C O0 + C O3
+archive mutation 121343,pass,native + C O0 + C O3
+archive mutation 122130,pass,native + C O0 + C O3
+archive mutation 122479,pass,native + C O0 + C O3
+archive mutation 122915,pass,native + C O0 + C O3
+archive mutation 123912,pass,native + C O0 + C O3
+archive mutation 129006,pass,native + C O0 + C O3
+archive mutation 130149,pass,native + C O0 + C O3
+archive mutation 130332,pass,native + C O0 + C O3
+archive mutation 131143,pass,native + C O0 + C O3
+archive mutation 132034,pass,native + C O0 + C O3
+archive mutation 132447,pass,native + C O0 + C O3
+archive mutation 134261,pass,native + C O0 + C O3
+archive mutation 134349,pass,native + C O0 + C O3
+archive mutation 136343,pass,native + C O0 + C O3
+archive mutation 137533,pass,native + C O0 + C O3
+archive mutation 137944,pass,native + C O0 + C O3
+archive mutation 138839,pass,native + C O0 + C O3
+archive mutation 139535,pass,native + C O0 + C O3
+archive mutation 139778,pass,native + C O0 + C O3
+archive mutation 140338,pass,native + C O0 + C O3
+archive mutation 140951,pass,native + C O0 + C O3
+archive mutation 141083,pass,native + C O0 + C O3
+archive mutation 141317,pass,native + C O0 + C O3
+archive mutation 143689,pass,native + C O0 + C O3
+archive mutation 144132,pass,native + C O0 + C O3
+archive mutation 144151,pass,native + C O0 + C O3
+archive mutation 145087,pass,native + C O0 + C O3
+archive mutation 145156,pass,native + C O0 + C O3
+archive mutation 145211,pass,native + C O0 + C O3
+archive mutation 146440,pass,native + C O0 + C O3
+collision .pz-kq-stage-1.0.0 file,pass,native + C O0 + C O3
+inspect invalid .pz-kq-stage-1.0.0 file,pass,native + C O0 + C O3
+publish invalid .pz-kq-stage-1.0.0 file,pass,native + C O0 + C O3
+collision .pz-kq-stage-1.0.0 symlink,pass,native + C O0 + C O3
+inspect invalid .pz-kq-stage-1.0.0 symlink,pass,native + C O0 + C O3
+publish invalid .pz-kq-stage-1.0.0 symlink,pass,native + C O0 + C O3
+collision .pz-kq-stage-1.0.0 fifo,pass,native + C O0 + C O3
+inspect invalid .pz-kq-stage-1.0.0 fifo,pass,native + C O0 + C O3
+publish invalid .pz-kq-stage-1.0.0 fifo,pass,native + C O0 + C O3
+collision .pz-kq-stage-1.0.0 directory,pass,native + C O0 + C O3
+inspect invalid .pz-kq-stage-1.0.0 directory,pass,native + C O0 + C O3
+publish invalid .pz-kq-stage-1.0.0 directory,pass,native + C O0 + C O3
+collision project-zero-sdk-lifecycle-lab-1.0.0-linux-x86_64 file,pass,native + C O0 + C O3
+inspect invalid project-zero-sdk-lifecycle-lab-1.0.0-linux-x86_64 file,pass,native + C O0 + C O3
+publish invalid project-zero-sdk-lifecycle-lab-1.0.0-linux-x86_64 file,pass,native + C O0 + C O3
+collision project-zero-sdk-lifecycle-lab-1.0.0-linux-x86_64 symlink,pass,native + C O0 + C O3
+inspect invalid project-zero-sdk-lifecycle-lab-1.0.0-linux-x86_64 symlink,pass,native + C O0 + C O3
+publish invalid project-zero-sdk-lifecycle-lab-1.0.0-linux-x86_64 symlink,pass,native + C O0 + C O3
+collision project-zero-sdk-lifecycle-lab-1.0.0-linux-x86_64 fifo,pass,native + C O0 + C O3
+inspect invalid project-zero-sdk-lifecycle-lab-1.0.0-linux-x86_64 fifo,pass,native + C O0 + C O3
+publish invalid project-zero-sdk-lifecycle-lab-1.0.0-linux-x86_64 fifo,pass,native + C O0 + C O3
+collision project-zero-sdk-lifecycle-lab-1.0.0-linux-x86_64 directory,pass,native + C O0 + C O3
+inspect invalid project-zero-sdk-lifecycle-lab-1.0.0-linux-x86_64 directory,pass,native + C O0 + C O3
+publish invalid project-zero-sdk-lifecycle-lab-1.0.0-linux-x86_64 directory,pass,native + C O0 + C O3
+valid staged observation,pass,native + C O0 + C O3
+stage conflict,pass,native + C O0 + C O3
+publish conflict,pass,native + C O0 + C O3
+ambiguous inspection,pass,native + C O0 + C O3
+inspect LICENSE content,pass,native + C O0 + C O3
+publish LICENSE content,pass,native + C O0 + C O3
+inspect LICENSE length,pass,native + C O0 + C O3
+publish LICENSE length,pass,native + C O0 + C O3
+inspect LICENSE mode,pass,native + C O0 + C O3
+publish LICENSE mode,pass,native + C O0 + C O3
+inspect LICENSE missing,pass,native + C O0 + C O3
+publish LICENSE missing,pass,native + C O0 + C O3
+inspect LICENSE symlink,pass,native + C O0 + C O3
+publish LICENSE symlink,pass,native + C O0 + C O3
+inspect LICENSE hardlink,pass,native + C O0 + C O3
+publish LICENSE hardlink,pass,native + C O0 + C O3
+inspect NOTICE content,pass,native + C O0 + C O3
+publish NOTICE content,pass,native + C O0 + C O3
+inspect NOTICE length,pass,native + C O0 + C O3
+publish NOTICE length,pass,native + C O0 + C O3
+inspect NOTICE mode,pass,native + C O0 + C O3
+publish NOTICE mode,pass,native + C O0 + C O3
+inspect NOTICE missing,pass,native + C O0 + C O3
+publish NOTICE missing,pass,native + C O0 + C O3
+inspect NOTICE symlink,pass,native + C O0 + C O3
+publish NOTICE symlink,pass,native + C O0 + C O3
+inspect NOTICE hardlink,pass,native + C O0 + C O3
+publish NOTICE hardlink,pass,native + C O0 + C O3
+inspect README.md content,pass,native + C O0 + C O3
+publish README.md content,pass,native + C O0 + C O3
+inspect README.md length,pass,native + C O0 + C O3
+publish README.md length,pass,native + C O0 + C O3
+inspect README.md mode,pass,native + C O0 + C O3
+publish README.md mode,pass,native + C O0 + C O3
+inspect README.md missing,pass,native + C O0 + C O3
+publish README.md missing,pass,native + C O0 + C O3
+inspect README.md symlink,pass,native + C O0 + C O3
+publish README.md symlink,pass,native + C O0 + C O3
+inspect README.md hardlink,pass,native + C O0 + C O3
+publish README.md hardlink,pass,native + C O0 + C O3
+inspect bin/sdk-native content,pass,native + C O0 + C O3
+publish bin/sdk-native content,pass,native + C O0 + C O3
+inspect bin/sdk-native length,pass,native + C O0 + C O3
+publish bin/sdk-native length,pass,native + C O0 + C O3
+inspect bin/sdk-native mode,pass,native + C O0 + C O3
+publish bin/sdk-native mode,pass,native + C O0 + C O3
+inspect bin/sdk-native missing,pass,native + C O0 + C O3
+publish bin/sdk-native missing,pass,native + C O0 + C O3
+inspect bin/sdk-native symlink,pass,native + C O0 + C O3
+publish bin/sdk-native symlink,pass,native + C O0 + C O3
+inspect bin/sdk-native hardlink,pass,native + C O0 + C O3
+publish bin/sdk-native hardlink,pass,native + C O0 + C O3
+inspect bin/verify-kit content,pass,native + C O0 + C O3
+publish bin/verify-kit content,pass,native + C O0 + C O3
+inspect bin/verify-kit length,pass,native + C O0 + C O3
+publish bin/verify-kit length,pass,native + C O0 + C O3
+inspect bin/verify-kit mode,pass,native + C O0 + C O3
+publish bin/verify-kit mode,pass,native + C O0 + C O3
+inspect bin/verify-kit missing,pass,native + C O0 + C O3
+publish bin/verify-kit missing,pass,native + C O0 + C O3
+inspect bin/verify-kit symlink,pass,native + C O0 + C O3
+publish bin/verify-kit symlink,pass,native + C O0 + C O3
+inspect bin/verify-kit hardlink,pass,native + C O0 + C O3
+publish bin/verify-kit hardlink,pass,native + C O0 + C O3
+inspect docs/r23kd/ABI.md content,pass,native + C O0 + C O3
+publish docs/r23kd/ABI.md content,pass,native + C O0 + C O3
+inspect docs/r23kd/ABI.md length,pass,native + C O0 + C O3
+publish docs/r23kd/ABI.md length,pass,native + C O0 + C O3
+inspect docs/r23kd/ABI.md mode,pass,native + C O0 + C O3
+publish docs/r23kd/ABI.md mode,pass,native + C O0 + C O3
+inspect docs/r23kd/ABI.md missing,pass,native + C O0 + C O3
+publish docs/r23kd/ABI.md missing,pass,native + C O0 + C O3
+inspect docs/r23kd/ABI.md symlink,pass,native + C O0 + C O3
+publish docs/r23kd/ABI.md symlink,pass,native + C O0 + C O3
+inspect docs/r23kd/ABI.md hardlink,pass,native + C O0 + C O3
+publish docs/r23kd/ABI.md hardlink,pass,native + C O0 + C O3
+inspect docs/r23kj/ABI.md content,pass,native + C O0 + C O3
+publish docs/r23kj/ABI.md content,pass,native + C O0 + C O3
+inspect docs/r23kj/ABI.md length,pass,native + C O0 + C O3
+publish docs/r23kj/ABI.md length,pass,native + C O0 + C O3
+inspect docs/r23kj/ABI.md mode,pass,native + C O0 + C O3
+publish docs/r23kj/ABI.md mode,pass,native + C O0 + C O3
+inspect docs/r23kj/ABI.md missing,pass,native + C O0 + C O3
+publish docs/r23kj/ABI.md missing,pass,native + C O0 + C O3
+inspect docs/r23kj/ABI.md symlink,pass,native + C O0 + C O3
+publish docs/r23kj/ABI.md symlink,pass,native + C O0 + C O3
+inspect docs/r23kj/ABI.md hardlink,pass,native + C O0 + C O3
+publish docs/r23kj/ABI.md hardlink,pass,native + C O0 + C O3
+inspect docs/r23kl/ABI.md content,pass,native + C O0 + C O3
+publish docs/r23kl/ABI.md content,pass,native + C O0 + C O3
+inspect docs/r23kl/ABI.md length,pass,native + C O0 + C O3
+publish docs/r23kl/ABI.md length,pass,native + C O0 + C O3
+inspect docs/r23kl/ABI.md mode,pass,native + C O0 + C O3
+publish docs/r23kl/ABI.md mode,pass,native + C O0 + C O3
+inspect docs/r23kl/ABI.md missing,pass,native + C O0 + C O3
+publish docs/r23kl/ABI.md missing,pass,native + C O0 + C O3
+inspect docs/r23kl/ABI.md symlink,pass,native + C O0 + C O3
+publish docs/r23kl/ABI.md symlink,pass,native + C O0 + C O3
+inspect docs/r23kl/ABI.md hardlink,pass,native + C O0 + C O3
+publish docs/r23kl/ABI.md hardlink,pass,native + C O0 + C O3
+inspect docs/r23km/ABI.md content,pass,native + C O0 + C O3
+publish docs/r23km/ABI.md content,pass,native + C O0 + C O3
+inspect docs/r23km/ABI.md length,pass,native + C O0 + C O3
+publish docs/r23km/ABI.md length,pass,native + C O0 + C O3
+inspect docs/r23km/ABI.md mode,pass,native + C O0 + C O3
+publish docs/r23km/ABI.md mode,pass,native + C O0 + C O3
+inspect docs/r23km/ABI.md missing,pass,native + C O0 + C O3
+publish docs/r23km/ABI.md missing,pass,native + C O0 + C O3
+inspect docs/r23km/ABI.md symlink,pass,native + C O0 + C O3
+publish docs/r23km/ABI.md symlink,pass,native + C O0 + C O3
+inspect docs/r23km/ABI.md hardlink,pass,native + C O0 + C O3
+publish docs/r23km/ABI.md hardlink,pass,native + C O0 + C O3
+inspect docs/r23kn/ABI.md content,pass,native + C O0 + C O3
+publish docs/r23kn/ABI.md content,pass,native + C O0 + C O3
+inspect docs/r23kn/ABI.md length,pass,native + C O0 + C O3
+publish docs/r23kn/ABI.md length,pass,native + C O0 + C O3
+inspect docs/r23kn/ABI.md mode,pass,native + C O0 + C O3
+publish docs/r23kn/ABI.md mode,pass,native + C O0 + C O3
+inspect docs/r23kn/ABI.md missing,pass,native + C O0 + C O3
+publish docs/r23kn/ABI.md missing,pass,native + C O0 + C O3
+inspect docs/r23kn/ABI.md symlink,pass,native + C O0 + C O3
+publish docs/r23kn/ABI.md symlink,pass,native + C O0 + C O3
+inspect docs/r23kn/ABI.md hardlink,pass,native + C O0 + C O3
+publish docs/r23kn/ABI.md hardlink,pass,native + C O0 + C O3
+inspect docs/r23ko/ABI.md content,pass,native + C O0 + C O3
+publish docs/r23ko/ABI.md content,pass,native + C O0 + C O3
+inspect docs/r23ko/ABI.md length,pass,native + C O0 + C O3
+publish docs/r23ko/ABI.md length,pass,native + C O0 + C O3
+inspect docs/r23ko/ABI.md mode,pass,native + C O0 + C O3
+publish docs/r23ko/ABI.md mode,pass,native + C O0 + C O3
+inspect docs/r23ko/ABI.md missing,pass,native + C O0 + C O3
+publish docs/r23ko/ABI.md missing,pass,native + C O0 + C O3
+inspect docs/r23ko/ABI.md symlink,pass,native + C O0 + C O3
+publish docs/r23ko/ABI.md symlink,pass,native + C O0 + C O3
+inspect docs/r23ko/ABI.md hardlink,pass,native + C O0 + C O3
+publish docs/r23ko/ABI.md hardlink,pass,native + C O0 + C O3
+inspect fixtures/r23a-lab-release.pzsdk content,pass,native + C O0 + C O3
+publish fixtures/r23a-lab-release.pzsdk content,pass,native + C O0 + C O3
+inspect fixtures/r23a-lab-release.pzsdk length,pass,native + C O0 + C O3
+publish fixtures/r23a-lab-release.pzsdk length,pass,native + C O0 + C O3
+inspect fixtures/r23a-lab-release.pzsdk mode,pass,native + C O0 + C O3
+publish fixtures/r23a-lab-release.pzsdk mode,pass,native + C O0 + C O3
+inspect fixtures/r23a-lab-release.pzsdk missing,pass,native + C O0 + C O3
+publish fixtures/r23a-lab-release.pzsdk missing,pass,native + C O0 + C O3
+inspect fixtures/r23a-lab-release.pzsdk symlink,pass,native + C O0 + C O3
+publish fixtures/r23a-lab-release.pzsdk symlink,pass,native + C O0 + C O3
+inspect fixtures/r23a-lab-release.pzsdk hardlink,pass,native + C O0 + C O3
+publish fixtures/r23a-lab-release.pzsdk hardlink,pass,native + C O0 + C O3
+inspect licenses/CC-BY-4.0.txt content,pass,native + C O0 + C O3
+publish licenses/CC-BY-4.0.txt content,pass,native + C O0 + C O3
+inspect licenses/CC-BY-4.0.txt length,pass,native + C O0 + C O3
+publish licenses/CC-BY-4.0.txt length,pass,native + C O0 + C O3
+inspect licenses/CC-BY-4.0.txt mode,pass,native + C O0 + C O3
+publish licenses/CC-BY-4.0.txt mode,pass,native + C O0 + C O3
+inspect licenses/CC-BY-4.0.txt missing,pass,native + C O0 + C O3
+publish licenses/CC-BY-4.0.txt missing,pass,native + C O0 + C O3
+inspect licenses/CC-BY-4.0.txt symlink,pass,native + C O0 + C O3
+publish licenses/CC-BY-4.0.txt symlink,pass,native + C O0 + C O3
+inspect licenses/CC-BY-4.0.txt hardlink,pass,native + C O0 + C O3
+publish licenses/CC-BY-4.0.txt hardlink,pass,native + C O0 + C O3
+inspect licenses/README.md content,pass,native + C O0 + C O3
+publish licenses/README.md content,pass,native + C O0 + C O3
+inspect licenses/README.md length,pass,native + C O0 + C O3
+publish licenses/README.md length,pass,native + C O0 + C O3
+inspect licenses/README.md mode,pass,native + C O0 + C O3
+publish licenses/README.md mode,pass,native + C O0 + C O3
+inspect licenses/README.md missing,pass,native + C O0 + C O3
+publish licenses/README.md missing,pass,native + C O0 + C O3
+inspect licenses/README.md symlink,pass,native + C O0 + C O3
+publish licenses/README.md symlink,pass,native + C O0 + C O3
+inspect licenses/README.md hardlink,pass,native + C O0 + C O3
+publish licenses/README.md hardlink,pass,native + C O0 + C O3
+inspect manifest.json content,pass,native + C O0 + C O3
+publish manifest.json content,pass,native + C O0 + C O3
+inspect manifest.json length,pass,native + C O0 + C O3
+publish manifest.json length,pass,native + C O0 + C O3
+inspect manifest.json mode,pass,native + C O0 + C O3
+publish manifest.json mode,pass,native + C O0 + C O3
+inspect manifest.json missing,pass,native + C O0 + C O3
+publish manifest.json missing,pass,native + C O0 + C O3
+inspect manifest.json symlink,pass,native + C O0 + C O3
+publish manifest.json symlink,pass,native + C O0 + C O3
+inspect manifest.json hardlink,pass,native + C O0 + C O3
+publish manifest.json hardlink,pass,native + C O0 + C O3
+inspect bad dir mode ,pass,native + C O0 + C O3
+publish bad dir mode ,pass,native + C O0 + C O3
+inspect unlisted ,pass,native + C O0 + C O3
+publish unlisted ,pass,native + C O0 + C O3
+inspect bad dir mode bin,pass,native + C O0 + C O3
+publish bad dir mode bin,pass,native + C O0 + C O3
+inspect unlisted bin,pass,native + C O0 + C O3
+publish unlisted bin,pass,native + C O0 + C O3
+inspect bad dir mode docs,pass,native + C O0 + C O3
+publish bad dir mode docs,pass,native + C O0 + C O3
+inspect unlisted docs,pass,native + C O0 + C O3
+publish unlisted docs,pass,native + C O0 + C O3
+inspect bad dir mode fixtures,pass,native + C O0 + C O3
+publish bad dir mode fixtures,pass,native + C O0 + C O3
+inspect unlisted fixtures,pass,native + C O0 + C O3
+publish unlisted fixtures,pass,native + C O0 + C O3
+inspect bad dir mode licenses,pass,native + C O0 + C O3
+publish bad dir mode licenses,pass,native + C O0 + C O3
+inspect unlisted licenses,pass,native + C O0 + C O3
+publish unlisted licenses,pass,native + C O0 + C O3
+inspect bad dir mode docs/r23kd,pass,native + C O0 + C O3
+publish bad dir mode docs/r23kd,pass,native + C O0 + C O3
+inspect unlisted docs/r23kd,pass,native + C O0 + C O3
+publish unlisted docs/r23kd,pass,native + C O0 + C O3
+inspect bad dir mode docs/r23kj,pass,native + C O0 + C O3
+publish bad dir mode docs/r23kj,pass,native + C O0 + C O3
+inspect unlisted docs/r23kj,pass,native + C O0 + C O3
+publish unlisted docs/r23kj,pass,native + C O0 + C O3
+inspect bad dir mode docs/r23kl,pass,native + C O0 + C O3
+publish bad dir mode docs/r23kl,pass,native + C O0 + C O3
+inspect unlisted docs/r23kl,pass,native + C O0 + C O3
+publish unlisted docs/r23kl,pass,native + C O0 + C O3
+inspect bad dir mode docs/r23km,pass,native + C O0 + C O3
+publish bad dir mode docs/r23km,pass,native + C O0 + C O3
+inspect unlisted docs/r23km,pass,native + C O0 + C O3
+publish unlisted docs/r23km,pass,native + C O0 + C O3
+inspect bad dir mode docs/r23kn,pass,native + C O0 + C O3
+publish bad dir mode docs/r23kn,pass,native + C O0 + C O3
+inspect unlisted docs/r23kn,pass,native + C O0 + C O3
+publish unlisted docs/r23kn,pass,native + C O0 + C O3
+inspect bad dir mode docs/r23ko,pass,native + C O0 + C O3
+publish bad dir mode docs/r23ko,pass,native + C O0 + C O3
+inspect unlisted docs/r23ko,pass,native + C O0 + C O3
+publish unlisted docs/r23ko,pass,native + C O0 + C O3
+parent mode,pass,native + C O0 + C O3
+parent regular descriptor,pass,native + C O0 + C O3
+parent busy,pass,native + C O0 + C O3
+ack failure retains namespace,pass,kit-install-native
+ack failure retains namespace,pass,install-c-O0
+ack failure retains namespace,pass,install-c-O3
+SIGKILL at input-admitted,pass,native probe
+SIGKILL at input-sealed,pass,native probe
+SIGKILL at decoder-complete,pass,native probe
+SIGKILL at expanded-admitted,pass,native probe
+SIGKILL at stage-created,pass,native probe
+SIGKILL at file-1,pass,native probe
+SIGKILL at file-7,pass,native probe
+SIGKILL at files-complete,pass,native probe
+SIGKILL at verified,pass,native probe
+SIGKILL at stage-synced,pass,native probe
+SIGKILL at before-rename,pass,native probe
+SIGKILL at after-rename,pass,native probe
+SIGKILL at after-parent-sync,pass,native probe
+injected fail-file-sync,pass,native probe
+injected fail-stage-sync,pass,native probe
+injected fail-publish-sync,pass,native probe

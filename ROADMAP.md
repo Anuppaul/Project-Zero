@@ -4,9 +4,15 @@
 
 Project Zero DBES (Direct Binary Engineering System) is the overall deliverable. Native SDK work is its developer-facing component kit, and Project Zero OS follows DBES production acceptance. Earlier framework terminology and existing milestone IDs remain historical evidence.
 
-## R23-K-Q · Native lifecycle kit admission and private staged installation — next
+## R23-K-R · Explicit interrupted kit installation residue inventory and recovery — next
 
-Investigate native bounded exact archive admission, canonical extraction into an isolated private staging directory, independent installed-kit verification and explicit no-replace publication. Preserve frozen R23-A and KP kit versions, reject malformed/overwriting extraction, separate checksum pins from production signing, and test interrupted staging without implicit promotion. Physical power-loss and production acceptance remain separate.
+Investigate bounded retained-residue inventory, explicit recovery and evidence retention without implicit deletion or publication. Preserve KQ and KP frozen interfaces.
+
+## R23-K-Q · Native lifecycle kit admission and private staged installation — lab verified
+
+[Report](research/R23-K-Q.md) · [Reproduce](r23kq/)
+
+26,273-byte static native exact-kit installer: pinned gzip and expanded hash before writes, exclusive private stage, independent sealed installed-kit verification including verifier bytes, synchronized explicit no-replace publication, read-only inspect. 423 KQ case groups, 7 syscall checks, 4,003 prior checks (4,433 total). 360 matched launches against C -O0/-O3; native/C sizes 26,273/31,224/31,216 B. Stage native 16.631/18.002, C -O0 18.792/22.750, C -O3 12.777/13.490 ms; optimized C stage faster, native publish faster in both observed repeats. No automatic promotion/deletion; physical and production gates open.
 
 ## R23-K-P · Versioned native lifecycle kit and release integration — lab verified
 

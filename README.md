@@ -12,6 +12,10 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**[R23-K-Q native lifecycle kit staging and publication](research/R23-K-Q.md) · [Reproduce](r23kq/)**
+
+26,273-byte static native exact-kit installer: pinned gzip and expanded hash before writes, exclusive private stage, independent sealed installed-kit verification including verifier bytes, synchronized explicit no-replace publication, read-only inspect. 423 KQ case groups, 7 syscall checks, 4,003 prior checks (4,433 total). 360 matched launches against C -O0/-O3; native/C sizes 26,273/31,224/31,216 B. Stage native 16.631/18.002, C -O0 18.792/22.750, C -O3 12.777/13.490 ms; optimized C stage faster, native publish faster in both observed repeats. No automatic promotion/deletion; physical and production gates open.
+
 **[R23-K-P versioned native lifecycle SDK laboratory kit](research/R23-K-P.md) · [Release kit](r23kp/dist/)**
 
 Versioned native lifecycle lab kit 1.0.0: 146,441-byte reproducible gzip USTAR, 15 files/11 directories; exact 312,559-byte KO facade, 6,526-byte static native installed verifier, capability/provenance manifest, exact ABI docs and existing pinned public lab signed fixture. External release archive checksum/descriptor covers every member; native verifies 14 file hashes and self metadata, not self contents. All 11 commands exercised from extracted kit with empty PATH. 171 KP cases (142 verifier three-way, 16 package, 13 packaged-native), 1 seccomp check, 3,831 regressions (4,003 total). 360 launches; healthy verifier native 4.480/4.495, C -O0 10.523/11.002, C -O3 4.920/4.724 ms; native/C sizes 6,526/14,712/14,688 B. External verified extraction, not native transactional installer or production signoff.

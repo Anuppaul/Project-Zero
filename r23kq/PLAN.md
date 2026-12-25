@@ -1,0 +1,5 @@
+# R23-K-Q — native exact kit admission / stage / explicit publication
+- Accept exactly KP pinned gzip bytes from stdin, bounded input then pinned SHA; sealed existing KE decoder, exact expanded USTAR length/SHA before any namespace write. Frozen canonical member offsets derived from exact pinned USTAR/descriptor at layout time, never use archive-supplied paths at runtime.
+- FD3 owned 0700 parent, exclusive nonblocking lock, fixed private stage and final basename. Stage: exclusive mkdir, anchored directories/regular files, full writes, fsync files/bottom-up dirs/parent, independent sealed KP verifier + exact installed verifier bytes, acknowledgement.
+- Separate explicit publish: verify exact staged tree again and resync before no-replace rename, retained root identity and parent fsync. Inspect exact pair read-only, no resume/promotion/deletion. Interrupted residue blocks stage; explicit publish only for complete valid stage.
+- Independent C O0/O3 comparison using scalar hash and zlib, same pinned verifier; adversarial input, filesystem, authority, real interruption and failure tests; complete prior regression and checked connector push.

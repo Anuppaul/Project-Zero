@@ -2,6 +2,12 @@
 
 The overall system is now named **Project Zero DBES (Direct Binary Engineering System)**. The native SDK is its developer-facing component kit; Project Zero OS is separately scoped. See [system boundaries](DBES.md). Historical experiment titles remain unchanged.
 
+## R23-K-Q · Native lifecycle kit staging and publication
+
+[Report](research/R23-K-Q.md) · [Reproduce](r23kq/)
+
+26,273-byte static native exact-kit installer: pinned gzip and expanded hash before writes, exclusive private stage, independent sealed installed-kit verification including verifier bytes, synchronized explicit no-replace publication, read-only inspect. 423 KQ case groups, 7 syscall checks, 4,003 prior checks (4,433 total). 360 matched launches against C -O0/-O3; native/C sizes 26,273/31,224/31,216 B. Stage native 16.631/18.002, C -O0 18.792/22.750, C -O3 12.777/13.490 ms; optimized C stage faster, native publish faster in both observed repeats. No automatic promotion/deletion; physical and production gates open.
+
 ## R23-K-P · Versioned native lifecycle kit and release integration
 
 [Report](research/R23-K-P.md) · [Release kit](r23kp/dist/) · [Reproduce](r23kp/)
