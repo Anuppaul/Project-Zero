@@ -2,7 +2,11 @@
 
 The overall system is now named **Project Zero DBES (Direct Binary Engineering System)**. The native SDK is its developer-facing component kit; Project Zero OS is separately scoped. See [system boundaries](DBES.md). Historical experiment titles remain unchanged.
 
-**Main-goal priority:** [DBES Core 100% acceptance roadmap](research/CORE-PLAN.md). Complete measurable Core gates R25-A–R25-G before expanding SDK, hosted AI integration or independent applications. R24-D GUI work is deferred, not completed; R23 installer variants remain frozen unless a concrete blocker requires them.
+**Main-goal priority:** [DBES Core 100% acceptance roadmap](research/CORE-PLAN.md). Complete measurable Core gates R25-A–R25-G before expanding SDK, hosted AI integration or independent applications. R24-D GUI work is deferred, not completed; R23 installer variants remain frozen unless a concrete blocker requires them. Prioritize functional DBES acceptance; defer new C performance comparisons and optimization until that acceptance is complete.
+
+**[R25-E native component catalog and authoring orchestration](research/R25-E.md) · [Reproduce](r25e/)**
+
+10,344-byte static native pz-flow (PZFLOW1) selects digest-pinned SHA-256 and write32 ABI v1 components, constructs explicit layout, and runs four exact embedded native tools via sealed memfd: linker, inspector, patcher and receiver. Actual two-component app upgrade/rollback and independent receiver output match in isolation. 950 case groups, 270 retained matched launches; native 44.65% smaller than optimized C, faster in two of six wall median cells. Core gate 5/7. Further C comparisons and optimization deferred until DBES functional acceptance.
 
 **[R25-D digest-bound native binary maintenance](research/R25-D.md) · [Reproduce](r25d/)**
 

@@ -1,0 +1,50 @@
+{
+  "protocol": "PZFLOW1",
+  "target": "Linux x86-64",
+  "components": [
+    {
+      "id": 1,
+      "abi_version": 1,
+      "name": "sha256",
+      "size": 965,
+      "sha256": "e75ff9cb9dd3f8da829c9e31624561cd99e8bf40fc3018a8b50ea81a949af000",
+      "class": "RX",
+      "abi": "int sha256(const void* input, size_t length, void* digest32); SysV"
+    },
+    {
+      "id": 2,
+      "abi_version": 1,
+      "name": "write32",
+      "size": 48,
+      "sha256": "19e961146f1e71dbc13de2f83c9f35c4845c9692fcaa8fd03f606a4e8d78e11a",
+      "class": "RX",
+      "abi": "int write32(const void* digest32); SysV"
+    }
+  ],
+  "embedded_tools": [
+    {
+      "role": "link",
+      "source": "r25b/pz-link2",
+      "sha256": "70b6ac324c2057a17430ffb351045fe6b5599db43c871d5a84387e306b6727cc",
+      "size": 1625
+    },
+    {
+      "role": "inspect",
+      "source": "r25c/pz-inspect",
+      "sha256": "5510093c581afaa926c399c1266c84af935c7b88a2a8bb7f393c014166e217ae",
+      "size": 1784
+    },
+    {
+      "role": "patch",
+      "source": "r25d/pz-patch",
+      "sha256": "3c86131dfdb401dfe7bac26a1032554c43071884ea74874bc72187cb805136bc",
+      "size": 1925
+    },
+    {
+      "role": "receiver",
+      "source": "r24a/pz-decode",
+      "sha256": "0e7a34b1aa907893e64c85e57e0e1ab1960949c92a2cd18bd4720c670c716e9c",
+      "size": 1526
+    }
+  ]
+}

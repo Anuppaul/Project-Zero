@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added [R25-E native component catalog and authoring orchestration](research/R25-E.md). 10,344-byte static native pz-flow (PZFLOW1) selects digest-pinned SHA-256 and write32 ABI v1 components, constructs explicit layout, and runs four exact embedded native tools via sealed memfd: linker, inspector, patcher and receiver. Actual two-component app upgrade/rollback and independent receiver output match in isolation. 950 case groups, 270 retained matched launches; native 44.65% smaller than optimized C, faster in two of six wall median cells. Core gate 5/7. Further C comparisons and optimization deferred until DBES functional acceptance.
+
 - Added [R25-D digest-bound native binary maintenance](research/R25-D.md). 1,925-byte static native pz-patch (PZPAT01) applies up to 256 explicit edits with exact native before/after SHA-256, 1 MiB bounds, no implicit modification or execution. ByteAudit and BSS-message revisions and exact rollback passed isolated execution and R25-C inspection. 1,132 case groups, 270 matched launches; C -O0/-O3 14,504 B each, native 86.73% smaller, faster in five of six optimized-C wall median cells. Integrity not authenticity; Core gate 4/7.
 
 - Added [R25-C native binary inspection and diagnostics](research/R25-C.md). 1,784-byte static native pz-inspect strictly verifies canonical R25-A/B ELF headers, RX/R/RW/NX, bounds, entry, zero gaps and optional explicit REL32/ABS64 evidence including BSS targets; versioned 80-byte diagnostic report. 1,324 case groups, 270 matched launches, actual no-library/no-procfs isolated inspector, no input execution. C -O0/-O3 14,512/14,496 B; native 87.69% smaller than optimized C and faster in measured medians. Structural/evidence checks not safety or provenance; Core gate 3/7.

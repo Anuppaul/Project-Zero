@@ -6,7 +6,7 @@ Project Zero DBES (Direct Binary Engineering System) is the overall deliverable.
 
 ## Priority reset — DBES Core first
 
-[Core roadmap and measurable completion gates](research/CORE-PLAN.md). Core 100% means seven bounded Linux x86-64 gates verified; this does not mean universal program synthesis or production/OS acceptance. SDK and hosted AI integration follow Core, then independent application validation, production release and OS. The README's prior 80% is a historical engineering estimate, not a gate count.
+[Core roadmap and measurable completion gates](research/CORE-PLAN.md). Core 100% means seven bounded Linux x86-64 gates verified; this does not mean universal program synthesis or production/OS acceptance. SDK and hosted AI integration follow Core, then independent application validation, production release and OS. The README's prior 80% is a historical engineering estimate, not a gate count. User priority: complete DBES functional acceptance (Core, SDK, AI integration, independent applications and production acceptance requirements), then perform final C/optimized C benchmark and optimization. Retain existing evidence; correctness and required functional/resource acceptance tests continue. The future OS is a separate goal.
 
 | Gate | Scope | Status |
 |---|---|---|
@@ -14,19 +14,25 @@ Project Zero DBES (Direct Binary Engineering System) is the overall deliverable.
 | R25-B | RX/R/RW/BSS generalized layout | Lab verified |
 | R25-C | Native binary inspection and diagnostics | Lab verified |
 | R25-D | Digest-bound binary maintenance | Lab verified |
-| R25-E | Component catalog and native orchestration | Next |
-| R25-F | Instruction-aware lossless representation | Pending |
+| R25-E | Component catalog and native orchestration | Lab verified |
+| R25-F | Instruction-aware lossless representation | Next |
 | R25-G | Integrated Core acceptance | Pending |
+
+## R25-E · Native component catalog and authoring orchestration — lab verified
+
+[Report](research/R25-E.md) · [Reproduce](r25e/)
+
+10,344-byte static native pz-flow (PZFLOW1) selects digest-pinned SHA-256 and write32 ABI v1 components, constructs explicit layout, and runs four exact embedded native tools via sealed memfd: linker, inspector, patcher and receiver. Actual two-component app upgrade/rollback and independent receiver output match in isolation. 950 case groups, 270 retained matched launches; native 44.65% smaller than optimized C, faster in two of six wall median cells. Core gate 5/7. Further C comparisons and optimization deferred until DBES functional acceptance.
+
+## R25-F · Instruction-aware lossless representation — next
+
+Bounded reversible representation and exact byte equivalence without opcode inference. Functional correctness first; defer C performance comparison and optimization until DBES functional acceptance.
 
 ## R25-D · Digest-bound native binary maintenance — lab verified
 
 [Report](research/R25-D.md) · [Reproduce](r25d/)
 
 1,925-byte static native pz-patch (PZPAT01) applies up to 256 explicit edits with exact native before/after SHA-256, 1 MiB bounds, no implicit modification or execution. ByteAudit and BSS-message revisions and exact rollback passed isolated execution and R25-C inspection. 1,132 case groups, 270 matched launches; C -O0/-O3 14,504 B each, native 86.73% smaller, faster in five of six optimized-C wall median cells. Integrity not authenticity; Core gate 4/7.
-
-## R25-E · Native component catalog and authoring orchestration — next
-
-Digest-pinned selection, ABI/version checks and native orchestration of receiver/linker/inspector/maintenance; verify multi-component lifecycle.
 
 ## R25-C · Native binary inspection and diagnostics — lab verified
 

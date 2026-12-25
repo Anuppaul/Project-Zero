@@ -1,0 +1,951 @@
+case,implementation,result
+canonical two-component lifecycle,native + C-O0 + C-O3 + independent oracle,PASS
+explicit reverse lifecycle,native + C-O0 + C-O3 + independent oracle,PASS
+isolated native flow forward,no libraries/procfs,PASS
+isolated native flow reverse,no libraries/procfs,PASS
+isolated application old,actual digest writer + SDK SHA,PASS
+isolated application new,actual digest writer + SDK SHA,PASS
+isolated application rollback,actual digest writer + SDK SHA,PASS
+isolated flow leaves no file,native,PASS
+random lifecycle 0,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 1,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 2,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 3,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 4,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 5,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 6,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 7,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 8,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 9,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 10,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 11,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 12,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 13,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 14,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 15,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 16,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 17,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 18,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 19,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 20,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 21,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 22,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 23,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 24,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 25,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 26,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 27,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 28,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 29,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 30,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 31,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 32,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 33,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 34,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 35,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 36,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 37,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 38,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 39,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 40,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 41,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 42,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 43,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 44,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 45,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 46,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 47,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 48,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 49,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 50,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 51,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 52,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 53,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 54,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 55,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 56,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 57,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 58,native + C-O0 + C-O3 + independent oracle,PASS
+random lifecycle 59,native + C-O0 + C-O3 + independent oracle,PASS
+32 components 256 relocations 1 MiB faulting entry never executed,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 0,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 1,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 2,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 3,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 4,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 5,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 6,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 7,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 8,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 9,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 10,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 11,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 12,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 13,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 14,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 15,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 16,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 17,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 18,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 19,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 20,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 21,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 22,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 23,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 24,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 25,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 26,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 27,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 28,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 29,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 30,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 31,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 32,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 33,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 34,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 35,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 36,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 37,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 38,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 39,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 40,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 41,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 42,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 43,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 44,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 45,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 46,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 47,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 48,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 49,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 50,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 51,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 52,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 53,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 54,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 55,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 56,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 57,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 58,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 59,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 60,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 61,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 62,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 63,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 64,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 65,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 66,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 67,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 68,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 69,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 70,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 71,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 72,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 73,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 74,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 75,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 76,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 77,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 78,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 79,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 80,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 81,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 82,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 83,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 84,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 85,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 86,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 87,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 88,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 89,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 90,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 91,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 92,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 93,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 94,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 95,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 96,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 97,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 98,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 99,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 100,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 101,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 102,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 103,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 104,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 105,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 106,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 107,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 108,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 109,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 110,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 111,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 112,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 113,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 114,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 115,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 116,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 117,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 118,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 119,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 120,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 121,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 122,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 123,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 124,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 125,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 126,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 127,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 128,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 129,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 130,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 131,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 132,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 133,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 134,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 135,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 136,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 137,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 138,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 139,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 140,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 141,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 142,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 143,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 144,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 145,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 146,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 147,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 148,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 149,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 150,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 151,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 152,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 153,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 154,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 155,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 156,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 157,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 158,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 159,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 160,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 161,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 162,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 163,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 164,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 165,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 166,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 167,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 168,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 169,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 170,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 171,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 172,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 173,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 174,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 175,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 176,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 177,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 178,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 179,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 180,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 181,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 182,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 183,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 184,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 185,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 186,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 187,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 188,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 189,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 190,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 191,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 192,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 193,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 194,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 195,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 196,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 197,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 198,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 199,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 200,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 201,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 202,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 203,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 204,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 205,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 206,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 207,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 208,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 209,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 210,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 211,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 212,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 213,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 214,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 215,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 216,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 217,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 218,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 219,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 220,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 221,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 222,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 223,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 224,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 225,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 226,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 227,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 228,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 229,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 230,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 231,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 232,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 233,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 234,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 235,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 236,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 237,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 238,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 239,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 240,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 241,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 242,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 243,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 244,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 245,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 246,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 247,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 248,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 249,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 250,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 251,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 252,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 253,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 254,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 255,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 256,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 257,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 258,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 259,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 260,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 261,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 262,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 263,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 264,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 265,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 266,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 267,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 268,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 269,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 270,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 271,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 272,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 273,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 274,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 275,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 276,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 277,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 278,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 279,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 280,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 281,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 282,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 283,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 284,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 285,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 286,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 287,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 288,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 289,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 290,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 291,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 292,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 293,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 294,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 295,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 296,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 297,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 298,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 299,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 300,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 301,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 302,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 303,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 304,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 305,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 306,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 307,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 308,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 309,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 310,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 311,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 312,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 313,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 314,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 315,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 316,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 317,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 318,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 319,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 320,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 321,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 322,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 323,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 324,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 325,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 326,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 327,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 328,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 329,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 330,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 331,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 332,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 333,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 334,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 335,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 336,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 337,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 338,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 339,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 340,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 341,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 342,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 343,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 344,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 345,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 346,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 347,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 348,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 349,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 350,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 351,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 352,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 353,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 354,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 355,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 356,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 357,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 358,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 359,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 360,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 361,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 362,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 363,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 364,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 365,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 366,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 367,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 368,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 369,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 370,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 371,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 372,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 373,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 374,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 375,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 376,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 377,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 378,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 379,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 380,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 381,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 382,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 383,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 384,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 385,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 386,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 387,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 388,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 389,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 390,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 391,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 392,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 393,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 394,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 395,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 396,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 397,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 398,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 399,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 400,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 401,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 402,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 403,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 404,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 405,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 406,native + C-O0 + C-O3 + independent oracle,PASS
+truncated fixed 407,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 0,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 1,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 2,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 3,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 4,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 5,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 6,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 7,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 8,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 9,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 10,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 11,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 12,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 13,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 14,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 15,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 16,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 17,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 18,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 19,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 20,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 21,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 22,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 23,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 24,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 25,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 26,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 27,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 28,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 29,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 30,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 31,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 32,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 33,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 34,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 35,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 36,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 37,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 38,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 39,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 40,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 41,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 42,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 43,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 44,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 45,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 46,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 47,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 48,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 49,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 50,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 51,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 52,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 53,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 54,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 55,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 56,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 57,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 58,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 59,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 60,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 61,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 62,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 63,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 64,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 65,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 66,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 67,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 68,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 69,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 70,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 71,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 72,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 73,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 74,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 75,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 76,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 77,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 78,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 79,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 80,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 81,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 82,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 83,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 84,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 85,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 86,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 87,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 88,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 89,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 90,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 91,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 92,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 93,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 94,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 95,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 96,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 97,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 98,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 99,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 100,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 101,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 102,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 103,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 104,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 105,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 106,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 107,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 108,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 109,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 110,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 111,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 112,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 113,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 114,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 115,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 116,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 117,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 118,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 119,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 120,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 121,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 122,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 123,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 124,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 125,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 126,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 127,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 128,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 129,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 130,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 131,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 132,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 133,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 134,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 135,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 136,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 137,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 138,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 139,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 140,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 141,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 142,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 143,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 144,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 145,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 146,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 147,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 148,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 149,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 150,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 151,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 152,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 153,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 154,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 155,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 156,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 157,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 158,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 159,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 160,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 161,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 162,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 163,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 164,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 165,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 166,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 167,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 168,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 169,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 170,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 171,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 172,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 173,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 174,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 175,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 176,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 177,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 178,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 179,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 180,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 181,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 182,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 183,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 184,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 185,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 186,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 187,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 188,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 189,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 190,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 191,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 192,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 193,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 194,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 195,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 196,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 197,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 198,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 199,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 200,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 201,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 202,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 203,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 204,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 205,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 206,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 207,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 208,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 209,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 210,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 211,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 212,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 213,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 214,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 215,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 216,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 217,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 218,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 219,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 220,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 221,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 222,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 223,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 224,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 225,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 226,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 227,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 228,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 229,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 230,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 231,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 232,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 233,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 234,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 235,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 236,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 237,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 238,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 239,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 240,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 241,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 242,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 243,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 244,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 245,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 246,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 247,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 248,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 249,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 250,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 251,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 252,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 253,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 254,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 255,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 256,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 257,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 258,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 259,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 260,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 261,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 262,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 263,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 264,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 265,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 266,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 267,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 268,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 269,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 270,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 271,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 272,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 273,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 274,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 275,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 276,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 277,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 278,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 279,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 280,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 281,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 282,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 283,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 284,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 285,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 286,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 287,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 288,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 289,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 290,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 291,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 292,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 293,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 294,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 295,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 296,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 297,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 298,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 299,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 300,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 301,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 302,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 303,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 304,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 305,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 306,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 307,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 308,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 309,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 310,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 311,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 312,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 313,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 314,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 315,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 316,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 317,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 318,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 319,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 320,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 321,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 322,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 323,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 324,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 325,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 326,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 327,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 328,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 329,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 330,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 331,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 332,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 333,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 334,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 335,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 336,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 337,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 338,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 339,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 340,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 341,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 342,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 343,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 344,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 345,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 346,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 347,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 348,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 349,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 350,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 351,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 352,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 353,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 354,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 355,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 356,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 357,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 358,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 359,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 360,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 361,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 362,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 363,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 364,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 365,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 366,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 367,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 368,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 369,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 370,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 371,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 372,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 373,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 374,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 375,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 376,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 377,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 378,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 379,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 380,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 381,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 382,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 383,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 384,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 385,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 386,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 387,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 388,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 389,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 390,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 391,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 392,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 393,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 394,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 395,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 396,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 397,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 398,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 399,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 400,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 401,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 402,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 403,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 404,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 405,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 406,native + C-O0 + C-O3 + independent oracle,PASS
+fixed byte flip 407,native + C-O0 + C-O3 + independent oracle,PASS
+metadata 8=0,native + C-O0 + C-O3 + independent oracle,PASS
+metadata 8=33,native + C-O0 + C-O3 + independent oracle,PASS
+metadata 8=4294967295,native + C-O0 + C-O3 + independent oracle,PASS
+metadata 12=257,native + C-O0 + C-O3 + independent oracle,PASS
+metadata 12=4294967295,native + C-O0 + C-O3 + independent oracle,PASS
+metadata 24=0,native + C-O0 + C-O3 + independent oracle,PASS
+metadata 24=87,native + C-O0 + C-O3 + independent oracle,PASS
+metadata 24=2101337,native + C-O0 + C-O3 + independent oracle,PASS
+metadata 24=4294967295,native + C-O0 + C-O3 + independent oracle,PASS
+metadata 28=0,native + C-O0 + C-O3 + independent oracle,PASS
+metadata 28=3145729,native + C-O0 + C-O3 + independent oracle,PASS
+metadata 28=4294967295,native + C-O0 + C-O3 + independent oracle,PASS
+metadata 32=3,native + C-O0 + C-O3 + independent oracle,PASS
+metadata 32=4294967295,native + C-O0 + C-O3 + independent oracle,PASS
+metadata 36=1,native + C-O0 + C-O3 + independent oracle,PASS
+metadata 88=4294967295,native + C-O0 + C-O3 + independent oracle,PASS
+metadata 92=0,native + C-O0 + C-O3 + independent oracle,PASS
+metadata 92=2,native + C-O0 + C-O3 + independent oracle,PASS
+metadata 92=4294967295,native + C-O0 + C-O3 + independent oracle,PASS
+metadata 96=0,native + C-O0 + C-O3 + independent oracle,PASS
+metadata 96=966,native + C-O0 + C-O3 + independent oracle,PASS
+metadata 100=0,native + C-O0 + C-O3 + independent oracle,PASS
+metadata 100=966,native + C-O0 + C-O3 + independent oracle,PASS
+metadata 108=1,native + C-O0 + C-O3 + independent oracle,PASS
+metadata 108=2,native + C-O0 + C-O3 + independent oracle,PASS
+metadata 144=3,native + C-O0 + C-O3 + independent oracle,PASS
+metadata 148=0,native + C-O0 + C-O3 + independent oracle,PASS
+metadata 148=2,native + C-O0 + C-O3 + independent oracle,PASS
+patch corruption 0,native + C-O0 + C-O3 + independent oracle,PASS
+patch corruption 8,native + C-O0 + C-O3 + independent oracle,PASS
+patch corruption 12,native + C-O0 + C-O3 + independent oracle,PASS
+patch corruption 16,native + C-O0 + C-O3 + independent oracle,PASS
+patch corruption 20,native + C-O0 + C-O3 + independent oracle,PASS
+patch corruption 24,native + C-O0 + C-O3 + independent oracle,PASS
+patch corruption 56,native + C-O0 + C-O3 + independent oracle,PASS
+patch corruption 88,native + C-O0 + C-O3 + independent oracle,PASS
+patch corruption 8296,native + C-O0 + C-O3 + independent oracle,PASS
+receiver corruption 0,native + C-O0 + C-O3 + independent oracle,PASS
+receiver corruption 1,native + C-O0 + C-O3 + independent oracle,PASS
+receiver corruption 20,native + C-O0 + C-O3 + independent oracle,PASS
+receiver corruption 25,native + C-O0 + C-O3 + independent oracle,PASS
+receiver corruption 16416,native + C-O0 + C-O3 + independent oracle,PASS
+patch from unrelated original,native + C-O0 + C-O3 + independent oracle,PASS
+digest-valid but structurally invalid update,native + C-O0 + C-O3 + independent oracle,PASS
+independent receiver valid but different,native + C-O0 + C-O3 + independent oracle,PASS
+trailing byte,native + C-O0 + C-O3 + independent oracle,PASS
+oversized wire,native + C-O0 + C-O3 + independent oracle,PASS
+stale receiver output,pz-flow,PASS
+receiver symlink refused,pz-flow,PASS
+arity,pz-flow,PASS
+read error,pz-flow,PASS
+output failure cleanup,pz-flow,PASS
+fragmented input,pz-flow,PASS
+stale receiver output,C-O0,PASS
+receiver symlink refused,C-O0,PASS
+arity,C-O0,PASS
+read error,C-O0,PASS
+output failure cleanup,C-O0,PASS
+fragmented input,C-O0,PASS
+stale receiver output,C-O3,PASS
+receiver symlink refused,C-O3,PASS
+arity,C-O3,PASS
+read error,C-O3,PASS
+output failure cleanup,C-O3,PASS
+fragmented input,C-O3,PASS
