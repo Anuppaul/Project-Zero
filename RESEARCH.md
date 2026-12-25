@@ -1,5 +1,11 @@
 # Research profile
 
+## R23-K-J · Native synchronized installation and guarded activation
+
+[Report](research/R23-K-J.md) · [Reproduce](r23kj/)
+
+79,772-byte static native installer embeds exact KI/KD and KB parser; synchronized identity-bound intent and stage receipt, STAGED acknowledgement before independent KD generation CAS, ACTIVE only after journal retirement and parent fsync. Explicit recovery reports observed ACTIVE/NOT_CURRENT/UNIDENTIFIED without promotion. 83 KJ checks, 2,368 signed mutations, 164 KI regressions (2,615 total). 160 matched healthy launches: generation 0 native 15.385/13.304 vs external 55.643/45.705 ms; generation 1 native 15.708/16.560 vs external 50.173/47.899 ms. Retained journals, no automatic purge; physical durability and production gates remain open.
+
 ## R23-K-I · Native stage synchronization and crash recovery
 
 [Report](research/R23-K-I.md) · [Reproduce](r23ki/)
