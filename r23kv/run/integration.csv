@@ -1,0 +1,33 @@
+case,result
+two synchronized private stages,pass
+KD status,pass
+KD activate,pass
+KD status,pass
+J-C commit,pass
+J-C snapshot,pass
+KD activate,pass
+KD status,pass
+J-C commit,pass
+J-C snapshot,pass
+active pointer unchanged during quarantine,pass
+KD rollback,pass
+KD status,pass
+KD recover,pass
+J-C check,pass
+J-C snapshot,pass
+journal exact,pass
+both exact stage trees preserved,pass
+fail-marker-sync no premature transfer,pass
+fail-marker-sync no unrelated damage,pass
+fail-file-sync no premature transfer,pass
+fail-file-sync no unrelated damage,pass
+fail-stage-sync no premature transfer,pass
+fail-stage-sync no unrelated damage,pass
+fail-source-sync no premature transfer,pass
+fail-source-sync no unrelated damage,pass
+fail-destination-sync no premature transfer,pass
+fail-destination-sync no unrelated damage,pass
+fail-retired-sync no premature transfer,pass
+fail-retired-sync no unrelated damage,pass
+fail-recovery-sync preserved,pass
+fail-recovery-sync no unrelated damage,pass

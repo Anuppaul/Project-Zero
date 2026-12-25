@@ -4,9 +4,15 @@
 
 Project Zero DBES (Direct Binary Engineering System) is the overall deliverable. Native SDK work is its developer-facing component kit, and Project Zero OS follows DBES production acceptance. Earlier framework terminology and existing milestone IDs remain historical evidence.
 
-## R23-K-V · Procfs-independent synchronized native staging — next
+## R23-K-W · Procfs-independent native lifecycle stage verification — next
 
-Integrate KU verifier protocol into a synchronized private-stage variant derived from KI; verify no-procfs chroot and recovery/sync boundaries. Preserve frozen KI/KH and signed tools. Full lifecycle and signature dependency retirement remain separate.
+Isolate KD-derived lifecycle variant using FD-native verifier while retaining exact signed installed tools and canonical status/activate/recover/rollback rules; verify actual no-procfs chroot before KJ-derived install integration. Preserve frozen KD/KJ; signature dependency retirement separate.
+
+## R23-K-V · Procfs-independent synchronized native staging — lab verified
+
+[Report](research/R23-K-V.md) · [Reproduce](r23kv/)
+
+61,816-byte static native synchronized private-stage coordinator replaces KH with exact KU in the KI transaction protocol; frozen signed tools unchanged, compatible marker/lock/recovery, 33 files and eight child directories synchronized before no-replace transfer. Actual no-procfs chroot create/recover passes with inherited signature libraries; KI create refuses. 2,619 new case groups/assertions, 6,035 prior (8,654 total). 480 matched launches; KI/KV/C -O0/-O3 sizes 55,202/61,816/76,264/76,264 B. Healthy KI 13.576/13.641, KV 13.320/15.794, C -O0 13.987/13.645, C -O3 14.390/13.894 ms; mixed healthy speed. Trusted stable namespace, KT second-name-open, downstream procfs, signature dependencies and production gates remain.
 
 ## R23-K-U · Native private-stage pipeline with procfs-independent verifier — lab verified
 

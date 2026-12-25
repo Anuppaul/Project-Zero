@@ -2,6 +2,12 @@
 
 The overall system is now named **Project Zero DBES (Direct Binary Engineering System)**. The native SDK is its developer-facing component kit; Project Zero OS is separately scoped. See [system boundaries](DBES.md). Historical experiment titles remain unchanged.
 
+## R23-K-V · Procfs-independent synchronized native stage
+
+[Report](research/R23-K-V.md) · [Reproduce](r23kv/)
+
+61,816-byte static native synchronized private-stage coordinator replaces KH with exact KU in the KI transaction protocol; frozen signed tools unchanged, compatible marker/lock/recovery, 33 files and eight child directories synchronized before no-replace transfer. Actual no-procfs chroot create/recover passes with inherited signature libraries; KI create refuses. 2,619 new case groups/assertions, 6,035 prior (8,654 total). 480 matched launches; KI/KV/C -O0/-O3 sizes 55,202/61,816/76,264/76,264 B. Healthy KI 13.576/13.641, KV 13.320/15.794, C -O0 13.987/13.645, C -O3 14.390/13.894 ms; mixed healthy speed. Trusted stable namespace, KT second-name-open, downstream procfs, signature dependencies and production gates remain.
+
 ## R23-K-U · Procfs-independent native private stage
 
 [Report](research/R23-K-U.md) · [Reproduce](r23ku/)

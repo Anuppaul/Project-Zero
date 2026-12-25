@@ -12,6 +12,10 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**[R23-K-V procfs-independent synchronized native staging](research/R23-K-V.md) · [Reproduce](r23kv/)**
+
+61,816-byte static native synchronized private-stage coordinator replaces KH with exact KU in the KI transaction protocol; frozen signed tools unchanged, compatible marker/lock/recovery, 33 files and eight child directories synchronized before no-replace transfer. Actual no-procfs chroot create/recover passes with inherited signature libraries; KI create refuses. 2,619 new case groups/assertions, 6,035 prior (8,654 total). 480 matched launches; KI/KV/C -O0/-O3 sizes 55,202/61,816/76,264/76,264 B. Healthy KI 13.576/13.641, KV 13.320/15.794, C -O0 13.987/13.645, C -O3 14.390/13.894 ms; mixed healthy speed. Trusted stable namespace, KT second-name-open, downstream procfs, signature dependencies and production gates remain.
+
 **[R23-K-U procfs-independent native private stage](research/R23-K-U.md) · [Reproduce](r23ku/)**
 
 53,123-byte static native private-stage coordinator uses a separately sealed KT verifier with held FD3; exact signed 33-file stage and installed B/C tools unchanged. Actual no-procfs chroot succeeds with inherited signature libraries; frozen KH refuses. 578 KU case groups, 7 syscall checks, 5,450 prior checks (6,035 total). 320 matched launches; KH/KU/C -O0/-O3 sizes 46,509/53,123/68,080/68,064 B. Healthy KH 12.414/12.620, KU 13.505/12.707, C -O0 16.445/15.498, C -O3 13.724/14.359 ms. Trusted stable namespace and KT second-name-open limitation remain; downstream lifecycle, sync, signature dependencies and production gates open.

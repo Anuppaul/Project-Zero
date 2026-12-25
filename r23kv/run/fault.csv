@@ -1,0 +1,61 @@
+checkpoint,trial,top_level_stage_before_recovery,recovery
+work-created,test-only checkpoint + actual SIGKILL,0,ambiguous preserved
+marker-written,test-only checkpoint + actual SIGKILL,0,quarantined
+marker-durable,test-only checkpoint + actual SIGKILL,0,quarantined
+child-complete,test-only checkpoint + actual SIGKILL,0,quarantined
+file-1,test-only checkpoint + actual SIGKILL,0,quarantined
+file-2,test-only checkpoint + actual SIGKILL,0,quarantined
+file-3,test-only checkpoint + actual SIGKILL,0,quarantined
+file-4,test-only checkpoint + actual SIGKILL,0,quarantined
+file-5,test-only checkpoint + actual SIGKILL,0,quarantined
+file-6,test-only checkpoint + actual SIGKILL,0,quarantined
+file-7,test-only checkpoint + actual SIGKILL,0,quarantined
+file-8,test-only checkpoint + actual SIGKILL,0,quarantined
+file-9,test-only checkpoint + actual SIGKILL,0,quarantined
+file-10,test-only checkpoint + actual SIGKILL,0,quarantined
+file-11,test-only checkpoint + actual SIGKILL,0,quarantined
+file-12,test-only checkpoint + actual SIGKILL,0,quarantined
+file-13,test-only checkpoint + actual SIGKILL,0,quarantined
+file-14,test-only checkpoint + actual SIGKILL,0,quarantined
+file-15,test-only checkpoint + actual SIGKILL,0,quarantined
+file-16,test-only checkpoint + actual SIGKILL,0,quarantined
+file-17,test-only checkpoint + actual SIGKILL,0,quarantined
+file-18,test-only checkpoint + actual SIGKILL,0,quarantined
+file-19,test-only checkpoint + actual SIGKILL,0,quarantined
+file-20,test-only checkpoint + actual SIGKILL,0,quarantined
+file-21,test-only checkpoint + actual SIGKILL,0,quarantined
+file-22,test-only checkpoint + actual SIGKILL,0,quarantined
+file-23,test-only checkpoint + actual SIGKILL,0,quarantined
+file-24,test-only checkpoint + actual SIGKILL,0,quarantined
+file-25,test-only checkpoint + actual SIGKILL,0,quarantined
+file-26,test-only checkpoint + actual SIGKILL,0,quarantined
+file-27,test-only checkpoint + actual SIGKILL,0,quarantined
+file-28,test-only checkpoint + actual SIGKILL,0,quarantined
+file-29,test-only checkpoint + actual SIGKILL,0,quarantined
+file-30,test-only checkpoint + actual SIGKILL,0,quarantined
+file-31,test-only checkpoint + actual SIGKILL,0,quarantined
+file-32,test-only checkpoint + actual SIGKILL,0,quarantined
+file-33,test-only checkpoint + actual SIGKILL,0,quarantined
+dir-8,test-only checkpoint + actual SIGKILL,0,quarantined
+dir-7,test-only checkpoint + actual SIGKILL,0,quarantined
+dir-6,test-only checkpoint + actual SIGKILL,0,quarantined
+dir-5,test-only checkpoint + actual SIGKILL,0,quarantined
+dir-4,test-only checkpoint + actual SIGKILL,0,quarantined
+dir-3,test-only checkpoint + actual SIGKILL,0,quarantined
+dir-2,test-only checkpoint + actual SIGKILL,0,quarantined
+dir-1,test-only checkpoint + actual SIGKILL,0,quarantined
+stage-synced,test-only checkpoint + actual SIGKILL,0,quarantined
+work-synced,test-only checkpoint + actual SIGKILL,0,quarantined
+stage-renamed,test-only checkpoint + actual SIGKILL,1,quarantined
+source-synced,test-only checkpoint + actual SIGKILL,1,quarantined
+destination-synced,test-only checkpoint + actual SIGKILL,1,quarantined
+retired,test-only checkpoint + actual SIGKILL,1,clean; retired if present preserved
+retired-synced,test-only checkpoint + actual SIGKILL,1,clean; retired if present preserved
+marker-removed,test-only checkpoint + actual SIGKILL,1,clean; retired if present preserved
+retired-removed,test-only checkpoint + actual SIGKILL,1,clean; retired if present preserved
+recovery-renamed,test-only checkpoint + actual SIGKILL,0,quarantine intact
+recovery-synced,test-only checkpoint + actual SIGKILL,0,quarantine intact
+stage name collision,test-only checkpoint + actual RENAME_NOREPLACE refusal,0,foreign intact
+retired name collision,test-only checkpoint + actual RENAME_NOREPLACE refusal,1,foreign intact
+production parent death during KU,"actual SIGKILL, direct orphan SIGKILL reaped",0,quarantined
+test-only KU partial file + parent death,"actual one-byte file and SIGKILL, orphan reaped",0,exact partial tree quarantined

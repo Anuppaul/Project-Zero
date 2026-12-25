@@ -1,0 +1,88 @@
+case,implementation,result
+healthy 0,KI,pass
+healthy 1,KI,pass
+healthy 2,KI,pass
+clean,KI,pass
+bad record 0,KI,pass
+bad record 192,KI,pass
+bad record 256,KI,pass
+bad record 59325,KI,pass
+bad length 0,KI,pass
+bad length 59325,KI,pass
+bad length 59327,KI,pass
+cross recovery KI,KI,pass
+cross recovery KV,KI,pass
+cross recovery C-O0,KI,pass
+cross recovery C-O3,KI,pass
+lock contention,KI,pass
+ack ENOSPC retains synchronized stage,KI,pass
+healthy 0,KV,pass
+healthy 1,KV,pass
+healthy 2,KV,pass
+clean,KV,pass
+bad record 0,KV,pass
+bad record 192,KV,pass
+bad record 256,KV,pass
+bad record 59325,KV,pass
+bad length 0,KV,pass
+bad length 59325,KV,pass
+bad length 59327,KV,pass
+cross recovery KI,KV,pass
+cross recovery KV,KV,pass
+cross recovery C-O0,KV,pass
+cross recovery C-O3,KV,pass
+lock contention,KV,pass
+ack ENOSPC retains synchronized stage,KV,pass
+healthy 0,C-O0,pass
+healthy 1,C-O0,pass
+healthy 2,C-O0,pass
+clean,C-O0,pass
+bad record 0,C-O0,pass
+bad record 192,C-O0,pass
+bad record 256,C-O0,pass
+bad record 59325,C-O0,pass
+bad length 0,C-O0,pass
+bad length 59325,C-O0,pass
+bad length 59327,C-O0,pass
+cross recovery KI,C-O0,pass
+cross recovery KV,C-O0,pass
+cross recovery C-O0,C-O0,pass
+cross recovery C-O3,C-O0,pass
+lock contention,C-O0,pass
+ack ENOSPC retains synchronized stage,C-O0,pass
+healthy 0,C-O3,pass
+healthy 1,C-O3,pass
+healthy 2,C-O3,pass
+clean,C-O3,pass
+bad record 0,C-O3,pass
+bad record 192,C-O3,pass
+bad record 256,C-O3,pass
+bad record 59325,C-O3,pass
+bad length 0,C-O3,pass
+bad length 59325,C-O3,pass
+bad length 59327,C-O3,pass
+cross recovery KI,C-O3,pass
+cross recovery KV,C-O3,pass
+cross recovery C-O0,C-O3,pass
+cross recovery C-O3,C-O3,pass
+lock contention,C-O3,pass
+ack ENOSPC retains synchronized stage,C-O3,pass
+exact sealed KU child,KV probe,pass
+fchdir denied success,KV,pass
+fchdir denied refusal,KI,pass
+deny syscall 74,KV,pass
+deny syscall 316,KV,pass
+deny syscall 437,KV,pass
+deny syscall 319,KV,pass
+deny syscall 322,KV,pass
+deny syscall 47,KV,pass
+no signature libraries refusal/recovery,KV,pass
+no-procfs refusal/recovery,KI,pass
+no-procfs invalid record recovery,KI,pass
+no-procfs exact synchronized stage,KV,pass
+no-procfs invalid record recovery,KV,pass
+no-procfs exact synchronized stage,C-O0,pass
+no-procfs invalid record recovery,C-O0,pass
+no-procfs exact synchronized stage,C-O3,pass
+no-procfs invalid record recovery,C-O3,pass
+no procfs directory,fixture,pass
