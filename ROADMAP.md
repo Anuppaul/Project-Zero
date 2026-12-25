@@ -2,9 +2,15 @@
 
 [Research question](RESEARCH.md) · [Protocol](METHODOLOGY.md) · [Evidence](experiments/PZ-001.md)
 
-## R23-K-F · Native canonical USTAR reader/validator — next
+## R23-K-G · Native read-only admission-to-index orchestration — next
 
-Implement isolated bounded USTAR parser against decoded authenticated archive and pinned SDK catalog: exact names, types, modes, lengths, checksums, padding, end markers, unique expected entries, payload hashes; refuse traversal and malformed input. No filesystem extraction or publication until verified. Preserve external R23-F staging.
+Combine existing signed admission, immutable archive snapshot, bounded GZIP and USTAR validation/index into verified read-only orchestration. Preserve independent staging; no extraction/publication. Establish authority transfer, failure handling and regression evidence.
+
+## R23-K-F · Native canonical USTAR reader/validator — lab verified
+
+[Report](research/R23-K-F.md) · [Reproduce](r23kf/)
+
+12,099-byte static native pinned-profile USTAR reader reuses 965 B existing SHA-256; exact 31-entry canonical headers, size/hash, padding/end markers and bounded 194,560 B input. Index emitted only after full validation. Two 1,576-case suites, 29,876 single-bit/stream/guard/I/O assertions, 44 signed-admission/index and 2,907 KE regression cases (35,979 total). 360 matched launches: valid native 1.254/1.224 vs strict Python oracle 35.247/33.403 ms; blocked-input RSS 24 vs 11,236 KiB. Exact profile only; external staging retained, no extraction or production acceptance.
 
 ## R23-K-E · Native signed-stage archive decoding foundation — lab verified
 

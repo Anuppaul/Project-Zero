@@ -9,6 +9,10 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**[R23-K-F native canonical USTAR reader](research/R23-K-F.md) · [Reproduce](r23kf/)**
+
+12,099-byte static native pinned-profile USTAR reader reuses 965 B existing SHA-256; exact 31-entry canonical headers, size/hash, padding/end markers and bounded 194,560 B input. Index emitted only after full validation. Two 1,576-case suites, 29,876 single-bit/stream/guard/I/O assertions, 44 signed-admission/index and 2,907 KE regression cases (35,979 total). 360 matched launches: valid native 1.254/1.224 vs strict Python oracle 35.247/33.403 ms; blocked-input RSS 24 vs 11,236 KiB. Exact profile only; external staging retained, no extraction or production acceptance.
+
 **[R23-K-E native bounded archive decoder](research/R23-K-E.md) · [Reproduce](r23ke/)**
 
 3,533-byte static native bounded single-member GZIP/DEFLATE decoder (stored/fixed/dynamic), 4 MiB compressed/expanded caps, two guard pages, CRC32/ISIZE and exact payload consumption. Frozen 41,012 B archive decoded byte-identically to 194,560 B after unchanged signed E admission. Two 2,907-case suites, 21,008 exhaustive/guard/stream assertions, 11 signed-admission and 1,230 KD regression assertions (28,063 total). 360 matched timed launches: frozen native 2.154/2.041 vs bounded Python 14.537/13.678 vs GNU gzip 2.222/2.168 ms; mixed native-v-gzip results. Blocked-input RSS 16 vs 6,148 vs 600 KiB. External staging retained; no extraction, physical or production acceptance.
