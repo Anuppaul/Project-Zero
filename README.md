@@ -2,10 +2,13 @@
   <img src="brand/readme-logo.png" width="126" alt="Project Zero slashed zero">
 </p>
 <h1 align="center">Project Zero</h1>
-<p align="center"><strong>How far can AI go by writing executable bytes directly?</strong></p>
+<p align="center"><strong>Direct Binary Engineering System (DBES)</strong></p>
+<p align="center">Software engineering directly in machine code.</p>
 <p align="center">
   <a href="#applications">Applications</a> · <a href="#run">Run locally</a> · <a href="#studies">Research map</a> · <a href="research/evidence/README.md">Evidence archive</a> · <a href="ROADMAP.md">Roadmap</a> · <a href="CITATION.cff">Cite</a>
 </p>
+
+**Project Zero DBES** is the complete direct-binary software engineering system under development. The **Project Zero SDK** is its versioned developer-facing kit of reusable native binary components, interfaces and verified tools; **Project Zero OS** is the separately scoped future operating system. See [DBES and SDK architecture](DBES.md).
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 

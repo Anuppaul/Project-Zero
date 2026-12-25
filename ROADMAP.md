@@ -1,6 +1,8 @@
 # Roadmap
 
-[Research question](RESEARCH.md) · [Protocol](METHODOLOGY.md) · [Evidence](experiments/PZ-001.md)
+[Research question](RESEARCH.md) · [Protocol](METHODOLOGY.md) · [Evidence](experiments/PZ-001.md) · [DBES and SDK](DBES.md)
+
+Project Zero DBES (Direct Binary Engineering System) is the overall deliverable. Native SDK work is its developer-facing component kit, and Project Zero OS follows DBES production acceptance. Earlier framework terminology and existing milestone IDs remain historical evidence.
 
 ## R23-K-M · Native quarantine-aware reconciliation and inventory — next
 

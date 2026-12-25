@@ -1,5 +1,7 @@
 # Research profile
 
+The overall system is now named **Project Zero DBES (Direct Binary Engineering System)**. The native SDK is its developer-facing component kit; Project Zero OS is separately scoped. See [system boundaries](DBES.md). Historical experiment titles remain unchanged.
+
 ## R23-K-L · Explicit native generation-guarded stage quarantine
 
 [Report](research/R23-K-L.md) · [Reproduce](r23kl/)

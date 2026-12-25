@@ -1,6 +1,6 @@
 # Project Zero — master research goal
 
-Adopted 23 December 2026. Project Zero investigates whether AI can design, emit, maintain and ship practical software as native machine bytes rather than compiling source languages. The ultimate research deliverable is a production-ready binary-development system and, after its release gates are met, an original binary-authored operating system that supports it.
+Adopted 23 December 2026. Project Zero investigates whether AI can design, emit, maintain and ship practical software as native machine bytes rather than compiling source languages. The ultimate research deliverable is **Project Zero DBES (Direct Binary Engineering System)**, a production-ready system for direct native machine-code software engineering, and, after its release gates are met, an original binary-authored operating system that supports it. The [product and SDK boundaries](DBES.md) distinguish the complete DBES from its versioned developer-facing SDK and the separately scoped Project Zero OS.
 
 ## Constraints
 
@@ -46,4 +46,4 @@ Early host-side component research does not constitute a bootable OS.
 
 R17 lab evidence is published in [research/R17.md](research/R17.md); R18 is proposed in [ROADMAP.md](ROADMAP.md). R17 found 8.426% CPU while typing in one interaction window and 1.064% during churn at 256 extra idle processes. R16's separate Apps trials remained below 1% CPU and 500 ms startup. These are laboratory measurements, not physical Ubuntu desktop guarantees.
 
-Completion is evidence-based, not a fixed deadline or a predetermined number of applications. The goal is finished only after both the framework and the separately scoped operating-system acceptance gates are met. Progress must never be represented as continuous execution or completed release when the environment, access, or evidence does not support that claim.
+Completion is evidence-based, not a fixed deadline or a predetermined number of applications. The goal is finished only after both DBES and the separately scoped operating-system acceptance gates are met. Progress must never be represented as continuous execution or completed release when the environment, access, or evidence does not support that claim.

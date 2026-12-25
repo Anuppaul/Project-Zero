@@ -1,6 +1,6 @@
 # Project Zero research checkpoint
 
-Master authority: [GOAL.md](GOAL.md). Last reconciled parent:
+Master authority: [GOAL.md](GOAL.md). Product name: [Project Zero DBES — Direct Binary Engineering System](DBES.md). SDK is a component of DBES; the OS is a separate acceptance gate. Last reconciled parent:
 `28e02adf4e9f4e26a9f5bb1c898c3ae634886cde` (R23-K-K native inventory).
 This checkpoint belongs to the R23-K-L publication; verify main before advancing.
 
@@ -23,7 +23,7 @@ This checkpoint belongs to the R23-K-L publication; verify main before advancing
 | Blocked branch | Native storage QEMU power-cut: package TLS failure and no guest tools; [setup](r21c2/README.md). Physical power cut/Ubuntu evidence remains open; R22-S1 listener acceptance blocked by AF_UNIX SOCK_STREAM creation EPERM ([evidence](r22s1/run/listener-blocked.txt)). |
 | Next executable task | R23-K-M native quarantine-aware read-only reconciliation/inventory, generation-bound retained evidence classification, source nonce/receipt conflicts, compatibility and no-automatic-deletion policy. |
 | Open release gates | SDK stable ABI/integration, physical Ubuntu, data durability, AI integration, packaging, isolation, security, signing, accessibility, production acceptance |
-| Long-term | Original binary-first OS only after framework acceptance |
+| Long-term | Original binary-first OS only after DBES production acceptance |
 
 Master goal remains incomplete. Preserve unsuccessful experiments and
 negative results. Do not bypass power-cut, peer-policy or production gates.

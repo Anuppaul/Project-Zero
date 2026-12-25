@@ -1,0 +1,29 @@
+# Project Zero — Direct Binary Engineering System (DBES)
+
+**DBES** is the official name for Project Zero's software engineering system. Its research objective is to enable AI and developers to author, inspect, maintain, verify, package and deploy native machine-code software directly, without a traditional compiler or assembler generating Project Zero's executable instructions.
+
+## Product and component boundaries
+
+| Name | Purpose |
+| --- | --- |
+| Project Zero DBES | The complete development and deployment system: native byte authoring/layout, binary inspection, reusable components, verification, execution, lifecycle management, and model-neutral AI integration. |
+| Project Zero SDK | A versioned developer-facing kit within DBES: reusable binary components, stable ABIs, catalogs, authoring specifications, tools and verified examples. It lets application authors and AI reuse tested functionality instead of reauthoring all executable bytes. |
+| Project Zero OS | A separate future operating system, researched and built after DBES production acceptance. Its architecture is not required to reproduce Linux, Windows or macOS. |
+
+The SDK is not a competing product, a conventional compiler, a programming language, or the operating system. Existing Linux-based runtime and dependencies remain explicitly tracked. An SDK can provide native components, documented interfaces and external tooling; shipping a component does not establish a universal stable ABI or prove arbitrary application generation.
+
+## SDK development contract
+
+The intended SDK supplies:
+
+- Reusable machine-code components and versioned binary interfaces, including storage, networking, execution and application/UI components as they are independently verified.
+- Component catalogs, exact byte provenance, compatibility metadata and dependency records.
+- Authoring, byte-layout/relocation, inspection and verification tools for interoperable application development.
+- Packaging, authenticated admission, installation, lifecycle and recovery interfaces with independently verified acceptance evidence.
+- Model-neutral specifications and examples for integration with AI clients.
+
+Current evidence: [R23-A laboratory SDK profile 1.0.0](research/R23-A.md), [frozen archive and reproduction](r23a/), and the later R23 lifecycle studies in the [roadmap](ROADMAP.md). The laboratory profile is an independently versioned, pinned bundle of selected byte-authored components; complete SDK, physical validation, production signing and universal AI integration remain open. Prior package names, ABIs, signed records, paths and research evidence are preserved.
+
+## Research governance
+
+The naming change does not change the [master goal](GOAL.md), milestone ordering, direct-machine-byte constraints or production/OS acceptance gates. Historical use of “framework” or “Universal Binary Generation Framework” refers to earlier DBES research and remains intact. No new capability or completed research milestone is asserted by this documentation update.
