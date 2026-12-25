@@ -14,6 +14,10 @@ Two calculators, a three-tab editor and a task board run on Linux x86-64. The ap
 
 **Main-goal priority:** [R24 direct binary AI authoring and independent application workflow](research/R24-PLAN.md). The R23 installer branch is frozen as verified lab infrastructure; further variants are not the default. Focus on native model-neutral authoring, genuinely new working applications, maintenance, client integration and production/OS gates.
 
+**[R24-C independent persistent NoteVault](research/R24-C.md) · [Reproduce](r24c/)**
+
+New NoteVault versioned persistent CLI from actual MCP-saved native records. v1/v2 1,200/1,265 B + four unchanged native R23-A SDK tools (7,336 B); v2+SDK 8,601 B vs equivalent C+SDK 21,888 B. 394 v1 groups before v2 acceptance; 1,086 final groups include exact journal/history, deletion upgrade, actual partial-write SIGXFSZ and lock-wait SIGKILL recovery, 256 generations, concurrent conflict and actual isolated SDK execution. 360 matched launches; native faster in measured medians. Physical power loss, hosted model and production unverified.
+
 **[R24-B actual MCP integration and ByteAudit](research/R24-B.md) · [Reproduce](r24b/)**
 
 Actual MCP 1.29.0 SDK client/server stdio initialization, tool discovery, native validation and explicit digest-checked save via pinned R24-A receiver. New ByteAudit v1/v2 (657/715 B); 368 v1 groups before CR-count maintenance, 730 final groups, 360 matched app launches and 44 protocol operations. v2 95.07% smaller than optimized C (14,496 B); small-input faster, large-input slower than C -O3. No hosted model/desktop client or production claim.

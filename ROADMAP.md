@@ -4,9 +4,15 @@
 
 Project Zero DBES (Direct Binary Engineering System) is the overall deliverable. Native SDK work is its developer-facing component kit, and Project Zero OS follows DBES production acceptance. Earlier framework terminology and existing milestone IDs remain historical evidence.
 
-## R24-C · Independent practical persistent or GUI application — next
+## R24-D · Independent practical GUI application — next
 
-Use existing native SDK components and actual R24-B authoring protocol for a new practical application with maintenance and recovery. Test available configured client/provider compatibility separately. Preserve production and OS gates; no unnecessary installer variants.
+Use existing native components and the R24-B actual authoring protocol for a new practical GUI application, independent interaction tests and feature maintenance. Track physical Ubuntu and configured hosted AI client acceptance separately. Preserve production and eventual OS gates.
+
+## R24-C · Independent persistent NoteVault application — lab verified
+
+[Report](research/R24-C.md) · [Reproduce](r24c/)
+
+New NoteVault versioned persistent CLI from actual MCP-saved native records. v1/v2 1,200/1,265 B + four unchanged native R23-A SDK tools (7,336 B); v2+SDK 8,601 B vs equivalent C+SDK 21,888 B. 394 v1 groups before v2 acceptance; 1,086 final groups include exact journal/history, deletion upgrade, actual partial-write SIGXFSZ and lock-wait SIGKILL recovery, 256 generations, concurrent conflict and actual isolated SDK execution. 360 matched launches; native faster in measured medians. Physical power loss, hosted model and production unverified.
 
 ## R24-B · Native authoring client integration and independent application — lab verified
 

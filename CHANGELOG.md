@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added [R24-C independent persistent NoteVault](research/R24-C.md). New NoteVault versioned persistent CLI from actual MCP-saved native records. v1/v2 1,200/1,265 B + four unchanged native R23-A SDK tools (7,336 B); v2+SDK 8,601 B vs equivalent C+SDK 21,888 B. 394 v1 groups before v2 acceptance; 1,086 final groups include exact journal/history, deletion upgrade, actual partial-write SIGXFSZ and lock-wait SIGKILL recovery, 256 generations, concurrent conflict and actual isolated SDK execution. 360 matched launches; native faster in measured medians. Physical power loss, hosted model and production unverified.
+
 - Added [R24-B actual MCP integration and independent ByteAudit](research/R24-B.md). Actual MCP 1.29.0 SDK client/server stdio initialization, tool discovery, native validation and explicit digest-checked save via pinned R24-A receiver. New ByteAudit v1/v2 (657/715 B); 368 v1 groups before CR-count maintenance, 730 final groups, 360 matched app launches and 44 protocol operations. v2 95.07% smaller than optimized C (14,496 B); small-input faster, large-input slower than C -O3. No hosted model/desktop client or production claim.
 
 - Added [R24-A native AI authoring and independent LogCount](research/R24-A.md). 1,526-byte static native PZ-BGF/1 receiver; genuinely new LogCount v1/v2 (806/877 B) from assistant-authored literal machine bytes and explicit layout fixups. 858 case groups passed, including real no-procfs/no-library network-isolated chroot decode and execution; 360 matched timed launches. v2 is 93.95% smaller than stripped optimized C (14,496 B), faster in all measured median cells. External host adapter only frames JSON; no provider token/client integration or production claim.

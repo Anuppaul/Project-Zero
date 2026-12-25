@@ -1,0 +1,395 @@
+case,implementation,result
+actual MCP handshake/list/contract,R24-B SDK,PASS
+v1 exact digest validated and explicitly saved mode 0600,MCP/native,PASS
+get latest 1,v1,PASS
+v1 transaction 1,v1,PASS
+v1 exact journal 1,v1,PASS
+v1 latest 1,v1,PASS
+v1 transaction 2,v1,PASS
+v1 exact journal 2,v1,PASS
+v1 latest 2,v1,PASS
+v1 transaction 3,v1,PASS
+v1 exact journal 3,v1,PASS
+v1 latest 3,v1,PASS
+v1 transaction 4,v1,PASS
+v1 exact journal 4,v1,PASS
+v1 latest 4,v1,PASS
+v1 transaction 5,v1,PASS
+v1 exact journal 5,v1,PASS
+v1 latest 5,v1,PASS
+v1 transaction 6,v1,PASS
+v1 exact journal 6,v1,PASS
+v1 latest 6,v1,PASS
+v1 transaction 7,v1,PASS
+v1 exact journal 7,v1,PASS
+v1 latest 7,v1,PASS
+v1 transaction 8,v1,PASS
+v1 exact journal 8,v1,PASS
+v1 latest 8,v1,PASS
+v1 transaction 9,v1,PASS
+v1 exact journal 9,v1,PASS
+v1 latest 9,v1,PASS
+v1 transaction 10,v1,PASS
+v1 exact journal 10,v1,PASS
+v1 latest 10,v1,PASS
+v1 transaction 11,v1,PASS
+v1 exact journal 11,v1,PASS
+v1 latest 11,v1,PASS
+v1 transaction 12,v1,PASS
+v1 exact journal 12,v1,PASS
+v1 latest 12,v1,PASS
+v1 transaction 13,v1,PASS
+v1 exact journal 13,v1,PASS
+v1 latest 13,v1,PASS
+v1 transaction 14,v1,PASS
+v1 exact journal 14,v1,PASS
+v1 latest 14,v1,PASS
+v1 transaction 15,v1,PASS
+v1 exact journal 15,v1,PASS
+v1 latest 15,v1,PASS
+v1 transaction 16,v1,PASS
+v1 exact journal 16,v1,PASS
+v1 latest 16,v1,PASS
+v1 transaction 17,v1,PASS
+v1 exact journal 17,v1,PASS
+v1 latest 17,v1,PASS
+v1 transaction 18,v1,PASS
+v1 exact journal 18,v1,PASS
+v1 latest 18,v1,PASS
+v1 transaction 19,v1,PASS
+v1 exact journal 19,v1,PASS
+v1 latest 19,v1,PASS
+v1 transaction 20,v1,PASS
+v1 exact journal 20,v1,PASS
+v1 latest 20,v1,PASS
+v1 transaction 21,v1,PASS
+v1 exact journal 21,v1,PASS
+v1 latest 21,v1,PASS
+v1 transaction 22,v1,PASS
+v1 exact journal 22,v1,PASS
+v1 latest 22,v1,PASS
+v1 transaction 23,v1,PASS
+v1 exact journal 23,v1,PASS
+v1 latest 23,v1,PASS
+v1 transaction 24,v1,PASS
+v1 exact journal 24,v1,PASS
+v1 latest 24,v1,PASS
+v1 transaction 25,v1,PASS
+v1 exact journal 25,v1,PASS
+v1 latest 25,v1,PASS
+v1 transaction 26,v1,PASS
+v1 exact journal 26,v1,PASS
+v1 latest 26,v1,PASS
+v1 transaction 27,v1,PASS
+v1 exact journal 27,v1,PASS
+v1 latest 27,v1,PASS
+v1 transaction 28,v1,PASS
+v1 exact journal 28,v1,PASS
+v1 latest 28,v1,PASS
+v1 transaction 29,v1,PASS
+v1 exact journal 29,v1,PASS
+v1 latest 29,v1,PASS
+v1 transaction 30,v1,PASS
+v1 exact journal 30,v1,PASS
+v1 latest 30,v1,PASS
+get 1 1,v1,PASS
+get 2 2,v1,PASS
+get 4 2,v1,PASS
+get 5 18446744073709551615,v1,PASS
+check,v1,PASS
+put 1 1 conflict,v1,PASS
+put 256 1 future,v1,PASS
+,v1,PASS
+put 1 1,v1,PASS
+get latest 1 extra,v1,PASS
+check extra,v1,PASS
+recover extra,v1,PASS
+Put 1 1 x,v1,PASS
+put 01 1 x,v1,PASS
+put 0 1 x,v1,PASS
+put 257 1 x,v1,PASS
+put 1 +1 x,v1,PASS
+put 1 -1 x,v1,PASS
+put 1 0 x,v1,PASS
+put 1 01 x,v1,PASS
+put 1 18446744073709551616 x,v1,PASS
+put 1 1 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx,v1,PASS
+get LATEST 1,v1,PASS
+get latest ,v1,PASS
+get latest 1a,v1,PASS
+get latest 18446744073709551616,v1,PASS
+delete 1 1,v1,PASS
+v1 invalid inputs preserve snapshot,v1,PASS
+get latest 9999,v1,PASS
+recover,v1,PASS
+v1 pending discarded,v1,PASS
+check,v1,PASS
+get latest 1,v1,PASS
+recover,v1,PASS
+v1 corrupt current not repaired/promoted,v1,PASS
+get latest 1,v1-C-O0,PASS
+v1 transaction 1,v1-C-O0,PASS
+v1 exact journal 1,v1-C-O0,PASS
+v1 latest 1,v1-C-O0,PASS
+v1 transaction 2,v1-C-O0,PASS
+v1 exact journal 2,v1-C-O0,PASS
+v1 latest 2,v1-C-O0,PASS
+v1 transaction 3,v1-C-O0,PASS
+v1 exact journal 3,v1-C-O0,PASS
+v1 latest 3,v1-C-O0,PASS
+v1 transaction 4,v1-C-O0,PASS
+v1 exact journal 4,v1-C-O0,PASS
+v1 latest 4,v1-C-O0,PASS
+v1 transaction 5,v1-C-O0,PASS
+v1 exact journal 5,v1-C-O0,PASS
+v1 latest 5,v1-C-O0,PASS
+v1 transaction 6,v1-C-O0,PASS
+v1 exact journal 6,v1-C-O0,PASS
+v1 latest 6,v1-C-O0,PASS
+v1 transaction 7,v1-C-O0,PASS
+v1 exact journal 7,v1-C-O0,PASS
+v1 latest 7,v1-C-O0,PASS
+v1 transaction 8,v1-C-O0,PASS
+v1 exact journal 8,v1-C-O0,PASS
+v1 latest 8,v1-C-O0,PASS
+v1 transaction 9,v1-C-O0,PASS
+v1 exact journal 9,v1-C-O0,PASS
+v1 latest 9,v1-C-O0,PASS
+v1 transaction 10,v1-C-O0,PASS
+v1 exact journal 10,v1-C-O0,PASS
+v1 latest 10,v1-C-O0,PASS
+v1 transaction 11,v1-C-O0,PASS
+v1 exact journal 11,v1-C-O0,PASS
+v1 latest 11,v1-C-O0,PASS
+v1 transaction 12,v1-C-O0,PASS
+v1 exact journal 12,v1-C-O0,PASS
+v1 latest 12,v1-C-O0,PASS
+v1 transaction 13,v1-C-O0,PASS
+v1 exact journal 13,v1-C-O0,PASS
+v1 latest 13,v1-C-O0,PASS
+v1 transaction 14,v1-C-O0,PASS
+v1 exact journal 14,v1-C-O0,PASS
+v1 latest 14,v1-C-O0,PASS
+v1 transaction 15,v1-C-O0,PASS
+v1 exact journal 15,v1-C-O0,PASS
+v1 latest 15,v1-C-O0,PASS
+v1 transaction 16,v1-C-O0,PASS
+v1 exact journal 16,v1-C-O0,PASS
+v1 latest 16,v1-C-O0,PASS
+v1 transaction 17,v1-C-O0,PASS
+v1 exact journal 17,v1-C-O0,PASS
+v1 latest 17,v1-C-O0,PASS
+v1 transaction 18,v1-C-O0,PASS
+v1 exact journal 18,v1-C-O0,PASS
+v1 latest 18,v1-C-O0,PASS
+v1 transaction 19,v1-C-O0,PASS
+v1 exact journal 19,v1-C-O0,PASS
+v1 latest 19,v1-C-O0,PASS
+v1 transaction 20,v1-C-O0,PASS
+v1 exact journal 20,v1-C-O0,PASS
+v1 latest 20,v1-C-O0,PASS
+v1 transaction 21,v1-C-O0,PASS
+v1 exact journal 21,v1-C-O0,PASS
+v1 latest 21,v1-C-O0,PASS
+v1 transaction 22,v1-C-O0,PASS
+v1 exact journal 22,v1-C-O0,PASS
+v1 latest 22,v1-C-O0,PASS
+v1 transaction 23,v1-C-O0,PASS
+v1 exact journal 23,v1-C-O0,PASS
+v1 latest 23,v1-C-O0,PASS
+v1 transaction 24,v1-C-O0,PASS
+v1 exact journal 24,v1-C-O0,PASS
+v1 latest 24,v1-C-O0,PASS
+v1 transaction 25,v1-C-O0,PASS
+v1 exact journal 25,v1-C-O0,PASS
+v1 latest 25,v1-C-O0,PASS
+v1 transaction 26,v1-C-O0,PASS
+v1 exact journal 26,v1-C-O0,PASS
+v1 latest 26,v1-C-O0,PASS
+v1 transaction 27,v1-C-O0,PASS
+v1 exact journal 27,v1-C-O0,PASS
+v1 latest 27,v1-C-O0,PASS
+v1 transaction 28,v1-C-O0,PASS
+v1 exact journal 28,v1-C-O0,PASS
+v1 latest 28,v1-C-O0,PASS
+v1 transaction 29,v1-C-O0,PASS
+v1 exact journal 29,v1-C-O0,PASS
+v1 latest 29,v1-C-O0,PASS
+v1 transaction 30,v1-C-O0,PASS
+v1 exact journal 30,v1-C-O0,PASS
+v1 latest 30,v1-C-O0,PASS
+get 1 1,v1-C-O0,PASS
+get 2 2,v1-C-O0,PASS
+get 4 2,v1-C-O0,PASS
+get 5 18446744073709551615,v1-C-O0,PASS
+check,v1-C-O0,PASS
+put 1 1 conflict,v1-C-O0,PASS
+put 256 1 future,v1-C-O0,PASS
+,v1-C-O0,PASS
+put 1 1,v1-C-O0,PASS
+get latest 1 extra,v1-C-O0,PASS
+check extra,v1-C-O0,PASS
+recover extra,v1-C-O0,PASS
+Put 1 1 x,v1-C-O0,PASS
+put 01 1 x,v1-C-O0,PASS
+put 0 1 x,v1-C-O0,PASS
+put 257 1 x,v1-C-O0,PASS
+put 1 +1 x,v1-C-O0,PASS
+put 1 -1 x,v1-C-O0,PASS
+put 1 0 x,v1-C-O0,PASS
+put 1 01 x,v1-C-O0,PASS
+put 1 18446744073709551616 x,v1-C-O0,PASS
+put 1 1 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx,v1-C-O0,PASS
+get LATEST 1,v1-C-O0,PASS
+get latest ,v1-C-O0,PASS
+get latest 1a,v1-C-O0,PASS
+get latest 18446744073709551616,v1-C-O0,PASS
+delete 1 1,v1-C-O0,PASS
+v1 invalid inputs preserve snapshot,v1-C-O0,PASS
+get latest 9999,v1-C-O0,PASS
+recover,v1-C-O0,PASS
+v1 pending discarded,v1-C-O0,PASS
+check,v1-C-O0,PASS
+get latest 1,v1-C-O0,PASS
+recover,v1-C-O0,PASS
+v1 corrupt current not repaired/promoted,v1-C-O0,PASS
+get latest 1,v1-C-O3,PASS
+v1 transaction 1,v1-C-O3,PASS
+v1 exact journal 1,v1-C-O3,PASS
+v1 latest 1,v1-C-O3,PASS
+v1 transaction 2,v1-C-O3,PASS
+v1 exact journal 2,v1-C-O3,PASS
+v1 latest 2,v1-C-O3,PASS
+v1 transaction 3,v1-C-O3,PASS
+v1 exact journal 3,v1-C-O3,PASS
+v1 latest 3,v1-C-O3,PASS
+v1 transaction 4,v1-C-O3,PASS
+v1 exact journal 4,v1-C-O3,PASS
+v1 latest 4,v1-C-O3,PASS
+v1 transaction 5,v1-C-O3,PASS
+v1 exact journal 5,v1-C-O3,PASS
+v1 latest 5,v1-C-O3,PASS
+v1 transaction 6,v1-C-O3,PASS
+v1 exact journal 6,v1-C-O3,PASS
+v1 latest 6,v1-C-O3,PASS
+v1 transaction 7,v1-C-O3,PASS
+v1 exact journal 7,v1-C-O3,PASS
+v1 latest 7,v1-C-O3,PASS
+v1 transaction 8,v1-C-O3,PASS
+v1 exact journal 8,v1-C-O3,PASS
+v1 latest 8,v1-C-O3,PASS
+v1 transaction 9,v1-C-O3,PASS
+v1 exact journal 9,v1-C-O3,PASS
+v1 latest 9,v1-C-O3,PASS
+v1 transaction 10,v1-C-O3,PASS
+v1 exact journal 10,v1-C-O3,PASS
+v1 latest 10,v1-C-O3,PASS
+v1 transaction 11,v1-C-O3,PASS
+v1 exact journal 11,v1-C-O3,PASS
+v1 latest 11,v1-C-O3,PASS
+v1 transaction 12,v1-C-O3,PASS
+v1 exact journal 12,v1-C-O3,PASS
+v1 latest 12,v1-C-O3,PASS
+v1 transaction 13,v1-C-O3,PASS
+v1 exact journal 13,v1-C-O3,PASS
+v1 latest 13,v1-C-O3,PASS
+v1 transaction 14,v1-C-O3,PASS
+v1 exact journal 14,v1-C-O3,PASS
+v1 latest 14,v1-C-O3,PASS
+v1 transaction 15,v1-C-O3,PASS
+v1 exact journal 15,v1-C-O3,PASS
+v1 latest 15,v1-C-O3,PASS
+v1 transaction 16,v1-C-O3,PASS
+v1 exact journal 16,v1-C-O3,PASS
+v1 latest 16,v1-C-O3,PASS
+v1 transaction 17,v1-C-O3,PASS
+v1 exact journal 17,v1-C-O3,PASS
+v1 latest 17,v1-C-O3,PASS
+v1 transaction 18,v1-C-O3,PASS
+v1 exact journal 18,v1-C-O3,PASS
+v1 latest 18,v1-C-O3,PASS
+v1 transaction 19,v1-C-O3,PASS
+v1 exact journal 19,v1-C-O3,PASS
+v1 latest 19,v1-C-O3,PASS
+v1 transaction 20,v1-C-O3,PASS
+v1 exact journal 20,v1-C-O3,PASS
+v1 latest 20,v1-C-O3,PASS
+v1 transaction 21,v1-C-O3,PASS
+v1 exact journal 21,v1-C-O3,PASS
+v1 latest 21,v1-C-O3,PASS
+v1 transaction 22,v1-C-O3,PASS
+v1 exact journal 22,v1-C-O3,PASS
+v1 latest 22,v1-C-O3,PASS
+v1 transaction 23,v1-C-O3,PASS
+v1 exact journal 23,v1-C-O3,PASS
+v1 latest 23,v1-C-O3,PASS
+v1 transaction 24,v1-C-O3,PASS
+v1 exact journal 24,v1-C-O3,PASS
+v1 latest 24,v1-C-O3,PASS
+v1 transaction 25,v1-C-O3,PASS
+v1 exact journal 25,v1-C-O3,PASS
+v1 latest 25,v1-C-O3,PASS
+v1 transaction 26,v1-C-O3,PASS
+v1 exact journal 26,v1-C-O3,PASS
+v1 latest 26,v1-C-O3,PASS
+v1 transaction 27,v1-C-O3,PASS
+v1 exact journal 27,v1-C-O3,PASS
+v1 latest 27,v1-C-O3,PASS
+v1 transaction 28,v1-C-O3,PASS
+v1 exact journal 28,v1-C-O3,PASS
+v1 latest 28,v1-C-O3,PASS
+v1 transaction 29,v1-C-O3,PASS
+v1 exact journal 29,v1-C-O3,PASS
+v1 latest 29,v1-C-O3,PASS
+v1 transaction 30,v1-C-O3,PASS
+v1 exact journal 30,v1-C-O3,PASS
+v1 latest 30,v1-C-O3,PASS
+get 1 1,v1-C-O3,PASS
+get 2 2,v1-C-O3,PASS
+get 4 2,v1-C-O3,PASS
+get 5 18446744073709551615,v1-C-O3,PASS
+check,v1-C-O3,PASS
+put 1 1 conflict,v1-C-O3,PASS
+put 256 1 future,v1-C-O3,PASS
+,v1-C-O3,PASS
+put 1 1,v1-C-O3,PASS
+get latest 1 extra,v1-C-O3,PASS
+check extra,v1-C-O3,PASS
+recover extra,v1-C-O3,PASS
+Put 1 1 x,v1-C-O3,PASS
+put 01 1 x,v1-C-O3,PASS
+put 0 1 x,v1-C-O3,PASS
+put 257 1 x,v1-C-O3,PASS
+put 1 +1 x,v1-C-O3,PASS
+put 1 -1 x,v1-C-O3,PASS
+put 1 0 x,v1-C-O3,PASS
+put 1 01 x,v1-C-O3,PASS
+put 1 18446744073709551616 x,v1-C-O3,PASS
+put 1 1 xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx,v1-C-O3,PASS
+get LATEST 1,v1-C-O3,PASS
+get latest ,v1-C-O3,PASS
+get latest 1a,v1-C-O3,PASS
+get latest 18446744073709551616,v1-C-O3,PASS
+delete 1 1,v1-C-O3,PASS
+v1 invalid inputs preserve snapshot,v1-C-O3,PASS
+get latest 9999,v1-C-O3,PASS
+recover,v1-C-O3,PASS
+v1 pending discarded,v1-C-O3,PASS
+check,v1-C-O3,PASS
+get latest 1,v1-C-O3,PASS
+recover,v1-C-O3,PASS
+v1 corrupt current not repaired/promoted,v1-C-O3,PASS
+put 1 1 original,v1,PASS
+v1 real SIGXFSZ partial pending,native SDK,PASS
+recover,v1,PASS
+v1 recovery exact old snapshot,native SDK,PASS
+recover,v1,PASS
+v1 real SIGKILL while locked preserves old snapshot,native SDK,PASS
+put 2 1 retried,v1,PASS
+get latest 1,v1,PASS
+get latest 1,v1,PASS
+v1 optimistic concurrent CAS,native SDK,PASS
+v1 isolated put,MCP/native SDK,PASS
+v1 isolated get,MCP/native SDK,PASS
+v1 isolated check,MCP/native SDK,PASS
+v1 isolated recover,MCP/native SDK,PASS
