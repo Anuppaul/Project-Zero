@@ -13,20 +13,26 @@ Project Zero DBES (Direct Binary Engineering System) is the overall deliverable.
 | R25-A | Explicit multi-component layout/relocation | Lab verified |
 | R25-B | RX/R/RW/BSS generalized layout | Lab verified |
 | R25-C | Native binary inspection and diagnostics | Lab verified |
-| R25-D | Digest-bound binary maintenance | Next |
-| R25-E | Component catalog and native orchestration | Pending |
+| R25-D | Digest-bound binary maintenance | Lab verified |
+| R25-E | Component catalog and native orchestration | Next |
 | R25-F | Instruction-aware lossless representation | Pending |
 | R25-G | Integrated Core acceptance | Pending |
+
+## R25-D · Digest-bound native binary maintenance — lab verified
+
+[Report](research/R25-D.md) · [Reproduce](r25d/)
+
+1,925-byte static native pz-patch (PZPAT01) applies up to 256 explicit edits with exact native before/after SHA-256, 1 MiB bounds, no implicit modification or execution. ByteAudit and BSS-message revisions and exact rollback passed isolated execution and R25-C inspection. 1,132 case groups, 270 matched launches; C -O0/-O3 14,504 B each, native 86.73% smaller, faster in five of six optimized-C wall median cells. Integrity not authenticity; Core gate 4/7.
+
+## R25-E · Native component catalog and authoring orchestration — next
+
+Digest-pinned selection, ABI/version checks and native orchestration of receiver/linker/inspector/maintenance; verify multi-component lifecycle.
 
 ## R25-C · Native binary inspection and diagnostics — lab verified
 
 [Report](research/R25-C.md) · [Reproduce](r25c/)
 
 1,784-byte static native pz-inspect strictly verifies canonical R25-A/B ELF headers, RX/R/RW/NX, bounds, entry, zero gaps and optional explicit REL32/ABS64 evidence including BSS targets; versioned 80-byte diagnostic report. 1,324 case groups, 270 matched launches, actual no-library/no-procfs isolated inspector, no input execution. C -O0/-O3 14,512/14,496 B; native 87.69% smaller than optimized C and faster in measured medians. Structural/evidence checks not safety or provenance; Core gate 3/7.
-
-## R25-D · Digest-bound native binary maintenance — next
-
-Versioned explicit patch/replace with exact before/after digest and strict bounds; independent roundtrip and rollback evidence, original unchanged, no implicit execution.
 
 ## R25-B · Generalized native executable layout — lab verified
 

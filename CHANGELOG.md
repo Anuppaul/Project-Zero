@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added [R25-D digest-bound native binary maintenance](research/R25-D.md). 1,925-byte static native pz-patch (PZPAT01) applies up to 256 explicit edits with exact native before/after SHA-256, 1 MiB bounds, no implicit modification or execution. ByteAudit and BSS-message revisions and exact rollback passed isolated execution and R25-C inspection. 1,132 case groups, 270 matched launches; C -O0/-O3 14,504 B each, native 86.73% smaller, faster in five of six optimized-C wall median cells. Integrity not authenticity; Core gate 4/7.
+
 - Added [R25-C native binary inspection and diagnostics](research/R25-C.md). 1,784-byte static native pz-inspect strictly verifies canonical R25-A/B ELF headers, RX/R/RW/NX, bounds, entry, zero gaps and optional explicit REL32/ABS64 evidence including BSS targets; versioned 80-byte diagnostic report. 1,324 case groups, 270 matched launches, actual no-library/no-procfs isolated inspector, no input execution. C -O0/-O3 14,512/14,496 B; native 87.69% smaller than optimized C and faster in measured medians. Structural/evidence checks not safety or provenance; Core gate 3/7.
 
 - Added [R25-B generalized native executable layout](research/R25-B.md). 1,625-byte static native pz-link2 (PZLAY02) builds deterministic page-separated RX/R/RW ELF, NX stack and real trailing BSS with explicit cross-segment REL32/ABS64. Four positive and four actual SIGSEGV permission fixtures ran in isolated no-library/no-procfs chroots; exact reusable SHA-256 executes with R input/RW BSS and actual MCP save. 1,118 groups, 270 matched launches; C -O0/-O3 14,504 B, native 88.80% smaller and faster in measured medians. Core gate 2/7; bounded trailing-BSS profile.

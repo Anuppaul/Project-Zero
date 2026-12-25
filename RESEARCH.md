@@ -4,6 +4,10 @@ The overall system is now named **Project Zero DBES (Direct Binary Engineering S
 
 **Main-goal priority:** [DBES Core 100% acceptance roadmap](research/CORE-PLAN.md). Complete measurable Core gates R25-A–R25-G before expanding SDK, hosted AI integration or independent applications. R24-D GUI work is deferred, not completed; R23 installer variants remain frozen unless a concrete blocker requires them.
 
+**[R25-D digest-bound native binary maintenance](research/R25-D.md) · [Reproduce](r25d/)**
+
+1,925-byte static native pz-patch (PZPAT01) applies up to 256 explicit edits with exact native before/after SHA-256, 1 MiB bounds, no implicit modification or execution. ByteAudit and BSS-message revisions and exact rollback passed isolated execution and R25-C inspection. 1,132 case groups, 270 matched launches; C -O0/-O3 14,504 B each, native 86.73% smaller, faster in five of six optimized-C wall median cells. Integrity not authenticity; Core gate 4/7.
+
 **[R25-C native binary inspection and diagnostics](research/R25-C.md) · [Reproduce](r25c/)**
 
 1,784-byte static native pz-inspect strictly verifies canonical R25-A/B ELF headers, RX/R/RW/NX, bounds, entry, zero gaps and optional explicit REL32/ABS64 evidence including BSS targets; versioned 80-byte diagnostic report. 1,324 case groups, 270 matched launches, actual no-library/no-procfs isolated inspector, no input execution. C -O0/-O3 14,512/14,496 B; native 87.69% smaller than optimized C and faster in measured medians. Structural/evidence checks not safety or provenance; Core gate 3/7.
