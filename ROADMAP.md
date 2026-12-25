@@ -12,21 +12,27 @@ Project Zero DBES (Direct Binary Engineering System) is the overall deliverable.
 |---|---|---|
 | R25-A | Explicit multi-component layout/relocation | Lab verified |
 | R25-B | RX/R/RW/BSS generalized layout | Lab verified |
-| R25-C | Native binary inspection and diagnostics | Next |
-| R25-D | Digest-bound binary maintenance | Pending |
+| R25-C | Native binary inspection and diagnostics | Lab verified |
+| R25-D | Digest-bound binary maintenance | Next |
 | R25-E | Component catalog and native orchestration | Pending |
 | R25-F | Instruction-aware lossless representation | Pending |
 | R25-G | Integrated Core acceptance | Pending |
+
+## R25-C · Native binary inspection and diagnostics — lab verified
+
+[Report](research/R25-C.md) · [Reproduce](r25c/)
+
+1,784-byte static native pz-inspect strictly verifies canonical R25-A/B ELF headers, RX/R/RW/NX, bounds, entry, zero gaps and optional explicit REL32/ABS64 evidence including BSS targets; versioned 80-byte diagnostic report. 1,324 case groups, 270 matched launches, actual no-library/no-procfs isolated inspector, no input execution. C -O0/-O3 14,512/14,496 B; native 87.69% smaller than optimized C and faster in measured medians. Structural/evidence checks not safety or provenance; Core gate 3/7.
+
+## R25-D · Digest-bound native binary maintenance — next
+
+Versioned explicit patch/replace with exact before/after digest and strict bounds; independent roundtrip and rollback evidence, original unchanged, no implicit execution.
 
 ## R25-B · Generalized native executable layout — lab verified
 
 [Report](research/R25-B.md) · [Reproduce](r25b/)
 
 1,625-byte static native pz-link2 (PZLAY02) builds deterministic page-separated RX/R/RW ELF, NX stack and real trailing BSS with explicit cross-segment REL32/ABS64. Four positive and four actual SIGSEGV permission fixtures ran in isolated no-library/no-procfs chroots; exact reusable SHA-256 executes with R input/RW BSS and actual MCP save. 1,118 groups, 270 matched launches; C -O0/-O3 14,504 B, native 88.80% smaller and faster in measured medians. Core gate 2/7; bounded trailing-BSS profile.
-
-## R25-C · Native binary inspection and diagnostics — next
-
-Strict bounded versioned ELF profile inspector: structural, segment/entry/permission and relocation diagnostics, malformed input corpus, no execution; distinguish structural checks from safety.
 
 ## R25-A · Native multi-component layout and relocation — lab verified
 

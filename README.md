@@ -22,6 +22,10 @@ Two calculators, a three-tab editor and a task board run on Linux x86-64. The ap
 
 **Main-goal priority:** [DBES Core 100% acceptance roadmap](research/CORE-PLAN.md). Complete measurable Core gates R25-A–R25-G before expanding SDK, hosted AI integration or independent applications. R24-D GUI work is deferred, not completed; R23 installer variants remain frozen unless a concrete blocker requires them.
 
+**[R25-C native binary inspection and diagnostics](research/R25-C.md) · [Reproduce](r25c/)**
+
+1,784-byte static native pz-inspect strictly verifies canonical R25-A/B ELF headers, RX/R/RW/NX, bounds, entry, zero gaps and optional explicit REL32/ABS64 evidence including BSS targets; versioned 80-byte diagnostic report. 1,324 case groups, 270 matched launches, actual no-library/no-procfs isolated inspector, no input execution. C -O0/-O3 14,512/14,496 B; native 87.69% smaller than optimized C and faster in measured medians. Structural/evidence checks not safety or provenance; Core gate 3/7.
+
 **[R25-B generalized native segment layout and BSS](research/R25-B.md) · [Reproduce](r25b/)**
 
 1,625-byte static native pz-link2 (PZLAY02) builds deterministic page-separated RX/R/RW ELF, NX stack and real trailing BSS with explicit cross-segment REL32/ABS64. Four positive and four actual SIGSEGV permission fixtures ran in isolated no-library/no-procfs chroots; exact reusable SHA-256 executes with R input/RW BSS and actual MCP save. 1,118 groups, 270 matched launches; C -O0/-O3 14,504 B, native 88.80% smaller and faster in measured medians. Core gate 2/7; bounded trailing-BSS profile.
