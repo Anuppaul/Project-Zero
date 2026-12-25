@@ -1,0 +1,84 @@
+case,result
+install replacement 1,pass
+install replacement 2,pass
+install replacement 3,pass
+install replacement 4,pass
+sentinel preserved,pass
+stale or malformed '0',pass
+stale or malformed '1',pass
+stale or malformed '3',pass
+stale or malformed '5',pass
+stale or malformed '00',pass
+stale or malformed '01',pass
+stale or malformed '-1',pass
+stale or malformed '+4',pass
+stale or malformed '4x',pass
+stale or malformed '',pass
+stale or malformed '9223372036854775807',pass
+stale or malformed '18446744073709551616',pass
+argument (),pass
+"argument ('install',)",pass
+"argument ('recover', 'extra')",pass
+"argument ('unknown',)",pass
+"argument ('install', '4', 'extra')",pass
+"argument ('instal', '4')",pass
+clean recovery unchanged,pass
+signed input refusal 0,pass
+signed input refusal 48,pass
+signed input refusal 192,pass
+signed input refusal 255,pass
+signed input refusal 256,pass
+signed input refusal 10372,pass
+signed input refusal 51384,pass
+signed input refusal 56261,pass
+signed input refusal 59325,pass
+signed input refusal -1,pass
+signed input refusal -2,pass
+staged ack failed no promotion,pass
+SIGKILL journal-created generation 0,pass
+SIGKILL journal-created generation 1,pass
+SIGKILL intent generation 0,pass
+SIGKILL intent generation 1,pass
+SIGKILL stage generation 0,pass
+SIGKILL stage generation 1,pass
+SIGKILL receipt generation 0,pass
+SIGKILL receipt generation 1,pass
+SIGKILL staged-ack generation 0,pass
+SIGKILL staged-ack generation 1,pass
+SIGKILL active generation 0,pass
+SIGKILL active generation 1,pass
+SIGKILL retired generation 0,pass
+SIGKILL retired generation 1,pass
+intervening CAS refusal preserves concurrent active,pass
+KW independent verification refuses tampered staged file,pass
+live journal lock,pass
+journal magic,pass
+journal parent-dev,pass
+journal parent-ino,pass
+journal journal-dev,pass
+journal journal-ino,pass
+journal expected,pass
+journal marker-size,pass
+journal marker-hardlink,pass
+journal marker-symlink,pass
+journal marker-mode,pass
+journal journal-mode,pass
+journal receipt-size,pass
+journal receipt-name,pass
+journal receipt-mode,pass
+journal receipt-hardlink,pass
+journal receipt-symlink,pass
+journal collision,pass
+journal unknown,pass
+journal symlink refused,pass
+wrong parent mode,pass
+fsync refusal fail-intent-sync,pass
+fsync refusal fail-receipt-sync,pass
+fsync refusal fail-retire-sync,pass
+independent consumer commit 2,pass
+independent consumer snapshot 2,pass
+independent KW rollback,pass
+independent consumer check 3,pass
+independent consumer snapshot 3,pass
+rollback preserves both exact stages and data,pass
+active ack broken pipe state committed,pass

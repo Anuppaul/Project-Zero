@@ -1,0 +1,94 @@
+case,implementation,result
+first and replacement exact install,KJ,pass
+generation refusal 0,KJ,pass
+generation refusal 1,KJ,pass
+generation refusal 3,KJ,pass
+generation refusal 02,KJ,pass
+generation refusal +2,KJ,pass
+generation refusal 9223372036854775807,KJ,pass
+clean recovery,KJ,pass
+bad signed record 0,KJ,pass
+bad signed record 192,KJ,pass
+bad signed record 256,KJ,pass
+bad signed record 59325,KJ,pass
+cross-version recovery KJ,KJ,pass
+cross-version recovery KX,KJ,pass
+cross-version recovery C-O0,KJ,pass
+cross-version recovery C-O3,KJ,pass
+failed STAGED ack never activates,KJ,pass
+unsafe journal and no-replace collision,KJ,pass
+first and replacement exact install,KX,pass
+generation refusal 0,KX,pass
+generation refusal 1,KX,pass
+generation refusal 3,KX,pass
+generation refusal 02,KX,pass
+generation refusal +2,KX,pass
+generation refusal 9223372036854775807,KX,pass
+clean recovery,KX,pass
+bad signed record 0,KX,pass
+bad signed record 192,KX,pass
+bad signed record 256,KX,pass
+bad signed record 59325,KX,pass
+cross-version recovery KJ,KX,pass
+cross-version recovery KX,KX,pass
+cross-version recovery C-O0,KX,pass
+cross-version recovery C-O3,KX,pass
+failed STAGED ack never activates,KX,pass
+unsafe journal and no-replace collision,KX,pass
+first and replacement exact install,C-O0,pass
+generation refusal 0,C-O0,pass
+generation refusal 1,C-O0,pass
+generation refusal 3,C-O0,pass
+generation refusal 02,C-O0,pass
+generation refusal +2,C-O0,pass
+generation refusal 9223372036854775807,C-O0,pass
+clean recovery,C-O0,pass
+bad signed record 0,C-O0,pass
+bad signed record 192,C-O0,pass
+bad signed record 256,C-O0,pass
+bad signed record 59325,C-O0,pass
+cross-version recovery KJ,C-O0,pass
+cross-version recovery KX,C-O0,pass
+cross-version recovery C-O0,C-O0,pass
+cross-version recovery C-O3,C-O0,pass
+failed STAGED ack never activates,C-O0,pass
+unsafe journal and no-replace collision,C-O0,pass
+first and replacement exact install,C-O3,pass
+generation refusal 0,C-O3,pass
+generation refusal 1,C-O3,pass
+generation refusal 3,C-O3,pass
+generation refusal 02,C-O3,pass
+generation refusal +2,C-O3,pass
+generation refusal 9223372036854775807,C-O3,pass
+clean recovery,C-O3,pass
+bad signed record 0,C-O3,pass
+bad signed record 192,C-O3,pass
+bad signed record 256,C-O3,pass
+bad signed record 59325,C-O3,pass
+cross-version recovery KJ,C-O3,pass
+cross-version recovery KX,C-O3,pass
+cross-version recovery C-O0,C-O3,pass
+cross-version recovery C-O3,C-O3,pass
+failed STAGED ack never activates,C-O3,pass
+unsafe journal and no-replace collision,C-O3,pass
+sealed kw-sealed,KX probe,pass
+sealed kv-sealed,KX probe,pass
+early denial syscall 81,KX,pass
+early denial syscall 319,KX,pass
+early denial syscall 322,KX,pass
+early denial syscall 437,KX,pass
+early denial syscall 436,KX,pass
+fsync refusal preserves journal,KX,pass
+renameat2 refusal no active publish,KX,pass
+no signature libraries refusal and recover,KX,pass
+legacy signed install no-procfs refusal,KJ,pass
+no-procfs first and replacement,KX,pass
+no-procfs invalid signed replacement recovery,KX,pass
+no-procfs clean recovery,KX,pass
+no-procfs first and replacement,C-O0,pass
+no-procfs invalid signed replacement recovery,C-O0,pass
+no-procfs clean recovery,C-O0,pass
+no-procfs first and replacement,C-O3,pass
+no-procfs invalid signed replacement recovery,C-O3,pass
+no-procfs clean recovery,C-O3,pass
+no procfs directory,fixture,pass

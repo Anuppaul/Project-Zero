@@ -12,6 +12,12 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**Main-goal priority:** [R24 direct binary AI authoring and independent application workflow](research/R24-PLAN.md). The R23 installer branch is frozen as verified lab infrastructure; further variants are not the default. Focus on native model-neutral authoring, genuinely new working applications, maintenance, client integration and production/OS gates.
+
+**[R23-K-X procfs-independent guarded signed install](research/R23-K-X.md) · [Reproduce](r23kx/)**
+
+93,048-byte static guarded native install coordinator integrates exact KV/KW retaining KJ journal/generation/two-ACK protocol. No-procfs chroot signed first/replacement and recovery pass with inherited signature libraries; KJ refuses. 2,544 new case groups/checks, 10,744 prior (13,288 cumulative). 160 matched launches; KJ/KX/C -O0/-O3 sizes 79,772/93,048/108,968/104,872 B; first KJ 18.016/16.916, KX 18.191/18.174, C -O0 20.183/17.752, C -O3 24.764/19.455 ms. Outer fchdir retained; downstream launcher, signature dependencies, trusted namespace and production gates open.
+
 **[R23-K-W procfs-independent native lifecycle verification](research/R23-K-W.md) · [Reproduce](r23kw/)**
 
 22,915-byte static native lifecycle coordinator retains KD canonical state/lock/status/activate/recover/rollback policy, exact signed B/C tool checks, separately sealed KT held FD3 verification without cwd/procfs. Actual no-procfs/no-library chroot full lifecycle passes on genuine KV-created stages, KD activation refuses. 2,090 new milestone groups/assertions plus 5,237 separate replay assertions; prior 8,654 (10,744 cumulative excluding replay). 480 matched launches; KD/KW/C -O0/-O3 sizes 16,253/22,915/43,472/35,272 B. Replacement KD 3.106/3.482, KW 3.066/3.409, C -O0 3.840/3.951, C -O3 4.434/4.430 ms. Trusted namespace, KT second-name-open, downstream launch migration, upstream signature dependencies and production gates open.

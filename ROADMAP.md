@@ -4,9 +4,15 @@
 
 Project Zero DBES (Direct Binary Engineering System) is the overall deliverable. Native SDK work is its developer-facing component kit, and Project Zero OS follows DBES production acceptance. Earlier framework terminology and existing milestone IDs remain historical evidence.
 
-## R23-K-X · Procfs-independent native guarded signed install — next
+## R24-A · Direct native AI authoring and working independent application — next
 
-Integrate KV synchronized staging and KW lifecycle into KJ-derived guarded install; preserve journal protocol, two ACK boundaries, explicit recovery and generation checks. Actual no-procfs chroot with separately provisioned signature libraries. Preserve frozen KJ; downstream launch migration and signature dependency retirement separate.
+[Main-goal plan and acceptance gates](research/R24-PLAN.md). Native PZ-BGF/1 record expansion, actual model-supplied native bytes for a new practical application, independent functional and repair tests, C/optimized C comparison. Freeze completed installer infrastructure; reopen only if a concrete authoring or release blocker requires it. Existing production/OS gates remain.
+
+## R23-K-X · Procfs-independent native guarded signed install — lab verified
+
+[Report](research/R23-K-X.md) · [Reproduce](r23kx/)
+
+93,048-byte static guarded native install coordinator integrates exact KV/KW retaining KJ journal/generation/two-ACK protocol. No-procfs chroot signed first/replacement and recovery pass with inherited signature libraries; KJ refuses. 2,544 new case groups/checks, 10,744 prior (13,288 cumulative). 160 matched launches; KJ/KX/C -O0/-O3 sizes 79,772/93,048/108,968/104,872 B; first KJ 18.016/16.916, KX 18.191/18.174, C -O0 20.183/17.752, C -O3 24.764/19.455 ms. Outer fchdir retained; downstream launcher, signature dependencies, trusted namespace and production gates open.
 
 ## R23-K-W · Procfs-independent native lifecycle stage verification — lab verified
 

@@ -2,6 +2,14 @@
 
 The overall system is now named **Project Zero DBES (Direct Binary Engineering System)**. The native SDK is its developer-facing component kit; Project Zero OS is separately scoped. See [system boundaries](DBES.md). Historical experiment titles remain unchanged.
 
+**Main-goal priority:** [R24 direct binary AI authoring and independent application workflow](research/R24-PLAN.md). The R23 installer branch is frozen as verified lab infrastructure; further variants are not the default. Focus on native model-neutral authoring, genuinely new working applications, maintenance, client integration and production/OS gates.
+
+## R23-K-X · Procfs-independent guarded signed installation
+
+[Report](research/R23-K-X.md) · [Reproduce](r23kx/)
+
+93,048-byte static guarded native install coordinator integrates exact KV/KW retaining KJ journal/generation/two-ACK protocol. No-procfs chroot signed first/replacement and recovery pass with inherited signature libraries; KJ refuses. 2,544 new case groups/checks, 10,744 prior (13,288 cumulative). 160 matched launches; KJ/KX/C -O0/-O3 sizes 79,772/93,048/108,968/104,872 B; first KJ 18.016/16.916, KX 18.191/18.174, C -O0 20.183/17.752, C -O3 24.764/19.455 ms. Outer fchdir retained; downstream launcher, signature dependencies, trusted namespace and production gates open.
+
 ## R23-K-W · Procfs-independent native lifecycle verification
 
 [Report](research/R23-K-W.md) · [Reproduce](r23kw/)
