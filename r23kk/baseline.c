@@ -1,0 +1,147 @@
+/* Conventional external comparison only. Same frozen lab data and inventory ABI. */
+#define _GNU_SOURCE
+#include <errno.h>
+#include <fcntl.h>
+#include <stdint.h>
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+#include <dirent.h>
+#include <unistd.h>
+#include <signal.h>
+#include <sys/stat.h>
+#include <sys/file.h>
+#include <sys/syscall.h>
+#include "fixture.h"
+typedef struct { uint32_t kind,status,role,flags; uint64_t expected; char name[64],receipt[44]; unsigned char padding[28]; } Rec;
+typedef struct { char magic[8]; uint32_t state,count; uint64_t generation; uint32_t flags,seen; char current[44],previous[44]; unsigned char padding[136]; } Header;
+typedef struct { Header h; Rec r[256]; } Report;
+_Static_assert(sizeof(Header)==256 && sizeof(Rec)==160,"ABI");
+static Report report;
+static unsigned char buf[65536];
+static struct stat ps;
+static uid_t uid;
+static int parent,amb;
+static int dircheck(int fd,struct stat *s){return !fstat(fd,s)&&s->st_mode==(S_IFDIR|0700)&&s->st_uid==uid;}
+static int opendirat(int fd,const char *n){return openat(fd,n,O_RDONLY|O_CLOEXEC|O_DIRECTORY|O_NOFOLLOW);}
+static int readf(int fd,const char *n,mode_t mode,int size){
+ struct stat pre,s;
+ if(fstatat(fd,n,&pre,AT_SYMLINK_NOFOLLOW))return errno==ENOENT?-2:-1;
+ if(pre.st_uid!=uid||pre.st_mode!=mode||pre.st_nlink!=1)return -1;
+ int f=openat(fd,n,O_RDONLY|O_CLOEXEC|O_NOFOLLOW|O_NONBLOCK);
+ if(f<0)return -1;
+ int r=-1;
+ if(!fstat(f,&s)&&s.st_dev==pre.st_dev&&s.st_ino==pre.st_ino&&s.st_size==pre.st_size&&s.st_uid==uid&&s.st_mode==mode&&s.st_nlink==1&&s.st_size>=0&&s.st_size<=65536&&
+    (size<0?(s.st_size>0&&s.st_size<=512):s.st_size==size)){
+  ssize_t got;do{got=pread(f,buf,s.st_size,0);}while(got<0&&errno==EINTR);
+  if(got==s.st_size)r=(int)got;
+ }
+ if(close(f))return -1;
+ return r;
+}
+static int hexchar(unsigned char c){return (c>='0'&&c<='9')||(c>='a'&&c<='f');}
+static int namehex(const char *n,const char *prefix){
+ size_t k=strlen(prefix);if(strlen(n)!=k+32||memcmp(n,prefix,k))return 0;
+ for(size_t i=k;i<k+32;i++)if(!hexchar(n[i]))return 0;
+ return 1;
+}
+static int stageref(const unsigned char *n){if(memcmp(n,".pz-stage-",10))return 0;for(int i=10;i<42;i++)if(!hexchar(n[i]))return 0;return 1;}
+static int consume(const unsigned char **p,const unsigned char *end,const char *s){
+ size_t k=strlen(s);if((size_t)(end-*p)<k||memcmp(*p,s,k))return 0;*p+=k;return 1;
+}
+static int parse(int len){
+ const unsigned char *p=buf,*end=buf+len;char c[44]={0},v[44]={0};uint64_t gen=0;
+ if(!consume(&p,end,"{\"current\":\"")||end-p<42||!stageref(p))return 0;
+ memcpy(c,p,42);p+=42;
+ if(!consume(&p,end,"\",\"generation\":")||p==end||*p<'1'||*p>'9')return 0;
+ while(p<end&&*p>='0'&&*p<='9'){unsigned d=*p++-'0';if(gen>((uint64_t)INT64_MAX-d)/10u)return 0;gen=gen*10+d;}
+ if(!consume(&p,end,",\"previous\":"))return 0;
+ if(!consume(&p,end,"null")){
+  if(!consume(&p,end,"\"")||end-p<42||!stageref(p)||!memcmp(p,c,42))return 0;
+  memcpy(v,p,42);p+=42;if(!consume(&p,end,"\""))return 0;
+ }
+ if(!consume(&p,end,"}\n")||p!=end)return 0;
+ report.h.generation=gen;memcpy(report.h.current,c,44);memcpy(report.h.previous,v,44);return 1;
+}
+static int dot(const char *n){return !strcmp(n,".")||!strcmp(n,"..");}
+static int countdir(int fd,int expected){
+ DIR *d=fdopendir(dup(fd));if(!d)return 0;int okay=1;struct dirent *e;
+ errno=0;while((e=readdir(d)))if(!dot(e->d_name)&&--expected<0){okay=0;break;}
+ if(errno||expected)okay=0;
+ closedir(d);return okay;
+}
+static int checkstage(const char *n){
+ int fds[9];for(int i=0;i<9;i++)fds[i]=-1;struct stat s;int okay=0;
+ fds[0]=opendirat(parent,n);if(fds[0]<0||!dircheck(fds[0],&s))goto done;
+ for(int i=0;i<9;i++){
+  if(i){fds[i]=opendirat(fds[dirdata[i].parent],dirdata[i].name);if(fds[i]<0||!dircheck(fds[i],&s))goto done;}
+  if(!countdir(fds[i],dirdata[i].count))goto done;
+ }
+ for(int i=0;i<33;i++)if(readf(fds[filedata[i].parent],filedata[i].name,S_IFREG|filedata[i].mode,filedata[i].size)<0||memcmp(buf,filedata[i].data,filedata[i].size))goto done;
+ okay=1;
+ done:for(int i=0;i<9;i++)if(fds[i]>=0)close(fds[i]);return okay;
+}
+static uint64_t u64(const unsigned char *p){uint64_t x;memcpy(&x,p,8);return x;}
+static void journal(Rec *r){
+ struct stat s;int f=opendirat(parent,r->name);if(f<0||!dircheck(f,&s))goto bad;
+ if(flock(f,LOCK_SH|LOCK_NB)){if(errno==EWOULDBLOCK){r->status=4;amb=1;close(f);return;}goto bad;}
+ if(readf(f,".pz-kj-intent",S_IFREG|0600,64)<0||memcmp(buf,"PZKJ001\0",8)||u64(buf+8)!=ps.st_dev||u64(buf+16)!=ps.st_ino||u64(buf+24)!=s.st_dev||u64(buf+32)!=s.st_ino||u64(buf+56)>INT64_MAX-1u)goto bad;
+ if(r->kind!=2){const char *hex="0123456789abcdef",*tail=r->name+(r->kind==3?12:17);for(int i=0;i<16;i++)if(tail[i*2]!=hex[buf[40+i]>>4]||tail[i*2+1]!=hex[buf[40+i]&15])goto bad;}
+ r->expected=u64(buf+56);
+ int n=readf(f,".pz-kj-staged",S_IFREG|0600,43);
+ if(n==-2&&r->kind!=3){r->status=2;amb=1;close(f);return;}
+ if(n<0||buf[42]!='\n'||!stageref(buf))goto bad;
+ memcpy(r->receipt,buf,42);r->status=1;
+ r->role=report.h.state==2?3:report.h.generation==r->expected+1&&!memcmp(r->receipt,report.h.current,42)?1:2;
+ r->flags=1;
+ for(unsigned i=0;i<report.h.count;i++)if(report.r[i].kind==1&&!memcmp(r->receipt,report.r[i].name,42)){r->flags=0;break;}
+ close(f);return;
+ bad:if(f>=0)close(f);r->status=3;amb=1;
+}
+static int kind(const char *n){
+ if(namehex(n,".pz-stage-"))return 1;
+ if(!strcmp(n,".pz-kj-install"))return 2;
+ if(namehex(n,".pz-kj-done-"))return 3;
+ if(namehex(n,".pz-kj-recovered-"))return 4;
+ if(!strcmp(n,".pz-ki-work"))return 5;
+ if(namehex(n,".pz-ki-retired-"))return 6;
+ if(namehex(n,".pz-ki-quarantine-"))return 7;
+ if(!strcmp(n,".pz-active.pending"))return 8;
+ return 9;
+}
+int main(int argc,char **argv){
+ (void)argv;if(argc!=1)return 1;
+ for(int i=0;i<4;i++)if(fcntl(i,F_GETFD)<0)return 1;
+ if(syscall(SYS_close_range,4,~0U,0))return 1;
+ uid=geteuid();parent=opendirat(3,".");if(parent<0||!dircheck(parent,&ps)||flock(parent,LOCK_EX|LOCK_NB))return 1;
+ sigset_t mask;sigemptyset(&mask);sigaddset(&mask,SIGPIPE);if(sigprocmask(SIG_BLOCK,&mask,0))return 1;
+ memcpy(report.h.magic,"PZKK001\0",8);
+ int s=readf(parent,".pz-active",S_IFREG|0600,-1);
+ if(s==-2)report.h.state=0;else if(s<0||!parse(s)){report.h.state=2;amb=1;}else report.h.state=1;
+ DIR *d=fdopendir(dup(parent));if(!d)return 1;
+ struct dirent *e;errno=0;
+ while((e=readdir(d))){
+  const char *n=e->d_name;if(dot(n))continue;
+  if(++report.h.seen>256){closedir(d);return 1;}
+  if(strncmp(n,".pz-",4)||!strcmp(n,".pz-active"))continue;
+  Rec *r=&report.r[report.h.count++];r->kind=kind(n);
+  if(r->kind==9)amb=1;else memcpy(r->name,n,strlen(n));
+ }
+ if(errno){closedir(d);return 1;}closedir(d);
+ for(unsigned i=0;i<report.h.count;i++){Rec *r=&report.r[i];if(r->kind>=2&&r->kind<=4)journal(r);else if(r->kind!=1){r->status=5;amb=1;}}
+ for(unsigned i=0;i<report.h.count;i++){
+  Rec *r=&report.r[i];if(r->kind!=1)continue;
+  r->status=checkstage(r->name)?1:3;
+  if(report.h.state==2)r->role=5;
+  else if(!memcmp(r->name,report.h.current,42)){r->role=1;report.h.flags|=1;}
+  else if(!memcmp(r->name,report.h.previous,42)){r->role=2;report.h.flags|=2;}
+  else{
+   for(unsigned j=0;j<report.h.count;j++){Rec *a=&report.r[j];if(a->kind>=2&&a->kind<=4&&a->status==1&&!memcmp(a->receipt,r->name,42)){r->role=3;break;}}
+   if(!r->role)r->role=amb?5:4;
+  }
+ }
+ if(amb)report.h.flags|=4;
+ size_t size=sizeof(Header)+report.h.count*sizeof(Rec);unsigned char *p=(unsigned char*)&report;
+ while(size){ssize_t n=write(1,p,size);if(n<0&&errno==EINTR)continue;if(n<=0)return 1;p+=n;size-=n;}
+ return 0;
+}

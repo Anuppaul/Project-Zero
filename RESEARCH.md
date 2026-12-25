@@ -1,5 +1,11 @@
 # Research profile
 
+## R23-K-K · Native installation reconciliation and inventory
+
+[Report](research/R23-K-K.md) · [Reproduce](r23kk/)
+
+185,076-byte static native read-only inventory validates KJ intent/receipt identity and independently compares all 33 frozen stage files and 9 directory nodes; explicit current/previous/referenced/orphan/unresolved, missing and ambiguous states. 361 three-way native/C-O0/C-O3 parity cases, 1 seccomp read-only check, 2,615 KJ/KI regressions (2,977 total). 360 matched fresh launches: twelve stages native 3.433/2.978, C -O0 3.808/3.448, C -O3 3.842/3.371 ms. C binaries 199,040 B each; dynamic dependency footprint 2,220,888 B; no RSS advantage claim. No stage execution, implicit purge/promotion or physical acceptance.
+
 ## R23-K-J · Native synchronized installation and guarded activation
 
 [Report](research/R23-K-J.md) · [Reproduce](r23kj/)

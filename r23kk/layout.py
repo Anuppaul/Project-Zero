@@ -1,0 +1,190 @@
+"""Literal x86-64 inventory; no assembler/compiler. Frozen data packing only."""
+import hashlib,importlib.util,io,pathlib,struct,sys,tarfile
+R=pathlib.Path(__file__).resolve().parent;ROOT=R.parent
+spec=importlib.util.spec_from_file_location('_kh',ROOT/'r23kh/layout.py');KH=importlib.util.module_from_spec(spec);spec.loader.exec_module(KH)
+I=KH.Image;imm=KH.imm
+def fixture():
+ archive=KH.pinned('r23a/dist/project-zero-sdk-lab-1.0.0-linux-x86_64.tar.gz',41012,'d63cdd00bd6bd747ded7381068817c3c96c74f59bb19d7b3bff29d0be119919f')
+ with tarfile.open(fileobj=io.BytesIO(archive)) as t:files={ 'profile/'+m.name:(t.extractfile(m).read(),m.mode) for m in t}
+ files['tools/verify-profile']=(KH.pinned('r23b/verify-profile',4877,'467aa8a2784e2f769ce98f0af1f31524740b2cd83e75a44240a1d18fe923535d'),0o755)
+ files['tools/launch-static']=(KH.pinned('r23c/launch-static',3065,'a64cd8b59d5227157433d0abc47a5c5fe5a9a8237779fbc1183f409acb2c719a'),0o755)
+ dirs=['','profile','tools','profile/bin','profile/data','profile/lib','profile/licenses','profile/reference','profile/tools']
+ assert len(files)==33 and max(len(b) for b,_ in files.values())<65536
+ return dirs,files
+def layout():
+ dirs,files=fixture();parser=KH.pinned('r23kb/state-check',959,'90ea20dfe553932fe87c8ecdd2de11443eca9cd619a7200ed691da87bf17c3c5')[355:]
+ a=I();h,L,j=a.h,a.label,a.rel
+ z=lambda s:j('0f84',s);nz=lambda s:j('0f85',s);go=lambda s:j('e9',s);call=lambda s:j('e8',s)
+ def sys(n):h('b8'+imm(n)+' 0f05')
+ def neg(s='fatal'):h('4885c0');j('0f88',s)
+ def zero(s='fatal'):h('4885c0');nz(s)
+ def put(o):h('41898424'+imm(o))
+ def putq(o):h('49898424'+imm(o))
+ def get(o):h('418b8424'+imm(o))
+ def getq(o):h('498b8424'+imm(o))
+ def edi(o):h('418bbc24'+imm(o))
+ def rsi(o):h('498db424'+imm(o))
+ def rdi(o):h('498dbc24'+imm(o))
+ def set(o,n):h('41c78424'+imm(o)+imm(n))
+ def ptr(o,l):j('488d05',l);putq(o)
+ def close(o):edi(o);sys(3)
+ def st(fd,off=256):edi(fd);rsi(off);sys(5)
+ def cmp(o,n):h('4181bc24'+imm(o)+imm(n))
+ def exact(ctx,label,n,fail):rsi(ctx);j('488d3d',label);h('b9'+imm(n)+' f3a6');nz(fail)
+ # Frame; record array is contiguous after header (256+256*160).
+ P,UID,N,SEEN,POS,LEN,IDX,IDX2,FD,DROOT,DFD,MODE,SIZE,ACTUAL,COUNT,ITER,JFD,AMB,STATUS,FLAGS,NAME_LEN,RECLEN,STAGE_COUNT=range(0,92,4)
+ PATH,REC,EXPECT,JPDEV,JPINO,OUTLEN=96,104,112,120,128,136
+ ST,PST,JST,MARK,STATE,NAME,DIRS,BUF,DENTS,REPORT=256,400,544,688,800,1344,1440,4096,73728,86016
+ # header offsets magic[8], state u32, count u32, generation u64, flags u32, seen u32, current[44], previous[44], padding
+ HSTATE,HCOUNT,HGEN,HFLAGS,HSEEN,HCUR,HPREV=REPORT+8,REPORT+12,REPORT+16,REPORT+24,REPORT+28,REPORT+32,REPORT+76
+ TABLE=REPORT+256;RS=160
+ # records: kind,status,role,flags,expected u64,name[64] at 24,receipt[44] at 88, zero padding.
+ def recptr(index=IDX):
+  get(index);h('4869c0'+imm(RS)+' 498d8404'+imm(TABLE));putq(REC)
+ def recset(off,n):getq(REC);h('c780'+imm(off)+imm(n))
+ def recget(off):getq(REC);h('8b80'+imm(off))
+ def recaddr(off):getq(REC);h('488d80'+imm(off))
+ def recname():recaddr(24);h('4889c6');rdi(NAME);h('b940000000 f3a4')
+ def amb():set(AMB,1)
+ def open_dir(fd,path,output,fail):
+  edi(fd);j('488d35',path) if isinstance(path,str) else rsi(path)
+  h('ba00000b00 4531d2');sys(257);neg(fail);put(output)
+ def checkdir(fd,fail,statbuf=ST):
+  st(fd,statbuf);zero(fail);get(UID);h('413b8424'+imm(statbuf+28));nz(fail);cmp(statbuf+24,0o40700);nz(fail)
+ def read(fdo,path,mode,size):
+  get(fdo);put(DFD);ptr(PATH,path) if isinstance(path,str) else (rsi(path),h('4889f0'),putq(PATH))
+  set(MODE,mode);set(SIZE,size);call('read');h('85c0')
+ def outrec(kind):
+  get(N);put(IDX);recptr();recset(0,kind);h('41ff8424'+imm(N))
+ def nameclass(prefix,n,kind,exactlen=True):
+  # name currently copied into zero padded NAME, length recorded. prefix compare then hex check
+  next='class.next.'+str(kind)
+  cmp(NAME_LEN,n+32 if not exactlen else n);nz(next);rsi(NAME);j('488d3d',prefix);h('b9'+imm(n)+' f3a6');nz(next)
+  if not exactlen:
+   h('b920000000');L('hex.'+str(kind));h('0fb606 83f830');j('0f82',next);h('83f839');j('0f86','hex.next.'+str(kind));h('83f861');j('0f82',next);h('83f866');j('0f87',next);L('hex.next.'+str(kind));h('48ffc6 ffc9');nz('hex.'+str(kind))
+  outrec(kind);recaddr(24);h('4889c7');rsi(NAME);h('b940000000 f3a4');go('scan.next');L(next)
+ # Entry exact argc=1. Frame 128 KiB; zero full frame (all bounds fixed).
+ h('48833c2401');nz('fatal');h('4881ec00000200 4989e4 fc 4c89e7 31c0 b900400000 f348ab')
+ for fd in range(4):h('bf'+imm(fd)+' be01000000 31d2');sys(72);neg()
+ h('bf04000000 beffffffff 31d2');sys(436);zero()
+ sys(107);put(UID)
+ h('bf03000000');j('488d35','dot');h('ba00000b00 4531d2');sys(257);neg();put(P);checkdir(P,'fatal',PST)
+ edi(P);h('be06000000');sys(73);zero()
+ # block SIGPIPE, no output until complete scan
+ h('49c78424'+imm(160)+imm(0x1000)+' 31ff');rsi(160);h('31d2 41ba08000000');sys(14);zero()
+ j('488d05','magic.report');h('488b00');putq(REPORT)
+ # Active pointer regular metadata and canonical parser; absence is empty, invalid explicitly flagged.
+ read(P,'active',0o100600,0xffffffff);z('state.read')
+ h('83f8fe');z('state.empty');go('state.invalid')
+ L('state.read');rsi(BUF);get(ACTUAL);h('89c2');call('parser');neg('state.invalid');putq(HGEN);h('49899424'+imm(144)+' 49898c24'+imm(152))
+ set(HSTATE,1);getq(144);h('4889c6');rdi(HCUR);h('b92a000000 f3a4');getq(152);h('4885c0');z('scan');h('4889c6');rdi(HPREV);h('b92a000000 f3a4');go('scan')
+ L('state.empty');set(HSTATE,0);go('scan')
+ L('state.invalid');set(HSTATE,2);amb()
+ # getdents64; bound all entries, not only recognized entries. Scan never follows names.
+ L('scan');edi(P);rsi(DENTS);h('ba00200000');sys(217);h('4883f8fc');z('scan');neg();h('4885c0');z('scan.done');put(LEN);set(POS,0)
+ L('scan.record');get(POS);h('413b8424'+imm(LEN));z('scan');h('498d8404'+imm(DENTS));putq(PATH);h('0fb74810 83f918');j('0f82','fatal');h('89c8');put(RECLEN);get(POS);h('01c8 413b8424'+imm(LEN));j('0f87','fatal')
+ getq(PATH);h('488d7013 803e2e');nz('scan.real');h('807e0100');z('scan.next');h('807e012e');nz('scan.real');h('807e0200');z('scan.next')
+ L('scan.real');h('41ff8424'+imm(SEEN));cmp(SEEN,256);j('0f87','fatal')
+ # Only .pz- reserved names; exact NUL inside record, no unsafe output.
+ h('813e2e707a2d');nz('scan.next');rdi(NAME);h('31c0 b908000000 f348ab');rdi(NAME);getq(PATH);h('488d7013');get(RECLEN);h('83e813 89c1 31d2')
+ L('scan.name');h('85c9');z('fatal');h('8a06 84c0');z('scan.named');h('83fa3f');j('0f83','unknown');h('aa 48ffc6 ffc2 ffc9');go('scan.name')
+ L('scan.named');h('41899424'+imm(NAME_LEN))
+ nameclass('stage',10,1,False);nameclass('live',14,2);nameclass('done',12,3,False);nameclass('recovered',17,4,False);nameclass('kiwork',11,5);nameclass('kiretired',15,6,False);nameclass('kiquarantine',18,7,False);nameclass('pending',18,8);# active is already separately classified
+ cmp(NAME_LEN,10);nz('unknown');rsi(NAME);j('488d3d','active');h('b90a000000 f3a6');z('scan.next')
+ L('unknown');outrec(9);amb()
+ L('scan.next');get(RECLEN);h('41018424'+imm(POS));go('scan.record')
+ L('scan.done');get(SEEN);put(HSEEN);get(N);put(HCOUNT)
+ # Journal/other residue pass. Stage pass follows so all receipt evidence is known.
+ set(IDX,0);L('journal.loop');get(IDX);h('413b8424'+imm(N));z('stage.begin');recptr();recget(0);h('83f801');z('journal.next');h('83f804');j('0f87','residue');call('journal');go('journal.next')
+ L('residue');amb();recset(4,5)
+ L('journal.next');h('41ff8424'+imm(IDX));go('journal.loop')
+ # Journal procedure: return status, role, flags; exact marker identity and nonce.
+ L('journal');recname();open_dir(P,NAME,JFD,'journal.bad.nofd');checkdir(JFD,'journal.bad',JST)
+ edi(JFD);h('be05000000');sys(73);h('4883f8f5');z('journal.busy');zero('journal.bad')
+ read(JFD,'intent',0o100600,64);nz('journal.bad')
+ exact(BUF,'magic.intent',8,'journal.bad')
+ for x,y in [(8,PST),(16,PST+8),(24,JST),(32,JST+8)]:
+  getq(BUF+x);h('493b8424'+imm(y));nz('journal.bad')
+ getq(BUF+56);h('49b9feffffffffffff7f 4c39c8');j('0f87','journal.bad');putq(EXPECT)
+ # retired suffix matches marker nonce. Decode via native nibble comparison.
+ recget(0);h('83f802');z('nonce.ok');h('83f803');z('nonce.done');h('ba11000000');go('nonce.start')
+ L('nonce.done');h('ba0c000000')
+ L('nonce.start');rsi(NAME);h('4801d6 4531c0');j('4c8d0d','hexchars')
+ L('nonce.loop');h('430fb68404'+imm(BUF+40)+' 89c2 c1e804 83e20f 418a0401 3a06');nz('journal.bad');h('418a0411 3a4601');nz('journal.bad');h('4883c602 41ffc0 4183f810');nz('nonce.loop')
+ L('nonce.ok');getq(EXPECT);h('4989c0');getq(REC);h('4c894010')
+ read(JFD,'receipt',0o100600,43);z('receipt.present');h('83f8fe');nz('journal.bad');recget(0);h('83f803');z('journal.bad');recset(4,2);amb();go('journal.close')
+ L('receipt.present');exact(BUF,'stage',10,'journal.bad');h('4180bc24'+imm(BUF+42)+'0a');nz('journal.bad');rsi(BUF+10);h('b920000000')
+ L('receipt.hex');h('0fb606 83f830');j('0f82','journal.bad');h('83f839');j('0f86','receipt.hex.next');h('83f861');j('0f82','journal.bad');h('83f866');j('0f87','journal.bad');L('receipt.hex.next');h('48ffc6 ffc9');nz('receipt.hex')
+ recaddr(88);h('4889c7');rsi(BUF);h('b92a000000 f3a4');recset(4,1)
+ cmp(HSTATE,2);z('journal.unknown');getq(EXPECT);h('48ffc0 493b8424'+imm(HGEN));nz('journal.not');rsi(BUF);rdi(HCUR);h('b92a000000 f3a6');nz('journal.not');recset(8,1);go('journal.find')
+ L('journal.not');recset(8,2);go('journal.find')
+ L('journal.unknown');recset(8,3)
+ L('journal.find');call('find.receipt');h('85c0');nz('journal.close');recset(12,1);go('journal.close')
+ L('journal.busy');recset(4,4);amb();go('journal.close')
+ L('journal.bad');close(JFD);L('journal.bad.nofd');recset(4,3);amb();h('c3')
+ L('journal.close');close(JFD);h('c3')
+ # find receipt in stage records; EAX 1 found, 0 absent. REC unchanged.
+ L('find.receipt');set(IDX2,0);L('find.loop');get(IDX2);h('413b8424'+imm(N));z('find.no');h('4869c0'+imm(RS)+' 498d8404'+imm(TABLE));h('833801');nz('find.next');h('488d7818');recaddr(88);h('4889c6 b92a000000 f3a6');z('find.yes')
+ L('find.next');h('41ff8424'+imm(IDX2));go('find.loop')
+ L('find.no');h('31c0 c3');L('find.yes');h('b801000000 c3')
+ # Stages: independent read-only exact catalog verification. Mark role from canonical state/valid receipts.
+ L('stage.begin');set(IDX,0);L('stage.loop');get(IDX);h('413b8424'+imm(N));z('finish');recptr();recget(0);h('83f801');nz('stage.next')
+ recname();call('stage.check');h('85c0');nz('stage.invalid');recset(4,1);go('stage.role')
+ L('stage.invalid');recset(4,3)
+ L('stage.role');cmp(HSTATE,2);z('stage.unresolved');rsi(NAME);rdi(HCUR);h('b92a000000 f3a6');nz('stage.previous');recset(8,1);h('41838c24'+imm(HFLAGS)+'01');go('stage.next')
+ L('stage.previous');rsi(NAME);rdi(HPREV);h('b92a000000 f3a6');nz('stage.ref');recset(8,2);h('41838c24'+imm(HFLAGS)+'02');go('stage.next')
+ L('stage.ref');set(IDX2,0);L('ref.loop');get(IDX2);h('413b8424'+imm(N));z('stage.unref');h('4869c0'+imm(RS)+' 498d8404'+imm(TABLE));h('833802');j('0f82','ref.next');h('833804');j('0f87','ref.next');h('83780401');nz('ref.next');h('488d7858');rsi(NAME);h('b92a000000 f3a6');z('stage.referenced')
+ L('ref.next');h('41ff8424'+imm(IDX2));go('ref.loop')
+ L('stage.referenced');recset(8,3);go('stage.next')
+ L('stage.unref');cmp(AMB,0);nz('stage.unresolved');recset(8,4);go('stage.next')
+ L('stage.unresolved');recset(8,5)
+ L('stage.next');h('41ff8424'+imm(IDX));go('stage.loop')
+ L('finish');cmp(AMB,0);z('finish.out');h('41838c24'+imm(HFLAGS)+'04')
+ L('finish.out');get(N);h('4869c0'+imm(RS)+' 480500010000');putq(OUTLEN);rsi(REPORT);h('4989f5');h('4989c6')
+ L('write');h('4d85f6');z('success');h('bf01000000 4c89ee 4c89f2');sys(1);h('4883f8fc');z('write');h('4885c0');j('0f8e','fatal');h('4901c5 4929c6');go('write')
+ L('success');h('31ff');go('exit');L('fatal');h('bf01000000');L('exit');sys(60);h('0f0b')
+ # read: return 0 on exact regular read; -2 missing, -1 invalid. Size -1 means 1..512 bytes.
+ L('read');edi(DFD);getq(PATH);h('4889c6 498d9424'+imm(2000)+' 41ba00010000');sys(262);h('4883f8fe');z('read.return');zero('read.invalid.nofd')
+ get(UID);h('413b8424'+imm(2028));nz('read.invalid.nofd');get(MODE);h('413b8424'+imm(2024));nz('read.invalid.nofd');h('4983bc24'+imm(2016)+'01');nz('read.invalid.nofd')
+ edi(DFD);getq(PATH);h('4889c6 ba00080a00 4531d2');sys(257);neg('read.invalid.nofd');put(FD);st(FD);zero('read.invalid')
+ for off in (0,8,24,48):
+  getq(2000+off);h('493b8424'+imm(ST+off));nz('read.invalid')
+ get(UID);h('413b8424'+imm(ST+28));nz('read.invalid');get(MODE);h('413b8424'+imm(ST+24));nz('read.invalid');h('4983bc24'+imm(ST+16)+'01');nz('read.invalid')
+ getq(ST+48);h('4885c0');j('0f88','read.invalid');h('483d00000100');j('0f87','read.invalid');put(ACTUAL);cmp(SIZE,0xffffffff);z('read.variable');get(SIZE);h('413b8424'+imm(ACTUAL));nz('read.invalid');go('read.data')
+ L('read.variable');cmp(ACTUAL,0);z('read.invalid');cmp(ACTUAL,512);j('0f87','read.invalid')
+ L('read.data');edi(FD);rsi(BUF);get(ACTUAL);h('89c2 4531d2');sys(17);h('4883f8fc');z('read.data');h('413b8424'+imm(ACTUAL));nz('read.invalid');close(FD);zero('read.invalid.nofd');h('31c0 c3')
+ L('read.invalid');close(FD);L('read.invalid.nofd');h('b8ffffffff');L('read.return');h('c3')
+ # Stage exact directory topology, metadata and full content. No stage executable launched.
+ L('stage.check')
+ for i in range(len(dirs)):set(DIRS+4*i,0xffffffff)
+ open_dir(P,NAME,DIRS,'stage.fail');checkdir(DIRS,'stage.fail')
+ for i,p in enumerate(dirs):
+  if i:
+   pp,_,base=p.rpartition('/');open_dir(DIRS+4*dirs.index(pp),'dir.'+str(i),DIRS+4*i,'stage.fail');checkdir(DIRS+4*i,'stage.fail')
+  count=sum(x.rpartition('/')[0]==p for x in dirs[1:])+sum(x.rpartition('/')[0]==p for x in files)
+  get(DIRS+4*i);put(DFD);set(COUNT,count);call('dir.count');h('85c0');nz('stage.fail')
+ for i,(p,(b,m)) in enumerate(files.items()):
+  read(DIRS+4*dirs.index(p.rpartition('/')[0]),'file.'+str(i),0o100000|m,len(b));nz('stage.fail')
+  rsi(BUF);j('488d3d','bytes.'+str(i));h('b9'+imm(len(b))+' f3a6');nz('stage.fail')
+ set(STATUS,0);go('stage.cleanup');L('stage.fail');set(STATUS,1)
+ L('stage.cleanup')
+ for i in range(len(dirs)):
+  cmp(DIRS+4*i,0xffffffff);z('dir.skip.'+str(i));close(DIRS+4*i);L('dir.skip.'+str(i))
+ get(STATUS);h('c3')
+ # directory count using separate fixed buffer (scan is complete, no parent cursor needed).
+ L('dir.count');edi(DFD);rsi(DENTS);h('ba00200000');sys(217);h('4883f8fc');z('dir.count');neg('count.bad');h('4885c0');z('count.end')
+ h('4989c0');rsi(DENTS);h('4989f1');L('count.record');h('4983f818');j('0f82','count.bad');h('410fb74110 83f818');j('0f82','count.bad');h('4c39c0');j('0f87','count.bad')
+ h('418079132e');nz('count.entry');h('4180791400');z('count.next');h('418079142e');nz('count.entry');h('4180791500');z('count.next')
+ L('count.entry');cmp(COUNT,0);z('count.bad');h('41ff8c24'+imm(COUNT))
+ L('count.next');h('4901c1 4929c0');nz('count.record');go('dir.count')
+ L('count.end');cmp(COUNT,0);nz('count.bad');h('31c0 c3');L('count.bad');h('b801000000 c3')
+ L('parser');a.b.extend(parser)
+ for label,b in [('dot',b'.'),('magic.report',b'PZKK001\0'),('magic.intent',b'PZKJ001\0'),('active',b'.pz-active'),('stage',b'.pz-stage-'),('live',b'.pz-kj-install'),('done',b'.pz-kj-done-'),('recovered',b'.pz-kj-recovered-'),('kiwork',b'.pz-ki-work'),('kiretired',b'.pz-ki-retired-'),('kiquarantine',b'.pz-ki-quarantine-'),('pending',b'.pz-active.pending'),('intent',b'.pz-kj-intent'),('receipt',b'.pz-kj-staged'),('hexchars',b'0123456789abcdef')]:
+  L(label);a.b.extend(b+b'\0')
+ for i,p in enumerate(dirs[1:],1):L('dir.'+str(i));a.b.extend(p.rpartition('/')[2].encode()+b'\0')
+ for i,(p,(b,m)) in enumerate(files.items()):
+  L('file.'+str(i));a.b.extend(p.rpartition('/')[2].encode()+b'\0');L('bytes.'+str(i));a.b.extend(b)
+ code=a.finish();size=176+len(code)
+ return struct.pack('<16sHHIQQQIHHHHHH',b'\x7fELF\x02\x01\x01'+b'\0'*9,2,62,1,0x4000b0,64,0,0,64,56,2,0,0,0)+struct.pack('<IIQQQQQQ',1,5,0,0x400000,0x400000,size,size,4096)+struct.pack('<IIQQQQQQ',0x6474e551,6,0,0,0,0,0,16)+code
+if __name__=='__main__':
+ p=pathlib.Path(sys.argv[1]) if len(sys.argv)>1 else R/'inventory-native';b=layout();p.write_bytes(b);p.chmod(0o755);print(len(b),hashlib.sha256(b).hexdigest())

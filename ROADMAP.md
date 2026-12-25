@@ -2,9 +2,15 @@
 
 [Research question](RESEARCH.md) · [Protocol](METHODOLOGY.md) · [Evidence](experiments/PZ-001.md)
 
-## R23-K-K · Native installation reconciliation and inventory — next
+## R23-K-L · Explicit native generation-guarded stage quarantine — next
 
-Read-only native inventory of live journal, retained receipts, stage and active lifecycle state with independent verification. Explicit ambiguity and orphan classification; no automatic deletion/promotion. Production signing and physical durability remain separate gates.
+Authorize a selected verified orphan by explicit generation and basename, revalidate under lifecycle lock, protect current/previous and journal receipts, no-replace quarantine with retained evidence and crash/acknowledgement tests. No automatic deletion/promotion; production signing and physical durability remain separate.
+
+## R23-K-K · Native installation reconciliation and inventory — lab verified
+
+[Report](research/R23-K-K.md) · [Reproduce](r23kk/)
+
+185,076-byte static native read-only inventory validates KJ intent/receipt identity and independently compares all 33 frozen stage files and 9 directory nodes; explicit current/previous/referenced/orphan/unresolved, missing and ambiguous states. 361 three-way native/C-O0/C-O3 parity cases, 1 seccomp read-only check, 2,615 KJ/KI regressions (2,977 total). 360 matched fresh launches: twelve stages native 3.433/2.978, C -O0 3.808/3.448, C -O3 3.842/3.371 ms. C binaries 199,040 B each; dynamic dependency footprint 2,220,888 B; no RSS advantage claim. No stage execution, implicit purge/promotion or physical acceptance.
 
 ## R23-K-J · Native end-to-end synchronized installation and guarded activation — lab verified
 
