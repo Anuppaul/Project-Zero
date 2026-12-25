@@ -1,0 +1,484 @@
+case,status,implementations
+exact frozen profile,pass,R23-B + native FD + C O0 + C O3
+missing FD3,pass,native FD + C O0 + C O3
+wrong arity,pass,native FD + C O0 + C O3
+O_PATH root authority,pass,native FD + C O0 + C O3
+regular FD3 rejected,pass,native FD + C O0 + C O3
+wrong directory authority,pass,native FD + C O0 + C O3
+already-authorized FD despite symlink path provenance,pass,native FD + C O0 + C O3
+ABI.md byte 0,pass,R23-B + native FD + C O0 + C O3
+ABI.md byte 2604,pass,R23-B + native FD + C O0 + C O3
+ABI.md byte 5207,pass,R23-B + native FD + C O0 + C O3
+ABI.md short,pass,R23-B + native FD + C O0 + C O3
+ABI.md long,pass,R23-B + native FD + C O0 + C O3
+ABI.md mode,pass,R23-B + native FD + C O0 + C O3
+ABI.md missing,pass,R23-B + native FD + C O0 + C O3
+ABI.md symlink,pass,R23-B + native FD + C O0 + C O3
+ABI.md hardlink,pass,R23-B + native FD + C O0 + C O3
+ABI.md fifo,pass,R23-B + native FD + C O0 + C O3
+ABI.md directory,pass,R23-B + native FD + C O0 + C O3
+ABI.md same-count-replace,pass,R23-B + native FD + C O0 + C O3
+DEPENDENCIES.md byte 0,pass,R23-B + native FD + C O0 + C O3
+DEPENDENCIES.md byte 773,pass,R23-B + native FD + C O0 + C O3
+DEPENDENCIES.md byte 1546,pass,R23-B + native FD + C O0 + C O3
+DEPENDENCIES.md short,pass,R23-B + native FD + C O0 + C O3
+DEPENDENCIES.md long,pass,R23-B + native FD + C O0 + C O3
+DEPENDENCIES.md mode,pass,R23-B + native FD + C O0 + C O3
+DEPENDENCIES.md missing,pass,R23-B + native FD + C O0 + C O3
+DEPENDENCIES.md symlink,pass,R23-B + native FD + C O0 + C O3
+DEPENDENCIES.md hardlink,pass,R23-B + native FD + C O0 + C O3
+DEPENDENCIES.md fifo,pass,R23-B + native FD + C O0 + C O3
+DEPENDENCIES.md directory,pass,R23-B + native FD + C O0 + C O3
+DEPENDENCIES.md same-count-replace,pass,R23-B + native FD + C O0 + C O3
+LICENSE byte 0,pass,R23-B + native FD + C O0 + C O3
+LICENSE byte 5679,pass,R23-B + native FD + C O0 + C O3
+LICENSE byte 11357,pass,R23-B + native FD + C O0 + C O3
+LICENSE short,pass,R23-B + native FD + C O0 + C O3
+LICENSE long,pass,R23-B + native FD + C O0 + C O3
+LICENSE mode,pass,R23-B + native FD + C O0 + C O3
+LICENSE missing,pass,R23-B + native FD + C O0 + C O3
+LICENSE symlink,pass,R23-B + native FD + C O0 + C O3
+LICENSE hardlink,pass,R23-B + native FD + C O0 + C O3
+LICENSE fifo,pass,R23-B + native FD + C O0 + C O3
+LICENSE directory,pass,R23-B + native FD + C O0 + C O3
+LICENSE same-count-replace,pass,R23-B + native FD + C O0 + C O3
+NOTICE byte 0,pass,R23-B + native FD + C O0 + C O3
+NOTICE byte 127,pass,R23-B + native FD + C O0 + C O3
+NOTICE byte 253,pass,R23-B + native FD + C O0 + C O3
+NOTICE short,pass,R23-B + native FD + C O0 + C O3
+NOTICE long,pass,R23-B + native FD + C O0 + C O3
+NOTICE mode,pass,R23-B + native FD + C O0 + C O3
+NOTICE missing,pass,R23-B + native FD + C O0 + C O3
+NOTICE symlink,pass,R23-B + native FD + C O0 + C O3
+NOTICE hardlink,pass,R23-B + native FD + C O0 + C O3
+NOTICE fifo,pass,R23-B + native FD + C O0 + C O3
+NOTICE directory,pass,R23-B + native FD + C O0 + C O3
+NOTICE same-count-replace,pass,R23-B + native FD + C O0 + C O3
+README.md byte 0,pass,R23-B + native FD + C O0 + C O3
+README.md byte 711,pass,R23-B + native FD + C O0 + C O3
+README.md byte 1421,pass,R23-B + native FD + C O0 + C O3
+README.md short,pass,R23-B + native FD + C O0 + C O3
+README.md long,pass,R23-B + native FD + C O0 + C O3
+README.md mode,pass,R23-B + native FD + C O0 + C O3
+README.md missing,pass,R23-B + native FD + C O0 + C O3
+README.md symlink,pass,R23-B + native FD + C O0 + C O3
+README.md hardlink,pass,R23-B + native FD + C O0 + C O3
+README.md fifo,pass,R23-B + native FD + C O0 + C O3
+README.md directory,pass,R23-B + native FD + C O0 + C O3
+README.md same-count-replace,pass,R23-B + native FD + C O0 + C O3
+bin/authority-handoff byte 0,pass,R23-B + native FD + C O0 + C O3
+bin/authority-handoff byte 6236,pass,R23-B + native FD + C O0 + C O3
+bin/authority-handoff byte 12471,pass,R23-B + native FD + C O0 + C O3
+bin/authority-handoff short,pass,R23-B + native FD + C O0 + C O3
+bin/authority-handoff long,pass,R23-B + native FD + C O0 + C O3
+bin/authority-handoff mode,pass,R23-B + native FD + C O0 + C O3
+bin/authority-handoff missing,pass,R23-B + native FD + C O0 + C O3
+bin/authority-handoff symlink,pass,R23-B + native FD + C O0 + C O3
+bin/authority-handoff hardlink,pass,R23-B + native FD + C O0 + C O3
+bin/authority-handoff fifo,pass,R23-B + native FD + C O0 + C O3
+bin/authority-handoff directory,pass,R23-B + native FD + C O0 + C O3
+bin/authority-handoff same-count-replace,pass,R23-B + native FD + C O0 + C O3
+bin/cache byte 0,pass,R23-B + native FD + C O0 + C O3
+bin/cache byte 6232,pass,R23-B + native FD + C O0 + C O3
+bin/cache byte 12463,pass,R23-B + native FD + C O0 + C O3
+bin/cache short,pass,R23-B + native FD + C O0 + C O3
+bin/cache long,pass,R23-B + native FD + C O0 + C O3
+bin/cache mode,pass,R23-B + native FD + C O0 + C O3
+bin/cache missing,pass,R23-B + native FD + C O0 + C O3
+bin/cache symlink,pass,R23-B + native FD + C O0 + C O3
+bin/cache hardlink,pass,R23-B + native FD + C O0 + C O3
+bin/cache fifo,pass,R23-B + native FD + C O0 + C O3
+bin/cache directory,pass,R23-B + native FD + C O0 + C O3
+bin/cache same-count-replace,pass,R23-B + native FD + C O0 + C O3
+bin/client byte 0,pass,R23-B + native FD + C O0 + C O3
+bin/client byte 4184,pass,R23-B + native FD + C O0 + C O3
+bin/client byte 8367,pass,R23-B + native FD + C O0 + C O3
+bin/client short,pass,R23-B + native FD + C O0 + C O3
+bin/client long,pass,R23-B + native FD + C O0 + C O3
+bin/client mode,pass,R23-B + native FD + C O0 + C O3
+bin/client missing,pass,R23-B + native FD + C O0 + C O3
+bin/client symlink,pass,R23-B + native FD + C O0 + C O3
+bin/client hardlink,pass,R23-B + native FD + C O0 + C O3
+bin/client fifo,pass,R23-B + native FD + C O0 + C O3
+bin/client directory,pass,R23-B + native FD + C O0 + C O3
+bin/client same-count-replace,pass,R23-B + native FD + C O0 + C O3
+bin/exchange byte 0,pass,R23-B + native FD + C O0 + C O3
+bin/exchange byte 6232,pass,R23-B + native FD + C O0 + C O3
+bin/exchange byte 12463,pass,R23-B + native FD + C O0 + C O3
+bin/exchange short,pass,R23-B + native FD + C O0 + C O3
+bin/exchange long,pass,R23-B + native FD + C O0 + C O3
+bin/exchange mode,pass,R23-B + native FD + C O0 + C O3
+bin/exchange missing,pass,R23-B + native FD + C O0 + C O3
+bin/exchange symlink,pass,R23-B + native FD + C O0 + C O3
+bin/exchange hardlink,pass,R23-B + native FD + C O0 + C O3
+bin/exchange fifo,pass,R23-B + native FD + C O0 + C O3
+bin/exchange directory,pass,R23-B + native FD + C O0 + C O3
+bin/exchange same-count-replace,pass,R23-B + native FD + C O0 + C O3
+bin/local-exchange byte 0,pass,R23-B + native FD + C O0 + C O3
+bin/local-exchange byte 2065,pass,R23-B + native FD + C O0 + C O3
+bin/local-exchange byte 4130,pass,R23-B + native FD + C O0 + C O3
+bin/local-exchange short,pass,R23-B + native FD + C O0 + C O3
+bin/local-exchange long,pass,R23-B + native FD + C O0 + C O3
+bin/local-exchange mode,pass,R23-B + native FD + C O0 + C O3
+bin/local-exchange missing,pass,R23-B + native FD + C O0 + C O3
+bin/local-exchange symlink,pass,R23-B + native FD + C O0 + C O3
+bin/local-exchange hardlink,pass,R23-B + native FD + C O0 + C O3
+bin/local-exchange fifo,pass,R23-B + native FD + C O0 + C O3
+bin/local-exchange directory,pass,R23-B + native FD + C O0 + C O3
+bin/local-exchange same-count-replace,pass,R23-B + native FD + C O0 + C O3
+bin/ping byte 0,pass,R23-B + native FD + C O0 + C O3
+bin/ping byte 6232,pass,R23-B + native FD + C O0 + C O3
+bin/ping byte 12463,pass,R23-B + native FD + C O0 + C O3
+bin/ping short,pass,R23-B + native FD + C O0 + C O3
+bin/ping long,pass,R23-B + native FD + C O0 + C O3
+bin/ping mode,pass,R23-B + native FD + C O0 + C O3
+bin/ping missing,pass,R23-B + native FD + C O0 + C O3
+bin/ping symlink,pass,R23-B + native FD + C O0 + C O3
+bin/ping hardlink,pass,R23-B + native FD + C O0 + C O3
+bin/ping fifo,pass,R23-B + native FD + C O0 + C O3
+bin/ping directory,pass,R23-B + native FD + C O0 + C O3
+bin/ping same-count-replace,pass,R23-B + native FD + C O0 + C O3
+bin/store-check byte 0,pass,R23-B + native FD + C O0 + C O3
+bin/store-check byte 917,pass,R23-B + native FD + C O0 + C O3
+bin/store-check byte 1833,pass,R23-B + native FD + C O0 + C O3
+bin/store-check short,pass,R23-B + native FD + C O0 + C O3
+bin/store-check long,pass,R23-B + native FD + C O0 + C O3
+bin/store-check mode,pass,R23-B + native FD + C O0 + C O3
+bin/store-check missing,pass,R23-B + native FD + C O0 + C O3
+bin/store-check symlink,pass,R23-B + native FD + C O0 + C O3
+bin/store-check hardlink,pass,R23-B + native FD + C O0 + C O3
+bin/store-check fifo,pass,R23-B + native FD + C O0 + C O3
+bin/store-check directory,pass,R23-B + native FD + C O0 + C O3
+bin/store-check same-count-replace,pass,R23-B + native FD + C O0 + C O3
+bin/store-commit byte 0,pass,R23-B + native FD + C O0 + C O3
+bin/store-commit byte 917,pass,R23-B + native FD + C O0 + C O3
+bin/store-commit byte 1833,pass,R23-B + native FD + C O0 + C O3
+bin/store-commit short,pass,R23-B + native FD + C O0 + C O3
+bin/store-commit long,pass,R23-B + native FD + C O0 + C O3
+bin/store-commit mode,pass,R23-B + native FD + C O0 + C O3
+bin/store-commit missing,pass,R23-B + native FD + C O0 + C O3
+bin/store-commit symlink,pass,R23-B + native FD + C O0 + C O3
+bin/store-commit hardlink,pass,R23-B + native FD + C O0 + C O3
+bin/store-commit fifo,pass,R23-B + native FD + C O0 + C O3
+bin/store-commit directory,pass,R23-B + native FD + C O0 + C O3
+bin/store-commit same-count-replace,pass,R23-B + native FD + C O0 + C O3
+bin/store-get byte 0,pass,R23-B + native FD + C O0 + C O3
+bin/store-get byte 917,pass,R23-B + native FD + C O0 + C O3
+bin/store-get byte 1833,pass,R23-B + native FD + C O0 + C O3
+bin/store-get short,pass,R23-B + native FD + C O0 + C O3
+bin/store-get long,pass,R23-B + native FD + C O0 + C O3
+bin/store-get mode,pass,R23-B + native FD + C O0 + C O3
+bin/store-get missing,pass,R23-B + native FD + C O0 + C O3
+bin/store-get symlink,pass,R23-B + native FD + C O0 + C O3
+bin/store-get hardlink,pass,R23-B + native FD + C O0 + C O3
+bin/store-get fifo,pass,R23-B + native FD + C O0 + C O3
+bin/store-get directory,pass,R23-B + native FD + C O0 + C O3
+bin/store-get same-count-replace,pass,R23-B + native FD + C O0 + C O3
+bin/store-recover byte 0,pass,R23-B + native FD + C O0 + C O3
+bin/store-recover byte 917,pass,R23-B + native FD + C O0 + C O3
+bin/store-recover byte 1833,pass,R23-B + native FD + C O0 + C O3
+bin/store-recover short,pass,R23-B + native FD + C O0 + C O3
+bin/store-recover long,pass,R23-B + native FD + C O0 + C O3
+bin/store-recover mode,pass,R23-B + native FD + C O0 + C O3
+bin/store-recover missing,pass,R23-B + native FD + C O0 + C O3
+bin/store-recover symlink,pass,R23-B + native FD + C O0 + C O3
+bin/store-recover hardlink,pass,R23-B + native FD + C O0 + C O3
+bin/store-recover fifo,pass,R23-B + native FD + C O0 + C O3
+bin/store-recover directory,pass,R23-B + native FD + C O0 + C O3
+bin/store-recover same-count-replace,pass,R23-B + native FD + C O0 + C O3
+bin/store-snapshot byte 0,pass,R23-B + native FD + C O0 + C O3
+bin/store-snapshot byte 917,pass,R23-B + native FD + C O0 + C O3
+bin/store-snapshot byte 1833,pass,R23-B + native FD + C O0 + C O3
+bin/store-snapshot short,pass,R23-B + native FD + C O0 + C O3
+bin/store-snapshot long,pass,R23-B + native FD + C O0 + C O3
+bin/store-snapshot mode,pass,R23-B + native FD + C O0 + C O3
+bin/store-snapshot missing,pass,R23-B + native FD + C O0 + C O3
+bin/store-snapshot symlink,pass,R23-B + native FD + C O0 + C O3
+bin/store-snapshot hardlink,pass,R23-B + native FD + C O0 + C O3
+bin/store-snapshot fifo,pass,R23-B + native FD + C O0 + C O3
+bin/store-snapshot directory,pass,R23-B + native FD + C O0 + C O3
+bin/store-snapshot same-count-replace,pass,R23-B + native FD + C O0 + C O3
+data/v0.manifest byte 0,pass,R23-B + native FD + C O0 + C O3
+data/v0.manifest byte 72,pass,R23-B + native FD + C O0 + C O3
+data/v0.manifest byte 143,pass,R23-B + native FD + C O0 + C O3
+data/v0.manifest short,pass,R23-B + native FD + C O0 + C O3
+data/v0.manifest long,pass,R23-B + native FD + C O0 + C O3
+data/v0.manifest mode,pass,R23-B + native FD + C O0 + C O3
+data/v0.manifest missing,pass,R23-B + native FD + C O0 + C O3
+data/v0.manifest symlink,pass,R23-B + native FD + C O0 + C O3
+data/v0.manifest hardlink,pass,R23-B + native FD + C O0 + C O3
+data/v0.manifest fifo,pass,R23-B + native FD + C O0 + C O3
+data/v0.manifest directory,pass,R23-B + native FD + C O0 + C O3
+data/v0.manifest same-count-replace,pass,R23-B + native FD + C O0 + C O3
+data/v1.manifest byte 0,pass,R23-B + native FD + C O0 + C O3
+data/v1.manifest byte 72,pass,R23-B + native FD + C O0 + C O3
+data/v1.manifest byte 143,pass,R23-B + native FD + C O0 + C O3
+data/v1.manifest short,pass,R23-B + native FD + C O0 + C O3
+data/v1.manifest long,pass,R23-B + native FD + C O0 + C O3
+data/v1.manifest mode,pass,R23-B + native FD + C O0 + C O3
+data/v1.manifest missing,pass,R23-B + native FD + C O0 + C O3
+data/v1.manifest symlink,pass,R23-B + native FD + C O0 + C O3
+data/v1.manifest hardlink,pass,R23-B + native FD + C O0 + C O3
+data/v1.manifest fifo,pass,R23-B + native FD + C O0 + C O3
+data/v1.manifest directory,pass,R23-B + native FD + C O0 + C O3
+data/v1.manifest same-count-replace,pass,R23-B + native FD + C O0 + C O3
+lib/loader.bin byte 0,pass,R23-B + native FD + C O0 + C O3
+lib/loader.bin byte 1060,pass,R23-B + native FD + C O0 + C O3
+lib/loader.bin byte 2120,pass,R23-B + native FD + C O0 + C O3
+lib/loader.bin short,pass,R23-B + native FD + C O0 + C O3
+lib/loader.bin long,pass,R23-B + native FD + C O0 + C O3
+lib/loader.bin mode,pass,R23-B + native FD + C O0 + C O3
+lib/loader.bin missing,pass,R23-B + native FD + C O0 + C O3
+lib/loader.bin symlink,pass,R23-B + native FD + C O0 + C O3
+lib/loader.bin hardlink,pass,R23-B + native FD + C O0 + C O3
+lib/loader.bin fifo,pass,R23-B + native FD + C O0 + C O3
+lib/loader.bin directory,pass,R23-B + native FD + C O0 + C O3
+lib/loader.bin same-count-replace,pass,R23-B + native FD + C O0 + C O3
+lib/network-sdk-v1.0.bin byte 0,pass,R23-B + native FD + C O0 + C O3
+lib/network-sdk-v1.0.bin byte 3167,pass,R23-B + native FD + C O0 + C O3
+lib/network-sdk-v1.0.bin byte 6334,pass,R23-B + native FD + C O0 + C O3
+lib/network-sdk-v1.0.bin short,pass,R23-B + native FD + C O0 + C O3
+lib/network-sdk-v1.0.bin long,pass,R23-B + native FD + C O0 + C O3
+lib/network-sdk-v1.0.bin mode,pass,R23-B + native FD + C O0 + C O3
+lib/network-sdk-v1.0.bin missing,pass,R23-B + native FD + C O0 + C O3
+lib/network-sdk-v1.0.bin symlink,pass,R23-B + native FD + C O0 + C O3
+lib/network-sdk-v1.0.bin hardlink,pass,R23-B + native FD + C O0 + C O3
+lib/network-sdk-v1.0.bin fifo,pass,R23-B + native FD + C O0 + C O3
+lib/network-sdk-v1.0.bin directory,pass,R23-B + native FD + C O0 + C O3
+lib/network-sdk-v1.0.bin same-count-replace,pass,R23-B + native FD + C O0 + C O3
+lib/network-sdk-v1.1.bin byte 0,pass,R23-B + native FD + C O0 + C O3
+lib/network-sdk-v1.1.bin byte 3167,pass,R23-B + native FD + C O0 + C O3
+lib/network-sdk-v1.1.bin byte 6334,pass,R23-B + native FD + C O0 + C O3
+lib/network-sdk-v1.1.bin short,pass,R23-B + native FD + C O0 + C O3
+lib/network-sdk-v1.1.bin long,pass,R23-B + native FD + C O0 + C O3
+lib/network-sdk-v1.1.bin mode,pass,R23-B + native FD + C O0 + C O3
+lib/network-sdk-v1.1.bin missing,pass,R23-B + native FD + C O0 + C O3
+lib/network-sdk-v1.1.bin symlink,pass,R23-B + native FD + C O0 + C O3
+lib/network-sdk-v1.1.bin hardlink,pass,R23-B + native FD + C O0 + C O3
+lib/network-sdk-v1.1.bin fifo,pass,R23-B + native FD + C O0 + C O3
+lib/network-sdk-v1.1.bin directory,pass,R23-B + native FD + C O0 + C O3
+lib/network-sdk-v1.1.bin same-count-replace,pass,R23-B + native FD + C O0 + C O3
+lib/resolver.bin byte 0,pass,R23-B + native FD + C O0 + C O3
+lib/resolver.bin byte 295,pass,R23-B + native FD + C O0 + C O3
+lib/resolver.bin byte 590,pass,R23-B + native FD + C O0 + C O3
+lib/resolver.bin short,pass,R23-B + native FD + C O0 + C O3
+lib/resolver.bin long,pass,R23-B + native FD + C O0 + C O3
+lib/resolver.bin mode,pass,R23-B + native FD + C O0 + C O3
+lib/resolver.bin missing,pass,R23-B + native FD + C O0 + C O3
+lib/resolver.bin symlink,pass,R23-B + native FD + C O0 + C O3
+lib/resolver.bin hardlink,pass,R23-B + native FD + C O0 + C O3
+lib/resolver.bin fifo,pass,R23-B + native FD + C O0 + C O3
+lib/resolver.bin directory,pass,R23-B + native FD + C O0 + C O3
+lib/resolver.bin same-count-replace,pass,R23-B + native FD + C O0 + C O3
+lib/sha256.bin byte 0,pass,R23-B + native FD + C O0 + C O3
+lib/sha256.bin byte 482,pass,R23-B + native FD + C O0 + C O3
+lib/sha256.bin byte 964,pass,R23-B + native FD + C O0 + C O3
+lib/sha256.bin short,pass,R23-B + native FD + C O0 + C O3
+lib/sha256.bin long,pass,R23-B + native FD + C O0 + C O3
+lib/sha256.bin mode,pass,R23-B + native FD + C O0 + C O3
+lib/sha256.bin missing,pass,R23-B + native FD + C O0 + C O3
+lib/sha256.bin symlink,pass,R23-B + native FD + C O0 + C O3
+lib/sha256.bin hardlink,pass,R23-B + native FD + C O0 + C O3
+lib/sha256.bin fifo,pass,R23-B + native FD + C O0 + C O3
+lib/sha256.bin directory,pass,R23-B + native FD + C O0 + C O3
+lib/sha256.bin same-count-replace,pass,R23-B + native FD + C O0 + C O3
+licenses/CC-BY-4.0.txt byte 0,pass,R23-B + native FD + C O0 + C O3
+licenses/CC-BY-4.0.txt byte 9328,pass,R23-B + native FD + C O0 + C O3
+licenses/CC-BY-4.0.txt byte 18656,pass,R23-B + native FD + C O0 + C O3
+licenses/CC-BY-4.0.txt short,pass,R23-B + native FD + C O0 + C O3
+licenses/CC-BY-4.0.txt long,pass,R23-B + native FD + C O0 + C O3
+licenses/CC-BY-4.0.txt mode,pass,R23-B + native FD + C O0 + C O3
+licenses/CC-BY-4.0.txt missing,pass,R23-B + native FD + C O0 + C O3
+licenses/CC-BY-4.0.txt symlink,pass,R23-B + native FD + C O0 + C O3
+licenses/CC-BY-4.0.txt hardlink,pass,R23-B + native FD + C O0 + C O3
+licenses/CC-BY-4.0.txt fifo,pass,R23-B + native FD + C O0 + C O3
+licenses/CC-BY-4.0.txt directory,pass,R23-B + native FD + C O0 + C O3
+licenses/CC-BY-4.0.txt same-count-replace,pass,R23-B + native FD + C O0 + C O3
+licenses/README.md byte 0,pass,R23-B + native FD + C O0 + C O3
+licenses/README.md byte 804,pass,R23-B + native FD + C O0 + C O3
+licenses/README.md byte 1607,pass,R23-B + native FD + C O0 + C O3
+licenses/README.md short,pass,R23-B + native FD + C O0 + C O3
+licenses/README.md long,pass,R23-B + native FD + C O0 + C O3
+licenses/README.md mode,pass,R23-B + native FD + C O0 + C O3
+licenses/README.md missing,pass,R23-B + native FD + C O0 + C O3
+licenses/README.md symlink,pass,R23-B + native FD + C O0 + C O3
+licenses/README.md hardlink,pass,R23-B + native FD + C O0 + C O3
+licenses/README.md fifo,pass,R23-B + native FD + C O0 + C O3
+licenses/README.md directory,pass,R23-B + native FD + C O0 + C O3
+licenses/README.md same-count-replace,pass,R23-B + native FD + C O0 + C O3
+profile.json byte 0,pass,R23-B + native FD + C O0 + C O3
+profile.json byte 5058,pass,R23-B + native FD + C O0 + C O3
+profile.json byte 10115,pass,R23-B + native FD + C O0 + C O3
+profile.json short,pass,R23-B + native FD + C O0 + C O3
+profile.json long,pass,R23-B + native FD + C O0 + C O3
+profile.json mode,pass,R23-B + native FD + C O0 + C O3
+profile.json missing,pass,R23-B + native FD + C O0 + C O3
+profile.json symlink,pass,R23-B + native FD + C O0 + C O3
+profile.json hardlink,pass,R23-B + native FD + C O0 + C O3
+profile.json fifo,pass,R23-B + native FD + C O0 + C O3
+profile.json directory,pass,R23-B + native FD + C O0 + C O3
+profile.json same-count-replace,pass,R23-B + native FD + C O0 + C O3
+reference/r21c-ABI.md byte 0,pass,R23-B + native FD + C O0 + C O3
+reference/r21c-ABI.md byte 2468,pass,R23-B + native FD + C O0 + C O3
+reference/r21c-ABI.md byte 4936,pass,R23-B + native FD + C O0 + C O3
+reference/r21c-ABI.md short,pass,R23-B + native FD + C O0 + C O3
+reference/r21c-ABI.md long,pass,R23-B + native FD + C O0 + C O3
+reference/r21c-ABI.md mode,pass,R23-B + native FD + C O0 + C O3
+reference/r21c-ABI.md missing,pass,R23-B + native FD + C O0 + C O3
+reference/r21c-ABI.md symlink,pass,R23-B + native FD + C O0 + C O3
+reference/r21c-ABI.md hardlink,pass,R23-B + native FD + C O0 + C O3
+reference/r21c-ABI.md fifo,pass,R23-B + native FD + C O0 + C O3
+reference/r21c-ABI.md directory,pass,R23-B + native FD + C O0 + C O3
+reference/r21c-ABI.md same-count-replace,pass,R23-B + native FD + C O0 + C O3
+reference/r22h-ABI.md byte 0,pass,R23-B + native FD + C O0 + C O3
+reference/r22h-ABI.md byte 2039,pass,R23-B + native FD + C O0 + C O3
+reference/r22h-ABI.md byte 4078,pass,R23-B + native FD + C O0 + C O3
+reference/r22h-ABI.md short,pass,R23-B + native FD + C O0 + C O3
+reference/r22h-ABI.md long,pass,R23-B + native FD + C O0 + C O3
+reference/r22h-ABI.md mode,pass,R23-B + native FD + C O0 + C O3
+reference/r22h-ABI.md missing,pass,R23-B + native FD + C O0 + C O3
+reference/r22h-ABI.md symlink,pass,R23-B + native FD + C O0 + C O3
+reference/r22h-ABI.md hardlink,pass,R23-B + native FD + C O0 + C O3
+reference/r22h-ABI.md fifo,pass,R23-B + native FD + C O0 + C O3
+reference/r22h-ABI.md directory,pass,R23-B + native FD + C O0 + C O3
+reference/r22h-ABI.md same-count-replace,pass,R23-B + native FD + C O0 + C O3
+reference/r22j-ABI.md byte 0,pass,R23-B + native FD + C O0 + C O3
+reference/r22j-ABI.md byte 2441,pass,R23-B + native FD + C O0 + C O3
+reference/r22j-ABI.md byte 4881,pass,R23-B + native FD + C O0 + C O3
+reference/r22j-ABI.md short,pass,R23-B + native FD + C O0 + C O3
+reference/r22j-ABI.md long,pass,R23-B + native FD + C O0 + C O3
+reference/r22j-ABI.md mode,pass,R23-B + native FD + C O0 + C O3
+reference/r22j-ABI.md missing,pass,R23-B + native FD + C O0 + C O3
+reference/r22j-ABI.md symlink,pass,R23-B + native FD + C O0 + C O3
+reference/r22j-ABI.md hardlink,pass,R23-B + native FD + C O0 + C O3
+reference/r22j-ABI.md fifo,pass,R23-B + native FD + C O0 + C O3
+reference/r22j-ABI.md directory,pass,R23-B + native FD + C O0 + C O3
+reference/r22j-ABI.md same-count-replace,pass,R23-B + native FD + C O0 + C O3
+reference/r22q-README.md byte 0,pass,R23-B + native FD + C O0 + C O3
+reference/r22q-README.md byte 2272,pass,R23-B + native FD + C O0 + C O3
+reference/r22q-README.md byte 4544,pass,R23-B + native FD + C O0 + C O3
+reference/r22q-README.md short,pass,R23-B + native FD + C O0 + C O3
+reference/r22q-README.md long,pass,R23-B + native FD + C O0 + C O3
+reference/r22q-README.md mode,pass,R23-B + native FD + C O0 + C O3
+reference/r22q-README.md missing,pass,R23-B + native FD + C O0 + C O3
+reference/r22q-README.md symlink,pass,R23-B + native FD + C O0 + C O3
+reference/r22q-README.md hardlink,pass,R23-B + native FD + C O0 + C O3
+reference/r22q-README.md fifo,pass,R23-B + native FD + C O0 + C O3
+reference/r22q-README.md directory,pass,R23-B + native FD + C O0 + C O3
+reference/r22q-README.md same-count-replace,pass,R23-B + native FD + C O0 + C O3
+tools/smoke.py byte 0,pass,R23-B + native FD + C O0 + C O3
+tools/smoke.py byte 4149,pass,R23-B + native FD + C O0 + C O3
+tools/smoke.py byte 8297,pass,R23-B + native FD + C O0 + C O3
+tools/smoke.py short,pass,R23-B + native FD + C O0 + C O3
+tools/smoke.py long,pass,R23-B + native FD + C O0 + C O3
+tools/smoke.py mode,pass,R23-B + native FD + C O0 + C O3
+tools/smoke.py missing,pass,R23-B + native FD + C O0 + C O3
+tools/smoke.py symlink,pass,R23-B + native FD + C O0 + C O3
+tools/smoke.py hardlink,pass,R23-B + native FD + C O0 + C O3
+tools/smoke.py fifo,pass,R23-B + native FD + C O0 + C O3
+tools/smoke.py directory,pass,R23-B + native FD + C O0 + C O3
+tools/smoke.py same-count-replace,pass,R23-B + native FD + C O0 + C O3
+directory mode '',pass,R23-B + native FD + C O0 + C O3
+directory count '',pass,R23-B + native FD + C O0 + C O3
+directory mode 'bin',pass,R23-B + native FD + C O0 + C O3
+directory count 'bin',pass,R23-B + native FD + C O0 + C O3
+directory symlink bin,pass,R23-B + native FD + C O0 + C O3
+directory regular bin,pass,R23-B + native FD + C O0 + C O3
+directory mode 'data',pass,R23-B + native FD + C O0 + C O3
+directory count 'data',pass,R23-B + native FD + C O0 + C O3
+directory symlink data,pass,R23-B + native FD + C O0 + C O3
+directory regular data,pass,R23-B + native FD + C O0 + C O3
+directory mode 'lib',pass,R23-B + native FD + C O0 + C O3
+directory count 'lib',pass,R23-B + native FD + C O0 + C O3
+directory symlink lib,pass,R23-B + native FD + C O0 + C O3
+directory regular lib,pass,R23-B + native FD + C O0 + C O3
+directory mode 'licenses',pass,R23-B + native FD + C O0 + C O3
+directory count 'licenses',pass,R23-B + native FD + C O0 + C O3
+directory symlink licenses,pass,R23-B + native FD + C O0 + C O3
+directory regular licenses,pass,R23-B + native FD + C O0 + C O3
+directory mode 'reference',pass,R23-B + native FD + C O0 + C O3
+directory count 'reference',pass,R23-B + native FD + C O0 + C O3
+directory symlink reference,pass,R23-B + native FD + C O0 + C O3
+directory regular reference,pass,R23-B + native FD + C O0 + C O3
+directory mode 'tools',pass,R23-B + native FD + C O0 + C O3
+directory count 'tools',pass,R23-B + native FD + C O0 + C O3
+directory symlink tools,pass,R23-B + native FD + C O0 + C O3
+directory regular tools,pass,R23-B + native FD + C O0 + C O3
+random mutation 0,pass,R23-B + native FD + C O0 + C O3
+random mutation 1,pass,R23-B + native FD + C O0 + C O3
+random mutation 2,pass,R23-B + native FD + C O0 + C O3
+random mutation 3,pass,R23-B + native FD + C O0 + C O3
+random mutation 4,pass,R23-B + native FD + C O0 + C O3
+random mutation 5,pass,R23-B + native FD + C O0 + C O3
+random mutation 6,pass,R23-B + native FD + C O0 + C O3
+random mutation 7,pass,R23-B + native FD + C O0 + C O3
+random mutation 8,pass,R23-B + native FD + C O0 + C O3
+random mutation 9,pass,R23-B + native FD + C O0 + C O3
+random mutation 10,pass,R23-B + native FD + C O0 + C O3
+random mutation 11,pass,R23-B + native FD + C O0 + C O3
+random mutation 12,pass,R23-B + native FD + C O0 + C O3
+random mutation 13,pass,R23-B + native FD + C O0 + C O3
+random mutation 14,pass,R23-B + native FD + C O0 + C O3
+random mutation 15,pass,R23-B + native FD + C O0 + C O3
+random mutation 16,pass,R23-B + native FD + C O0 + C O3
+random mutation 17,pass,R23-B + native FD + C O0 + C O3
+random mutation 18,pass,R23-B + native FD + C O0 + C O3
+random mutation 19,pass,R23-B + native FD + C O0 + C O3
+random mutation 20,pass,R23-B + native FD + C O0 + C O3
+random mutation 21,pass,R23-B + native FD + C O0 + C O3
+random mutation 22,pass,R23-B + native FD + C O0 + C O3
+random mutation 23,pass,R23-B + native FD + C O0 + C O3
+random mutation 24,pass,R23-B + native FD + C O0 + C O3
+random mutation 25,pass,R23-B + native FD + C O0 + C O3
+random mutation 26,pass,R23-B + native FD + C O0 + C O3
+random mutation 27,pass,R23-B + native FD + C O0 + C O3
+random mutation 28,pass,R23-B + native FD + C O0 + C O3
+random mutation 29,pass,R23-B + native FD + C O0 + C O3
+random mutation 30,pass,R23-B + native FD + C O0 + C O3
+random mutation 31,pass,R23-B + native FD + C O0 + C O3
+random mutation 32,pass,R23-B + native FD + C O0 + C O3
+random mutation 33,pass,R23-B + native FD + C O0 + C O3
+random mutation 34,pass,R23-B + native FD + C O0 + C O3
+random mutation 35,pass,R23-B + native FD + C O0 + C O3
+random mutation 36,pass,R23-B + native FD + C O0 + C O3
+random mutation 37,pass,R23-B + native FD + C O0 + C O3
+random mutation 38,pass,R23-B + native FD + C O0 + C O3
+random mutation 39,pass,R23-B + native FD + C O0 + C O3
+random mutation 40,pass,R23-B + native FD + C O0 + C O3
+random mutation 41,pass,R23-B + native FD + C O0 + C O3
+random mutation 42,pass,R23-B + native FD + C O0 + C O3
+random mutation 43,pass,R23-B + native FD + C O0 + C O3
+random mutation 44,pass,R23-B + native FD + C O0 + C O3
+random mutation 45,pass,R23-B + native FD + C O0 + C O3
+random mutation 46,pass,R23-B + native FD + C O0 + C O3
+random mutation 47,pass,R23-B + native FD + C O0 + C O3
+random mutation 48,pass,R23-B + native FD + C O0 + C O3
+random mutation 49,pass,R23-B + native FD + C O0 + C O3
+random mutation 50,pass,R23-B + native FD + C O0 + C O3
+random mutation 51,pass,R23-B + native FD + C O0 + C O3
+random mutation 52,pass,R23-B + native FD + C O0 + C O3
+random mutation 53,pass,R23-B + native FD + C O0 + C O3
+random mutation 54,pass,R23-B + native FD + C O0 + C O3
+random mutation 55,pass,R23-B + native FD + C O0 + C O3
+random mutation 56,pass,R23-B + native FD + C O0 + C O3
+random mutation 57,pass,R23-B + native FD + C O0 + C O3
+random mutation 58,pass,R23-B + native FD + C O0 + C O3
+random mutation 59,pass,R23-B + native FD + C O0 + C O3
+random mutation 60,pass,R23-B + native FD + C O0 + C O3
+random mutation 61,pass,R23-B + native FD + C O0 + C O3
+random mutation 62,pass,R23-B + native FD + C O0 + C O3
+random mutation 63,pass,R23-B + native FD + C O0 + C O3
+exact after restorations,pass,R23-B + native FD + C O0 + C O3
+actual mount crossing bin,pass,R23-B + native FD + C O0 + C O3
+actual mount crossing profile.json,pass,R23-B + native FD + C O0 + C O3
+mount namespace cleanup leaves original exact,pass,R23-B + native FD + C O0 + C O3
+minimal chroot new passes frozen B fails without procfs,pass,native FD + R23-B
+minimal chroot corrupted profile refused,pass,native FD
+stopped race preflight replace,pass,native probe
+stopped race preflight fifo,pass,native probe
+stopped race preflight symlink,pass,native probe
+stopped race after-read modify,pass,native probe
+stopped race after-read replace,pass,native probe
+stopped race after-file replace,pass,native probe
+stopped race before-directory-recheck directory-change,pass,native probe
+exact after race probes,pass,R23-B + native FD + C O0 + C O3

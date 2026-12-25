@@ -4,9 +4,15 @@
 
 Project Zero DBES (Direct Binary Engineering System) is the overall deliverable. Native SDK work is its developer-facing component kit, and Project Zero OS follows DBES production acceptance. Earlier framework terminology and existing milestone IDs remain historical evidence.
 
-## R23-K-T · Native FD-based profile verifier, removing procfs requirement — next
+## R23-K-U · Native private-stage pipeline with procfs-independent verifier — next
 
-Investigate independent byte-authored FD-authorized verification of the frozen R23-A profile without /proc/self/fd, against frozen R23-B and C comparators. Preserve old artifacts; integration and inherited dynamic signature dependencies remain separate.
+Investigate isolated native private-stage pipeline variant using the new FD verifier instead of R23-B, with actual no-procfs chroot and separately provisioned inherited signature libraries. Preserve frozen KH, R23-A/B and signed-release pins. Full lifecycle integration and signature dependency retirement remain separate.
+
+## R23-K-T · Native FD-based profile verifier, removing procfs requirement — lab verified
+
+[Report](research/R23-K-T.md) · [Reproduce](r23kt/)
+
+6,605-byte static FD-native profile verifier (31 files/7 directories), openat2 confinement and exact identity/metadata/hash/EOF with post-name/directory rechecks; actual minimal chroot without procfs passes while frozen R23-B refuses. 483 KT case groups, 7 syscall checks, 4,960 prior checks (5,450 total). 480 matched launches; B/native/C -O0/-O3 sizes 4,877/6,605/18,736/14,640 B. Healthy native 2.786/2.442, B 2.862/2.547, C -O0 5.555/6.659, C -O3 3.727/2.846 ms. Standalone only; stable trusted namespace required, second name-open lacks R23-B atomic O_PATH reopen property. Lifecycle integration, inherited signature dependencies and production gates open.
 
 ## R23-K-S · Native installation/recovery tool distribution and clean-room acceptance — lab verified
 

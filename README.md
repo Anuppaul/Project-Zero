@@ -12,6 +12,10 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**[R23-K-T native FD-based profile verification](research/R23-K-T.md) · [Reproduce](r23kt/)**
+
+6,605-byte static FD-native profile verifier (31 files/7 directories), openat2 confinement and exact identity/metadata/hash/EOF with post-name/directory rechecks; actual minimal chroot without procfs passes while frozen R23-B refuses. 483 KT case groups, 7 syscall checks, 4,960 prior checks (5,450 total). 480 matched launches; B/native/C -O0/-O3 sizes 4,877/6,605/18,736/14,640 B. Healthy native 2.786/2.442, B 2.862/2.547, C -O0 5.555/6.659, C -O3 3.727/2.846 ms. Standalone only; stable trusted namespace required, second name-open lacks R23-B atomic O_PATH reopen property. Lifecycle integration, inherited signature dependencies and production gates open.
+
 **[R23-K-S native deployment distribution 1.0.0](research/R23-K-S.md) · [Distribution](r23ks/dist/)**
 
 39,791-byte static native deployment facade and 180,030-byte reproducible outer distribution (13 files/5 directories), unchanged KP archive, 10 pinned KQ/KR commands plus 6 native local version/report/guard operations. 288 KS case groups, 7 syscall checks, 4,665 prior checks (4,960 total). 480 matched launches; native/C -O0/-O3 sizes 39,791/47,704/47,408 B. Actual minimal user-namespace chroot deployment and published verifier passed without libraries or procfs. Downstream signed SDK needs inherited loader/libc/libsodium (2,596,384 B) and procfs; all 11 SDK commands passed with explicit provisioning. No physical/production claims.
