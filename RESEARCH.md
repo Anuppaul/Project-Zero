@@ -2,6 +2,12 @@
 
 The overall system is now named **Project Zero DBES (Direct Binary Engineering System)**. The native SDK is its developer-facing component kit; Project Zero OS is separately scoped. See [system boundaries](DBES.md). Historical experiment titles remain unchanged.
 
+## R23-K-S · Native deployment distribution and clean-room acceptance
+
+[Report](research/R23-K-S.md) · [Distribution](r23ks/dist/)
+
+39,791-byte static native deployment facade and 180,030-byte reproducible outer distribution (13 files/5 directories), unchanged KP archive, 10 pinned KQ/KR commands plus 6 native local version/report/guard operations. 288 KS case groups, 7 syscall checks, 4,665 prior checks (4,960 total). 480 matched launches; native/C -O0/-O3 sizes 39,791/47,704/47,408 B. Actual minimal user-namespace chroot deployment and published verifier passed without libraries or procfs. Downstream signed SDK needs inherited loader/libc/libsodium (2,596,384 B) and procfs; all 11 SDK commands passed with explicit provisioning. No physical/production claims.
+
 ## R23-K-R · Native interrupted kit installation recovery
 
 [Report](research/R23-K-R.md) · [Reproduce](r23kr/)

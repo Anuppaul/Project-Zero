@@ -12,6 +12,10 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**[R23-K-S native deployment distribution 1.0.0](research/R23-K-S.md) · [Distribution](r23ks/dist/)**
+
+39,791-byte static native deployment facade and 180,030-byte reproducible outer distribution (13 files/5 directories), unchanged KP archive, 10 pinned KQ/KR commands plus 6 native local version/report/guard operations. 288 KS case groups, 7 syscall checks, 4,665 prior checks (4,960 total). 480 matched launches; native/C -O0/-O3 sizes 39,791/47,704/47,408 B. Actual minimal user-namespace chroot deployment and published verifier passed without libraries or procfs. Downstream signed SDK needs inherited loader/libc/libsodium (2,596,384 B) and procfs; all 11 SDK commands passed with explicit provisioning. No physical/production claims.
+
 **[R23-K-R native interrupted kit installation recovery](research/R23-K-R.md) · [Reproduce](r23kr/)**
 
 9,100-byte static native residue inventory and explicit identity-guarded retention/restoration: 5 fixed names, 3 retained slots, all 15 member hashes, exact/absent/unverified/unsafe observations, no-replace transfer, parent fsync, no deletion or publication. 224 KR case groups, 8 syscall checks, 4,433 prior checks (4,665 total). 360 matched launches; native/C -O0/-O3 sizes 9,100/18,880/18,816 B. Inventory native 12.135/9.051, C -O0 30.743/26.332, C -O3 11.211/9.339 ms; optimized C restore faster in both repeats. Physical and production gates open.

@@ -1,0 +1,6 @@
+# R23-K-S — native deployment distribution
+Parent: 4efe631d55d2347b04448c5a51a15528d8ed23c5 (KR). Preserve frozen KP/KQ/KR artifacts and ABI.
+Hypothesis: a sealed same-PID dispatcher and native inventory-report consumers can deliver a single deployment executable plus pinned target archive, with no Python or conventional executable runtime dependencies.
+- Ten exact KQ/KR commands pass through unchanged; FD3 authority, sealed exact embedded component, empty environment, no fallback. Six local selectors: version, describe, four source guard extractors. Local consumers read exact 168-byte KR report from stdin, validate complete grammar before output, no filesystem access/FD3.
+- Separately named deterministic gzip USTAR distribution with executable, frozen KP release archive, documentation, license, notice, capability/provenance manifest, external checksums. Verify archive and all members; no production signing.
+- Clean-directory package-only install/retain/restore/restart/publish and downstream SDK commands with empty PATH, no source dependencies. Actual process interruption, collision/authority/malformed report tests, direct/C-O0/C-O3 dispatcher parity, matched performance and full recursive regression. No physical-host or production acceptance claims.
