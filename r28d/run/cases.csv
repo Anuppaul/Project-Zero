@@ -1,0 +1,72 @@
+case,result
+native-inspect-exact,PASS
+native-patch-exact,PASS
+native-sdk-exact,PASS
+native-receive-exact,PASS
+native-receive-no-replace,PASS
+native-decode-exact,PASS
+native-decode-no-replace,PASS
+invalid-argv-[],PASS
+invalid-argv-['inspect'],PASS
+"invalid-argv-['inspect', '0']",PASS
+"invalid-argv-['inspect', '03']",PASS
+"invalid-argv-['inspect', '-3']",PASS
+"invalid-argv-['inspect', '2147483648']",PASS
+"invalid-argv-['inspect', 'x']",PASS
+"invalid-argv-['inspect', '999999']",PASS
+"invalid-argv-['inspect', '3', '4']",PASS
+"invalid-argv-['receive', '3']",PASS
+"invalid-argv-['other', '3']",PASS
+unsafe-root-mode,PASS
+unsafe-output-mode,PASS
+output-candidate-root-alias-refused,PASS
+core-byte-0,PASS
+core-byte-13632,PASS
+core-byte-27263,PASS
+core-mode,PASS
+core-missing,PASS
+core-symlink,PASS
+core-hardlink,PASS
+core-fifo,PASS
+sdk-byte-0,PASS
+sdk-byte-3518,PASS
+sdk-byte-7036,PASS
+sdk-mode,PASS
+sdk-missing,PASS
+sdk-symlink,PASS
+sdk-hardlink,PASS
+sdk-fifo,PASS
+decode-byte-0,PASS
+decode-byte-763,PASS
+decode-byte-1525,PASS
+decode-mode,PASS
+decode-missing,PASS
+decode-symlink,PASS
+decode-hardlink,PASS
+decode-fifo,PASS
+real-stop-before-read,PASS
+real-stop-after-seal,PASS
+native-gate-chroot,PASS
+native-sdk-chroot,PASS
+legacy-startup-only-pin-gap-reproduced,PASS
+sealed-gate-blocks-legacy-substitution,PASS
+host-gateway-digest-refusal,PASS
+cli-contract,PASS
+cli-build,PASS
+cli-validate,PASS
+cli-repair,PASS
+cli-save,PASS
+actual-mcp-8-tools,PASS
+legacy-contract,PASS
+author-contract,PASS
+legacy-validate,PASS
+author-validate,PASS
+author-build,PASS
+author-repair,PASS
+legacy-save,PASS
+legacy-no-replace,PASS
+author-save,PASS
+author-no-replace,PASS
+live-mcp-receiver-replacement-refused,PASS
+live-mcp-recovery,PASS
+candidate-exact-after-tests,PASS

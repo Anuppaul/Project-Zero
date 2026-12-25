@@ -49,6 +49,12 @@ Reuse compatible prior native mechanisms for explicit activation/rollback and ve
 
 [R28-C result](R28-C.md). Native authenticated activation/rollback and sealed Core admission for the exact R28-A/R28-B candidate: 27,584 B static literal machine-code ELF; independent sealed lab HMAC authority, parent/target identity and next generation checks, atomic fsynced state, native active Core version/catalog/build/inspect, rollback to inactive even with missing/corrupt target. 421 case groups passed, including 240 record byte mutations, 89 installed-file mutations, actual SIGKILL/syscall refusals and sealed chroot execution; R28-B full replay matched. Symmetric lab trust only; public-key production signing, two-version rollback, external monotonic trust and physical/hosted/accessibility remain open. No C benchmark.
 
-## R28-D — next: production security/dependency and compatibility acceptance
+## R28-D — lab verified, dependency blocker recorded: production security/dependency and compatibility acceptance
 
 Consolidate actual candidate threat model, dependency/licensing audit and compatibility evidence; fix concrete blockers and inventory external signing/physical/hosted prerequisites. No new C comparison before functional acceptance.
+
+[R28-D result](R28-D.md). Fixed concrete host executable identity gap: 5,913 B static literal native sealed gateway for exact Core/SDK/receiver, hardened optional CLI/MCP transport preserving all eight tools. 71 security/compatibility groups passed (legacy substitution reproduced, before-read refusal, post-seal execution, actual MCP and native chroot). Inventory: 22 native ELFs/220,495 B, 29 MCP distributions/47 edges/33 license references; 956 of 957 hashed RECORD files match, one certifi CA bundle discrepancy blocks clean dependency acceptance. Previous lifecycle replay matched. Original archive unchanged; hardened overlay explicit. Production signing, clean dependencies, two-release rollback and physical/hosted/accessibility remain open; no C benchmark.
+
+## R28-E — next: coherent successor candidate and version transition
+
+Integrate hardened optional host path into actual successor; verify native transition/rollback using both real versions. Clean verified optional dependency environment and independent signing authority remain separately gated.

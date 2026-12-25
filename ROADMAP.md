@@ -42,7 +42,7 @@ Native NoteMirror (2,551 B ELF) uses R26-B read/write/pread through the unchange
 
 PZ-AUTHOR/1 exposes the unchanged native SDK/Core via a model-neutral direct CLI (standard library only) and actual MCP SDK 1.29.0 stdio extension preserving all three R24-B tools. Contract returns exact pinned catalog bytes and wire metadata; native build, strict inspect, explicit digest-bound patch/inverse and non-executable no-replace save verified. New ByteTally v1/v2 (685 B each) uses R26-B I/O; real CR/LF defect observed before repair, repaired against independent byte-count oracle. 101 case groups passed. Hosted provider and desktop compatibility remain unverified; no new C benchmark.
 
-**R24-D GUI, R28-A distribution, R28-B native admission/deployment and R28-C authenticated activation lab verified. Next: R28-D production security/dependency and compatibility acceptance.** Hosted provider/desktop acceptance remains separately open pending actual client access.
+**R24-D GUI, R28-A distribution, R28-B deployment, R28-C activation and R28-D hardened host/security lab verified. Dependency discrepancy recorded; next R28-E successor candidate and version transition.** Hosted provider/desktop acceptance remains separately open pending actual client access.
 
 ## R25-G · Integrated Core acceptance — lab verified
 
@@ -110,9 +110,15 @@ Native admission/deployment and guarded recovery for the exact unchanged R28-A c
 
 Native authenticated activation/rollback and sealed Core admission for the exact R28-A/R28-B candidate: 27,584 B static literal machine-code ELF; independent sealed lab HMAC authority, parent/target identity and next generation checks, atomic fsynced state, native active Core version/catalog/build/inspect, rollback to inactive even with missing/corrupt target. 421 case groups passed, including 240 record byte mutations, 89 installed-file mutations, actual SIGKILL/syscall refusals and sealed chroot execution; R28-B full replay matched. Symmetric lab trust only; public-key production signing, two-version rollback, external monotonic trust and physical/hosted/accessibility remain open. No C benchmark.
 
-## R28-D · Production security/dependency and compatibility acceptance — next
+## R28-D · Production security/dependency and compatibility acceptance — lab verified, dependency blocker recorded
 
-Consolidate actual distribution and native lifecycle threat model, dependency/licensing audit and compatibility acceptance. Fix concrete release blockers. Production signing authority and physical/hosted/accessibility remain separately gated; no invented credentials or versions.
+[Report](research/R28-D.md) · [Reproduce](r28d/)
+
+Fixed concrete host executable identity gap: 5,913 B static literal native sealed gateway for exact Core/SDK/receiver, hardened optional CLI/MCP transport preserving all eight tools. 71 security/compatibility groups passed (legacy substitution reproduced, before-read refusal, post-seal execution, actual MCP and native chroot). Inventory: 22 native ELFs/220,495 B, 29 MCP distributions/47 edges/33 license references; 956 of 957 hashed RECORD files match, one certifi CA bundle discrepancy blocks clean dependency acceptance. Previous lifecycle replay matched. Original archive unchanged; hardened overlay explicit. Production signing, clean dependencies, two-release rollback and physical/hosted/accessibility remain open; no C benchmark.
+
+## R28-E · Coherent successor candidate and version transition — next
+
+Integrate hardened optional host path into actual successor release; verify native version transition/rollback between real versions. Independently trusted signing and clean optional dependency environment remain separate prerequisites.
 
 ## R24-C · Independent persistent NoteVault application — lab verified
 
