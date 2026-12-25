@@ -4,7 +4,7 @@ User priority reset after R24-C: finish the bounded Linux x86-64 Core before exp
 | Gate | Deliverable | Measurable acceptance |
 |---|---|---|
 | [R25-A — lab verified](R25-A.md) | Native multi-component layout and relocation | Standalone native ELF builder from explicit byte components and explicit relocation records; byte-exact independent oracle, valid/invalid bounds, independent linked executable runs, C/O3 comparisons. |
-| R25-B | Generalized native executable layout | RX/R/RW segregated segments, BSS, entry and relocation across segment permissions, deterministic ELF, execute representative fixtures without RWX; independent differential tests. |
+| [R25-B — lab verified](R25-B.md) | Generalized native executable layout | RX/R/RW segregated segments, BSS, entry and relocation across segment permissions, deterministic ELF, execute representative fixtures without RWX; independent differential tests. |
 | R25-C | Native binary inspection and diagnostics | Versioned strict bounded ELF profile inspector; structural and relocation diagnostics, segment/entry/permission checks, malformed input corpus, no automatic execution; clearly separate safety from structural validation. |
 | R25-D | Native binary maintenance | Explicit versioned byte patch/replace with exact before/after digest and bounds, independent roundtrip/rollback evidence; no implicit modification of original or execution. |
 | R25-E | Native component catalog and authoring orchestration | Exact digest-pinned component selection, ABI/version checks and native orchestration of receiver/linker/inspector/maintenance; verified multi-component lifecycle; no compiler/opcode selection. |
