@@ -1,5 +1,11 @@
 # Research profile
 
+## R23-K-I · Native stage synchronization and crash recovery
+
+[Report](research/R23-K-I.md) · [Reproduce](r23ki/)
+
+55,202-byte static native synchronization coordinator embeds exact KH, exclusive parent lock, synchronized 64 B identity marker, 33 file + bottom-up directory sync, no-replace private stage transfer and conservative whole-workspace quarantine recovery. 72 functional, 60 interruption/no-replace, 32 lifecycle/fsync-error, two 2,368-case signed mutations and 2,452 KH regressions (7,352 primary). 240 matched launches: healthy native 11.640/10.580 vs external 53.614/47.185 ms; blocked parent RSS 72 vs 11,768 KiB. Ambiguous/unmarked residue preserved, no automatic purge or active publication; physical power-loss/production gates remain open.
+
 ## R23-K-H · Native private stage creation
 
 [Report](research/R23-K-H.md) · [Reproduce](r23kh/)

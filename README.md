@@ -9,6 +9,10 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**[R23-K-I native stage synchronization and crash recovery](research/R23-K-I.md) · [Reproduce](r23ki/)**
+
+55,202-byte static native synchronization coordinator embeds exact KH, exclusive parent lock, synchronized 64 B identity marker, 33 file + bottom-up directory sync, no-replace private stage transfer and conservative whole-workspace quarantine recovery. 72 functional, 60 interruption/no-replace, 32 lifecycle/fsync-error, two 2,368-case signed mutations and 2,452 KH regressions (7,352 primary). 240 matched launches: healthy native 11.640/10.580 vs external 53.614/47.185 ms; blocked parent RSS 72 vs 11,768 KiB. Ambiguous/unmarked residue preserved, no automatic purge or active publication; physical power-loss/production gates remain open.
+
 **[R23-K-H native private stage creation](research/R23-K-H.md) · [Reproduce](r23kh/)**
 
 46,509-byte static native stage creator consumes exact KG receipt, independently hashes sealed TAR, dirfd-relative exclusive 31 profile + 2 signed tool files, exact metadata/readback and independent sealed B verifier. Two 2,452-case suites, 87 fault trials, 44 lifecycle/concurrency assertions, 2,733 KG regression cases (7,768 total). 160 matched launches: valid native 11.558/10.820 vs external F 88.062/80.890 ms; blocked parent RSS 72 vs 13,760 KiB. No active publication; ordinary cleanup verified, SIGKILL may leave private residue; no stage durability or production acceptance.
