@@ -14,6 +14,10 @@ Two calculators, a three-tab editor and a task board run on Linux x86-64. The ap
 
 **Main-goal priority:** [R24 direct binary AI authoring and independent application workflow](research/R24-PLAN.md). The R23 installer branch is frozen as verified lab infrastructure; further variants are not the default. Focus on native model-neutral authoring, genuinely new working applications, maintenance, client integration and production/OS gates.
 
+**[R24-A native AI authoring and LogCount](research/R24-A.md) · [Reproduce](r24a/)**
+
+1,526-byte static native PZ-BGF/1 receiver; genuinely new LogCount v1/v2 (806/877 B) from assistant-authored literal machine bytes and explicit layout fixups. 858 case groups passed, including real no-procfs/no-library network-isolated chroot decode and execution; 360 matched timed launches. v2 is 93.95% smaller than stripped optimized C (14,496 B), faster in all measured median cells. External host adapter only frames JSON; no provider token/client integration or production claim. Next: R24-B actual client integration and independent application.
+
 **[R23-K-X procfs-independent guarded signed install](research/R23-K-X.md) · [Reproduce](r23kx/)**
 
 93,048-byte static guarded native install coordinator integrates exact KV/KW retaining KJ journal/generation/two-ACK protocol. No-procfs chroot signed first/replacement and recovery pass with inherited signature libraries; KJ refuses. 2,544 new case groups/checks, 10,744 prior (13,288 cumulative). 160 matched launches; KJ/KX/C -O0/-O3 sizes 79,772/93,048/108,968/104,872 B; first KJ 18.016/16.916, KX 18.191/18.174, C -O0 20.183/17.752, C -O3 24.764/19.455 ms. Outer fchdir retained; downstream launcher, signature dependencies, trusted namespace and production gates open.

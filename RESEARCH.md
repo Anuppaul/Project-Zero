@@ -4,6 +4,10 @@ The overall system is now named **Project Zero DBES (Direct Binary Engineering S
 
 **Main-goal priority:** [R24 direct binary AI authoring and independent application workflow](research/R24-PLAN.md). The R23 installer branch is frozen as verified lab infrastructure; further variants are not the default. Focus on native model-neutral authoring, genuinely new working applications, maintenance, client integration and production/OS gates.
 
+**[R24-A native AI authoring and LogCount](research/R24-A.md) · [Reproduce](r24a/)**
+
+1,526-byte static native PZ-BGF/1 receiver; genuinely new LogCount v1/v2 (806/877 B) from assistant-authored literal machine bytes and explicit layout fixups. 858 case groups passed, including real no-procfs/no-library network-isolated chroot decode and execution; 360 matched timed launches. v2 is 93.95% smaller than stripped optimized C (14,496 B), faster in all measured median cells. External host adapter only frames JSON; no provider token/client integration or production claim. Next: R24-B actual client integration and independent application.
+
 ## R23-K-X · Procfs-independent guarded signed installation
 
 [Report](research/R23-K-X.md) · [Reproduce](r23kx/)

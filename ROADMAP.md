@@ -4,9 +4,15 @@
 
 Project Zero DBES (Direct Binary Engineering System) is the overall deliverable. Native SDK work is its developer-facing component kit, and Project Zero OS follows DBES production acceptance. Earlier framework terminology and existing milestone IDs remain historical evidence.
 
-## R24-A · Direct native AI authoring and working independent application — next
+## R24-B · Native authoring client integration and independent application — next
 
-[Main-goal plan and acceptance gates](research/R24-PLAN.md). Native PZ-BGF/1 record expansion, actual model-supplied native bytes for a new practical application, independent functional and repair tests, C/optimized C comparison. Freeze completed installer infrastructure; reopen only if a concrete authoring or release blocker requires it. Existing production/OS gates remain.
+Use the native receiver via a model-neutral client adapter; exercise actual protocol handshake, explicit isolated execution and maintenance on an independent practical app. No new installer variants unless a concrete blocker requires them. Production and OS gates remain.
+
+## R24-A · Direct native AI authoring and working independent application — lab verified
+
+[Report](research/R24-A.md) · [Reproduce](r24a/)
+
+1,526-byte static native PZ-BGF/1 receiver; genuinely new LogCount v1/v2 (806/877 B) from assistant-authored literal machine bytes and explicit layout fixups. 858 case groups passed, including real no-procfs/no-library network-isolated chroot decode and execution; 360 matched timed launches. v2 is 93.95% smaller than stripped optimized C (14,496 B), faster in all measured median cells. External host adapter only frames JSON; no provider token/client integration or production claim.
 
 ## R23-K-X · Procfs-independent native guarded signed install — lab verified
 
