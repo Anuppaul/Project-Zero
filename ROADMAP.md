@@ -24,9 +24,15 @@ Project Zero DBES (Direct Binary Engineering System) is the overall deliverable.
 
 7,037-byte static native pz-sdk accepts independently digest-pinned external PZCAT01/PZSDK01 catalog and requests, verifies target/ABI/size/alignment/class/digest, native link and strict inspect. All 16 R23-A artifacts inventoried; actual ExportQuery reuses R23-A resolver/SHA and writer for two SDK image versions. New add64 ID 77 selected without selector rebuild. 356 case groups including exact 64-entry/1 MiB catalog, 32 components/256 relocations/1 MiB ELF; isolated caller and unchanged Core compatibility. No new C benchmark; full SDK still open.
 
-## R26-B · SDK native service component contracts — next
+## R26-B · SDK native service component contracts — lab verified
 
-[Functional continuation plan](research/R26-PLAN.md). Reusable bounded file I/O and event/time/error contracts with independent actual linked native caller, preserve prior storage/network and Core evidence.
+[Report](research/R26-B.md) · [Reproduce](r26b/)
+
+Six literal native SysV components (969 B total) extend the pinned R26-A catalog to 11 entries: bounded read/write/pread/pwrite, monotonic time and absolute-deadline fd wait. NativeRelay and independent probe (4,096 B ELF each) build byte-identically via the unchanged selector, pass strict Core inspection/representation, and exercise actual inherited file/pipe I/O, EOF/range/timeout/error handling, partial write and EINTR behavior. 150 case groups passed. No new C benchmark; storage/network integration remains next.
+
+## R26-C · SDK existing storage/network integration — next
+
+[Functional continuation plan](research/R26-PLAN.md). Integrate previously verified standalone store and local exchange under their frozen process/FD contracts in a practical native SDK workflow. Preserve prior algorithms and test failure/authority boundaries.
 
 ## R25-G · Integrated Core acceptance — lab verified
 

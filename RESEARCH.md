@@ -2,7 +2,11 @@
 
 The overall system is now named **Project Zero DBES (Direct Binary Engineering System)**. The native SDK is its developer-facing component kit; Project Zero OS is separately scoped. See [system boundaries](DBES.md). Historical experiment titles remain unchanged.
 
-**Main-goal priority:** [DBES Core 100% acceptance roadmap](research/CORE-PLAN.md). All seven measurable Core gates R25-A–R25-G are lab verified. [R26-A SDK stable catalog handoff](research/R26-A.md) lab verified; next [R26-B SDK native service component contracts](research/R26-PLAN.md), then hosted AI integration and independent applications including deferred R24-D GUI; R23 installer variants remain frozen unless a concrete blocker requires them. Prioritize functional DBES acceptance; defer new C performance comparisons and optimization until that acceptance is complete.
+**Main-goal priority:** [DBES Core 100% acceptance roadmap](research/CORE-PLAN.md). All seven measurable Core gates R25-A–R25-G are lab verified. [R26-A SDK stable catalog handoff](research/R26-A.md) and [R26-B native SDK services](research/R26-B.md) lab verified; next [R26-C existing storage/network integration](research/R26-PLAN.md), then hosted AI integration and independent applications including deferred R24-D GUI; R23 installer variants remain frozen unless a concrete blocker requires them. Prioritize functional DBES acceptance; defer new C performance comparisons and optimization until that acceptance is complete.
+
+**[R26-B native SDK file and event services](research/R26-B.md) · [Reproduce](r26b/)**
+
+Six literal native SysV components (969 B total) extend the pinned R26-A catalog to 11 entries: bounded read/write/pread/pwrite, monotonic time and absolute-deadline fd wait. NativeRelay and independent probe (4,096 B ELF each) build byte-identically via the unchanged selector, pass strict Core inspection/representation, and exercise actual inherited file/pipe I/O, EOF/range/timeout/error handling, partial write and EINTR behavior. 150 case groups passed. No new C benchmark; storage/network integration remains next.
 
 **[R26-A native SDK stable catalog handoff](research/R26-A.md) · [Reproduce](r26a/)**
 

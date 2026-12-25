@@ -1,0 +1,62 @@
+[
+  {
+    "id": 100,
+    "name": "read_some",
+    "abi_version": 1,
+    "abi": "i64 read_some(i32 fd, void* buf, u64 len)",
+    "alignment": 16,
+    "section": "RX",
+    "size": 79,
+    "sha256": "de4ebf98df3d13335298cd2bc76516355f496b72171ce620d678a3f4bd11dca7"
+  },
+  {
+    "id": 101,
+    "name": "write_all",
+    "abi_version": 1,
+    "abi": "i64 write_all(i32 fd, const void* buf, u64 len)",
+    "alignment": 16,
+    "section": "RX",
+    "size": 125,
+    "sha256": "517d76faba19613de4c3ad68a6390b51bb03cf7a9a8d16913f42c6bffde56dcf"
+  },
+  {
+    "id": 102,
+    "name": "pread_some",
+    "abi_version": 1,
+    "abi": "i64 pread_some(i32 fd, void* buf, u64 len, i64 offset)",
+    "alignment": 16,
+    "section": "RX",
+    "size": 103,
+    "sha256": "79dd05159133f4150fd2884d9bd8f58494e7544b18c2b0bc93771eb5efdd3bfd"
+  },
+  {
+    "id": 103,
+    "name": "pwrite_some",
+    "abi_version": 1,
+    "abi": "i64 pwrite_some(i32 fd, const void* buf, u64 len, i64 offset)",
+    "alignment": 16,
+    "section": "RX",
+    "size": 159,
+    "sha256": "7bf64a3483d3fa730b55b6c21f732492d46525cf4557b6d13ab61cad85a87057"
+  },
+  {
+    "id": 104,
+    "name": "monotonic_ns",
+    "abi_version": 1,
+    "abi": "i64 monotonic_ns(void)",
+    "alignment": 16,
+    "section": "RX",
+    "size": 108,
+    "sha256": "239f4fcbd5643b473fcbb727b5fd17ed28defeb590aa75fb301c668c1c260274"
+  },
+  {
+    "id": 105,
+    "name": "wait_fd_until",
+    "abi_version": 1,
+    "abi": "i64 wait_fd_until(i32 fd, u32 events, i64 absolute_ns)",
+    "alignment": 16,
+    "section": "RX",
+    "size": 395,
+    "sha256": "6b300b84bd928b573cd32f459f7fbabea2f45f22508b16e6112d1399e6464d35"
+  }
+]

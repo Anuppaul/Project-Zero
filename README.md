@@ -20,7 +20,11 @@ Two calculators, a three-tab editor and a task board run on Linux x86-64. The ap
 
 **DBES Core: 100% of the seven frozen Linux x86-64 lab acceptance gates at R25-G.** Remaining percentages are unchanged historical engineering estimates at R24-C (25 December 2026), not acceptance-test completion percentages. This is not full DBES completion. The OS estimate reflects architecture research only; implementation has not started. See the [roadmap](ROADMAP.md) and [verified checkpoint](RESEARCH-STATE.md) for actual acceptance evidence.
 
-**Main-goal priority:** [DBES Core 100% acceptance roadmap](research/CORE-PLAN.md). All seven measurable Core gates R25-A–R25-G are lab verified. [R26-A SDK stable catalog handoff](research/R26-A.md) lab verified; next [R26-B SDK native service component contracts](research/R26-PLAN.md), then hosted AI integration and independent applications including deferred R24-D GUI; R23 installer variants remain frozen unless a concrete blocker requires them. Prioritize functional DBES acceptance; defer new C performance comparisons and optimization until that acceptance is complete.
+**Main-goal priority:** [DBES Core 100% acceptance roadmap](research/CORE-PLAN.md). All seven measurable Core gates R25-A–R25-G are lab verified. [R26-A SDK stable catalog handoff](research/R26-A.md) and [R26-B native SDK services](research/R26-B.md) lab verified; next [R26-C existing storage/network integration](research/R26-PLAN.md), then hosted AI integration and independent applications including deferred R24-D GUI; R23 installer variants remain frozen unless a concrete blocker requires them. Prioritize functional DBES acceptance; defer new C performance comparisons and optimization until that acceptance is complete.
+
+**[R26-B native SDK file and event services](research/R26-B.md) · [Reproduce](r26b/)**
+
+Six literal native SysV components (969 B total) extend the pinned R26-A catalog to 11 entries: bounded read/write/pread/pwrite, monotonic time and absolute-deadline fd wait. NativeRelay and independent probe (4,096 B ELF each) build byte-identically via the unchanged selector, pass strict Core inspection/representation, and exercise actual inherited file/pipe I/O, EOF/range/timeout/error handling, partial write and EINTR behavior. 150 case groups passed. No new C benchmark; storage/network integration remains next.
 
 **[R26-A native SDK stable catalog handoff](research/R26-A.md) · [Reproduce](r26a/)**
 

@@ -1,0 +1,151 @@
+case,implementation,result
+frozen services.pzc,independent explicit record oracle,PASS
+frozen relay.pzs,independent explicit record oracle,PASS
+frozen relay.elf,independent explicit record oracle,PASS
+frozen probe.pzs,independent explicit record oracle,PASS
+frozen probe.elf,independent explicit record oracle,PASS
+exact literal component read_some,literal bytes,PASS
+exact literal component write_all,literal bytes,PASS
+exact literal component pread_some,literal bytes,PASS
+exact literal component pwrite_some,literal bytes,PASS
+exact literal component monotonic_ns,literal bytes,PASS
+exact literal component wait_fd_until,literal bytes,PASS
+relay SDK native build,isolated no libraries/procfs,PASS
+relay Core inspect,frozen native Core,PASS
+relay Core representation,frozen native Core,PASS
+probe SDK native build,isolated no libraries/procfs,PASS
+probe Core inspect,frozen native Core,PASS
+probe Core representation,frozen native Core,PASS
+wrong service ID,native + independent syscall/byte oracle,PASS
+wrong ABI,native + independent syscall/byte oracle,PASS
+wrong class,native + independent syscall/byte oracle,PASS
+wrong digest,native + independent syscall/byte oracle,PASS
+wrong literal digest,native + independent syscall/byte oracle,PASS
+bad entry,native + independent syscall/byte oracle,PASS
+unused catalog bytes changed,native + independent syscall/byte oracle,PASS
+wrong independent pin,native + independent syscall/byte oracle,PASS
+R26-A catalog compatibility,frozen selector,PASS
+R25-G Core compatibility,frozen native Core,PASS
+monotonic bracket 0,isolated linked service caller,PASS
+monotonic bracket 1,isolated linked service caller,PASS
+monotonic bracket 2,isolated linked service caller,PASS
+monotonic bracket 3,isolated linked service caller,PASS
+monotonic bracket 4,isolated linked service caller,PASS
+negative fd 100,isolated linked service caller,PASS
+oversize length 100,isolated linked service caller,PASS
+zero length no syscall 100,isolated linked service caller,PASS
+bad positive fd 100,isolated linked service caller,PASS
+negative fd 101,isolated linked service caller,PASS
+oversize length 101,isolated linked service caller,PASS
+zero length no syscall 101,isolated linked service caller,PASS
+bad positive fd 101,isolated linked service caller,PASS
+negative fd 102,isolated linked service caller,PASS
+oversize length 102,isolated linked service caller,PASS
+zero length no syscall 102,isolated linked service caller,PASS
+bad positive fd 102,isolated linked service caller,PASS
+negative fd 103,isolated linked service caller,PASS
+oversize length 103,isolated linked service caller,PASS
+zero length no syscall 103,isolated linked service caller,PASS
+bad positive fd 103,isolated linked service caller,PASS
+negative offset 102,isolated linked service caller,PASS
+offset overflow 102,isolated linked service caller,PASS
+negative offset 103,isolated linked service caller,PASS
+offset overflow 103,isolated linked service caller,PASS
+read_some actual position,isolated linked service caller,PASS
+pread leaves fd position,isolated linked service caller,PASS
+pread short EOF,isolated linked service caller,PASS
+pread EOF,isolated linked service caller,PASS
+pwrite exact offset,isolated linked service caller,PASS
+write all at current offset,isolated linked service caller,PASS
+pwrite sparse offset,isolated linked service caller,PASS
+read EOF,isolated linked service caller,PASS
+pwrite append refused,isolated linked service caller,PASS
+write full device,isolated linked service caller,PASS
+directory read refusal,isolated linked service caller,PASS
+nonblocking read EAGAIN,isolated linked service caller,PASS
+pread pipe ESPIPE,isolated linked service caller,PASS
+pwrite pipe ESPIPE,isolated linked service caller,PASS
+poll not ready expired,isolated linked service caller,PASS
+absolute deadline timeout,isolated linked service caller,PASS
+poll invalid events,isolated linked service caller,PASS
+poll invalid negative deadline,isolated linked service caller,PASS
+poll horizon refusal,isolated linked service caller,PASS
+poll readable past deadline,isolated linked service caller,PASS
+poll writable,isolated linked service caller,PASS
+pipe short read,isolated linked service caller,PASS
+poll EOF hangup,isolated linked service caller,PASS
+pipe EOF,isolated linked service caller,PASS
+poll fd negative,isolated linked service caller,PASS
+poll invalid positive fd,isolated linked service caller,PASS
+nonblocking write partial then EAGAIN,isolated linked service caller,PASS
+partial write side effects exact,pipe bytes,PASS
+range 0,isolated NativeRelay,PASS
+range 1,isolated NativeRelay,PASS
+range 2,isolated NativeRelay,PASS
+range 3,isolated NativeRelay,PASS
+range 4,isolated NativeRelay,PASS
+range 5,isolated NativeRelay,PASS
+range 6,isolated NativeRelay,PASS
+range 7,isolated NativeRelay,PASS
+range 8,isolated NativeRelay,PASS
+range 9,isolated NativeRelay,PASS
+range 10,isolated NativeRelay,PASS
+range 11,isolated NativeRelay,PASS
+range 12,isolated NativeRelay,PASS
+range 13,isolated NativeRelay,PASS
+range 14,isolated NativeRelay,PASS
+range 15,isolated NativeRelay,PASS
+range 16,isolated NativeRelay,PASS
+range 17,isolated NativeRelay,PASS
+range 18,isolated NativeRelay,PASS
+range 19,isolated NativeRelay,PASS
+range 20,isolated NativeRelay,PASS
+range 21,isolated NativeRelay,PASS
+range 22,isolated NativeRelay,PASS
+range 23,isolated NativeRelay,PASS
+range 24,isolated NativeRelay,PASS
+range 25,isolated NativeRelay,PASS
+range 26,isolated NativeRelay,PASS
+range 27,isolated NativeRelay,PASS
+range 28,isolated NativeRelay,PASS
+range 29,isolated NativeRelay,PASS
+range 30,isolated NativeRelay,PASS
+range 31,isolated NativeRelay,PASS
+range 32,isolated NativeRelay,PASS
+range 33,isolated NativeRelay,PASS
+range 34,isolated NativeRelay,PASS
+range 35,isolated NativeRelay,PASS
+range 36,isolated NativeRelay,PASS
+range 37,isolated NativeRelay,PASS
+range 38,isolated NativeRelay,PASS
+range 39,isolated NativeRelay,PASS
+range 40,isolated NativeRelay,PASS
+range 41,isolated NativeRelay,PASS
+range 42,isolated NativeRelay,PASS
+range 43,isolated NativeRelay,PASS
+invalid empty,isolated NativeRelay,PASS
+invalid short,isolated NativeRelay,PASS
+invalid trailing,isolated NativeRelay,PASS
+invalid magic,isolated NativeRelay,PASS
+invalid mode,isolated NativeRelay,PASS
+invalid fd stdin,isolated NativeRelay,PASS
+invalid fd alias,isolated NativeRelay,PASS
+invalid zero length,isolated NativeRelay,PASS
+invalid too big,isolated NativeRelay,PASS
+invalid timeout max,isolated NativeRelay,PASS
+invalid reserved,isolated NativeRelay,PASS
+invalid source offset overflow,isolated NativeRelay,PASS
+invalid dest offset negative,isolated NativeRelay,PASS
+source invalid fd,isolated NativeRelay,PASS
+destination invalid fd,isolated NativeRelay,PASS
+stream ready bounded chunk,isolated NativeRelay,PASS
+stream next chunk,isolated NativeRelay,PASS
+stream timeout no data,isolated NativeRelay,PASS
+stream EOF zero,isolated NativeRelay,PASS
+stream offsets refused,isolated NativeRelay,PASS
+signal-interrupted read resumes,direct reviewed native probe,PASS
+signal-interrupted wait retains deadline,direct reviewed native probe,PASS
+signal-interrupted wait readiness,direct reviewed native probe,PASS
+signal-interrupted write resumes all bytes,direct reviewed native probe,PASS
+ignored SIGPIPE returns EPIPE,direct reviewed native probe,PASS
+isolated SDK/relays no scratch files,native,PASS
