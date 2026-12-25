@@ -2,7 +2,11 @@
 
 The overall system is now named **Project Zero DBES (Direct Binary Engineering System)**. The native SDK is its developer-facing component kit; Project Zero OS is separately scoped. See [system boundaries](DBES.md). Historical experiment titles remain unchanged.
 
-**Main-goal priority:** [DBES Core 100% acceptance roadmap](research/CORE-PLAN.md). All seven measurable Core gates R25-A–R25-G are lab verified. [R26-A SDK stable catalog handoff](research/R26-A.md), [R26-B native SDK services](research/R26-B.md) and [R26-C storage/network integration](research/R26-C.md) lab verified; next [R27-A model-neutral AI authoring integration](research/R26-PLAN.md), then independent applications including deferred R24-D GUI; R23 installer variants remain frozen unless a concrete blocker requires them. Prioritize functional DBES acceptance; defer new C performance comparisons and optimization until that acceptance is complete.
+**Main-goal priority:** [DBES Core 100% acceptance roadmap](research/CORE-PLAN.md). All seven measurable Core gates R25-A–R25-G are lab verified. [R26-A SDK stable catalog handoff](research/R26-A.md), [R26-B native SDK services](research/R26-B.md) and [R26-C storage/network integration](research/R26-C.md) lab verified; [R27-A model-neutral AI authoring integration](research/R27-A.md) lab verified; next [R24-D independent GUI](research/R24-PLAN.md). Hosted provider and desktop client acceptance remain open; R23 installer variants remain frozen unless a concrete blocker requires them. Prioritize functional DBES acceptance; defer new C performance comparisons and optimization until that acceptance is complete.
+
+**[R27-A model-neutral native authoring integration](research/R27-A.md) · [Reproduce](r27a/)**
+
+PZ-AUTHOR/1 exposes the unchanged native SDK/Core via a model-neutral direct CLI (standard library only) and actual MCP SDK 1.29.0 stdio extension preserving all three R24-B tools. Contract returns exact pinned catalog bytes and wire metadata; native build, strict inspect, explicit digest-bound patch/inverse and non-executable no-replace save verified. New ByteTally v1/v2 (685 B each) uses R26-B I/O; real CR/LF defect observed before repair, repaired against independent byte-count oracle. 101 case groups passed. Hosted provider and desktop compatibility remain unverified; no new C benchmark.
 
 **[R26-C native SDK storage/network integration](research/R26-C.md) · [Reproduce](r26c/)**
 

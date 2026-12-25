@@ -36,9 +36,13 @@ Six literal native SysV components (969 B total) extend the pinned R26-A catalog
 
 Native NoteMirror (2,551 B ELF) uses R26-B read/write/pread through the unchanged selector and exact R23-A store-get, local-exchange v1.0/v1.1 and store-commit. Real historical/latest object transfer, receipt length/FNV/byte verification, destination commit and exact-generation readback; explicit trusted paths, private child memfds, closed extra descriptors, checked child exits. 108 case groups passed including both package versions, actual binary/empty data, corrupt image, child failure, generation conflict and a simultaneous destination generation race. No cross-family atomicity or new C benchmark.
 
-## R27-A · Model-neutral AI authoring integration — next
+## R27-A · Model-neutral AI authoring integration — lab verified
 
-[Functional continuation plan](research/R26-PLAN.md). Reuse the actual R24-B MCP SDK client and native Core/SDK, verify a practical author/validate/repair/save handoff without runtime compiler or silent execution. Document supported host interfaces and actual versus simulated provider use; hosted provider/desktop acceptance requires actual access.
+[Report](research/R27-A.md) · [Reproduce](r27a/)
+
+PZ-AUTHOR/1 exposes the unchanged native SDK/Core via a model-neutral direct CLI (standard library only) and actual MCP SDK 1.29.0 stdio extension preserving all three R24-B tools. Contract returns exact pinned catalog bytes and wire metadata; native build, strict inspect, explicit digest-bound patch/inverse and non-executable no-replace save verified. New ByteTally v1/v2 (685 B each) uses R26-B I/O; real CR/LF defect observed before repair, repaired against independent byte-count oracle. 101 case groups passed. Hosted provider and desktop compatibility remain unverified; no new C benchmark.
+
+**Next executable task: R24-D independent practical GUI application.** Hosted provider/desktop acceptance remains separately open pending actual client access.
 
 ## R25-G · Integrated Core acceptance — lab verified
 
@@ -82,7 +86,7 @@ Core 1.0.0-lab: 27,264-byte self-contained native pz-core dispatches all seven f
 
 1,221-byte static native pz-link builds deterministic Linux x86-64 ELF from explicit opaque byte components, alignments and REL32/ABS64 relocation records (32 components, 256 relocations, 1 MiB ELF). Reused exact R23-A SHA-256 component with new caller and actual MCP save; three fixtures ran isolated. 735 case groups, 270 matched launches; C -O0/-O3 14,504 B, native 91.58% smaller and faster in measured medians. Single RX segment only; Core gate 1/7.
 
-## R24-D · Independent practical GUI application — pending after SDK/AI integration
+## R24-D · Independent practical GUI application — next
 
 Retain original scope: reusable native components and actual authoring protocol, GUI interaction and feature maintenance. Physical Ubuntu and hosted model gates remain separate.
 

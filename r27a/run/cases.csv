@@ -1,0 +1,102 @@
+case,implementation,result
+literal evidence v1.pzs,independent explicit layout,PASS
+literal evidence v2.pzs,independent explicit layout,PASS
+literal evidence v1.elf,independent explicit layout,PASS
+literal evidence v2.elf,independent explicit layout,PASS
+literal evidence forward.pzp,independent explicit layout,PASS
+literal evidence reverse.pzp,independent explicit layout,PASS
+actual MCP SDK stdio initialize,MCP SDK 1.29.0,PASS
+legacy plus model-neutral tool discovery and annotations,MCP SDK,PASS
+fixed independent catalog pin in model-neutral contract,actual MCP SDK,PASS
+remote-style client obtains exact catalog and complete wire metadata without repo read,actual MCP SDK,PASS
+unchanged legacy contract,MCP SDK,PASS
+unchanged legacy validate,MCP SDK,PASS
+author v1 with native SDK,actual MCP SDK/native,PASS
+draft behavior defect observed before requesting repair,isolated reviewed native fixture,PASS
+strict validate v1,actual MCP SDK/native,PASS
+bad request magic,actual MCP SDK/native refusal,PASS
+wrong pinned catalog bytes,actual MCP SDK/native refusal,PASS
+wrong component ABI,actual MCP SDK/native refusal,PASS
+wrong literal digest,actual MCP SDK/native refusal,PASS
+extra request byte,actual MCP SDK/native refusal,PASS
+invalid base64,actual MCP SDK/native refusal,PASS
+noncanonical base64,actual MCP SDK/native refusal,PASS
+oversized image base64,actual MCP SDK/native refusal,PASS
+bad ELF magic strict refusal,actual MCP SDK/native refusal,PASS
+native explicit forward repair,actual MCP SDK/native,PASS
+independent v2 authoring matches repair,actual MCP SDK/native,PASS
+native explicit inverse repair,actual MCP SDK/native,PASS
+patch wrong independent before digest,actual MCP SDK/native refusal,PASS
+patch wrong independent after digest,actual MCP SDK/native refusal,PASS
+patch malformed digest string,actual MCP SDK/native refusal,PASS
+patch original bytes corrupted,actual MCP SDK/native refusal,PASS
+patch replacement bytes corrupted,actual MCP SDK/native refusal,PASS
+patch trailing bytes,actual MCP SDK/native refusal,PASS
+digest-valid patch creates structurally invalid result,actual MCP SDK/native refusal,PASS
+digest-valid patch has structurally invalid original,actual MCP SDK/native refusal,PASS
+save digest mismatch,actual MCP SDK/native refusal,PASS
+save invalid strict ELF despite correct digest,actual MCP SDK/native refusal,PASS
+no publication by author/validate/repair or rejected save,filesystem oracle,PASS
+explicit native receiver save v1,actual MCP SDK/native,PASS
+explicit native receiver save v2,actual MCP SDK/native,PASS
+duplicate publication rejected,actual MCP SDK/native refusal,PASS
+"only exact authorized output files, mode 0600",filesystem oracle,PASS
+legacy save still refuses existing content-addressed file,MCP SDK,PASS
+direct CLI contract without site packages or MCP,host CLI,PASS
+direct CLI native build,host CLI,PASS
+direct CLI strict inspection,host CLI,PASS
+direct CLI digest-bound repair,host CLI,PASS
+direct CLI refusal diagnostics,host CLI,PASS
+no implicit CLI publication,filesystem oracle,PASS
+direct CLI explicit non-executable save,host CLI,PASS
+publication refuses existing symlink,host CLI,PASS
+publication refuses symlink root,host CLI,PASS
+publication refuses non-private root,host CLI,PASS
+v1 known behavior defect reproduced (CR vs LF),isolated reviewed native fixture,PASS
+repaired v2 independent oracle 0 length 0,isolated reviewed native fixture,PASS
+repaired v2 independent oracle 1 length 1,isolated reviewed native fixture,PASS
+repaired v2 independent oracle 2 length 1,isolated reviewed native fixture,PASS
+repaired v2 independent oracle 3 length 6,isolated reviewed native fixture,PASS
+repaired v2 independent oracle 4 length 256,isolated reviewed native fixture,PASS
+repaired v2 independent oracle 5 length 3,isolated reviewed native fixture,PASS
+repaired v2 independent oracle 6 length 4095,isolated reviewed native fixture,PASS
+repaired v2 independent oracle 7 length 4096,isolated reviewed native fixture,PASS
+repaired v2 independent oracle 8 length 4097,isolated reviewed native fixture,PASS
+repaired v2 independent oracle 9 length 65535,isolated reviewed native fixture,PASS
+repaired v2 independent oracle 10 length 65536,isolated reviewed native fixture,PASS
+repaired v2 independent oracle 11 length 63785,isolated reviewed native fixture,PASS
+repaired v2 independent oracle 12 length 18942,isolated reviewed native fixture,PASS
+repaired v2 independent oracle 13 length 40357,isolated reviewed native fixture,PASS
+repaired v2 independent oracle 14 length 9027,isolated reviewed native fixture,PASS
+repaired v2 independent oracle 15 length 31879,isolated reviewed native fixture,PASS
+repaired v2 independent oracle 16 length 54906,isolated reviewed native fixture,PASS
+repaired v2 independent oracle 17 length 32943,isolated reviewed native fixture,PASS
+repaired v2 independent oracle 18 length 36318,isolated reviewed native fixture,PASS
+repaired v2 independent oracle 19 length 7896,isolated reviewed native fixture,PASS
+repaired v2 independent oracle 20 length 20593,isolated reviewed native fixture,PASS
+repaired v2 independent oracle 21 length 1233,isolated reviewed native fixture,PASS
+repaired v2 independent oracle 22 length 46106,isolated reviewed native fixture,PASS
+repaired v2 independent oracle 23 length 32328,isolated reviewed native fixture,PASS
+repaired v2 independent oracle 24 length 11945,isolated reviewed native fixture,PASS
+repaired v2 independent oracle 25 length 49730,isolated reviewed native fixture,PASS
+repaired v2 independent oracle 26 length 10692,isolated reviewed native fixture,PASS
+repaired v2 independent oracle 27 length 51636,isolated reviewed native fixture,PASS
+repaired v2 independent oracle 28 length 5725,isolated reviewed native fixture,PASS
+repaired v2 independent oracle 29 length 14941,isolated reviewed native fixture,PASS
+repaired v2 independent oracle 30 length 39827,isolated reviewed native fixture,PASS
+repaired v2 independent oracle 31 length 63345,isolated reviewed native fixture,PASS
+repaired v2 independent oracle 32 length 46537,isolated reviewed native fixture,PASS
+repaired v2 independent oracle 33 length 13342,isolated reviewed native fixture,PASS
+repaired v2 independent oracle 34 length 58402,isolated reviewed native fixture,PASS
+repaired v2 independent oracle 35 length 4208,isolated reviewed native fixture,PASS
+repaired v2 independent oracle 36 length 4983,isolated reviewed native fixture,PASS
+repaired v2 independent oracle 37 length 3698,isolated reviewed native fixture,PASS
+repaired v2 independent oracle 38 length 64622,isolated reviewed native fixture,PASS
+repaired v2 independent oracle 39 length 2086,isolated reviewed native fixture,PASS
+repaired v2 independent oracle 40 length 34023,isolated reviewed native fixture,PASS
+v1 oversize refusal,isolated reviewed native fixture,PASS
+v1 invalid argv refusal,isolated reviewed native fixture,PASS
+v2 oversize refusal,isolated reviewed native fixture,PASS
+v2 invalid argv refusal,isolated reviewed native fixture,PASS
+isolated execution creates no scratch files,filesystem oracle,PASS
+published artifacts never assigned execute permission,filesystem oracle,PASS
