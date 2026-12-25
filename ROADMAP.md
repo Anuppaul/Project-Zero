@@ -2,9 +2,15 @@
 
 [Research question](RESEARCH.md) · [Protocol](METHODOLOGY.md) · [Evidence](experiments/PZ-001.md)
 
-## R23-K-G · Native read-only admission-to-index orchestration — next
+## R23-K-H · Native private stage creation — next
 
-Combine existing signed admission, immutable archive snapshot, bounded GZIP and USTAR validation/index into verified read-only orchestration. Preserve independent staging; no extraction/publication. Establish authority transfer, failure handling and regression evidence.
+Create a private stage from authenticated immutable TAR and signed tool authority, exact catalog paths and modes, safe dirfd-relative creation, independent verification and failure cleanup. No active publication until separately verified; R23-F remains authoritative.
+
+## R23-K-G · Native read-only admission-to-index orchestration — lab verified
+
+[Report](research/R23-K-G.md) · [Reproduce](r23kg/)
+
+28,982-byte static coordinator embeds exact 24,176 B E admit/consume, KE decoder and KF reader; sealed intermediates and atomic 1,040 B index + immutable 194,560 B TAR FD, one monotonic 10-second wait budget. Two 2,733-case suites, 29 transport checks, 24 fault trials (12 test-only kills, 4 resumes, 8 production), 1,576 KF + 2,907 KE + 44 admission regressions (10,046 primary cases/trials). 200 matched launches: healthy native 6.604/6.862 vs external 49.709/46.795 ms; settled blocked parent RSS 46 vs 11,564 KiB. Existing E loader/libc/libsodium dependencies retained. No stage writes or production acceptance.
 
 ## R23-K-F · Native canonical USTAR reader/validator — lab verified
 

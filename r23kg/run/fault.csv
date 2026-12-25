@@ -1,0 +1,25 @@
+scenario,trial,result,wall_seconds
+test-only admit child kill,0,pass,
+test-only admit child kill,1,pass,
+test-only admit child kill,2,pass,
+test-only admit resume,0,pass,
+test-only consume child kill,0,pass,
+test-only consume child kill,1,pass,
+test-only consume child kill,2,pass,
+test-only consume resume,0,pass,
+test-only decode child kill,0,pass,
+test-only decode child kill,1,pass,
+test-only decode child kill,2,pass,
+test-only decode resume,0,pass,
+test-only index child kill,0,pass,
+test-only index child kill,1,pass,
+test-only index child kill,2,pass,
+test-only index resume,0,pass,
+production child-kill,0,pass,0.022401971999897796
+production child-kill,1,pass,0.02116474600006768
+production child-kill,2,pass,0.021543086999372463
+production parent-kill,0,pass,0.02183603299999959
+production parent-kill,1,pass,0.02623439600029087
+production parent-kill,2,pass,0.026969129999997676
+production deadline,0,pass,10.017384944999321
+production deadline,1,pass,10.037026695999884

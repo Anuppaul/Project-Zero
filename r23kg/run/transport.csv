@@ -1,0 +1,30 @@
+case,result
+no handoff before EOF 0,pass
+no handoff before EOF 4096,pass
+no handoff before EOF 8192,pass
+no handoff before EOF 12288,pass
+no handoff before EOF 16384,pass
+no handoff before EOF 20480,pass
+no handoff before EOF 24576,pass
+no handoff before EOF 28672,pass
+no handoff before EOF 32768,pass
+no handoff before EOF 36864,pass
+no handoff before EOF 40960,pass
+no handoff before EOF 45056,pass
+no handoff before EOF 49152,pass
+no handoff before EOF 53248,pass
+no handoff before EOF 57344,pass
+stream exact index,pass
+wrong socket type 1,pass
+wrong socket type 2,pass
+stdout pipe refused,pass
+stdout file refused,pass
+closed peer no SIGPIPE,pass
+backpressure nonblocking refusal,pass
+queued caller packet unchanged 0,pass
+queued caller packet unchanged 1,pass
+queued caller packet unchanged 2,pass
+queued caller packet unchanged 3,pass
+no additional packet or descriptor,pass
+extra inherited authority discarded,pass
+empty stdin refusal after FD close,pass
