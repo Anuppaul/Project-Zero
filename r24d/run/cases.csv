@@ -1,0 +1,59 @@
+case,implementation,result
+exact literal fixture v1.pzs,external layout oracle,PASS
+exact literal fixture v2.pzs,external layout oracle,PASS
+exact literal fixture v1.elf,external layout oracle,PASS
+exact literal fixture v2.elf,external layout oracle,PASS
+exact literal fixture forward.pzp,external layout oracle,PASS
+exact literal fixture reverse.pzp,external layout oracle,PASS
+actual MCP SDK initialize,R27-A MCP,PASS
+fixed catalog and authoring protocol,R27-A MCP,PASS
+native GUI v1 build and strict inspect,R27-A MCP/native,PASS
+build no implicit save,filesystem oracle,PASS
+explicit original GUI save,R27-A MCP/native,PASS
+before repair: actual private authenticated Xorg dummy display,"actual Xorg/XTest in private network namespace, native chroot",PASS
+before repair: real X11 authorization rejection,"actual Xorg/XTest in private network namespace, native chroot",PASS
+before repair: v1 actual window mapped with title/geometry,"actual Xorg/XTest in private network namespace, native chroot",PASS
+before repair: v1 real reset defect observed,"actual Xorg/XTest in private network namespace, native chroot",PASS
+before repair: v1 close actual window,"actual Xorg/XTest in private network namespace, native chroot",PASS
+native digest-bound GUI reset repair,R27-A MCP/native,PASS
+independent v2 SDK build matches native repair,R27-A MCP/native,PASS
+native exact inverse maintenance,R27-A MCP/native,PASS
+repair and inverse do not publish,filesystem oracle,PASS
+explicit repaired GUI save,R27-A MCP/native,PASS
+duplicate save refused,R27-A MCP,PASS
+after repair: actual private authenticated Xorg dummy display,"actual Xorg/XTest in private network namespace, native chroot",PASS
+after repair: real X11 authorization rejection,"actual Xorg/XTest in private network namespace, native chroot",PASS
+after repair: v1 actual window mapped with title/geometry,"actual Xorg/XTest in private network namespace, native chroot",PASS
+after repair: v1 real reset defect observed,"actual Xorg/XTest in private network namespace, native chroot",PASS
+after repair: v1 close actual window,"actual Xorg/XTest in private network namespace, native chroot",PASS
+after repair: v2 actual repaired window mapped,"actual Xorg/XTest in private network namespace, native chroot",PASS
+after repair: actual rendered Received digit pixels change,"actual Xorg/XTest in private network namespace, native chroot",PASS
+after repair: received increment/export,"actual Xorg/XTest in private network namespace, native chroot",PASS
+"after repair: independent packed/rejected, decrement and zero clamp","actual Xorg/XTest in private network namespace, native chroot",PASS
+after repair: decrement each independent counter,"actual Xorg/XTest in private network namespace, native chroot",PASS
+after repair: outside and right-button ignored,"actual Xorg/XTest in private network namespace, native chroot",PASS
+after repair: all three distinct values before reset,"actual Xorg/XTest in private network namespace, native chroot",PASS
+after repair: actual window screenshot captured,"actual Xorg/XTest in private network namespace, native chroot",PASS
+after repair: v2 repaired reset clears all three,"actual Xorg/XTest in private network namespace, native chroot",PASS
+after repair: actual rendered reset matches initial digit pixels,"actual Xorg/XTest in private network namespace, native chroot",PASS
+after repair: real Expose redraw preserves counter pixels/state,"actual Xorg/XTest in private network namespace, native chroot",PASS
+after repair: actual click sequence batch 0 matches independent state oracle,"actual Xorg/XTest in private network namespace, native chroot",PASS
+after repair: actual click sequence batch 1 matches independent state oracle,"actual Xorg/XTest in private network namespace, native chroot",PASS
+after repair: actual click sequence batch 2 matches independent state oracle,"actual Xorg/XTest in private network namespace, native chroot",PASS
+after repair: actual click sequence batch 3 matches independent state oracle,"actual Xorg/XTest in private network namespace, native chroot",PASS
+after repair: actual click sequence batch 4 matches independent state oracle,"actual Xorg/XTest in private network namespace, native chroot",PASS
+after repair: actual click sequence batch 5 matches independent state oracle,"actual Xorg/XTest in private network namespace, native chroot",PASS
+after repair: actual click sequence batch 6 matches independent state oracle,"actual Xorg/XTest in private network namespace, native chroot",PASS
+after repair: actual click sequence batch 7 matches independent state oracle,"actual Xorg/XTest in private network namespace, native chroot",PASS
+after repair: real Shift-click bulk increment saturates maximum,"actual Xorg/XTest in private network namespace, native chroot",PASS
+after repair: real Shift-click bulk decrement saturates zero,"actual Xorg/XTest in private network namespace, native chroot",PASS
+after repair: close emits no implicit export and destroys window,"actual Xorg/XTest in private network namespace, native chroot",PASS
+after repair: real failed export does not terminate GUI,"actual Xorg/XTest in private network namespace, native chroot",PASS
+native GUI chroot contains only reviewed executables,filesystem oracle,PASS
+published originals stay non-executable,filesystem oracle,PASS
+missing argument,native input refusal,PASS
+relative socket path,native input refusal,PASS
+short cookie,native input refusal,PASS
+oversized cookie,native input refusal,PASS
+unavailable connected descriptor,native input refusal,PASS
+nonexistent absolute socket path,native input refusal,PASS

@@ -2,7 +2,13 @@
 
 The overall system is now named **Project Zero DBES (Direct Binary Engineering System)**. The native SDK is its developer-facing component kit; Project Zero OS is separately scoped. See [system boundaries](DBES.md). Historical experiment titles remain unchanged.
 
-**Main-goal priority:** [DBES Core 100% acceptance roadmap](research/CORE-PLAN.md). All seven measurable Core gates R25-A–R25-G are lab verified. [R26-A SDK stable catalog handoff](research/R26-A.md), [R26-B native SDK services](research/R26-B.md) and [R26-C storage/network integration](research/R26-C.md) lab verified; [R27-A model-neutral AI authoring integration](research/R27-A.md) lab verified; next [R24-D independent GUI](research/R24-PLAN.md). Hosted provider and desktop client acceptance remain open; R23 installer variants remain frozen unless a concrete blocker requires them. Prioritize functional DBES acceptance; defer new C performance comparisons and optimization until that acceptance is complete.
+**Main-goal priority:** [DBES Core 100% acceptance roadmap](research/CORE-PLAN.md). All seven measurable Core gates R25-A–R25-G are lab verified. [R26-A SDK stable catalog handoff](research/R26-A.md), [R26-B native SDK services](research/R26-B.md) and [R26-C storage/network integration](research/R26-C.md) lab verified; [R27-A model-neutral AI authoring integration](research/R27-A.md) lab verified; [R24-D independent GUI](research/R24-D.md) lab verified; next [R28-A production distribution integration](research/R26-PLAN.md). Hosted provider and physical/desktop acceptance remain open; R23 installer variants remain frozen unless a concrete blocker requires them. Prioritize functional DBES acceptance; defer new C performance comparisons and optimization until that acceptance is complete.
+
+**[R24-D independent native GUI](research/R24-D.md) · [Reproduce](r24d/)**
+
+Inventory Tally v2 (5,261 B static ELF, raw X11) reuses exact R26-B read_some/write_all via the native selector. Three independent counters, +/- and Shift bulk step with zero/max saturation, reset, explicit CSV export, close and redraw. Actual authenticated loopback-only Xorg dummy display and XTest clicks in private network namespace, native app in no-library/no-procfs chroot. Real v1 reset defect observed before explicit native one-byte repair and inverse through R27-A MCP build/save. 58 case groups passed; actual screenshot retained. Native Unix connection positive acceptance, window-manager/accessibility, physical Ubuntu and hosted provider acceptance remain open; no C benchmark.
+
+![Actual native Inventory Tally GUI on Xorg dummy display](r24d/run/screenshot.png)
 
 **[R27-A model-neutral native authoring integration](research/R27-A.md) · [Reproduce](r27a/)**
 

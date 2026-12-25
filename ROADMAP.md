@@ -42,7 +42,7 @@ Native NoteMirror (2,551 B ELF) uses R26-B read/write/pread through the unchange
 
 PZ-AUTHOR/1 exposes the unchanged native SDK/Core via a model-neutral direct CLI (standard library only) and actual MCP SDK 1.29.0 stdio extension preserving all three R24-B tools. Contract returns exact pinned catalog bytes and wire metadata; native build, strict inspect, explicit digest-bound patch/inverse and non-executable no-replace save verified. New ByteTally v1/v2 (685 B each) uses R26-B I/O; real CR/LF defect observed before repair, repaired against independent byte-count oracle. 101 case groups passed. Hosted provider and desktop compatibility remain unverified; no new C benchmark.
 
-**Next executable task: R24-D independent practical GUI application.** Hosted provider/desktop acceptance remains separately open pending actual client access.
+**R24-D independent practical GUI lab verified. Next: R28-A production distribution integration.** Hosted provider/desktop acceptance remains separately open pending actual client access.
 
 ## R25-G · Integrated Core acceptance — lab verified
 
@@ -86,9 +86,15 @@ Core 1.0.0-lab: 27,264-byte self-contained native pz-core dispatches all seven f
 
 1,221-byte static native pz-link builds deterministic Linux x86-64 ELF from explicit opaque byte components, alignments and REL32/ABS64 relocation records (32 components, 256 relocations, 1 MiB ELF). Reused exact R23-A SHA-256 component with new caller and actual MCP save; three fixtures ran isolated. 735 case groups, 270 matched launches; C -O0/-O3 14,504 B, native 91.58% smaller and faster in measured medians. Single RX segment only; Core gate 1/7.
 
-## R24-D · Independent practical GUI application — next
+## R24-D · Independent practical GUI application — lab verified
 
-Retain original scope: reusable native components and actual authoring protocol, GUI interaction and feature maintenance. Physical Ubuntu and hosted model gates remain separate.
+[Report](research/R24-D.md) · [Reproduce](r24d/)
+
+Inventory Tally v2 (5,261 B static ELF, raw X11) reuses exact R26-B read_some/write_all via the native selector. Three independent counters, +/- and Shift bulk step with zero/max saturation, reset, explicit CSV export, close and redraw. Actual authenticated loopback-only Xorg dummy display and XTest clicks in private network namespace, native app in no-library/no-procfs chroot. Real v1 reset defect observed before explicit native one-byte repair and inverse through R27-A MCP build/save. 58 case groups passed; actual screenshot retained. Native Unix connection positive acceptance, window-manager/accessibility, physical Ubuntu and hosted provider acceptance remain open; no C benchmark.
+
+## R28-A · DBES production distribution integration — next
+
+[Functional continuation plan](research/R26-PLAN.md). Assemble a versioned candidate of the accepted native Core/SDK and optional host integration with provenance, dependency/ABI boundaries, deterministic artifact hashes and actual clean deployment/use. Reuse prior installation mechanisms where appropriate; do not duplicate installer variants. Production signing, physical acceptance and hosted support still separate.
 
 ## R24-C · Independent persistent NoteVault application — lab verified
 
