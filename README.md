@@ -5,12 +5,20 @@
 <p align="center"><strong>Direct Binary Engineering System (DBES)</strong></p>
 <p align="center">Software engineering directly in machine code.</p>
 <p align="center">
-  <a href="#applications">Applications</a> · <a href="#run">Run locally</a> · <a href="#studies">Research map</a> · <a href="research/evidence/README.md">Evidence archive</a> · <a href="ROADMAP.md">Roadmap</a> · <a href="CITATION.cff">Cite</a>
+  <a href="#development-progress">Progress</a> · <a href="#applications">Applications</a> · <a href="#run">Run locally</a> · <a href="#studies">Research map</a> · <a href="research/evidence/README.md">Evidence archive</a> · <a href="ROADMAP.md">Roadmap</a> · <a href="CITATION.cff">Cite</a>
 </p>
 
 **Project Zero DBES** is the complete direct-binary software engineering system under development. The **Project Zero SDK** is its versioned developer-facing kit of reusable native binary components, interfaces and verified tools; **Project Zero OS** is the separately scoped future operating system. See [DBES and SDK architecture](DBES.md).
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
+
+## Development progress
+
+<p align="center">
+  <img src="brand/development-progress.svg" width="760" alt="DBES Core 80%; SDK and reusable components 70%; independent applications 60%; universal AI integration 40%; production-ready release 25%; binary-authored OS 5%." />
+</p>
+
+**Engineering estimates at R24-C (25 December 2026), not acceptance-test completion percentages.** The OS estimate reflects architecture research only; implementation has not started. See the [roadmap](ROADMAP.md) and [verified checkpoint](RESEARCH-STATE.md) for actual acceptance evidence.
 
 **Main-goal priority:** [R24 direct binary AI authoring and independent application workflow](research/R24-PLAN.md). The R23 installer branch is frozen as verified lab infrastructure; further variants are not the default. Focus on native model-neutral authoring, genuinely new working applications, maintenance, client integration and production/OS gates.
 
