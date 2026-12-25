@@ -1,0 +1,88 @@
+case,result
+test-only after-root,cleanup pass
+test-only dir-1,cleanup pass
+test-only dir-2,cleanup pass
+test-only dir-3,cleanup pass
+test-only dir-4,cleanup pass
+test-only dir-5,cleanup pass
+test-only dir-6,cleanup pass
+test-only dir-7,cleanup pass
+test-only dir-8,cleanup pass
+test-only after-dirs,cleanup pass
+test-only partial-1,cleanup pass
+test-only partial-2,cleanup pass
+test-only partial-3,cleanup pass
+test-only partial-4,cleanup pass
+test-only partial-5,cleanup pass
+test-only partial-6,cleanup pass
+test-only partial-7,cleanup pass
+test-only partial-8,cleanup pass
+test-only partial-9,cleanup pass
+test-only partial-10,cleanup pass
+test-only partial-11,cleanup pass
+test-only partial-12,cleanup pass
+test-only partial-13,cleanup pass
+test-only partial-14,cleanup pass
+test-only partial-15,cleanup pass
+test-only partial-16,cleanup pass
+test-only partial-17,cleanup pass
+test-only partial-18,cleanup pass
+test-only partial-19,cleanup pass
+test-only partial-20,cleanup pass
+test-only partial-21,cleanup pass
+test-only partial-22,cleanup pass
+test-only partial-23,cleanup pass
+test-only partial-24,cleanup pass
+test-only partial-25,cleanup pass
+test-only partial-26,cleanup pass
+test-only partial-27,cleanup pass
+test-only partial-28,cleanup pass
+test-only partial-29,cleanup pass
+test-only partial-30,cleanup pass
+test-only partial-31,cleanup pass
+test-only partial-32,cleanup pass
+test-only partial-33,cleanup pass
+test-only file-1,cleanup pass
+test-only file-2,cleanup pass
+test-only file-3,cleanup pass
+test-only file-4,cleanup pass
+test-only file-5,cleanup pass
+test-only file-6,cleanup pass
+test-only file-7,cleanup pass
+test-only file-8,cleanup pass
+test-only file-9,cleanup pass
+test-only file-10,cleanup pass
+test-only file-11,cleanup pass
+test-only file-12,cleanup pass
+test-only file-13,cleanup pass
+test-only file-14,cleanup pass
+test-only file-15,cleanup pass
+test-only file-16,cleanup pass
+test-only file-17,cleanup pass
+test-only file-18,cleanup pass
+test-only file-19,cleanup pass
+test-only file-20,cleanup pass
+test-only file-21,cleanup pass
+test-only file-22,cleanup pass
+test-only file-23,cleanup pass
+test-only file-24,cleanup pass
+test-only file-25,cleanup pass
+test-only file-26,cleanup pass
+test-only file-27,cleanup pass
+test-only file-28,cleanup pass
+test-only file-29,cleanup pass
+test-only file-30,cleanup pass
+test-only file-31,cleanup pass
+test-only file-32,cleanup pass
+test-only file-33,cleanup pass
+test-only before-verifier,cleanup pass
+test-only verifier-fail,cleanup pass
+test-only unknown cleanup residue,reported exit 2
+production broken acknowledgement,cleanup pass
+production RLIMIT_NOFILE 10,cleanup pass
+production RLIMIT_NOFILE 12,cleanup pass
+production RLIMIT_NOFILE 14,cleanup pass
+production RLIMIT_NOFILE 16,cleanup pass
+production RLIMIT_NOFILE 18,success verified
+production RLIMIT_NOFILE 20,success verified
+test-only stop + actual SIGKILL,no acknowledgement; private residue retained

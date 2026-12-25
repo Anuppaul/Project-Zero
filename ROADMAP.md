@@ -2,9 +2,15 @@
 
 [Research question](RESEARCH.md) · [Protocol](METHODOLOGY.md) · [Evidence](experiments/PZ-001.md)
 
-## R23-K-H · Native private stage creation — next
+## R23-K-I · Native stage synchronization and crash-residue recovery policy — next
 
-Create a private stage from authenticated immutable TAR and signed tool authority, exact catalog paths and modes, safe dirfd-relative creation, independent verification and failure cleanup. No active publication until separately verified; R23-F remains authoritative.
+Establish native stage sync ordering, stage identity and controlled stale incomplete-stage handling without deleting preexisting/active/unknown entries. Test interruption and independent recovery before active publication; physical durability remains separate.
+
+## R23-K-H · Native private stage creation — lab verified
+
+[Report](research/R23-K-H.md) · [Reproduce](r23kh/)
+
+46,509-byte static native stage creator consumes exact KG receipt, independently hashes sealed TAR, dirfd-relative exclusive 31 profile + 2 signed tool files, exact metadata/readback and independent sealed B verifier. Two 2,452-case suites, 87 fault trials, 44 lifecycle/concurrency assertions, 2,733 KG regression cases (7,768 total). 160 matched launches: valid native 11.558/10.820 vs external F 88.062/80.890 ms; blocked parent RSS 72 vs 13,760 KiB. No active publication; ordinary cleanup verified, SIGKILL may leave private residue; no stage durability or production acceptance.
 
 ## R23-K-G · Native read-only admission-to-index orchestration — lab verified
 
