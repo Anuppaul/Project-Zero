@@ -1,5 +1,11 @@
 # Research profile
 
+## R23-K-E · Native bounded signed-stage archive decoder
+
+[Report](research/R23-K-E.md) · [Reproduce](r23ke/)
+
+3,533-byte static native bounded single-member GZIP/DEFLATE decoder (stored/fixed/dynamic), 4 MiB compressed/expanded caps, two guard pages, CRC32/ISIZE and exact payload consumption. Frozen 41,012 B archive decoded byte-identically to 194,560 B after unchanged signed E admission. Two 2,907-case suites, 21,008 exhaustive/guard/stream assertions, 11 signed-admission and 1,230 KD regression assertions (28,063 total). 360 matched timed launches: frozen native 2.154/2.041 vs bounded Python 14.537/13.678 vs GNU gzip 2.222/2.168 ms; mixed native-v-gzip results. Blocked-input RSS 16 vs 6,148 vs 600 KiB. External staging retained; no extraction, physical or production acceptance.
+
 ## R23-K-D · Consolidated native lifecycle CLI
 
 [Report](research/R23-K-D.md) · [Reproduce](r23kd/)

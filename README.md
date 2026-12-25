@@ -9,6 +9,10 @@
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
 
+**[R23-K-E native bounded archive decoder](research/R23-K-E.md) · [Reproduce](r23ke/)**
+
+3,533-byte static native bounded single-member GZIP/DEFLATE decoder (stored/fixed/dynamic), 4 MiB compressed/expanded caps, two guard pages, CRC32/ISIZE and exact payload consumption. Frozen 41,012 B archive decoded byte-identically to 194,560 B after unchanged signed E admission. Two 2,907-case suites, 21,008 exhaustive/guard/stream assertions, 11 signed-admission and 1,230 KD regression assertions (28,063 total). 360 matched timed launches: frozen native 2.154/2.041 vs bounded Python 14.537/13.678 vs GNU gzip 2.222/2.168 ms; mixed native-v-gzip results. Blocked-input RSS 16 vs 6,148 vs 600 KiB. External staging retained; no extraction, physical or production acceptance.
+
 **[R23-K-D consolidated native lifecycle CLI](research/R23-K-D.md) · [Reproduce](r23kd/)**
 
 16,253-byte consolidated static native lifecycle CLI replaces 45,681 B combined independent KA/KB/KC distribution (64.42% smaller); all three retained as frozen evidence. Exact KB parser, 7,942 B pinned tool references shared once, four operations with common atomic publisher. Two replay suites 5,237 assertions each plus 1,230 direct native parity/consumer assertions each and 38,558 isolated parser cases. 52 actual KD SIGKILL trials, 720 paired timed launches: mixed wall/CPU results, held-lock RSS 52 KiB both. Selected for footprint and parity, no speed, physical or production acceptance claim.

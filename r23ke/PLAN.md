@@ -1,0 +1,2 @@
+# R23-K-E plan
+Frozen parent 6ce5d05e7ab57e33e39768e9112ac4ee9d95ce9d. Implement isolated direct-byte single-member GZIP decoder (FLG=0), stored/fixed/dynamic DEFLATE, strict 4 MiB compressed and expanded caps, Huffman/tree/length/distance validation, CRC32 and ISIZE, exact consumption, no stdout until validated. No extraction/staging writes. Compare exact frozen archive output and independent Python zlib/gzip oracle; malformed cases, bounds, resources and reproducibility. Preserve native E admission and external F staging.
