@@ -154,9 +154,13 @@ Inventory Tally v2 (5,261 B static ELF, raw X11) reuses exact R26-B read_some/wr
 
 [R28-J operation-lifetime native and host authoring leases](research/R28-J.md) is signed lab-verified: 65,712-byte literal manager directly launches exact sealed SDK/Core with shared parent/anchor/root leases through tool exit, 712-byte authenticated snapshot receipt, optional per-operation host transaction and descriptor-relative exclusive save, 1,047 native + 67 host/MCP case groups. Real blocked tools, concurrent readers, rollback/keyring refusal, SIGKILL release and competing publication verified. Next R28-K detached authenticated control-plane distribution and reproducible installation. [Reproduce](r28j/verify.sh).
 
-## R28-K · Detached authenticated control-plane distribution — pending
+## R28-K · Detached authenticated control-plane distribution — lab verified
 
-Package the exact native deployment, recovery, transition and leased authoring tools plus optional host adapters in a separately reproducible control-plane distribution around unchanged R28-F candidate. Verify installation, dependency boundaries and isolated workflows without circular pinning or production trust waiver.
+[R28-K detached DBES control-plane distribution](research/R28-K.md) is digest-pinned public lab verified: 478,431-byte deterministic archive, 21 files/5 directories including five exact native tools and both unchanged payload archives; separate literal static native deployment (27,399 B) and recovery (9,909 B), 270 case groups with actual clean isolated signed lifecycle, leased authoring and installed CLI/MCP. Archive itself is not separately signed; trusted bootstrap required. Next R28-L native verified control-plane execution dispatch. [Reproduce](r28k/verify.sh).
+
+## R28-L · Native verified control-plane execution dispatch — pending
+
+Design independently pinned fixed-selector native dispatcher that verifies installed detached control-plane tree and seals exact selected administrative executables on invocation. Preserve all frozen payload, transition and authoring authority semantics and clearly distinguish cooperative trust and production limits.
 
 ## R28-A · DBES production distribution integration — lab verified
 

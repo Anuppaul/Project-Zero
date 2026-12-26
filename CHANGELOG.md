@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added [R28-K detached DBES control-plane distribution](research/R28-K.md) is digest-pinned public lab verified: 478,431-byte deterministic archive, 21 files/5 directories including five exact native tools and both unchanged payload archives; separate literal static native deployment (27,399 B) and recovery (9,909 B), 270 case groups with actual clean isolated signed lifecycle, leased authoring and installed CLI/MCP. Archive itself is not separately signed; trusted bootstrap required. Next R28-L native verified control-plane execution dispatch.
+
 - Added [R28-J operation-lifetime native and host authoring leases](research/R28-J.md) is signed lab-verified: 65,712-byte literal manager directly launches exact sealed SDK/Core with shared parent/anchor/root leases through tool exit, 712-byte authenticated snapshot receipt, optional per-operation host transaction and descriptor-relative exclusive save, 1,047 native + 67 host/MCP case groups. Real blocked tools, concurrent readers, rollback/keyring refusal, SIGKILL release and competing publication verified. Next R28-K detached authenticated control-plane distribution and reproducible installation.
 
 - Added [R28-I authenticated active SDK and author admission](research/R28-I.md) is signed lab-verified: 65,712-byte literal native read-only manager; exact active 1.1 authority/tree, fixed catalogs/ABI, sealed R27-B gateway, output isolation, 1,015 native + 27 actual CLI/MCP case groups, including no-procfs isolated execution and session deactivation. Admission locks are not operation-wide leases. Next R28-J integrated active host transaction/admission consistency qualification.
