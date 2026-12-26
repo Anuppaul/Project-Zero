@@ -162,9 +162,13 @@ Inventory Tally v2 (5,261 B static ELF, raw X11) reuses exact R26-B read_some/wr
 
 [R28-L verified native control-plane execution dispatch](research/R28-L.md) is digest-pinned public lab verified: 25,357-byte static literal dispatcher, 48 fixed selectors across five native tools, exact 21-file/5-directory control tree, selected tool/payload sealing, disjoint descriptor authority, 218 case groups including all selectors in minimal isolated runtime, 14 syscall-denial and actual mutation/checkpoint/lock trials. Control leases cover dispatch only; R28-J retains active-authority operation leases. Optional host CLI/MCP not routed through this dispatcher. Next R28-M optional host integration through verified dispatch.
 
-## R28-M · Optional host integration through verified dispatch — pending
+## R28-M · Optional host integration through verified dispatch — lab verified
 
-Qualify optional CLI/MCP transactions against the pinned dispatcher while preserving native operation-lifetime authority and unchanged packaged scripts/ABI semantics.
+[R28-M verified native dispatch for optional CLI/MCP](research/R28-M.md) is public lab verified: exact unchanged R28-L dispatcher sealed once per host operation, fixed native author selectors and fresh installed control verification for each subcall, five operation-lifetime cooperative leases, exact control/dispatcher receipts, native final pre-publication control recheck. 87 host/MCP + 53 security groups, 218 R28-L prior regression groups replayed exactly. Optional trusted host overlay only; no new native instructions or frozen archive changes. Next R28-N deterministic detached host-overlay distribution and compatibility/bootstrap evidence.
+
+## R28-N · Detached verified host-overlay distribution — pending
+
+Build deterministic separate host overlay distribution with exact dispatcher compatibility and trust/bootstrap metadata. Preserve R28-K archive and R28-L native bytes; independently replay local host integration.
 
 ## R28-A · DBES production distribution integration — lab verified
 
