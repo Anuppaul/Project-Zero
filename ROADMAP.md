@@ -158,9 +158,13 @@ Inventory Tally v2 (5,261 B static ELF, raw X11) reuses exact R26-B read_some/wr
 
 [R28-K detached DBES control-plane distribution](research/R28-K.md) is digest-pinned public lab verified: 478,431-byte deterministic archive, 21 files/5 directories including five exact native tools and both unchanged payload archives; separate literal static native deployment (27,399 B) and recovery (9,909 B), 270 case groups with actual clean isolated signed lifecycle, leased authoring and installed CLI/MCP. Archive itself is not separately signed; trusted bootstrap required. Next R28-L native verified control-plane execution dispatch. [Reproduce](r28k/verify.sh).
 
-## R28-L · Native verified control-plane execution dispatch — pending
+## R28-L · Native verified control-plane execution dispatch — lab verified
 
-Design independently pinned fixed-selector native dispatcher that verifies installed detached control-plane tree and seals exact selected administrative executables on invocation. Preserve all frozen payload, transition and authoring authority semantics and clearly distinguish cooperative trust and production limits.
+[R28-L verified native control-plane execution dispatch](research/R28-L.md) is digest-pinned public lab verified: 25,357-byte static literal dispatcher, 48 fixed selectors across five native tools, exact 21-file/5-directory control tree, selected tool/payload sealing, disjoint descriptor authority, 218 case groups including all selectors in minimal isolated runtime, 14 syscall-denial and actual mutation/checkpoint/lock trials. Control leases cover dispatch only; R28-J retains active-authority operation leases. Optional host CLI/MCP not routed through this dispatcher. Next R28-M optional host integration through verified dispatch.
+
+## R28-M · Optional host integration through verified dispatch — pending
+
+Qualify optional CLI/MCP transactions against the pinned dispatcher while preserving native operation-lifetime authority and unchanged packaged scripts/ABI semantics.
 
 ## R28-A · DBES production distribution integration — lab verified
 
