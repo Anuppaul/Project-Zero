@@ -122,6 +122,12 @@ Core 1.0.0-lab: 27,264-byte self-contained native pz-core dispatches all seven f
 
 1,221-byte static native pz-link builds deterministic Linux x86-64 ELF from explicit opaque byte components, alignments and REL32/ABS64 relocation records (32 components, 256 relocations, 1 MiB ELF). Reused exact R23-A SHA-256 component with new caller and actual MCP save; three fixtures ran isolated. 735 case groups, 270 matched launches; C -O0/-O3 14,504 B, native 91.58% smaller and faster in measured medians. Single RX segment only; Core gate 1/7.
 
+## R24-E · Independent native CSV Profile application — lab verified
+
+[Report](research/R24-E.md) · [Reproduce](r24e/verify.sh)
+
+2,724 B static native CLI, 1,354 B literal caller, eight exact R26-G SDK components and strict UTF-8 CSV dialect, JSON aggregate output. 2,224 groups per run, actual v1 escaped-quote defect and exact one-byte native repair/inverse, independent regex/CSV oracle, kernel syscall denials, no-library/no-procfs isolated rebuild and local MCP build/repair/save. 90 native-only resource trials. No new C comparison. R27-C actual hosted and physical client acceptance remains blocked/open.
+
 ## R24-D · Independent practical GUI application — lab verified
 
 [Report](research/R24-D.md) · [Reproduce](r24d/)

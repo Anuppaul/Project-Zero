@@ -1,0 +1,68 @@
+{
+  "method": "90 native-only posix_spawn to wait4 trials, shuffled; wall includes spawn and I/O; wait4 maxrss may include pre-exec accounting; separate blocked stdin procfs snapshot",
+  "elf_bytes": 2724,
+  "workloads": {
+    "empty": {
+      "trials": 30,
+      "input_bytes": 0,
+      "wall_median_us": 438.5,
+      "wall_p95_us": 3706.9,
+      "cpu_median_us": 242.5,
+      "wait4_maxrss_median_kib": 20176.0
+    },
+    "typical": {
+      "trials": 30,
+      "input_bytes": 5218,
+      "wall_median_us": 489.3,
+      "wall_p95_us": 1509.8,
+      "cpu_median_us": 343.5,
+      "wait4_maxrss_median_kib": 20176.0
+    },
+    "max": {
+      "trials": 30,
+      "input_bytes": 65536,
+      "wall_median_us": 914.7,
+      "wall_p95_us": 2028.2,
+      "cpu_median_us": 644.0,
+      "wait4_maxrss_median_kib": 20176.0
+    }
+  },
+  "blocked_stdin_maps": [
+    {
+      "name": "csv-profile-v2",
+      "perms": "r-xp",
+      "mapped_kib": 4
+    },
+    {
+      "name": "[anonymous]",
+      "perms": "rw-p",
+      "mapped_kib": 68
+    },
+    {
+      "name": "[vvar]",
+      "perms": "r--p",
+      "mapped_kib": 16
+    },
+    {
+      "name": "[vvar_vclock]",
+      "perms": "r--p",
+      "mapped_kib": 8
+    },
+    {
+      "name": "[vdso]",
+      "perms": "r-xp",
+      "mapped_kib": 8
+    },
+    {
+      "name": "[stack]",
+      "perms": "rw-p",
+      "mapped_kib": 132
+    }
+  ],
+  "blocked_stdin_smaps_rollup": {
+    "Rss_kib": 12,
+    "Pss_kib": 12,
+    "Private_Clean_kib": 4,
+    "Private_Dirty_kib": 8
+  }
+}

@@ -1,0 +1,24 @@
+README.md: OK
+PLAN.md: OK
+layout.py: OK
+test.py: OK
+measure.py: OK
+verify.sh: OK
+cases.csv: OK
+measurements.csv: OK
+measurements.json: OK
+fixtures/csv-profile-v1: OK
+fixtures/csv-profile-v1.hex: OK
+fixtures/csv-profile-v1.pzs: OK
+fixtures/csv-profile-v2: OK
+fixtures/csv-profile-v2.hex: OK
+fixtures/csv-profile-v2.pzs: OK
+fixtures/forward.pzp: OK
+fixtures/reverse.pzp: OK
+verified 1.1.0-lab.1 54 files; no execution
+csv-profile-v1 2724 848a161193ceaabf7b61bfaaf09b194e6d58eecfd1d345b2cefead9fb5c7c438
+csv-profile-v2 2724 aeae9a2f6247be282e4dd8500d60c8db5fb1d4b693cc0eb01937be1fa6491caf
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pydantic_settings/sources/utils.py:47: IncompleteFieldDefinitionWarning: Field 'lifespan' has an incomplete definition: its annotation contains an unresolved forward reference, so settings sources may fail to correctly resolve its value. Call `model_rebuild()` on the model where the field is defined, once all the referenced types are defined.
+  warnings.warn(
+2224 case groups PASS
+R24-E exact native build, maintenance, isolation and case matrix verified.
