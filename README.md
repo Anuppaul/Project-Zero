@@ -14,7 +14,7 @@ Two calculators, a three-tab editor and a task board run on Linux x86-64. The ap
 
 ## Development progress
 
-**SDK functional priority:** [SDK acceptance plan](research/SDK-PLAN.md). R28-E recovery and R29-D release authority remain recorded as verified lab checkpoints. [R26-D Unicode text primitive](research/R26-D.md) is now lab verified: 331-byte native UTF-8 scalar counter, 4,096-byte independent fixture, 2,782 case groups per run (every Unicode scalar), deterministic rebuild using unchanged Core/SDK. Next R26-E reusable GUI primitives; physical, hosted and production gates remain open; final C comparisons deferred.
+**SDK functional priority:** [SDK acceptance plan](research/SDK-PLAN.md). R28-E recovery and R29-D release authority remain recorded as verified lab checkpoints. [R26-D Unicode text primitive](research/R26-D.md) and [R26-E reusable GUI primitives](research/R26-E.md) are lab verified. R26-E adds three native components (144 B), Signal Panel (3,318 B), 518 ABI/protocol and nine authenticated live Xorg case groups per run, deterministic replay with unchanged Core/SDK and twelve preserved catalog entries. Next R26-F reusable application resource/lifecycle; physical, hosted and production gates remain open; final C comparisons deferred.
 
 <p align="center">
   <img src="brand/development-progress.svg" width="760" alt="DBES Core 100% bounded lab acceptance; SDK and reusable components 70%; independent applications 60%; universal AI integration 40%; production-ready release 25%; binary-authored OS 5%." />

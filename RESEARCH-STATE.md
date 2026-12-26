@@ -1,6 +1,6 @@
 # Project Zero research checkpoint
 
-**SDK functional priority:** [SDK acceptance plan](research/SDK-PLAN.md). R28-E recovery and R29-D release authority remain recorded as verified lab checkpoints. [R26-D Unicode text primitive](research/R26-D.md) is now lab verified: 331-byte native UTF-8 scalar counter, 4,096-byte independent fixture, 2,782 case groups per run (every Unicode scalar), deterministic rebuild using unchanged Core/SDK. Next R26-E reusable GUI primitives; physical, hosted and production gates remain open; final C comparisons deferred.
+**SDK functional priority:** [SDK acceptance plan](research/SDK-PLAN.md). R28-E recovery and R29-D release authority remain recorded as verified lab checkpoints. [R26-D Unicode text primitive](research/R26-D.md) and [R26-E reusable GUI primitives](research/R26-E.md) are lab verified. R26-E adds three native components (144 B), Signal Panel (3,318 B), 518 ABI/protocol and nine authenticated live Xorg case groups per run, deterministic replay with unchanged Core/SDK and twelve preserved catalog entries. Next R26-F reusable application resource/lifecycle; physical, hosted and production gates remain open; final C comparisons deferred.
 
 Master authority: [GOAL.md](GOAL.md). Product name: [Project Zero DBES — Direct Binary Engineering System](DBES.md). SDK is a component of DBES; the OS is a separate acceptance gate. Last reconciled parent:
 `f1e7b53866bc62ca8d200f99d3f1e4a5169c747b` (R28-C authenticated activation).

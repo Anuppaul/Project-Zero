@@ -40,7 +40,13 @@ Native NoteMirror (2,551 B ELF) uses R26-B read/write/pread through the unchange
 
 [Report](research/R26-D.md) · [Reproduce](r26d/) · [SDK acceptance plan](research/SDK-PLAN.md)
 
-331-byte strict UTF-8 scalar counter and 4,096-byte native test application use the unchanged SDK selector and Core inspector. 2,782 case groups per deterministic run, including every Unicode scalar. Next R26-E reusable GUI primitives; no new C comparisons.
+331-byte strict UTF-8 scalar counter and 4,096-byte native test application use the unchanged SDK selector and Core inspector. 2,782 case groups per deterministic run, including every Unicode scalar. No new C comparisons.
+
+## R26-E · Reusable SDK GUI primitives — lab verified
+
+[Report](research/R26-E.md) · [Reproduce](r26e/)
+
+Three native geometry, X11 rectangle drawing and state components (144 B total) and a 3,318-byte native Signal Panel independently built via the unchanged SDK selector. 518 ABI/protocol groups and nine actual authenticated Xorg pixel/click groups per run; prior twelve entries preserved. Next R26-F application resource/lifecycle interfaces. Physical desktop/Wayland/accessibility remain open.
 
 ## R27-A · Model-neutral AI authoring integration — lab verified
 
