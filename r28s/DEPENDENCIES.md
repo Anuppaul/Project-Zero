@@ -1,0 +1,5 @@
+# Dependency boundary
+
+Runtime: Linux x86-64 kernel syscalls, connected X11 authenticated core-protocol display (or absolute local socket pathname), stdin and stdout descriptors. Static RX-only ELF and NX stack: no dynamic interpreter, libc, libX11, GTK, Qt, Python, shell, compiler, assembler, procfs or runtime package imports. External display is necessary; the ELF is not a display server. Blocking connected I/O is not a hard real-time guarantee.
+
+External verification only: Python 3, existing literal-byte layout tooling and native DBES SDK/control/authoring, optional MCP 1.29.0 and its host dependencies, Xorg dummy video driver, libX11/libXtst, unshare user/network namespaces and chroot, disposable local authenticated display, /dev/full for failure tests. Frozen regression includes R28-R Node/Codex optional client and dependency checks. No physical desktop, actual window-manager process or hosted model session required/claimed. The prior certifi RECORD mismatch remains a production gate; no dependency silently replaced.

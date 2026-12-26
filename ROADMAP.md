@@ -184,11 +184,15 @@ Inventory Tally v2 (5,261 B static ELF, raw X11) reuses exact R26-B read_some/wr
 
 ## R28-R · Release acceptance audit and external validation receipts — lab verified
 
-[R28-R release acceptance audit](research/R28-R.md) is bounded lab verified: current native-installed independent Node 63 groups, real Codex discovery 16 groups (read-only thread blocked), 17 synthetic receipt and 11 gate-ledger groups; 107 new passing groups plus 1,330 full R28-Q prior regression. 20-gate qualitative ledger, native/optional dependency footprint, one certifi RECORD mismatch, physical preflight blocked and actual hosted provider provenance open. No new native bytes or packaging layer. DBES production not accepted, OS not started. Next R28-S distinct native GUI keyboard/focus and standard window-close functional acceptance.
+[R28-R release acceptance audit](research/R28-R.md) is bounded lab verified: current native-installed independent Node 63 groups, real Codex discovery 16 groups (read-only thread blocked), 17 synthetic receipt and 11 gate-ledger groups; 107 new passing groups plus 1,330 full R28-Q prior regression. 20-gate qualitative ledger, native/optional dependency footprint, one certifi RECORD mismatch, physical preflight blocked and actual hosted provider provenance open. No new native bytes or packaging layer. DBES production not accepted, OS not started. [R28-S native GUI keyboard/focus and standard window-close](research/R28-S.md) is bounded lab verified: distinct 7,661-byte static Inventory Tally v3, nine focus stops, actual X11 keyboard/mapping/pixel and WM close protocol, exact installed native MCP build/repair/save. 105 milestone groups (30 native/author, 47 new X11, 28 compatibility), 28 frozen GUI replay and 1,437 prior passing groups; prior release untouched; physical/desktop WM/AT-SPI and production/hosted gates remain open. Next R28-T native GUI resize/geometry and display disconnect functional acceptance.
 
-## R28-S · Native GUI keyboard/focus and standard window-close — pending
+## R28-S · Native GUI keyboard/focus and standard window-close — lab verified
 
-Close feasible R24-D GUI keyboard operation, visible focus and WM_DELETE_WINDOW gap in a distinct direct-machine-byte revision with real input/display tests, explicit repair/provenance. Keep physical and broader AT-SPI/accessibility acceptance independently open; preserve frozen release.
+[R28-S native GUI keyboard/focus and standard window-close](research/R28-S.md) is bounded lab verified: distinct 7,661-byte static Inventory Tally v3, nine focus stops, actual X11 keyboard/mapping/pixel and WM close protocol, exact installed native MCP build/repair/save. 105 milestone groups (30 native/author, 47 new X11, 28 compatibility), 28 frozen GUI replay and 1,437 prior passing groups; prior release untouched; physical/desktop WM/AT-SPI and production/hosted gates remain open. Next R28-T native GUI resize/geometry and display disconnect functional acceptance.
+
+## R28-T · Native GUI resize/geometry and display disconnect — pending
+
+Investigate bounded native geometry handling and display disconnect in a distinct revision; preserve mouse/keyboard/CSV behavior and frozen release.
 
 ## R28-A · DBES production distribution integration — lab verified
 

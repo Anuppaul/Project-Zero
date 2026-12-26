@@ -1,0 +1,7 @@
+# R28-S bounded native GUI acceptance
+Frozen baseline: R24-D Inventory Tally v2 (84a8b0828a288890fdced854beee343fa1ec1e91f8318340eac28c4fd175014a), exact existing PZ-AUTHOR/1 catalog and services 100/101, unchanged R28-Q delivery.
+- Preserve mouse counter arithmetic, saturation, reset, explicit CSV/no implicit save and error behavior.
+- Nine keyboard focus stops, Tab/Shift-Tab wrap, Enter/Space/KP_Enter activate; Shift activation bulk, Escape closes. Pointer selects logical focus. Actual FocusIn/Out changes visible double outline; no focus stealing, no color-only indicator.
+- Read current X11 core keyboard map (bounded, server-provided keycodes; base keysym, supported modifiers documented), refresh on MappingNotify; ignore key actions while reply pending; retain other event processing. Standard WM_PROTOCOLS/WM_DELETE_WINDOW registered before map, correct format/window/atom checked; unknown messages ignored.
+- Literal machine bytes, no compiler/assembler. Exact native SDK build, explicit forward/inverse repair from frozen v2, structural validation and actual installed R28-Q optional CLI/MCP save. Execute reviewed copies only in private Xorg/XTest no-library/no-procfs chroot.
+- Actual keyboard/pointer focus and pixel evidence, remapping, mismatched ClientMessage refusal, valid WM close, malformed/empty auth/fd and output failures, retained old GUI behavior. No physical/AT-SPI/Wayland or arbitrary display certification.

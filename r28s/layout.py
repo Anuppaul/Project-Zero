@@ -1,0 +1,238 @@
+"""Literal native instructions; X11 wire records and component relocations are data packing."""
+import sys,struct,hashlib,pathlib
+R=pathlib.Path(__file__).resolve().parent;ROOT=R.parent
+sys.path.insert(0,str(ROOT/'r24a'))
+from byte_layout import Image
+BASE=ROOT/'r24d/fixtures'
+BASE_ELF_SHA='84a8b0828a288890fdced854beee343fa1ec1e91f8318340eac28c4fd175014a'
+BASE_REQ_SHA='464f92c4aabb3aa94386d4c1aa389eced2c194f37e9a4071ce657729d268fdb0'
+CAT_PIN='b16fd3b7f97382f1c3526149be993acad084291d0792987bc1e5f52513b9243c'
+def sha(b):return hashlib.sha256(b).hexdigest()
+def u(*v):return struct.pack('<'+'I'*len(v),*v)
+def request(op,minor,body):
+ assert len(body)%4==0
+ return struct.pack('<BBH',op,minor,1+len(body)//4)+body
+def pad(b):return b+b'\0'*((-len(b))%4)
+def caller():
+ a=Image();h,L,j=a.h,a.label,a.rel;rs=[];templates={}
+ z=lambda x:j('0f84',x);nz=lambda x:j('0f85',x);neg=lambda x:j('0f88',x);ja=lambda x:j('0f87',x);jb=lambda x:j('0f82',x);go=lambda x:j('e9',x);call=lambda x:j('e8',x)
+ def sc(n):h('b8'+u(n).hex()+' 0f05')
+ def svc(i):h('e8');rs.append((0,len(a.b),i,0,1,0));h('00000000')
+ # r15 frame: frozen fd/window/GC/font/root/colors/status/counts, focus index 44, setup length 48, WM atoms 52/56, sequence 60, request-live 64, min key 68, count 72, keysyms/key 76, map sequence 80, pending 84, dirty 88, focus active 92.
+ # scratch +0x100; event +0x200; cookie +0x300; setup reply +0x1000 (<=16384).
+ h('fc 48833c2402');nz('usage');h('488b742410 4881ec00500000 4989e7')
+ h('4c89ff 31c0 b900020000 f348ab') # initialize first 4096 bytes
+ # ignore SIGPIPE for both socket and stdout errors
+ h('49c7878000000001000000 bf0d000000 498db780000000 31d2 41ba08000000');sc(13);h('4885c0');neg('io')
+ # fd selector: arg original pointer was in rsi but sigaction clobbered; recover from original stack.
+ h('498bb710500000 66813e6664');nz('unix');h('807e0200');nz('usage');h('41c70703000000');go('cookie')
+ L('unix');h('803e2f');nz('usage')
+ # sockaddr_un +0x400, family AF_UNIX, pathname NUL <=107. Original argument via rsi.
+ h('6641c787000400000100 498dbf02040000 31c9')
+ L('path');h('8a040e 88040f 84c0');z('path.done');h('ffc1 83f96b');ja('usage');go('path')
+ L('path.done');h('bf01000000 be01000000 31d2');sc(41);h('4885c0');neg('io');h('418907 89c7 498db700040000 ba6e000000');sc(42);h('4885c0');neg('io')
+ L('cookie');h('4531f6')
+ L('cookie.read');h('ba11000000 4c29f2');z('usage');h('31ff 4b8db43700030000');svc(1);h('4885c0');neg('io');z('cookie.done');h('4901c6');go('cookie.read')
+ L('cookie.done');h('4d85f6');z('noauth');h('4983fe10');nz('usage')
+ # setup auth header + name (padded), then secret; scratch +0x100.
+ j('488d35','auth');h('498dbf00010000 b920000000 f3a4 498db700030000 b910000000 f3a4 498db700010000 ba30000000');call('send');go('setup')
+ L('noauth');j('488d35','noauth.data');h('ba0c000000');call('send')
+ L('setup');h('498db700020000 ba08000000');call('readexact');h('4180bf0002000001');nz('io');h('664183bf020200000b');nz('io')
+ h('410fb79706020000 c1e202 83fa20');jb('io');h('81fa00400000');ja('io');h('41895730 498db700100000');call('readexact')
+ # root offset = 32+aligned vendor len+8*pixmap formats; root must have 40 bytes, roots>=1.
+ h('4180bf1410000000');z('io');h('410fb78710100000 83c003 83e0fc 410fb69715100000 8d44d020 89c2 83c228 413b5730');ja('io')
+ h('498db40700100000 8b06 41894710 8b4608 41894714 8b460c 41894718')
+ h('418b8708100000 83e003 83f803');nz('io');h('418b8704100000 a903000000');nz('io')
+ h('89c2 83ca01 41895704 89c2 83ca02 41895708 83c803 4189470c')
+ # Save core min/max keycodes before setup buffer is reused. Count 1..248.
+ h('410fb6871a100000 83f808');jb('io');h('41894744 410fb6971b100000 39c2');jb('io')
+ h('29c2 ffc2 41895748 41c7474001000000')
+ # template copy to scratch, with native ID substitutions.
+ def emit(label,data,patches):
+  templates[label]=data;j('488d35','t.'+label);h('498dbf00010000 b9'+u(len(data)).hex()+' f3a4')
+  for dst,src in patches:
+   h('418b47'+f'{src:02x}'+' 418987'+u(0x100+dst).hex())
+  h('498db700010000 ba'+u(len(data)).hex());call('send')
+ # Intern protocol atoms before creating any window. Replies are checked.
+ for name,off in [('WM_PROTOCOLS',0x34),('WM_DELETE_WINDOW',0x38)]:
+  atom=name.encode();emit('atom.'+name,request(16,0,struct.pack('<HH',len(atom),0)+pad(atom)),[])
+  call('atom.reply');h('418947'+f'{off:02x}')
+ h('418b4734 413b4738');z('io')
+ emit('window',request(1,0,struct.pack('<IIhhHHHHII',0,0,20,20,540,360,0,1,0,0x802)+u(0,0x228005)),[(4,4),(8,16),(32,20)])
+ emit('protocols',request(18,0,u(0,0,4)+bytes([32,0,0,0])+u(1,0)),[(4,4),(8,0x34),(24,0x38)])
+ # ICCCM WM_HINTS, InputHint true. No native focus stealing.
+ emit('hints',request(18,0,u(0,35,35)+bytes([32,0,0,0])+u(9,1,1,0,0,0,0,0,0,0)),[(4,4)])
+ title=b'Inventory Tally'
+ emit('title',request(18,0,u(0,39,31)+bytes([8,0,0,0])+u(len(title))+pad(title)),[(4,4)])
+ emit('font',request(45,0,u(0)+struct.pack('<HH',5,0)+pad(b'fixed')),[(4,12)])
+ emit('gc',request(55,0,u(0,0,0x400c,0,0,0)),[(4,8),(8,4),(16,24),(20,20),(24,12)])
+ emit('map',request(8,0,u(0)),[(4,4)]);call('map.request')
+ # Event loop. 32-byte fixed core events only; error/reply or generic event fail closed.
+ L('event');h('498db700020000 ba20000000');call('readexact')
+ h('410fb68700020000 83e07f')
+ for ev,name in [(12,'expose'),(4,'button'),(2,'key'),(9,'focus.in'),(10,'focus.out'),(17,'destroy'),(33,'client'),(34,'mapping'),(1,'map.reply'),(0,'io'),(35,'io')]:
+  h('83f8'+f'{ev:02x}');z(name)
+ go('event')
+ L('expose');h('418b8704020000 413b4704');nz('event');h('664183bf1002000000');nz('event');call('draw');go('event')
+ L('destroy');h('418b8708020000 413b4704');z('quit');go('event')
+ L('client');h('4180bf0102000020');nz('event');h('418b8704020000 413b4704');nz('event')
+ h('418b8708020000 413b4734');nz('event');h('418b870c020000 413b4738');z('quit');go('event')
+ for n,val in [('focus.in',1),('focus.out',0)]:
+  L(n);h('418b8704020000 413b4704');nz('event');h('41c7475c'+u(val).hex());call('draw');go('event')
+ # MappingNotify request 1 updates core keyboard map; pending keys ignored.
+ L('mapping');h('4180bf0402000001');nz('event');h('41837f5400');z('map.refresh')
+ h('41c7475801000000');go('event')
+ L('map.refresh');call('map.request');go('event')
+ L('map.reply');h('41837f5401');nz('io')
+ h('410fb78702020000 410fb75750 39d0');nz('io')
+ h('410fb68701020000 85c0');z('io');h('83f810');ja('io');h('4189474c 410faf4748 413b8704020000');nz('io')
+ h('89c2 c1e202 498db700100000');call('readexact');h('41c7475400000000 41837f5800');z('event')
+ h('41c7475800000000');call('map.request');go('event')
+ # Actual focused KeyPress only. Shift is the bulk/reverse modifier;
+ # Lock/Mod2 permitted, Ctrl/Alt/Mod3/Mod4/Mod5 suppress actions.
+ L('key');h('4180bf0002000080');j('0f83','event')
+ h('41837f5c01');nz('event');h('41837f5400');nz('event')
+ h('418b870c020000 413b4704');nz('event');h('6641f7871c020000ec00');nz('event')
+ h('410fb68701020000 412b4744');jb('event');h('413b4748');j('0f83','event')
+ h('410faf474c 418b848700100000') # base keysym from bounded key map
+ h('3d09ff0000');z('key.tab');h('3d20fe0000');z('key.back')
+ h('3d1bff0000');z('quit')
+ for sym in (0xff0d,0xff8d,0x20):
+  h('3d'+u(sym).hex());z('key.activate')
+ go('event')
+ L('key.tab');h('6641f7871c0200000100');nz('key.back')
+ h('4183472c01 41837f2c09');nz('key.redraw');h('41c7472c00000000');go('key.redraw')
+ L('key.back');h('41836f2c01');j('0f83','key.redraw');h('41c7472c08000000')
+ L('key.redraw');call('draw');go('event')
+ L('key.activate');h('b901000000 6641f7871c0200000100');z('key.step');h('b910270000')
+ L('key.step');h('418b472c')
+ for i,name in enumerate(('minus0','plus0','minus1','plus1','minus2','plus2','reset','export','quit')):
+  h('83f8'+f'{i:02x}');z(name)
+ go('io')
+ L('button');h('4180bf0102000001');nz('event');h('418b870c020000 413b4704');nz('event')
+ h('410fbf8718020000 410fbf971a020000 b901000000 6641f7871c0200000100');z('step.ready');h('b910270000');L('step.ready')
+ # coordinate hit boxes half-open. row button ranges [250,300),[410,460), y=[76/136/196,+36).
+ for index,y in enumerate((76,136,196)):
+  h('81fa'+u(y).hex());jb('row.next'+str(index));h('81fa'+u(y+36).hex());ja('row.next'+str(index));z('row.next'+str(index))
+  h('3dfa000000');jb('event');h('3d2c010000');jb('minus'+str(index));h('3d9a010000');jb('event');h('3dcc010000');jb('plus'+str(index));go('event')
+  L('row.next'+str(index))
+ h('81fa18010000');jb('event');h('81fa44010000');ja('event');z('event')
+ h('83f819');jb('event');h('3d96000000');jb('reset');h('3dc3000000');jb('event');h('3d4a010000');jb('export');h('3d7c010000');jb('event');h('3d03020000');jb('quit');go('event')
+ for i in range(3):
+  off=32+4*i;L('minus'+str(i));h('41c7472c'+u(2*i).hex());h('418b47'+f'{off:02x}'+' 29c8');j('0f83','minus.store'+str(i));h('31c0');L('minus.store'+str(i));h('418947'+f'{off:02x}');go('changed')
+  L('plus'+str(i));h('41c7472c'+u(2*i+1).hex());h('418b47'+f'{off:02x}'+' 01c8 3d3f420f00');j('0f86','plus.store'+str(i));h('b83f420f00');L('plus.store'+str(i));h('418947'+f'{off:02x}');go('changed')
+ # v1 known defect clears Packed twice; v2 corrects last displacement.
+ L('reset');h('41c7472c06000000 41c7472000000000 41c7472400000000 41c7472800000000');go('changed')
+ L('changed');h('41c7471c00000000');call('draw');go('event')
+ L('export');h('41c7472c07000000')
+ for i,off in enumerate((0x500,0x507,0x50e)):
+  h('418b47'+f'{32+4*i:02x}'+' 498dbf'+u(off).hex());call('decimal')
+  h('41c687'+u(off+6).hex()+('0a' if i==2 else '2c'))
+ h('bf01000000 498db700050000 ba15000000');svc(2);h('4883f815');nz('export.fail');h('41c7471c01000000');go('export.done')
+ L('export.fail');h('41c7471c02000000')
+ L('export.done');call('draw');go('event')
+ L('quit');h('31ff');go('exit')
+ L('usage');h('bf01000000');go('exit')
+ L('io');h('bf03000000')
+ L('exit');sc(60);h('0f0b')
+ # send exact on display descriptor; read exact bounded via repeated read_some.
+ L('send');h('418b3f 52');svc(2);h('5a 4839d0');nz('io')
+ h('41837f4000');z('send.done');h('41ff473c');L('send.done');h('c3')
+ # Atom replies before map; consume only fixed MappingNotify if interleaved.
+ L('atom.reply');h('498db700020000 ba20000000');call('readexact')
+ h('4180bf0002000022');z('atom.reply')
+ h('4180bf0002000001');nz('io');h('410fb78702020000 410fb7573c 39d0');nz('io')
+ h('4183bf0402000000');nz('io');h('418b8708020000 85c0');z('io');h('c3')
+ L('map.request');h('41c7870001000065000200 41c7870401000000000000 418b4744 41888704010000 418b4748 41888705010000')
+ h('498db700010000 ba08000000');call('send');h('418b473c 41894750 41c7475401000000 c3')
+ L('readexact');h('53 4156 4155 4989f5 4989d6')
+ L('read.loop');h('418b3f 4c89ee 4c89f2');svc(1);h('4885c0');j('0f8e','io');h('4901c5 4929c6');nz('read.loop');h('415d 415e 5b c3')
+ # decimal(eax, rdi) -> six zero-padded digits; clobbers caller saves.
+ L('decimal');h('4883c705 b906000000 41b80a000000')
+ L('decimal.loop');h('31d2 41f7f0 80c230 8817 48ffcf ffc9');nz('decimal.loop');h('c3')
+ # draw static GUI; clear without generating exposure then draw boxes and text.
+ L('draw');h('4883ec08')
+ emit('clear',request(61,0,u(0)+struct.pack('<hhHH',0,0,0,0)),[(4,4)])
+ def rect(name,x,y,w,ht):
+  emit(name,request(67,0,u(0,0)+struct.pack('<hhHH',x,y,w,ht)),[(4,4),(8,8)])
+ def text(name,x,y,value,dynamic=None):
+  data=request(76,len(value),u(0,0)+struct.pack('<hh',x,y)+pad(value))
+  if dynamic is None:emit(name,data,[(4,4),(8,8)])
+  else:
+   templates[name]=data;j('488d35','t.'+name);h('498dbf00010000 b9'+u(len(data)).hex()+' f3a4 418b4704 41898704010000 418b4708 41898708010000 418b47'+f'{dynamic:02x}'+' 498dbf10010000');call('decimal')
+   h('498db700010000 ba'+u(len(data)).hex());call('send')
+ text('heading',25,32,b'INVENTORY TALLY')
+ text('hint',25,51,b'Tab/Shift-Tab focus; Enter/Space act; Shift = 10,000')
+ for i,y in enumerate((76,136,196)):
+  text('label'+str(i),28,y+22,(b'Received',b'Packed',b'Rejected')[i]);rect('minus.rect'+str(i),250,y,50,36);rect('plus.rect'+str(i),410,y,50,36)
+  text('minus.text'+str(i),272,y+22,b'-');text('plus.text'+str(i),432,y+22,b'+');text('number'+str(i),331,y+22,b'000000',32+4*i)
+ for name,x,w,label in [('reset',25,125,b'Reset all'),('export',195,135,b'Export CSV'),('close',380,135,b'Close')]:
+  rect(name+'.rect',x,280,w,44);text(name+'.text',x+16,307,label)
+ h('41837f1c01');z('status.ok');h('41837f1c02');z('status.fail');text('status.idle',25,345,b'Export writes one CSV row to stdout.');go('draw.done')
+ L('status.ok');text('status.saved',25,345,b'Exported CSV row.');go('draw.done')
+ L('status.fail');text('status.error',25,345,b'Export failed.');L('draw.done')
+ # Two concentric outlines outside hitbox, no color-only focus signal.
+ h('41837f5c01');nz('draw.return')
+ boxes=[(x,y,50,36) for y in (76,136,196) for x in (250,410)]+[(25,280,125,44),(195,280,135,44),(380,280,135,44)]
+ for i,(x,y,w,ht) in enumerate(boxes):
+  h('41837f2c'+f'{i:02x}');nz('focus.next'+str(i))
+  data=request(67,0,u(0,0)+struct.pack('<hhHHhhHH',x-3,y-3,w+6,ht+6,x-2,y-2,w+4,ht+4))
+  emit('focus.rect'+str(i),data,[(4,4),(8,8)]);go('draw.return');L('focus.next'+str(i))
+ L('draw.return');h('4883c408 c3')
+ L('auth');a.b.extend(bytes.fromhex('6c000b000000120010000000')+pad(b'MIT-MAGIC-COOKIE-1'))
+ L('noauth.data');a.b.extend(bytes.fromhex('6c000b000000000000000000'))
+ for n,b in templates.items():L('t.'+n);a.b.extend(b)
+ return a.finish(),rs
+def parse_base():
+ req=(BASE/'v2.pzs').read_bytes();exe=(BASE/'v2.elf').read_bytes()
+ assert sha(req)==BASE_REQ_SHA and sha(exe)==BASE_ELF_SHA
+ magic,target,ncat,nc,nr,entry,eo,litlen,res=struct.unpack_from('<8s8I',req)
+ assert (magic,target,nc,entry,eo,res)==(b'PZSDK01\0',1,3,0,0,0)
+ cat=req[40:40+ncat];assert sha(cat)==CAT_PIN
+ off=40+ncat;positions=[]
+ for i in range(nc):
+  positions.append(struct.unpack_from('<6I32s',req,off+56*i))
+ off+=56*nc;rs=[struct.unpack_from('<6I',req,off+24*i) for i in range(nr)];off+=24*nr
+ assert off+litlen==len(req)
+ _,_,count,payload,_=struct.unpack_from('<8s4I',cat);pos=24+56*count;tab={}
+ for i in range(count):
+  j=24+56*i;id,v,n,al,k,r=struct.unpack_from('<6I',cat,j);b=cat[pos:pos+n];pos+=n;assert not r and hashlib.sha256(b).digest()==cat[j+24:j+56];tab[id]=b
+ assert pos==len(cat)
+ cs=[]
+ for id,v,n,m,al,k,hash_ in positions:
+  data=tab[id] if id else req[off:]
+  assert len(data)==n==m and hashlib.sha256(data).digest()==hash_ and k==0
+  cs.append((id,v,data,m,al,k))
+ assert [v[0] for v in cs]==[0,100,101]
+ assert linked(cs,rs)==exe and wire(cat,cs,rs)==req
+ return cat,cs,exe
+def wire(cat,cs,rs):
+ return b'PZSDK01\0'+u(1,len(cat),len(cs),len(rs),0,0,len(cs[0][2]),0)+cat+b''.join(u(i,v,len(b),m,al,k)+hashlib.sha256(b).digest() for i,v,b,m,al,k in cs)+b''.join(u(*r) for r in rs)+cs[0][2]
+def linked(cs,rs):
+ # External independent RX-only ELF layout oracle, no instruction selection.
+ data=bytearray(288);offset=[]
+ for i,v,b,m,al,k in cs:
+  assert m==len(b) and k==0
+  data.extend(b'\0'*((-len(data))%al));offset.append(len(data));data.extend(b)
+ for src,o,dst,t,k,res in rs:
+  assert k==1 and res==0 and data[offset[src]+o:offset[src]+o+4]==b'\0'*4
+  struct.pack_into('<i',data,offset[src]+o,offset[dst]+t-(offset[src]+o+4))
+ h=struct.pack('<16sHHIQQQIHHHHHH',b'\x7fELF\x02\x01\x01'+b'\0'*9,2,62,1,0x400000+offset[0],64,0,0,64,56,4,0,0,0)
+ ph=struct.pack('<IIQQQQQQ',1,5,0,0x400000,0x400000,len(data),len(data),4096)+bytes(112)+struct.pack('<IIQQQQQQ',0x6474e551,6,0,0,0,0,0,16)
+ data[:288]=h+ph;return bytes(data)
+def patch(old,new):
+ n=0
+ while n<min(len(old),len(new)) and old[n]==new[n]:n+=1
+ t=0
+ while t<min(len(old),len(new))-n and old[len(old)-1-t]==new[len(new)-1-t]:t+=1
+ a=len(old)-n-t;b=len(new)-n-t
+ return b'PZPAT01\0'+u(len(old),len(new),1,0)+hashlib.sha256(old).digest()+hashlib.sha256(new).digest()+u(n,a,b,0)+old+new[n:n+b]
+def evidence():
+ cat,cs,old=parse_base();code,rs=caller();cs[0]=(0,0,code,len(code),16,0)
+ new=linked(cs,rs)
+ return {'v3.pzs':wire(cat,cs,rs),'v3.elf':new,'v3.hex':(new.hex(' ')+'\n').encode(),'forward.pzp':patch(old,new),'reverse.pzp':patch(new,old)}
+def build(out):
+ out.mkdir(parents=True,exist_ok=True)
+ for n,b in evidence().items():
+  p=out/n;p.write_bytes(b);p.chmod(0o755 if n.endswith('.elf') else 0o644);print(n,len(b),sha(b))
+if __name__=='__main__':build(pathlib.Path(sys.argv[1]) if len(sys.argv)>1 else R/'fixtures')
