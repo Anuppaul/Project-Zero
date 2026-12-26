@@ -786,6 +786,10 @@ The current build establishes feasibility on one platform. The comparative study
 
 [R28-AA native report admission receipts](research/R28-AA.md) is independently bounded lab verified: distinct 22,853-byte literal-native publisher and 2,053-byte native inspector; one atomic canonical receipt with approved embedded image identities, both raw zero wait statuses, exact length and frozen SDK SHA-256 of report; validated exact-byte resync and independent extraction. 150 new supported groups (28 native/author, 37 publication/recovery, 32 usage/fault, 6 actual Xorg, 47 inspection) plus 2,753 prior groups (2,903 cumulative). Unkeyed local integrity metadata is not authenticated attestation; acceptance ledger feasibility only, external gates open, frozen release unchanged. Next R28-AB consolidate bounded acceptance and owner-run external evidence protocol.
 
+## R28-AB · Acceptance consolidation and owner protocol — bounded lab verified
+
+[R28-AB acceptance consolidation and owner protocol](research/R28-AB.md) is bounded lab verified: 27 gate dispositions (12 lab verified, 4 partial, 4 blocked, 5 open, 1 deferred, 1 not started); preserves inherited dispositions. Explicit external packet challenge/manifest/intake, non-promoting strict status 3, exact pinned native physical receipt collector and actual native descriptor bridge tested against synthetic X11. 90 new supported groups (87 audit/intake, 3 actual native collector bridge) plus 2,903 prior groups (2,993 cumulative). No additional runtime or release archive; physical preflight BLOCKED, external evidence and independent review required. Next R28-AC first authorized external evidence intake; do not treat synthetic or self-attested records as release acceptance.
+
 ## Planned experiments
 
 | ID | Deliverable | Evidence needed to finish |
