@@ -10,9 +10,22 @@ The functional test uses disposable local directories and ephemeral test authori
 Commands: status, activate, upgrade, rollback, core-version, core-catalog, core-build, core-inspect.
 Upgrade is RC1 to RC2; rollback can restore the retained RC1 or deactivate a release with
 no retained predecessor. The Core product version is unchanged by a distribution upgrade.
-No release directory is overwritten. Refer to test_lifecycle.py for the local functional oracle.
+No release directory is overwritten. Refer to test_lifecycle.py for the normal functional
+oracle and test_recovery.py for the complete failure, interruption and recovery matrix.
 
-This checkpoint verifies normal release transitions, not full fault/crash acceptance.
+Authenticated records bind generation, whether the caller's parent and current/previous
+profiles match exact pinned archive hashes, and direction. Pending cleanup removes only a
+valid 176-byte private regular file after authentication; symlink, directory, hardlink,
+wrong-mode or oversize residue is refused. Injected SIGKILL checkpoints, file/parent fsync
+failures, rename/unlink/fsync denial, malformed signed records, corrupt active/current/
+previous trees and stale or legacy-manager requests are refused or recovered as specified.
+Active Core version/catalog/build/inspect run from a sealed memfd through the exact
+published tree. In the unprivileged VM test environment, sealed active Core checks
+use a Landlock read-confinement policy; unprivileged bwrap/user-namespace sealed-memfd
+execution is blocked by AppArmor (AppArmor was not weakened; root VM runs passed for
+prior namespace harnesses). Fresh VM replay passed all 117 package/SDK checks including
+MCP with a clean RECORD inventory; historical host records remain historical evidence.
+
 The native runtime is directly machine-byte authored; the Python sources are external
 layout, package creation, and verification utilities. Optional authoring CLI/MCP transport
 remains an external host adapter, not a native runtime dependency.
