@@ -172,11 +172,15 @@ Inventory Tally v2 (5,261 B static ELF, raw X11) reuses exact R26-B read_some/wr
 
 ## R28-O · Verified host-overlay execution admission — lab verified
 
-[R28-O native verified host-overlay source admission](research/R28-O.md) is public lab verified: 10,216-byte static literal admitter, full 13-file/4-directory verification, 30,144-byte sealed exact source snapshot, separately trusted optional launcher independently checks immutable received source bytes, overlay lifetime leases, descriptor-rooted dispatcher and disjoint overlay authority guard. 203 new groups, full 583-group R28-N prior regression replayed; original archive, host source and native dispatcher unchanged. Optional trusted interpreter/dependencies and procfs anchor remain. Next R28-P reproducible detached verified host-launch kit and trust/compatibility metadata.
+[R28-O native verified host-overlay source admission](research/R28-O.md) is public lab verified: 10,216-byte static literal admitter, full 13-file/4-directory verification, 30,144-byte sealed exact source snapshot, separately trusted optional launcher independently checks immutable received source bytes, overlay lifetime leases, descriptor-rooted dispatcher and disjoint overlay authority guard. 203 new groups, full 583-group R28-N prior regression replayed; original archive, host source and native dispatcher unchanged. Optional trusted interpreter/dependencies and procfs anchor remain. [R28-P reproducible verified host-launch kit](research/R28-P.md) is digest-pinned public lab verified: 20,397-byte canonical archive, 13 files/4 directories, exact R28-O admitter and launcher plus upstream trust records, new literal native deploy (21,548 B) and recovery (7,909 B), independent compatibility/source-snapshot verification. 247 new groups, 74 installed R28-O groups and 786 full prior regression groups replayed. Trusted bootstrap/interpreter and optional procfs remain; no production signature. Next R28-Q coherent unified DBES lab delivery and end-to-end acceptance.
 
-## R28-P · Detached verified host-launch kit — pending
+## R28-P · Detached verified host-launch kit — lab verified
 
-Build reproducible separately trusted native-admitter and optional host-launch distribution with independent exact compatibility and bootstrap metadata. Preserve frozen package and native gates.
+[R28-P reproducible verified host-launch kit](research/R28-P.md) is digest-pinned public lab verified: 20,397-byte canonical archive, 13 files/4 directories, exact R28-O admitter and launcher plus upstream trust records, new literal native deploy (21,548 B) and recovery (7,909 B), independent compatibility/source-snapshot verification. 247 new groups, 74 installed R28-O groups and 786 full prior regression groups replayed. Trusted bootstrap/interpreter and optional procfs remain; no production signature. Next R28-Q coherent unified DBES lab delivery and end-to-end acceptance.
+
+## R28-Q · Coherent unified DBES lab delivery — pending
+
+Integrate immutable detached control, overlay and launch kit into one coherent delivery/acceptance workflow without changing frozen gates. Keep physical, hosted and production acceptance separate.
 
 ## R28-A · DBES production distribution integration — lab verified
 
