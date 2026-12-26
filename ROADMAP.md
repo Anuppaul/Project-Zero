@@ -188,11 +188,15 @@ Inventory Tally v2 (5,261 B static ELF, raw X11) reuses exact R26-B read_some/wr
 
 ## R28-S · Native GUI keyboard/focus and standard window-close — lab verified
 
-[R28-S native GUI keyboard/focus and standard window-close](research/R28-S.md) is bounded lab verified: distinct 7,661-byte static Inventory Tally v3, nine focus stops, actual X11 keyboard/mapping/pixel and WM close protocol, exact installed native MCP build/repair/save. 105 milestone groups (30 native/author, 47 new X11, 28 compatibility), 28 frozen GUI replay and 1,437 prior passing groups; prior release untouched; physical/desktop WM/AT-SPI and production/hosted gates remain open. Next R28-T native GUI resize/geometry and display disconnect functional acceptance.
+[R28-S native GUI keyboard/focus and standard window-close](research/R28-S.md) is bounded lab verified: distinct 7,661-byte static Inventory Tally v3, nine focus stops, actual X11 keyboard/mapping/pixel and WM close protocol, exact installed native MCP build/repair/save. 105 milestone groups (30 native/author, 47 new X11, 28 compatibility), 28 frozen GUI replay and 1,437 prior passing groups; prior release untouched; physical/desktop WM/AT-SPI and production/hosted gates remain open. [R28-T native GUI resize/geometry and display disconnect](research/R28-T.md) is bounded lab verified: distinct 9,437-byte static Inventory Tally v4, bounded centered geometry, advisory minimum hints, preserved state through shrink/restore and real Xorg disconnects, exact installed native MCP build/repair/save. 145 milestone groups (30 native/author, 30 actual X11, 10 synthetic peer, 28 mouse and 47 keyboard compatibility) plus 1,570 prior passing groups; frozen release untouched. Next R28-U native local Unix-domain display connection acceptance.
 
-## R28-T · Native GUI resize/geometry and display disconnect — pending
+## R28-T · Native GUI resize/geometry and display disconnect — lab verified
 
-Investigate bounded native geometry handling and display disconnect in a distinct revision; preserve mouse/keyboard/CSV behavior and frozen release.
+[R28-T native GUI resize/geometry and display disconnect](research/R28-T.md) is bounded lab verified: distinct 9,437-byte static Inventory Tally v4, bounded centered geometry, advisory minimum hints, preserved state through shrink/restore and real Xorg disconnects, exact installed native MCP build/repair/save. 145 milestone groups (30 native/author, 30 actual X11, 10 synthetic peer, 28 mouse and 47 keyboard compatibility) plus 1,570 prior passing groups; frozen release untouched. Next R28-U native local Unix-domain display connection acceptance.
+
+## R28-U · Native local Unix-domain display connection — pending
+
+Verify actual authenticated local-path X11 display connection and error boundaries, with native application workflow and all frozen releases unchanged.
 
 ## R28-A · DBES production distribution integration — lab verified
 

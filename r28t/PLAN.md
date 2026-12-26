@@ -1,0 +1,6 @@
+# R28-T — distinct native resize and disconnect acceptance
+- Preserve R28-S and all released payloads. Build v4 directly from literal instructions, exact catalog, independent layout and explicit reversible patch.
+- Advertise ICCCM minimum 540×360. For supported dimensions (540..32767 × 360..32767), center the same full canvas with integer floor offsets; all text, boxes, focus rings and pointer hit regions share offsets. No scaling or change to logical keyboard order.
+- Actual own-window ConfigureNotify only; ignore synthetic and unrelated geometry; move-only notifications retain offsets and state. On unsupported dimensions show a resize notice, suspend pointer/tab/control activation, preserve counters/focus, retain Escape and WM close. Restore immediately at supported size.
+- EOF, connection reset or short protocol frame fail closed with status 3/no implicit CSV, SIGPIPE ignored for display writes. Existing explicit close remains status 0. No idle timeout or unresponsive-server claim.
+- Actual authenticated Xorg resizing plus native isolated execution, real disconnect and deterministic truncated-stream tests, prior keyboard/mouse replay and installed native MCP build/validate/repair/save. No runtime dependencies or release packaging changes.

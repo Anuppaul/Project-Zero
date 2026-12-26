@@ -1,0 +1,13 @@
+# Inventory Tally v4 — native geometry and disconnect contract
+
+Extends [R28-S v3](../r28s/ABI.md) without changing its command-line arguments, X11 authentication, logical counter rules, 21-byte explicit stdout CSV, key mapping/focus semantics, or standard close protocol. Frozen v3 remains available byte-exact.
+
+Initial size 540×360; predefined WM_NORMAL_HINTS/WM_SIZE_HINTS format-32 property advertises PMinSize=16, min_width=540, min_height=360 before mapping. Server-generated ConfigureNotify for the actual owned window is authoritative: width and height are unsigned 16-bit fields, no use of server x/y as local pointer coordinates. Ignore synthetic SendEvent ConfigureNotify and unrelated window IDs. Move-only configure may redraw identical pixels but cannot change counters or focus index.
+
+Supported bounds: 540 ≤ width ≤ 32767 and 360 ≤ height ≤ 32767. Center fixed 540×360 canvas at (floor((width−540)/2), floor((height−360)/2)). Native text origins, both normal and dynamic digits, rectangles, two focus outlines and pointer hitboxes all apply the same offsets. Pointer translation subtracts offsets using signed 32-bit intermediate arithmetic before half-open comparison. No scaling, no overflowing signed X11 drawing coordinates. Clear entire window before repaint. Preserve status, three counters, focus index and active/input state through every resize. Actual focused keyboard actions and real pointer press follow the same logical order.
+
+Unsupported geometry (including either below minimum or above 32767) clears window, draws bounded two-line notice, suppresses pointer/Tab/activation, but maintains Escape and WM_DELETE_WINDOW handling. Logical state stays unchanged, then reappears on next supported size. Notice may itself be clipped in extremely tiny windows. No implicit CSV on resize/disconnect. WM minimum is advisory; native guard still handles ignored hints.
+
+Connected display EOF, read error, incomplete fixed-size framing or write error take existing fail-closed exit 3 path. SIGPIPE ignored by the native process. Explicit close or actual own DestroyNotify exits 0. No reconnect, cancellation of a hung peer, deadline on a silent blocking socket, or guarantee of rollback for a partially written CSV export. Trusted authenticated X11 server remains necessary. User-provided arbitrary display descriptors are not treated as untrusted sandbox authority.
+
+Static ELF Linux x86-64, one RX PT_LOAD, NX stack; no loader/interpreter or GUI library. Same exact PZ-AUTHOR/1 catalog and two services 100/101. Build, strict inspection, forward/reverse repair and save do not execute candidate. Explicit reviewed copies are the only executed images in external tests.
