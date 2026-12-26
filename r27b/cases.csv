@@ -1,0 +1,127 @@
+case,status
+v1 catalog identity,PASS
+v1 IDs,PASS
+v1 component 1,PASS
+v1 component 2,PASS
+v1 component 3,PASS
+v1 component 4,PASS
+v1 component 5,PASS
+v1 component 100,PASS
+v1 component 101,PASS
+v1 component 102,PASS
+v1 component 103,PASS
+v1 component 104,PASS
+v1 component 105,PASS
+v1 complete catalog,PASS
+v1 complete ABI docs,PASS
+v2 catalog identity,PASS
+v2 IDs,PASS
+v2 component 1,PASS
+v2 component 2,PASS
+v2 component 3,PASS
+v2 component 4,PASS
+v2 component 5,PASS
+v2 component 100,PASS
+v2 component 101,PASS
+v2 component 102,PASS
+v2 component 103,PASS
+v2 component 104,PASS
+v2 component 105,PASS
+v2 component 106,PASS
+v2 component 107,PASS
+v2 component 108,PASS
+v2 component 109,PASS
+v2 component 110,PASS
+v2 component 111,PASS
+v2 component 112,PASS
+v2 component 113,PASS
+v2 component 114,PASS
+v2 complete catalog,PASS
+v2 complete ABI docs,PASS
+v1 descriptor compatibility,PASS
+unknown version,PASS
+add64 foreign v1 refused,PASS
+add64 foreign v2 refused,PASS
+add64 conflicting ID rejected,PASS
+exportquery-v10 foreign v1 refused,PASS
+exportquery-v10 foreign v2 refused,PASS
+exportquery-v10 explicit v2 canonical build,PASS
+exportquery-v11 foreign v1 refused,PASS
+exportquery-v11 foreign v2 refused,PASS
+exportquery-v11 explicit v2 canonical build,PASS
+native-relay exact v1,PASS
+native-relay foreign v2 refused,PASS
+native-relay explicit v2 canonical build,PASS
+note-mirror exact v1,PASS
+note-mirror foreign v2 refused,PASS
+note-mirror explicit v2 canonical build,PASS
+service-probe exact v1,PASS
+service-probe foreign v2 refused,PASS
+service-probe explicit v2 canonical build,PASS
+signal-panel foreign v1 refused,PASS
+signal-panel foreign v2 refused,PASS
+signal-panel explicit v2 canonical build,PASS
+text-fingerprint foreign v1 refused,PASS
+text-fingerprint exact v2,PASS
+text-fingerprint explicit v2 canonical build,PASS
+text-summary foreign v1 refused,PASS
+text-summary exact v2,PASS
+text-summary explicit v2 canonical build,PASS
+textcount foreign v1 refused,PASS
+textcount foreign v2 refused,PASS
+textcount explicit v2 canonical build,PASS
+R27-A v1 byte-exact v1 build,PASS
+R27-A v1 explicit v2 reauthor,PASS
+R27-A v2 byte-exact v1 build,PASS
+R27-A v2 explicit v2 reauthor,PASS
+R27-A forward original patch,PASS
+R27-A reverse original patch,PASS
+faulting candidate is structural-only,PASS
+explicit distinct reviewed byte variants,PASS
+independent reproduction of byte-count defect,PASS
+independent corrected behavior,PASS
+forward exact native repair,PASS
+reverse exact native repair,PASS
+wrong independent digest refuses,PASS
+trailing patch refuses,PASS
+malformed base64,PASS
+malformed ELF,PASS
+structural validation,PASS
+no implicit files,PASS
+wrong save digest,PASS
+exclusive data-only save,PASS
+duplicate refuses,PASS
+symlink destination refuses,PASS
+bin/pz-sdk tamper refused,PASS
+bin/pz-sdk symlink refused,PASS
+bin/pz-core tamper refused,PASS
+bin/pz-core symlink refused,PASS
+catalogs/catalog.pzc tamper refused,PASS
+catalogs/catalog.pzc symlink refused,PASS
+abi/r26f.md tamper refused,PASS
+abi/r26f.md symlink refused,PASS
+tool mode refused,PASS
+tool hardlink refused,PASS
+nonprivate kit refused,PASS
+gateway byte tamper refused,PASS
+before-read native pause,PASS
+before-read mutation gate,PASS
+after-seal native pause,PASS
+after-seal mutation gate,PASS
+wrong native selector denied,PASS
+literal gateway rebuild,PASS
+actual CLI build,PASS
+real MCP ten tools,PASS
+MCP v1 contract,PASS
+MCP v1 build,PASS
+MCP v1 validate,PASS
+MCP v1 repair,PASS
+MCP v1 pre-save no files,PASS
+MCP v1 save,PASS
+MCP v2 contract,PASS
+MCP v2 build,PASS
+MCP v2 validate,PASS
+MCP v2 repair,PASS
+MCP v2 pre-save no files,PASS
+MCP v2 save,PASS
+MCP cross-version refusal,PASS

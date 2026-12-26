@@ -60,9 +60,15 @@ Five native primitives (512 B) for memory ownership, descriptor acquisition/rele
 
 72,570-byte deterministic kit, 54 files / 490,434 installed bytes, 20 canonical entries, six pinned catalogs, ten byte-identical clean native rebuilds. Prior 4,693 and new 468 integrated case groups per verification sequence; actual authenticated Xorg, local store/exchange, Core and new Text Fingerprint (2,949 B). R26-A–G bounded acceptance complete; production/physical/hosted gates not waived.
 
-## R27-B · Current SDK model-neutral authoring integration — next
+## R27-C · Actual client acceptance — next (access required)
 
-Integrate R26-G canonical SDK and versioned compatibility with the existing R27-A eleven-entry pin and hardened native tool authority. Validate actual local authoring/build/inspect/repair/save client paths with no implicit candidate execution. Hosted and desktop acceptance require actual client access.
+Capture actual hosted provider and physical desktop client workflows with independently verifiable evidence. Local MCP alone is not hosted acceptance.
+
+## R27-B · Current SDK model-neutral authoring integration — lab verified
+
+[Report](research/R27-B.md) · [Reproduce](r27b/verify.sh)
+
+Explicit v1/v2 catalogs (11/20 entries), exact ABI documents, literal 5,920 B native sealed host gateway, 126 groups including real MCP 1.29.0 stdio ten tools, historical R27-A byte replay, new Text Fingerprint before/after explicit repair, independent Unicode/hash oracle, gateway race refusals and exclusive non-executable save. No implicit execution; exact R26-G kit and R28/R29 authority preserved. R24-B legacy tools remain on the original server, not the kit-only adapter. Hosted and physical acceptance remain open.
 
 ## R27-A · Model-neutral AI authoring integration — lab verified
 

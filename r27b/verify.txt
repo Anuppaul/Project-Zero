@@ -1,0 +1,18 @@
+README.md: OK
+SECURITY.md: OK
+author.py: OK
+transport.py: OK
+server.py: OK
+host_gate.py: OK
+layout.py: OK
+dbes-host-gate: OK
+dbes-host-gate.hex: OK
+test.py: OK
+cases.csv: OK
+verify.sh: OK
+verified 1.1.0-lab.1 54 files; no execution
+5920 ed1d8a0aa4aa89af6446c5bd25b6ea7c9875695ad53e3b583a67845fd844ac45
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pydantic_settings/sources/utils.py:47: IncompleteFieldDefinitionWarning: Field 'lifespan' has an incomplete definition: its annotation contains an unresolved forward reference, so settings sources may fail to correctly resolve its value. Call `model_rebuild()` on the model where the field is defined, once all the referenced types are defined.
+  warnings.warn(
+126 case groups PASS; MCP 1.29.0; native gateway ed1d8a0aa4aa89af6446c5bd25b6ea7c9875695ad53e3b583a67845fd844ac45
+R27-B verified exact gateway, exact kit, identical case matrix and actual MCP.
