@@ -1,0 +1,32 @@
+rejected argument []
+rejected argument ['summary', '10']
+rejected argument ['bad', '10', 'report.json']
+rejected argument ['summary', '0', 'report.json']
+rejected argument ['summary', '3601', 'report.json']
+rejected argument ['summary', '01', 'report.json']
+rejected argument ['summary', '10', '']
+rejected argument ['summary', '10', '.']
+rejected argument ['summary', '10', '..']
+rejected argument ['summary', '10', '.hidden']
+rejected argument ['summary', '10', '../escape']
+rejected argument ['summary', '10', '/absolute']
+rejected argument ['summary', '10', 'a/b']
+rejected argument ['summary', '10', 'a b']
+rejected argument ['summary', '10', 'a\\b']
+rejected argument ['summary', '10', 'é']
+rejected argument ['summary', '10', 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa']
+rejected argument ['resync', 'report.json', '']
+rejected argument ['resync', 'report.json', 'a']
+rejected argument ['resync', 'report.json', 'gg']
+rejected argument ['resync', 'report.json', 'FF']
+rejected argument ['resync', 'report.json', '000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000']
+restrictive tmpfile open leaves no visible residue
+restrictive fchmod leaves no visible residue
+restrictive anonymous file fsync leaves no visible residue
+restrictive linkat leaves no visible residue
+restrictive directory fsync retains complete name; exact native resync
+restrictive file fsync crash leaves no visible residue
+restrictive linkat crash leaves no visible residue
+restrictive directory fsync crash retains complete name; exact native resync
+resync directory fsync failure status 8 retains exact file
+repeat exact resync succeeds without replacement

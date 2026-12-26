@@ -1,0 +1,5 @@
+# Dependency boundary
+
+Native static Linux x86-64 image, same pinned SDK component 101 write_all and three exact embedded native apps; R28-Y memfd/fork/execveat/signalfd/wait/pipe/kill/clock/poll/etc. Publication adds effective UID, fstat/newfstatat, openat(O_TMPFILE or nofollow existing file), fchmod, fsync, linkat(AT_EMPTY_PATH), read/close. Kernel and granted filesystem must support anonymous stage and no-replace link; no procfs or named fallback. No dynamic library, interpreter, compiler/assembler, standalone child path, external runtime service or arbitrary path. Explicit caller directory authority and stable cooperating actor, normal kernel responsiveness required. File sync may block beyond time budget.
+
+External tests only: Python MCP SDK, signed public lab fixture, unshare/chroot, private TCP Xorg/Xlib/XTest, restrictive seccomp and external subreaper. System core dump limit set in external crash injection only. No physical power-loss, actual local display filesystem, hosted model, optional dependency integrity or production gate cleared.
