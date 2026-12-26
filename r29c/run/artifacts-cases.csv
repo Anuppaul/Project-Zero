@@ -1,0 +1,44 @@
+case,result
+deterministic native keyring manager rebuild,PASS
+deterministic probe-layout-created,PASS
+deterministic probe-layout-written,PASS
+deterministic probe-layout-file-synced,PASS
+deterministic probe-layout-before-rename,PASS
+deterministic probe-layout-after-rename,PASS
+deterministic probe-layout-after-sync,PASS
+deterministic probe-layout-keyring-created,PASS
+deterministic probe-layout-keyring-written,PASS
+deterministic probe-layout-keyring-file-synced,PASS
+deterministic probe-layout-keyring-before-rename,PASS
+deterministic probe-layout-keyring-after-rename,PASS
+deterministic probe-layout-keyring-after-sync,PASS
+deterministic probe-layout-anchor-created,PASS
+deterministic probe-layout-anchor-written,PASS
+deterministic probe-layout-anchor-file-synced,PASS
+deterministic probe-layout-anchor-before-rename,PASS
+deterministic probe-layout-anchor-after-rename,PASS
+deterministic probe-layout-anchor-after-sync,PASS
+deterministic probe-layout-fail-file-sync,PASS
+deterministic probe-layout-fail-parent-sync,PASS
+deterministic probe-layout-fail-keyring-file-sync,PASS
+deterministic probe-layout-fail-keyring-parent-sync,PASS
+deterministic probe-layout-fail-anchor-file-sync,PASS
+deterministic probe-layout-fail-anchor-parent-sync,PASS
+exact manager size and sha256,PASS
+hex file matches binary,PASS
+executable mode,PASS
+ELF64 x86-64 executable header,PASS
+exact ELF program header layout,PASS
+RX/RW loads and no W+X,PASS
+GNU_STACK RW non-executable,PASS
+GNU_RELRO covers dynamic section,PASS
+fixed ELF interpreter,PASS
+exact direct NEEDED libsodium only,PASS
+loader resolves libsodium and glibc only,PASS
+pinned root public key embedded and private seeds absent,PASS
+independent Ed25519 root oracle accepts valid 304-byte keyring,PASS
+independent root oracle rejects keyring mutations and wrong root,PASS
+independent Ed25519 root oracle accepts valid 152-byte anchor,PASS
+independent root oracle rejects anchor mutations and binding faults,PASS
+independent release-key oracle accepts active signed v5 state,PASS
+independent release oracle rejects wrong/revoked/unknown key,PASS
