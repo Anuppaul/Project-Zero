@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added [R26-G integrated native SDK 1.1.0-lab.1](research/R26-G.md): 72,570 B archive / 54 files, 20 canonical entries, six catalog pins, ten byte-identical clean native rebuilds, 4,693 prior regression and 468 new integrated groups per final sequence. New native Text Fingerprint (2,949 B), exact Core/selector and legacy snapshots, deterministic pack and external pinned verifier. Seven bounded SDK lab gates verified; no production/hosted/physical waiver. Next R27-B.
+
 - Added [R26-F application resource and lifecycle SDK](research/R26-F.md): IDs 110–114 (512 B total), native Text Summary (1,956 B), 770 actual ABI and application test groups per final run, including kernel syscall denial, partial acquisition, cleanup failure, interruption and restart. Frozen Core/selector and 15 prior entries preserved. Next R26-G.
 
 - Added [R26-E reusable native GUI primitives](research/R26-E.md): IDs 107–109 (144 B combined), 3,318-byte Signal Panel, 518 ABI/protocol and nine authenticated live Xorg case groups per run, byte-exact deterministic rebuild and preserved prior catalog/selector/Core. Next R26-F.

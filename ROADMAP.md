@@ -6,7 +6,7 @@ Project Zero DBES (Direct Binary Engineering System) is the overall deliverable.
 
 ## Priority reset — DBES Core first
 
-[Core roadmap and measurable completion gates](research/CORE-PLAN.md). Core 100% means seven bounded Linux x86-64 gates verified; this does not mean universal program synthesis or production/OS acceptance. SDK and hosted AI integration follow Core, then independent application validation, production release and OS. The README's Core bar is now 100% of frozen bounded lab gates; other bars remain historical engineering estimates. User priority: complete DBES functional acceptance (Core, SDK, AI integration, independent applications and production acceptance requirements), then perform final C/optimized C benchmark and optimization. Retain existing evidence; correctness and required functional/resource acceptance tests continue. The future OS is a separate goal.
+[Core roadmap and measurable completion gates](research/CORE-PLAN.md). Core 100% means seven bounded Linux x86-64 gates verified; this does not mean universal program synthesis or production/OS acceptance. SDK and hosted AI integration follow Core, then independent application validation, production release and OS. The README's Core and SDK bars are now 100% of their frozen bounded lab gates; other four bars remain historical engineering estimates. User priority: complete DBES functional acceptance (Core, SDK, AI integration, independent applications and production acceptance requirements), then perform final C/optimized C benchmark and optimization. Retain existing evidence; correctness and required functional/resource acceptance tests continue. The future OS is a separate goal.
 
 | Gate | Scope | Status |
 |---|---|---|
@@ -52,7 +52,17 @@ Three native geometry, X11 rectangle drawing and state components (144 B total) 
 
 [Report](research/R26-F.md) · [Reproduce](r26f/)
 
-Five native primitives (512 B) for memory ownership, descriptor acquisition/release and resource-aware lifecycle transitions; independent Text Summary (1,956 B). 770 groups per final run, including actual kernel resource lifetime, partial-acquisition and cleanup failure paths. All 15 prior catalog entries and frozen Core/selector preserved. Next R26-G integrated SDK kit and regression acceptance.
+Five native primitives (512 B) for memory ownership, descriptor acquisition/release and resource-aware lifecycle transitions; independent Text Summary (1,956 B). 770 groups per final run, including actual kernel resource lifetime, partial-acquisition and cleanup failure paths. All 15 prior catalog entries and frozen Core/selector preserved. 
+
+## R26-G · Integrated SDK version 1.1.0-lab.1 — lab verified (7/7)
+
+[Report](research/R26-G.md) · [Kit](r26g/dist/) · [Reproduce](r26g/)
+
+72,570-byte deterministic kit, 54 files / 490,434 installed bytes, 20 canonical entries, six pinned catalogs, ten byte-identical clean native rebuilds. Prior 4,693 and new 468 integrated case groups per verification sequence; actual authenticated Xorg, local store/exchange, Core and new Text Fingerprint (2,949 B). R26-A–G bounded acceptance complete; production/physical/hosted gates not waived.
+
+## R27-B · Current SDK model-neutral authoring integration — next
+
+Integrate R26-G canonical SDK and versioned compatibility with the existing R27-A eleven-entry pin and hardened native tool authority. Validate actual local authoring/build/inspect/repair/save client paths with no implicit candidate execution. Hosted and desktop acceptance require actual client access.
 
 ## R27-A · Model-neutral AI authoring integration — lab verified
 

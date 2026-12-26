@@ -14,7 +14,7 @@ The SDK is not a competing product, a conventional compiler, a programming langu
 
 ## SDK development contract
 
-**SDK functional priority:** [SDK acceptance plan](research/SDK-PLAN.md). R28-E recovery and R29-D release authority remain recorded as verified lab checkpoints. [R26-D Unicode text](research/R26-D.md), [R26-E GUI primitives](research/R26-E.md) and [R26-F application resource/lifecycle](research/R26-F.md) are lab verified. R26-F adds five native components (512 B) and independent Text Summary (1,956 B), 770 case groups per final run, including actual kernel mapping/FD lifetime, failure cleanup and interruption; exact parent catalog entries, selector and Core are preserved. Next R26-G integrated SDK kit and regression acceptance; physical, hosted and production gates remain open; final C comparisons deferred.
+**SDK functional acceptance: 7/7 bounded Linux x86-64 lab gates verified at R26-G.** [SDK acceptance plan](research/SDK-PLAN.md) · [R26-G integrated SDK kit and evidence](research/R26-G.md). Version 1.1.0-lab.1 includes 20 canonical components, six pinned catalogs, ten native example/request pairs and exact frozen native Core/selector; 72,570 B archive, 4,693 prior regression and 468 integrated case groups per final acceptance sequence. Next R27-B: integrate the current SDK kit with a versioned model-neutral authoring contract (R27-A pins the older eleven-entry catalog), preserving legacy compatibility and existing R28/R29 release evidence. Physical, hosted and production gates remain open; final C comparisons deferred.
 
 The intended SDK supplies:
 
