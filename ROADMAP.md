@@ -36,6 +36,12 @@ Six literal native SysV components (969 B total) extend the pinned R26-A catalog
 
 Native NoteMirror (2,551 B ELF) uses R26-B read/write/pread through the unchanged selector and exact R23-A store-get, local-exchange v1.0/v1.1 and store-commit. Real historical/latest object transfer, receipt length/FNV/byte verification, destination commit and exact-generation readback; explicit trusted paths, private child memfds, closed extra descriptors, checked child exits. 108 case groups passed including both package versions, actual binary/empty data, corrupt image, child failure, generation conflict and a simultaneous destination generation race. No cross-family atomicity or new C benchmark.
 
+## R26-D · Native SDK Unicode text primitive — lab verified
+
+[Report](research/R26-D.md) · [Reproduce](r26d/) · [SDK acceptance plan](research/SDK-PLAN.md)
+
+331-byte strict UTF-8 scalar counter and 4,096-byte native test application use the unchanged SDK selector and Core inspector. 2,782 case groups per deterministic run, including every Unicode scalar. Next R26-E reusable GUI primitives; no new C comparisons.
+
 ## R27-A · Model-neutral AI authoring integration — lab verified
 
 [Report](research/R27-A.md) · [Reproduce](r27a/)

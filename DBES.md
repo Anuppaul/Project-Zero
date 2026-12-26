@@ -14,6 +14,8 @@ The SDK is not a competing product, a conventional compiler, a programming langu
 
 ## SDK development contract
 
+**SDK functional priority:** [SDK acceptance plan](research/SDK-PLAN.md). R28-E recovery and R29-D release authority remain recorded as verified lab checkpoints. [R26-D Unicode text primitive](research/R26-D.md) is now lab verified: 331-byte native UTF-8 scalar counter, 4,096-byte independent fixture, 2,782 case groups per run (every Unicode scalar), deterministic rebuild using unchanged Core/SDK. Next R26-E reusable GUI primitives; physical, hosted and production gates remain open; final C comparisons deferred.
+
 The intended SDK supplies:
 
 - Reusable machine-code components and versioned binary interfaces, including storage, networking, execution and application/UI components as they are independently verified.
