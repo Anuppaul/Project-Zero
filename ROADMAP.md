@@ -790,6 +790,10 @@ The current build establishes feasibility on one platform. The comparative study
 
 [R28-AB acceptance consolidation and owner protocol](research/R28-AB.md) is bounded lab verified: 27 gate dispositions (12 lab verified, 4 partial, 4 blocked, 5 open, 1 deferred, 1 not started); preserves inherited dispositions. Explicit external packet challenge/manifest/intake, non-promoting strict status 3, exact pinned native physical receipt collector and actual native descriptor bridge tested against synthetic X11. 90 new supported groups (87 audit/intake, 3 actual native collector bridge) plus 2,903 prior groups (2,993 cumulative). No additional runtime or release archive; physical preflight BLOCKED, external evidence and independent review required. Next R28-AC first authorized external evidence intake; do not treat synthetic or self-attested records as release acceptance.
 
+## R28-AC · External owner evidence — BLOCKED (partial current-host diagnostic)
+
+[R28-AC current-host external gate recheck](research/R28-AC.md) is **BLOCKED, partial diagnostic only**: ordinary and private AF_UNIX EPERM, exact current Codex discovery with read-only thread blocked, physical Ubuntu target unavailable, 956/957 installed RECORD verified. Newly observed certifi CA member is a symlink resolving to the exact same inode and bytes as the system CA bundle; independent wheel and authorization unverified, no modification. R28-AB 90 new-only groups reproduced byte-exact, 8 diagnostic checks, no new acceptance groups and no gate promoted. Total supported remains 2,993, DBES production NOT_ACCEPTED. R28-AC awaits owner-authorized external evidence; no substitute milestone.
+
 ## Planned experiments
 
 | ID | Deliverable | Evidence needed to finish |

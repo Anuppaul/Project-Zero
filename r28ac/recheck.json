@@ -1,0 +1,77 @@
+{
+  "actual_external_evidence": false,
+  "actual_local_display_path": {
+    "full_external_gate_run": false,
+    "ordinary_socket": {
+      "errno": 1,
+      "status": "BLOCKED"
+    },
+    "private_namespace_socket": {
+      "errno": 1,
+      "status": "BLOCKED"
+    }
+  },
+  "baseline_commit": "60d8aef2925223374a33a0f5fb36cde903adf845",
+  "codex": {
+    "blocker": "Read-only Codex thread creation blocked by bubblewrap/namespace permissions; no sandbox fallback.",
+    "discovery_groups": 16,
+    "source_sha256": "c2b65b96981f0bb220f52af9b1dcc524026d35663343c4662dacfa54d2931dc7",
+    "thread_acceptance": "BLOCKED"
+  },
+  "dbes_production": "NOT_ACCEPTED",
+  "dependency": {
+    "certifi": {
+      "authorization_verified": false,
+      "disposition": "OBSERVATION_ONLY",
+      "independent_wheel_verified": false,
+      "installed_bytes": 227873,
+      "installed_sha256": "b67dce2c84359d6ba0b0ffbb980c819737cb6fc94aa85ead330ae1e957c69e69",
+      "is_symlink": true,
+      "member": "certifi/cacert.pem",
+      "package": "certifi",
+      "record_bytes": 238856,
+      "record_matches": false,
+      "record_sha256": "50f79f98dac192b20dbf73f35c56f0b0c557ab267ff5199d1117cc1180b70785",
+      "same_bytes": true,
+      "same_resolved_inode": true,
+      "system_bundle_bytes": 227873,
+      "system_bundle_present": true,
+      "system_bundle_sha256": "b67dce2c84359d6ba0b0ffbb980c819737cb6fc94aa85ead330ae1e957c69e69",
+      "version": "2026.10.19"
+    },
+    "hashed": 957,
+    "issues": [
+      {
+        "issue": "RECORD digest or size mismatch",
+        "member": "certifi/cacert.pem",
+        "package": "certifi"
+      }
+    ],
+    "source_sha256": "a44849b8fcf33e8871e007a0c8d91d4137efd7a7e8e1b01441a2e639d930ef9b",
+    "verified": 956
+  },
+  "gate_promoted": false,
+  "independent_wheel_verified": false,
+  "physical": {
+    "physical_witness": false,
+    "preflight": {
+      "arch": "x86_64",
+      "local_x11_display": false,
+      "os_id": "debian",
+      "os_version": "13",
+      "page_size": 4096
+    },
+    "source_sha256": "7e6f2af39a27f375581b571b7b13e6ef50af4f3bb01f2d5c9a43cb5b6431ac7b",
+    "status": "BLOCKED"
+  },
+  "prior_disposition": {
+    "actual-local-display-path": "BLOCKED",
+    "codex-thread": "BLOCKED",
+    "dependency-record": "BLOCKED",
+    "physical-desktop": "BLOCKED"
+  },
+  "project_complete": false,
+  "review_required": true,
+  "schema": "PZDBES-CURRENT-HOST-RECHECK-1",
+  "scope": "CURRENT_LAB_ONLY"
+}
