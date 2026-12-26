@@ -146,9 +146,13 @@ Inventory Tally v2 (5,261 B static ELF, raw X11) reuses exact R26-B read_some/wr
 
 [R28-H authenticated DBES 1.1 activation and rollback](research/R28-H.md) is signed lab-verified: 102,576-byte literal native anchored Ed25519 transition manager, separate root/keyring/state/anchor names and magics, exact frozen RC2 baseline and current 1.1 profile, 2,498 verified lifecycle/failure groups including 36 actual SIGKILL checkpoints and isolated sealed Core. Old R29-D authority remains unchanged; production key custody, coordinated rollback prevention and external acceptance remain open. Next R28-I authenticated active SDK/author-gateway admission. [Reproduce](r28h/verify.sh).
 
-## R28-I · Authenticated active SDK and author-gateway admission — pending
+## R28-I · Authenticated active SDK and author-gateway admission — lab verified
 
-Extend the separate 1.1 lifecycle authority to exact active SDK catalog/selector and sealed native model-neutral author-gateway workflows. Preserve old authority and explicit host boundaries; do not imply arbitrary native application generation or production trust.
+[R28-I authenticated active SDK and author admission](research/R28-I.md) is signed lab-verified: 65,712-byte literal native read-only manager; exact active 1.1 authority/tree, fixed catalogs/ABI, sealed R27-B gateway, output isolation, 1,015 native + 27 actual CLI/MCP case groups, including no-procfs isolated execution and session deactivation. Admission locks are not operation-wide leases. Next R28-J integrated active host transaction/admission consistency qualification. [Reproduce](r28i/verify.sh).
+
+## R28-J · Integrated active host transaction/admission consistency — pending
+
+Qualify concurrent operations and activation/deactivation boundaries across the optional host and native selectors. Specify and test operation lifetime semantics without broadening authority or changing frozen evidence; production and external acceptance remain separate.
 
 ## R28-A · DBES production distribution integration — lab verified
 

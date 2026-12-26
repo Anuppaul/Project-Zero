@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added [R28-I authenticated active SDK and author admission](research/R28-I.md) is signed lab-verified: 65,712-byte literal native read-only manager; exact active 1.1 authority/tree, fixed catalogs/ABI, sealed R27-B gateway, output isolation, 1,015 native + 27 actual CLI/MCP case groups, including no-procfs isolated execution and session deactivation. Admission locks are not operation-wide leases. Next R28-J integrated active host transaction/admission consistency qualification.
+
 - Added [R28-H authenticated DBES 1.1 activation and rollback](research/R28-H.md) is signed lab-verified: 102,576-byte literal native anchored Ed25519 transition manager, separate root/keyring/state/anchor names and magics, exact frozen RC2 baseline and current 1.1 profile, 2,498 verified lifecycle/failure groups including 36 actual SIGKILL checkpoints and isolated sealed Core. Old R29-D authority remains unchanged; production key custody, coordinated rollback prevention and external acceptance remain open. Next R28-I authenticated active SDK/author-gateway admission.
 
 - Added [R28-G native DBES 1.1 lifecycle](research/R28-G.md) is unsigned lab-verified: literal static deploy (138,161 B) and recovery (47,859 B), exact unchanged R28-F archive admission, exclusive staging, no-replace publication, guarded residue recovery, explicit published resync, 348 test groups including 20 actual SIGKILL checkpoints and isolated native lifecycle/current and legacy execution. Next R28-H authenticated activation and rollback in a new candidate domain; frozen 1.0 release authority unchanged.
