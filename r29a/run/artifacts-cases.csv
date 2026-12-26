@@ -1,0 +1,24 @@
+case,result
+deterministic native manager rebuild,PASS
+deterministic probe-layout-created,PASS
+deterministic probe-layout-written,PASS
+deterministic probe-layout-file-synced,PASS
+deterministic probe-layout-before-rename,PASS
+deterministic probe-layout-after-rename,PASS
+deterministic probe-layout-after-sync,PASS
+deterministic probe-layout-fail-file-sync,PASS
+deterministic probe-layout-fail-parent-sync,PASS
+exact manager size and sha256,PASS
+hex file matches binary,PASS
+executable mode,PASS
+ELF64 x86-64 executable header,PASS
+exact ELF program header layout,PASS
+RX/RW loads and no W+X,PASS
+GNU_STACK RW non-executable,PASS
+GNU_RELRO covers dynamic section,PASS
+fixed ELF interpreter,PASS
+exact direct NEEDED libsodium only,PASS
+loader resolves libsodium and glibc only,PASS
+pinned public key embedded and private seed absent,PASS
+independent Ed25519 oracle accepts valid record,PASS
+independent Ed25519 oracle rejects mutations and wrong signer,PASS
