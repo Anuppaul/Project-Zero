@@ -1,0 +1,23 @@
+usage refused []
+usage refused ['summary']
+usage refused ['bogus', '10']
+usage refused ['summary', '0']
+usage refused ['summary', '-1']
+usage refused ['summary', '01']
+usage refused ['summary', '3601']
+usage refused ['summary', '999999999999']
+usage refused ['summary', '1x']
+usage refused ['summary', '']
+usage refused ['summary', '1', 'extra']
+restrictive syscall denial close_range fails closed
+restrictive syscall denial signalfd4 fails closed
+restrictive syscall denial clock_gettime fails closed
+restrictive syscall denial memfd_create fails closed
+restrictive syscall denial seal add fails closed
+restrictive syscall denial seal readback fails closed
+restrictive syscall denial pipe2 fails closed
+restrictive syscall denial fork fails closed
+restrictive syscall denial producer execveat fails closed
+restrictive syscall denial consumer execveat fails closed
+restrictive syscall denial report size admission fails closed
+restrictive syscall denial splice publication fails closed
