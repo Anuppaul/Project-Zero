@@ -1,0 +1,135 @@
+"""Literal x86-64 unified release dispatcher. Only byte layout and fixups."""
+import hashlib,importlib.util,pathlib,sys
+from delivery import R,ROOT,catalog,PLANES,MANIFEST,sha,dump,metadata
+sys.path.insert(0,str(ROOT/'r28p'))
+from kit_catalog import sha_body
+sys.path.pop(0)
+sys.path.insert(0,str(ROOT/'r24a'))
+from byte_layout import Image as I,imm,elf
+sys.path.pop(0)
+FILES=catalog()
+COMMANDS={f'{plane}-{cmd}':(prefix+('-recovery' if cmd in ('inventory','retain','restore') else '-deploy'),cmd,archive if cmd in ('admit','stage') else None)
+ for plane,(prefix,archive,*_) in PLANES.items() for cmd in ('admit','stage','publish','inspect','sync-published','inventory','retain','restore')}
+SELECTORS={'verify':(None,None,None),'manifest':(None,None,None),**COMMANDS}
+def layout(probe=None):
+ assert probe in (None,'after-set','after-tool-seal','after-archive-seal')
+ a=I();h,L,j=a.h,a.label,a.rel
+ z=lambda s:j('0f84',s);nz=lambda s:j('0f85',s);go=lambda s:j('e9',s);call=lambda s:j('e8',s)
+ def sc(n):h('b8'+imm(n)+' 0f05')
+ def zero():h('4885c0');nz('bad')
+ def neg():h('4885c0');j('0f88','bad')
+ UID,MODE,DFD,FD,SIZE,FMODE,COUNT,CUR,NEXT,DEPTH,EXE,INPUT=range(0,48,4)
+ ST,PRE,AUTH3,AUTH4,ROOTST,CURST,NEXTST=128,272,416,560,704,848,992
+ DIGEST,MASK,ARGV,ENV,DENTS,BUF=1200,1240,1264,1288,4096,16384
+ assert BUF+max(e['size'] for e in FILES.values())<0x80000
+ def put(o):h('41898424'+imm(o))
+ def get(o):h('418b8424'+imm(o))
+ def getq(o):h('498b8424'+imm(o))
+ def edi(o):h('418bbc24'+imm(o))
+ def rsi(o):h('498db424'+imm(o))
+ def rdi(o):h('498dbc24'+imm(o))
+ def setv(o,n):h('41c78424'+imm(o)+imm(n))
+ def cmpv(o,n):h('4181bc24'+imm(o)+imm(n))
+ def inc(o):h('41ff8424'+imm(o))
+ def ptr(o,label):j('488d05',label);h('49898424'+imm(o))
+ def stat(fd,off=ST):edi(fd);rsi(off);sc(5);zero()
+ def stat_const(fd,off):h('bf'+imm(fd));rsi(off);sc(5);zero()
+ def own(off):get(UID);h('413b8424'+imm(off+28));nz('bad')
+ def directory(off):own(off);cmpv(off+24,0o40700);nz('bad')
+ def same(x,y,offsets=(0,8,16,24,48,88,96,104,112)):
+  for o in offsets:getq(x+o);h('493b8424'+imm(y+o));nz('bad')
+ def close(fd):edi(fd);sc(3);zero()
+ def mark(name):
+  if probe==name:sc(39);h('89c7 be13000000');sc(62);zero()
+ def hashed(name):
+  e=FILES[name];n=e['size'];setv(FMODE,0o100000|e['mode']);setv(SIZE,n)
+  j('4c8d2d','file.'+name);call('read')
+  rdi(BUF);h('be'+imm(n)+' 498d9424'+imm(DIGEST));call('sha');zero()
+  rsi(DIGEST);j('488d3d','hash.'+name);h('b920000000 f3a6');nz('bad')
+  stat(FD);call('same.file');close(FD)
+ def memseal(label,flags,out,executable):
+  j('488d3d',label);h('be'+imm(flags));sc(319);neg();put(out)
+  edi(out);rsi(BUF);get(SIZE);h('89c2');call('write')
+  if executable:edi(out);h('be40010000');sc(91);zero()
+  edi(out);h('be09040000 ba3f000000');sc(72);zero()
+  edi(out);h('be0a040000 31d2');sc(72);h('83f83f');nz('bad')
+ h('4989e7 4881ec00000800 4989e4 fc 4c89e7 31c0 b900020000 f348ab')
+ h('49833f02');nz('bad')
+ for i,name in enumerate(SELECTORS):
+  h('498b7710');j('488d3d','arg.'+name);h('b9'+imm(len(name)+1)+' f3a6');nz('next.'+name);setv(MODE,i);go('authority');L('next.'+name)
+ go('bad');L('authority')
+ for fd in range(5):h('bf'+imm(fd)+' be01000000 31d2');sc(72);neg()
+ h('bf05000000 beffffffff 31d2');sc(436);zero();sc(107);put(UID)
+ h('49c78424'+imm(MASK)+imm(0x1000)+' 31ff');rsi(MASK);h('31d2 41ba08000000');sc(14);zero()
+ stat_const(3,AUTH3);directory(AUTH3);stat_const(4,AUTH4);directory(AUTH4)
+ # Bounded bidirectional ancestry refusal, not lexical paths.
+ for x,y in ((3,AUTH4),(4,AUTH3)):
+  tag='pair.'+str(x)
+  h('bf'+imm(x));j('488d35','dot');h('ba00000b00 4531d2');sc(257);neg();put(CUR);setv(DEPTH,0)
+  L(tag+'.loop');stat(CUR,CURST)
+  getq(CURST);h('493b8424'+imm(y));nz(tag+'.different')
+  getq(CURST+8);h('493b8424'+imm(y+8));z('bad')
+  L(tag+'.different');edi(CUR);j('488d35','dotdot');h('ba00000b00 4531d2');sc(257);neg();put(NEXT);stat(NEXT,NEXTST)
+  getq(CURST);h('493b8424'+imm(NEXTST));nz(tag+'.advance')
+  getq(CURST+8);h('493b8424'+imm(NEXTST+8));nz(tag+'.advance')
+  close(CUR);close(NEXT);go(tag+'.done')
+  L(tag+'.advance');close(CUR);get(NEXT);put(CUR);inc(DEPTH);cmpv(DEPTH,256);j('0f83','bad');go(tag+'.loop')
+  L(tag+'.done')
+ # Independent release FD and shared lease during verification/sealing.
+ h('bf04000000');j('488d35','dot');h('ba00000b00 4531d2');sc(257);neg();put(DFD)
+ stat(DFD,ROOTST);directory(ROOTST);same(AUTH4,ROOTST,(0,8,24));edi(DFD);h('be05000000');sc(73);zero()
+ setv(COUNT,len(FILES));call('count')
+ for n in sorted(FILES):hashed(n)
+ call('recheck');mark('after-set')
+ cmpv(MODE,0);nz('not.verify')
+ j('488d35','verified');h('ba'+imm(len('VERIFIED '+FILES[MANIFEST]['sha256']+'\n'))+' bf01000000');go('emit')
+ L('not.verify');cmpv(MODE,1);nz('select.tool')
+ hashed(MANIFEST);call('recheck');rsi(BUF);get(SIZE);h('89c2 bf01000000');go('emit')
+ L('select.tool')
+ for i,(selector,(tool,cmd,payload)) in enumerate(SELECTORS.items()):
+  if tool is None:continue
+  cmpv(MODE,i);nz('tool.next.'+selector)
+  ptr(ARGV,'tool.'+tool);ptr(ARGV+8,'command.'+cmd);setv(COUNT,0 if payload is None else list(PLANES).index(selector.split('-')[0])+1);go('tool.read.'+tool)
+  L('tool.next.'+selector)
+ go('bad')
+ for tool in sorted({v[0] for v in COMMANDS.values()}):L('tool.read.'+tool);hashed(tool);go('seal.tool')
+ L('seal.tool');memseal('memtool',0x13,EXE,True);mark('after-tool-seal')
+ cmpv(COUNT,0);z('dispatch')
+ for i,(plane,(_,payload,*_)) in enumerate(PLANES.items(),1):
+  cmpv(COUNT,i);nz('payload.next.'+plane);hashed(payload);go('seal.payload');L('payload.next.'+plane)
+ go('bad')
+ L('seal.payload');memseal('meminput',0x0b,INPUT,False);mark('after-archive-seal')
+ edi(INPUT);h('31f6 31d2');sc(8);zero();edi(INPUT);h('31f6 31d2');sc(292);zero()
+ L('dispatch');call('recheck')
+ # FD3 stays administrative; release, executable and other descriptors close
+ # on exec. Selected bytes live in independently sealed memfds.
+ h('bf04000000 beffffffff ba04000000');sc(436);zero()
+ edi(EXE);j('488d35','null');h('498d9424'+imm(ARGV)+' 4d8d9424'+imm(ENV)+' 41b800100000');sc(322);go('bad')
+ L('recheck');stat(DFD);same(ROOTST,ST);stat_const(4,ST);same(ROOTST,ST);stat_const(3,ST);same(AUTH3,ST,(0,8,24));h('c3')
+ L('read');edi(DFD);h('4c89ee 498d9424'+imm(PRE)+' 41ba00010000');sc(262);zero();own(PRE)
+ get(FMODE);h('413b8424'+imm(PRE+24));nz('bad');h('4983bc24'+imm(PRE+16)+'01');nz('bad');get(SIZE);h('493b8424'+imm(PRE+48));nz('bad')
+ edi(DFD);h('4c89ee ba00080a00 4531d2');sc(257);neg();put(FD);stat(FD);call('same.file')
+ L('pread');edi(FD);rsi(BUF);get(SIZE);h('89c2 4531d2');sc(17);h('4883f8fc');z('pread');h('413b8424'+imm(SIZE));nz('bad');h('c3')
+ L('same.file');same(PRE,ST);h('c3')
+ L('count');edi(DFD);rsi(DENTS);h('ba00200000');sc(217);h('4883f8fc');z('count');neg();h('4885c0');z('count.end')
+ h('4989c0');rsi(DENTS);h('4989f1')
+ L('count.record');h('4983f818');j('0f82','bad');h('410fb74110 83f818');j('0f82','bad');h('4c39c0');j('0f87','bad')
+ h('418079132e');nz('count.entry');h('4180791400');z('count.next');h('418079142e');nz('count.entry');h('4180791500');z('count.next')
+ L('count.entry');cmpv(COUNT,0);z('bad');h('41ff8c24'+imm(COUNT))
+ L('count.next');h('4901c1 4929c0');nz('count.record');go('count')
+ L('count.end');cmpv(COUNT,0);nz('bad');h('c3')
+ L('emit');call('write');h('31ff');go('exit')
+ L('write');h('4189ff 4989f5 4189d6')
+ L('write.loop');h('4585f6');z('write.done');h('4489ff 4c89ee 4489f2');sc(1);h('4883f8fc');z('write.loop');h('4885c0');j('0f8e','bad');h('4901c5 4129c6');go('write.loop')
+ L('write.done');h('c3')
+ L('bad');h('bf01000000');L('exit');sc(60);h('0f0b')
+ L('sha');a.b.extend(sha_body())
+ for label,b in (('dot',b'.'),('dotdot',b'..'),('null',b''),('memtool',b'pz-release-tool'),('meminput',b'pz-release-archive'),('verified',('VERIFIED '+FILES[MANIFEST]['sha256']+'\n').encode())):L(label);a.b.extend(b+b'\0')
+ for name in SELECTORS:L('arg.'+name);a.b.extend(name.encode()+b'\0')
+ for tool in sorted({v[0] for v in COMMANDS.values()}):L('tool.'+tool);a.b.extend(tool.encode()+b'\0')
+ for cmd in sorted({v[1] for v in COMMANDS.values()}):L('command.'+cmd);a.b.extend(cmd.encode()+b'\0')
+ for n,e in sorted(FILES.items()):L('file.'+n);a.b.extend(n.encode()+b'\0');L('hash.'+n);a.b.extend(bytes.fromhex(e['sha256']))
+ return elf(a.finish())
+def build(out):
+ out.mkdir(parents=True,exist_ok=True);b=layout();p=out/'dbes-release-run';p.write_bytes(b);p.chmod(0o755);p.with_suffix('.hex').write_text(b.hex(' ')+'\n');print(len(b),sha(b))
+if __name__=='__main__':build(pathlib.Path(sys.argv[1]) if len(sys.argv)>1 else R)
