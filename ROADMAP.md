@@ -140,11 +140,15 @@ Inventory Tally v2 (5,261 B static ELF, raw X11) reuses exact R26-B read_some/wr
 
 ## R28-G · Native admission, staging, publication and recovery — lab verified
 
-[R28-G native DBES 1.1 lifecycle](research/R28-G.md) is unsigned lab-verified: literal static deploy (138,161 B) and recovery (47,859 B), exact unchanged R28-F archive admission, exclusive staging, no-replace publication, guarded residue recovery, explicit published resync, 348 test groups including 20 actual SIGKILL checkpoints and isolated native lifecycle/current and legacy execution. Next R28-H authenticated activation and rollback in a new candidate domain; frozen 1.0 release authority unchanged. [Reproduce](r28g/verify.sh).
+[R28-G native DBES 1.1 lifecycle](research/R28-G.md) is unsigned lab-verified: literal static deploy (138,161 B) and recovery (47,859 B), exact unchanged R28-F archive admission, exclusive staging, no-replace publication, guarded residue recovery, explicit published resync, 348 test groups including 20 actual SIGKILL checkpoints and isolated native lifecycle/current and legacy execution. R28-H separate signed laboratory authority follows; frozen 1.0 release authority unchanged. [Reproduce](r28g/verify.sh).
 
-## R28-H · Authenticated activation and rollback of DBES 1.1 — pending
+## R28-H · Authenticated activation and rollback of DBES 1.1 — lab verified
 
-Establish separate candidate-bound authenticated activation and rollback, with monotonic freshness and fail-closed cross-domain behavior. Keep older R29-D authority for frozen 1.0 release trees unchanged; production key custody and physical acceptance are separate.
+[R28-H authenticated DBES 1.1 activation and rollback](research/R28-H.md) is signed lab-verified: 102,576-byte literal native anchored Ed25519 transition manager, separate root/keyring/state/anchor names and magics, exact frozen RC2 baseline and current 1.1 profile, 2,498 verified lifecycle/failure groups including 36 actual SIGKILL checkpoints and isolated sealed Core. Old R29-D authority remains unchanged; production key custody, coordinated rollback prevention and external acceptance remain open. Next R28-I authenticated active SDK/author-gateway admission. [Reproduce](r28h/verify.sh).
+
+## R28-I · Authenticated active SDK and author-gateway admission — pending
+
+Extend the separate 1.1 lifecycle authority to exact active SDK catalog/selector and sealed native model-neutral author-gateway workflows. Preserve old authority and explicit host boundaries; do not imply arbitrary native application generation or production trust.
 
 ## R28-A · DBES production distribution integration — lab verified
 
