@@ -84,14 +84,14 @@ def read_specs(version):
   for fd in reversed(fds):os.close(fd)
 def contract(version=1):
  # Exact catalog snapshot, anchored under an owned private kit directory.
- pin,name,size=version_info(version)
+ pin,catalog_name,size=version_info(version)
  fds=[]
  try:
   fds.append(host_gate.directory(ROOT))
   fds.append(os.open('catalogs',os.O_RDONLY|os.O_DIRECTORY|os.O_NOFOLLOW|os.O_CLOEXEC,dir_fd=fds[0]))
   st=os.fstat(fds[-1])
   if st.st_uid!=os.geteuid() or stat.S_IMODE(st.st_mode)!=0o700:raise Refusal('contract','catalog directory metadata mismatch')
-  fds.append(os.open(name,os.O_RDONLY|os.O_NOFOLLOW|os.O_NONBLOCK|os.O_CLOEXEC,dir_fd=fds[-1]))
+  fds.append(os.open(catalog_name,os.O_RDONLY|os.O_NOFOLLOW|os.O_NONBLOCK|os.O_CLOEXEC,dir_fd=fds[-1]))
   st=os.fstat(fds[-1])
   if not stat.S_ISREG(st.st_mode) or st.st_size!=size or st.st_uid!=os.geteuid() or stat.S_IMODE(st.st_mode)!=0o644 or st.st_nlink!=1:raise Refusal('contract','catalog metadata mismatch')
   data=os.pread(fds[-1],size+1,0)
@@ -123,7 +123,7 @@ def contract(version=1):
   off=24+56*i;id,v,size,align,k,_=struct.unpack_from('<6I',data,off);name,abi=signatures[id]
   entries.append(dict(id=id,name=name,abi=abi,abi_version=v,file_size=size,memory_size=size,alignment=align,section_class=k,sha256=data[off+24:off+56].hex()))
  result=dict(version=f'PZ-AUTHOR/{version}',target='linux-x86_64-elf',catalog_sha256=pin,
-  catalog=f'Exact R26-G catalogs/{name}; independently pinned, never selected from request.',
+  catalog=f'Exact R26-G catalogs/{catalog_name}; independently pinned, never selected from request.',
   catalog_b64=b64(data),catalog_entries=entries,
   service_contract='SysV x86-64. I/O length <=65536, caller-owned stable fd/buffer and flags, nonnegative bytes or negative Linux errno. Positioned offsets nonnegative and no offset+len signed overflow, pwrite refuses O_APPEND. write_all may partially modify on error; SIGPIPE caller policy. Clock monotonic ns; wait events 1/4/5, absolute deadline <=60s ahead, zero timeout or raw revents (POLLNVAL -> EBADF). Readiness does not bound later blocking I/O.',
   encoding='All wire integers little endian, magic includes terminal NUL; SHA fields are 32 raw bytes, not hex. JSON binary fields are canonical standard base64.',

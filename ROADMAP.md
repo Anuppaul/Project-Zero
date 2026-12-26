@@ -60,9 +60,11 @@ Five native primitives (512 B) for memory ownership, descriptor acquisition/rele
 
 72,570-byte deterministic kit, 54 files / 490,434 installed bytes, 20 canonical entries, six pinned catalogs, ten byte-identical clean native rebuilds. Prior 4,693 and new 468 integrated case groups per verification sequence; actual authenticated Xorg, local store/exchange, Core and new Text Fingerprint (2,949 B). R26-A–G bounded acceptance complete; production/physical/hosted gates not waived.
 
-## R27-C · Actual client acceptance — next (access required)
+## R27-C · Actual client acceptance — partial / external gates blocked
 
-Capture actual hosted provider and physical desktop client workflows with independently verifiable evidence. Local MCP alone is not hosted acceptance.
+[Report](research/R27-C.md) · [Strict reproduction](r27c/verify.sh) · [Physical recipe](r27c/README.md)
+
+59 independent Node MCP wire groups, 16 actual Codex CLI/app-server registration, schema and tool discovery groups passed; exact 126-case R27-B regression, 1 MiB ELF, 2 MiB patch payload, concurrent exclusive save. Actual read-only Codex thread creation is blocked by bubblewrap/namespace permissions; no sandbox bypass. Hosted model-generated workflow and physical Ubuntu desktop acceptance require real access/evidence. Independent development may continue without representing R27-C as complete.
 
 ## R27-B · Current SDK model-neutral authoring integration — lab verified
 
