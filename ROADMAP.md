@@ -166,9 +166,13 @@ Inventory Tally v2 (5,261 B static ELF, raw X11) reuses exact R26-B read_some/wr
 
 [R28-M verified native dispatch for optional CLI/MCP](research/R28-M.md) is public lab verified: exact unchanged R28-L dispatcher sealed once per host operation, fixed native author selectors and fresh installed control verification for each subcall, five operation-lifetime cooperative leases, exact control/dispatcher receipts, native final pre-publication control recheck. 87 host/MCP + 53 security groups, 218 R28-L prior regression groups replayed exactly. Optional trusted host overlay only; no new native instructions or frozen archive changes. Next R28-N deterministic detached host-overlay distribution and compatibility/bootstrap evidence.
 
-## R28-N · Detached verified host-overlay distribution — pending
+## R28-N · Detached verified host-overlay distribution — lab verified
 
-Build deterministic separate host overlay distribution with exact dispatcher compatibility and trust/bootstrap metadata. Preserve R28-K archive and R28-L native bytes; independently replay local host integration.
+[R28-N detached reproducible host-overlay distribution](research/R28-N.md) is digest-pinned public lab verified: 28,645-byte canonical archive, 13 files/4 directories, exact R28-M host scripts and unchanged R28-L dispatcher, new literal native deploy (21,479 B) and recovery (7,852 B) with separate PZHOIR01 domain, strict compatibility/bootstrap metadata. 225 new package/native/integration groups, 140 installed R28-M and 218 R28-L prior groups replayed exactly. Separate trusted bootstrap, not production signature; optional host source/interpreter remains trusted after inspection. Next R28-O verified host-overlay execution admission and exact source handoff.
+
+## R28-O · Verified host-overlay execution admission — pending
+
+Qualify separately trusted host-overlay launch and exact host source handoff; preserve frozen package bytes, native dispatcher and R28-M authoring operation semantics.
 
 ## R28-A · DBES production distribution integration — lab verified
 

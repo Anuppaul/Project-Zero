@@ -1,0 +1,136 @@
+{
+  "compatibility": {
+    "active_archive_sha256": "b77cff878928e07b3e9765427eac20acdc06162902370d5b5ffdf435307815d5",
+    "active_profile": "project-zero-dbes-1.1.0-rc.1-lab-linux-x86_64",
+    "author_protocols": [
+      "PZ-AUTHOR/1",
+      "PZ-AUTHOR/2"
+    ],
+    "control_archive": "project-zero-dbes-control-1.1.0-lab.1-linux-x86_64.tar.gz",
+    "control_archive_sha256": "0a6d6d407bd81bce4794ff333b1da00bda9d36dcde712416f771af900cd8d3c7",
+    "control_manifest_sha256": "f5051e35228122080bdbe66ae4dcc56154d776b3f2d72c2fedfa174e61968c58",
+    "dispatcher_bytes": 25357,
+    "dispatcher_sha256": "972c55ad6dbcd9984b7f82af5c33958b9e195c247fbe387b8655aa6027b1d749",
+    "mcp_optional": "mcp==1.29.0",
+    "snapshot_bytes": 712,
+    "trust": "digest-pinned-public-lab-only"
+  },
+  "directories": [
+    {
+      "mode": 448,
+      "path": "docs"
+    },
+    {
+      "mode": 448,
+      "path": "host"
+    },
+    {
+      "mode": 448,
+      "path": "r28l"
+    }
+  ],
+  "files": [
+    {
+      "kind": "documentation-or-dependency",
+      "mode": 420,
+      "path": "LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358,
+      "source": "r28k/dist/project-zero-dbes-control-1.1.0-lab.1-linux-x86_64.tar.gz!LICENSE"
+    },
+    {
+      "kind": "documentation-or-dependency",
+      "mode": 420,
+      "path": "NOTICE",
+      "sha256": "99d500520ff4d695c00d1fb81c19d0cf011ab62cd0b15dc5e0044226803414d4",
+      "size": 254,
+      "source": "r28k/dist/project-zero-dbes-control-1.1.0-lab.1-linux-x86_64.tar.gz!NOTICE"
+    },
+    {
+      "kind": "documentation-or-dependency",
+      "mode": 420,
+      "path": "README.md",
+      "sha256": "705827b32567cb4773cb7b27ccbf8d847e8380ecb98fe03202c23caaf877faf7",
+      "size": 1816,
+      "source": "r28n/PACKAGE.md"
+    },
+    {
+      "kind": "documentation-or-dependency",
+      "mode": 420,
+      "path": "docs/R28-L-ABI.md",
+      "sha256": "4a286092731086821d7f1e4efc4037222726065c1a0f49e3b035294c6b9ec7bf",
+      "size": 4145,
+      "source": "r28l/ABI.md"
+    },
+    {
+      "kind": "documentation-or-dependency",
+      "mode": 420,
+      "path": "docs/R28-M-ABI.md",
+      "sha256": "b59a3e9e48a48c0e5c3c633a09d3c17d0e743862ae27ec935b9d45ca94ec87c6",
+      "size": 4027,
+      "source": "r28m/ABI.md"
+    },
+    {
+      "kind": "documentation-or-dependency",
+      "mode": 420,
+      "path": "docs/R28-M-DEPENDENCIES.md",
+      "sha256": "1223cedeebce78762be9c96976c38defc1cf90426edb553ea8e6e0a849ad12e0",
+      "size": 1067,
+      "source": "r28m/DEPENDENCIES.md"
+    },
+    {
+      "kind": "optional-host-python",
+      "mode": 420,
+      "path": "host/author.py",
+      "sha256": "5ca599cb57f7e282467d14aae956355b2a8f8f7f229ada6914e176a4c3cf15df",
+      "size": 19111,
+      "source": "r28m/author.py"
+    },
+    {
+      "kind": "optional-host-python",
+      "mode": 420,
+      "path": "host/host_gate.py",
+      "sha256": "da80eac0d9c7807fabe30df16ad62bbb29f0e30d1eeca5d341cffa98356a5b78",
+      "size": 6036,
+      "source": "r28m/host_gate.py"
+    },
+    {
+      "kind": "documentation-or-dependency",
+      "mode": 420,
+      "path": "host/requirements.txt",
+      "sha256": "b1a0e8947a80d3222c56a9b748ee0e4f7f19ce3273c76db72da57b0ff7b105ca",
+      "size": 12,
+      "source": "r28m/requirements.txt"
+    },
+    {
+      "kind": "optional-host-python",
+      "mode": 420,
+      "path": "host/server.py",
+      "sha256": "46356a668719abd9f65572c1fe88ee8271685afe1c6674c3916a515ea08be1ad",
+      "size": 3183,
+      "source": "r28m/server.py"
+    },
+    {
+      "kind": "optional-host-python",
+      "mode": 420,
+      "path": "host/transport.py",
+      "sha256": "ab966d635e388827c82770cdedca10022a5192ab0d9f6a114ca2f5d71b3780c9",
+      "size": 1574,
+      "source": "r28m/transport.py"
+    },
+    {
+      "kind": "native-elf",
+      "mode": 493,
+      "path": "r28l/dbes-control-run",
+      "sha256": "972c55ad6dbcd9984b7f82af5c33958b9e195c247fbe387b8655aa6027b1d749",
+      "size": 25357,
+      "source": "r28l/dbes-control-run"
+    }
+  ],
+  "format": "PZDBES-HOST-OVERLAY-1",
+  "root_mode": 448,
+  "source_commit": "d62d96260ccda83b79b9ee82e1a59cf982375e92",
+  "status": "digest-pinned-public-lab-only",
+  "target": "Linux x86-64 SysV 4 KiB",
+  "version": "1.1.0-lab.1"
+}

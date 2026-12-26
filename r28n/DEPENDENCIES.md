@@ -1,0 +1,6 @@
+# R28-N dependencies
+
+- Native bootstrap: Linux x86-64 kernel syscall ABI (flock, getdents64, openat/fstatat/pread, fsync, renameat2, memfd six-seal/execveat, pidfd/timerfd, fork/wait, close_range). Single RX load, NX stack; no PT_INTERP, DT_NEEDED, C runtime, shell, Python or procfs. Literal R28-K byte templates, canonical 965 B SDK SHA-256 and 3,533 B exact R23-KE native gzip component. New fixed catalog only, no compiler or assembler.
+- Frozen payload runtime: unchanged R28-L dispatcher, exact R28-K control distribution, R28-H signed transition requires OS loader/libsodium.so.23/libc.so.6; native authoring remains native.
+- Optional host overlay: exact R28-M Python standard-library scripts; `mcp==1.29.0` for MCP stdio only. No automatic package install or embedded Python interpreter/wheels. Host scripts and interpreter remain trusted after installer checks. Existing MCP Pydantic lifespan annotation warning appears during replay but cases pass.
+- External deterministic packaging, byte layout and verification: Python 3 (canonical USTAR, gzip compresslevel 9 mtime 0), R28-K fixed template and external verifier, public lab cryptography fixture and MCP test client. Reproduction verified in current lab toolchain, not all zlib versions. No dependency legal/security certification.
