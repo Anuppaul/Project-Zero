@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added [R28-J operation-lifetime native and host authoring leases](research/R28-J.md) is signed lab-verified: 65,712-byte literal manager directly launches exact sealed SDK/Core with shared parent/anchor/root leases through tool exit, 712-byte authenticated snapshot receipt, optional per-operation host transaction and descriptor-relative exclusive save, 1,047 native + 67 host/MCP case groups. Real blocked tools, concurrent readers, rollback/keyring refusal, SIGKILL release and competing publication verified. Next R28-K detached authenticated control-plane distribution and reproducible installation.
+
 - Added [R28-I authenticated active SDK and author admission](research/R28-I.md) is signed lab-verified: 65,712-byte literal native read-only manager; exact active 1.1 authority/tree, fixed catalogs/ABI, sealed R27-B gateway, output isolation, 1,015 native + 27 actual CLI/MCP case groups, including no-procfs isolated execution and session deactivation. Admission locks are not operation-wide leases. Next R28-J integrated active host transaction/admission consistency qualification.
 
 - Added [R28-H authenticated DBES 1.1 activation and rollback](research/R28-H.md) is signed lab-verified: 102,576-byte literal native anchored Ed25519 transition manager, separate root/keyring/state/anchor names and magics, exact frozen RC2 baseline and current 1.1 profile, 2,498 verified lifecycle/failure groups including 36 actual SIGKILL checkpoints and isolated sealed Core. Old R29-D authority remains unchanged; production key custody, coordinated rollback prevention and external acceptance remain open. Next R28-I authenticated active SDK/author-gateway admission.

@@ -150,9 +150,13 @@ Inventory Tally v2 (5,261 B static ELF, raw X11) reuses exact R26-B read_some/wr
 
 [R28-I authenticated active SDK and author admission](research/R28-I.md) is signed lab-verified: 65,712-byte literal native read-only manager; exact active 1.1 authority/tree, fixed catalogs/ABI, sealed R27-B gateway, output isolation, 1,015 native + 27 actual CLI/MCP case groups, including no-procfs isolated execution and session deactivation. Admission locks are not operation-wide leases. Next R28-J integrated active host transaction/admission consistency qualification. [Reproduce](r28i/verify.sh).
 
-## R28-J · Integrated active host transaction/admission consistency — pending
+## R28-J · Integrated active host transaction/admission consistency — lab verified
 
-Qualify concurrent operations and activation/deactivation boundaries across the optional host and native selectors. Specify and test operation lifetime semantics without broadening authority or changing frozen evidence; production and external acceptance remain separate.
+[R28-J operation-lifetime native and host authoring leases](research/R28-J.md) is signed lab-verified: 65,712-byte literal manager directly launches exact sealed SDK/Core with shared parent/anchor/root leases through tool exit, 712-byte authenticated snapshot receipt, optional per-operation host transaction and descriptor-relative exclusive save, 1,047 native + 67 host/MCP case groups. Real blocked tools, concurrent readers, rollback/keyring refusal, SIGKILL release and competing publication verified. Next R28-K detached authenticated control-plane distribution and reproducible installation. [Reproduce](r28j/verify.sh).
+
+## R28-K · Detached authenticated control-plane distribution — pending
+
+Package the exact native deployment, recovery, transition and leased authoring tools plus optional host adapters in a separately reproducible control-plane distribution around unchanged R28-F candidate. Verify installation, dependency boundaries and isolated workflows without circular pinning or production trust waiver.
 
 ## R28-A · DBES production distribution integration — lab verified
 

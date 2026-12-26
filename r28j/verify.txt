@@ -1,0 +1,53 @@
+r29d/layout.py: OK
+r29d/oracle.py: OK
+r29d/dbes-transition-keyring: OK
+r24a/byte_layout.py: OK
+r28g/catalog.py: OK
+r28g/dbes-deploy: OK
+r28e/dbes-deploy-rc2: OK
+r28f/verify_release.py: OK
+r28f/dist/project-zero-dbes-1.1.0-rc.1-lab-linux-x86_64.tar.gz: OK
+r28e/dist/project-zero-dbes-1.0.0-rc.2-lab-linux-x86_64.tar.gz: OK
+r23ke/gunzip-native: OK
+r28h/profiles.py: OK
+r28h/layout.py: OK
+r28h/oracle.py: OK
+r28h/test.py: OK
+r28h/dbes-transition-11: OK
+r27b/dbes-host-gate: OK
+r28i/layout.py: OK
+r28i/dbes-author-active: OK
+r28i/dbes-author-active.hex: OK
+r28i/host_gate.py: OK
+r28i/author.py: OK
+r28i/transport.py: OK
+r28i/server.py: OK
+r28i/test_native.py: OK
+r28i/test_host.py: OK
+r28i/cases.csv: OK
+r28i/host-cases.csv: OK
+ABI.md: OK
+DEPENDENCIES.md: OK
+PLAN.md: OK
+README.md: OK
+SOURCE-SHA256SUMS: OK
+layout.py: OK
+dbes-author-lease: OK
+dbes-author-lease.hex: OK
+host_gate.py: OK
+author.py: OK
+server.py: OK
+transport.py: OK
+test_native.py: OK
+test_host.py: OK
+test_artifacts.py: OK
+cases.csv: OK
+host-cases.csv: OK
+verify.sh: OK
+65712 58534f587eb131246ea539b02891a5f2bd0ed8675e675fd48b08ae56959a310a
+Exact ELF/hex; RX and RW separated; non-executable stack; direct libsodium only; public lab root and distinct magic; no private test seeds embedded.
+1047 native case groups PASS
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pydantic_settings/sources/utils.py:47: IncompleteFieldDefinitionWarning: Field 'lifespan' has an incomplete definition: its annotation contains an unresolved forward reference, so settings sources may fail to correctly resolve its value. Call `model_rebuild()` on the model where the field is defined, once all the referenced types are defined.
+  warnings.warn(
+67 host case groups PASS
+R28-J operation-lifetime native and host leases reproduced; laboratory only.
