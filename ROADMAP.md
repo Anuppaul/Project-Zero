@@ -782,6 +782,10 @@ The current build establishes feasibility on one platform. The comparative study
 - [x] Measure [binary-native ID counts](benchmarks/native/README.md) and verify lossless reconstruction of PZ-002.
 - [ ] Freeze a matching source-generation task and repeat the paired comparison.
 
+## R28-AA · Native atomic report admission receipts — lab verified (independent)
+
+[R28-AA native report admission receipts](research/R28-AA.md) is independently bounded lab verified: distinct 22,853-byte literal-native publisher and 2,053-byte native inspector; one atomic canonical receipt with approved embedded image identities, both raw zero wait statuses, exact length and frozen SDK SHA-256 of report; validated exact-byte resync and independent extraction. 150 new supported groups (28 native/author, 37 publication/recovery, 32 usage/fault, 6 actual Xorg, 47 inspection) plus 2,753 prior groups (2,903 cumulative). Unkeyed local integrity metadata is not authenticated attestation; acceptance ledger feasibility only, external gates open, frozen release unchanged. Next R28-AB consolidate bounded acceptance and owner-run external evidence protocol.
+
 ## Planned experiments
 
 | ID | Deliverable | Evidence needed to finish |
