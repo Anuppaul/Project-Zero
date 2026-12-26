@@ -196,11 +196,15 @@ Inventory Tally v2 (5,261 B static ELF, raw X11) reuses exact R26-B read_some/wr
 
 ## R28-U · Native local Unix-domain display connection — partial, external gate blocked
 
-[R28-U native transport admission](research/R28-U.md) is partially lab verified: distinct 9,725-byte static Inventory Tally v5, pre-connect cookie framing, connected blocking stream descriptor checks, exact socket pathname length and native installed MCP build/repair/save. 164 supported passing groups plus 1,715 prior passing groups; actual filesystem-path Xorg and Unix-path peer gates BLOCKED by AF_UNIX socket creation EPERM (0 local groups, not counted). Frozen release untouched. R28-U local-path acceptance remains pending on a capable authorized host; independent R28-V bounded display peer liveness/deadline research may proceed.
+[R28-U native transport admission](research/R28-U.md) is partially lab verified: distinct 9,725-byte static Inventory Tally v5, pre-connect cookie framing, connected blocking stream descriptor checks, exact socket pathname length and native installed MCP build/repair/save. 164 supported passing groups plus 1,715 prior passing groups; actual filesystem-path Xorg and Unix-path peer gates BLOCKED by AF_UNIX socket creation EPERM (0 local groups, not counted). Frozen release untouched. R28-U local-path acceptance remains pending on a capable authorized host. [R28-V native display liveness/deadlines and cancellation](research/R28-V.md) is independently bounded lab verified: distinct 11,405-byte static Inventory Tally v6, fixed absolute monotonic I/O/startup/map/draw deadlines, periodic X11 GetInputFocus heartbeat, native SIGINT/SIGTERM exit, exact installed MCP build/repair/save. 197 supported groups (25 timed fault, 8 actual Xorg liveness, 164 author/compatibility) plus 1,879 prior passing groups; R28-U local filesystem gate stays BLOCKED. Frozen release unchanged. Next R28-W bounded explicit export sink semantics and cancellation/partial-write acceptance.
 
-## R28-V · Bounded display peer liveness/deadlines — pending (independent)
+## R28-V · Bounded display peer liveness/deadlines — lab verified (independent)
 
-Investigate bounded setup/event I/O and cancellation on a silent or stalled peer, without weakening existing transport admission or claiming R28-U local acceptance.
+R28-U local-path acceptance remains pending on a capable authorized host. [R28-V native display liveness/deadlines and cancellation](research/R28-V.md) is independently bounded lab verified: distinct 11,405-byte static Inventory Tally v6, fixed absolute monotonic I/O/startup/map/draw deadlines, periodic X11 GetInputFocus heartbeat, native SIGINT/SIGTERM exit, exact installed MCP build/repair/save. 197 supported groups (25 timed fault, 8 actual Xorg liveness, 164 author/compatibility) plus 1,879 prior passing groups; R28-U local filesystem gate stays BLOCKED. Frozen release unchanged. Next R28-W bounded explicit export sink semantics and cancellation/partial-write acceptance.
+
+## R28-W · Bounded explicit export sink semantics — pending (independent)
+
+Investigate bounded explicit output sink operations, cancellation and partial-write behavior without arbitrary borrowed descriptor mutation; maintain the external R28-U gate.
 
 ## R28-A · DBES production distribution integration — lab verified
 

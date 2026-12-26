@@ -1,0 +1,5 @@
+# Dependency boundary
+
+Runtime remains static Linux x86-64 ELF, RX load, NX stack and no compiler/assembler, dynamic interpreter, libc, GUI toolkit, Python or procfs. Core X11 display server needed. Additional direct Linux syscalls: clock_gettime, ppoll, sendto/recvfrom MSG_DONTWAIT, rt_sigaction/rt_sigprocmask, and bounded owned nonblocking connection SO_ERROR. Same pinned PZ-AUTHOR/1 services read_some and write_all for cookie/stdout. No new component or distribution package.
+
+External verification: Python 3, existing native DBES SDK/Core/dispatcher, optional installed MCP 1.29.0, private user/network namespaces, chroot, Xorg dummy driver, Xlib/XTest, actual private TCP Xorg SIGSTOP/SIGCONT and local socketpair fault peers; worker subprocesses isolate descriptor 3. No host display manipulation. Actual filesystem socket acceptance requires separate authorized host with AF_UNIX socket creation and private mount support; current sandbox denies it. Production dependency and external provider gates remain unchanged.
