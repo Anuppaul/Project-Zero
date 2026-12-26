@@ -192,11 +192,15 @@ Inventory Tally v2 (5,261 B static ELF, raw X11) reuses exact R26-B read_some/wr
 
 ## R28-T · Native GUI resize/geometry and display disconnect — lab verified
 
-[R28-T native GUI resize/geometry and display disconnect](research/R28-T.md) is bounded lab verified: distinct 9,437-byte static Inventory Tally v4, bounded centered geometry, advisory minimum hints, preserved state through shrink/restore and real Xorg disconnects, exact installed native MCP build/repair/save. 145 milestone groups (30 native/author, 30 actual X11, 10 synthetic peer, 28 mouse and 47 keyboard compatibility) plus 1,570 prior passing groups; frozen release untouched. Next R28-U native local Unix-domain display connection acceptance.
+[R28-T native GUI resize/geometry and display disconnect](research/R28-T.md) is bounded lab verified: distinct 9,437-byte static Inventory Tally v4, bounded centered geometry, advisory minimum hints, preserved state through shrink/restore and real Xorg disconnects, exact installed native MCP build/repair/save. 145 milestone groups (30 native/author, 30 actual X11, 10 synthetic peer, 28 mouse and 47 keyboard compatibility) plus 1,570 prior passing groups; frozen release untouched. [R28-U native transport admission](research/R28-U.md) is partially lab verified: distinct 9,725-byte static Inventory Tally v5, pre-connect cookie framing, connected blocking stream descriptor checks, exact socket pathname length and native installed MCP build/repair/save. 164 supported passing groups plus 1,715 prior passing groups; actual filesystem-path Xorg and Unix-path peer gates BLOCKED by AF_UNIX socket creation EPERM (0 local groups, not counted). Frozen release untouched. R28-U local-path acceptance remains pending on a capable authorized host; independent R28-V bounded display peer liveness/deadline research may proceed.
 
-## R28-U · Native local Unix-domain display connection — pending
+## R28-U · Native local Unix-domain display connection — partial, external gate blocked
 
-Verify actual authenticated local-path X11 display connection and error boundaries, with native application workflow and all frozen releases unchanged.
+[R28-U native transport admission](research/R28-U.md) is partially lab verified: distinct 9,725-byte static Inventory Tally v5, pre-connect cookie framing, connected blocking stream descriptor checks, exact socket pathname length and native installed MCP build/repair/save. 164 supported passing groups plus 1,715 prior passing groups; actual filesystem-path Xorg and Unix-path peer gates BLOCKED by AF_UNIX socket creation EPERM (0 local groups, not counted). Frozen release untouched. R28-U local-path acceptance remains pending on a capable authorized host; independent R28-V bounded display peer liveness/deadline research may proceed.
+
+## R28-V · Bounded display peer liveness/deadlines — pending (independent)
+
+Investigate bounded setup/event I/O and cancellation on a silent or stalled peer, without weakening existing transport admission or claiming R28-U local acceptance.
 
 ## R28-A · DBES production distribution integration — lab verified
 

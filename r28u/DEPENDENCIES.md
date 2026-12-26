@@ -1,0 +1,5 @@
+# Dependency boundary
+
+Native runtime: Linux x86-64 syscalls, stdin/stdout, blocking connected X11 stream descriptor (or kernel AF_UNIX filesystem socket), authenticated display. No dynamic loader, GUI library, interpreter, C runtime, compiler/assembler, procfs, or new SDK component. No new release package.
+
+External verification: Python 3, existing byte layout and native DBES SDK/Core/dispatcher, installed optional MCP 1.29.0 environment, Xorg dummy video driver, Xlib/XTest, disposable user/network namespaces/chroot, AF_UNIX socketpair and IPv4/IPv6 loopback. Full direct path verification additionally requires OS permission to create filesystem AF_UNIX sockets, a private mount namespace, private tmpfs and bind mount of Xorg socket directory into the reviewed-test jail. External /proc observation checks owned socket CLOEXEC, never needed by the native runtime. No physical device, desktop compositor/WM process, or hosted model acceptance is claimed. Existing production dependency issues are unchanged.

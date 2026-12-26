@@ -1,0 +1,6 @@
+# R28-U — native local Unix-domain socket acceptance and transport admission
+- Preserve frozen v4 and all existing release/catalog bytes; distinct v5 literal machine-byte revision only if improving transport admission.
+- Absolute filesystem Unix path (1..107 non-NUL bytes), exact sockaddr length, SOCK_CLOEXEC. Validate full stdin cookie framing before attempting connection; no display activity on invalid input. Preserve fd selector and raw cookie contract.
+- Before sending any X11 bytes verify connected blocking SOCK_STREAM descriptor and peer family AF_UNIX/AF_INET/AF_INET6; reject files, pipes, datagrams, unconnected/listening and nonblocking descriptors without modifying borrowed descriptor flags. Zero cookie copies after successful setup request.
+- Real authenticated Xorg filesystem Unix socket in private mount/network/user namespace and chroot with only reviewed executable and private socket directory. Test correct, empty and incorrect cookies, path length boundary, missing/stale/non-socket/listening cases, symlink-resolved aliases (kernel semantics), mouse and keyboard/resize/export/WM-close, disconnect after connection. Deterministic fault peers supplement actual server.
+- Exact native installed MCP build/validate/reversible repair/explicit save and frozen v4 regression. No compiler/assembler, runtime dependencies or packaging.
