@@ -136,11 +136,15 @@ Inventory Tally v2 (5,261 B static ELF, raw X11) reuses exact R26-B read_some/wr
 
 ## R28-F · Current DBES integrated candidate and native tree verification — lab verified
 
-[R28-F integrated DBES 1.1 candidate](research/R28-F.md) is unsigned lab-verified: 222,799-byte deterministic archive, 164 files/42 directories, full preserved legacy RC2 and current SDK, current native author gateway and CSV Profile, separate 62,980-byte literal native exact-tree verifier, 497 case groups including isolated native execution and both local MCP generations. Next R28-G native admission/staging/publication/recovery for this candidate; activation and production authority remain open. [Distribution](r28f/dist/) · [Reproduce](r28f/verify.sh). Old signed laboratory authority remains frozen on RC1/RC2.
+[R28-F integrated DBES 1.1 candidate](research/R28-F.md) is unsigned lab-verified: 222,799-byte deterministic archive, 164 files/42 directories, full preserved legacy RC2 and current SDK, current native author gateway and CSV Profile, separate 62,980-byte literal native exact-tree verifier, 497 case groups including isolated native execution and both local MCP generations. R28-G lifecycle follows; activation and production authority remain open. [Distribution](r28f/dist/) · [Reproduce](r28f/verify.sh). Old signed laboratory authority remains frozen on RC1/RC2.
 
-## R28-G · Native admission, staging, publication and recovery — pending
+## R28-G · Native admission, staging, publication and recovery — lab verified
 
-Implement exact compressed/expanded archive admission and native guarded stage/publish/recovery for the separate DBES 1.1 candidate; preserve the earlier release domains. Test actual interruption, syscall failures, identity conflicts and isolated native execution before activation work.
+[R28-G native DBES 1.1 lifecycle](research/R28-G.md) is unsigned lab-verified: literal static deploy (138,161 B) and recovery (47,859 B), exact unchanged R28-F archive admission, exclusive staging, no-replace publication, guarded residue recovery, explicit published resync, 348 test groups including 20 actual SIGKILL checkpoints and isolated native lifecycle/current and legacy execution. Next R28-H authenticated activation and rollback in a new candidate domain; frozen 1.0 release authority unchanged. [Reproduce](r28g/verify.sh).
+
+## R28-H · Authenticated activation and rollback of DBES 1.1 — pending
+
+Establish separate candidate-bound authenticated activation and rollback, with monotonic freshness and fail-closed cross-domain behavior. Keep older R29-D authority for frozen 1.0 release trees unchanged; production key custody and physical acceptance are separate.
 
 ## R28-A · DBES production distribution integration — lab verified
 

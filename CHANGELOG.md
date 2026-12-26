@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added [R28-G native DBES 1.1 lifecycle](research/R28-G.md) is unsigned lab-verified: literal static deploy (138,161 B) and recovery (47,859 B), exact unchanged R28-F archive admission, exclusive staging, no-replace publication, guarded residue recovery, explicit published resync, 348 test groups including 20 actual SIGKILL checkpoints and isolated native lifecycle/current and legacy execution. Next R28-H authenticated activation and rollback in a new candidate domain; frozen 1.0 release authority unchanged.
+
 - Added [R28-F integrated DBES 1.1 candidate](research/R28-F.md) is unsigned lab-verified: 222,799-byte deterministic archive, 164 files/42 directories, full preserved legacy RC2 and current SDK, current native author gateway and CSV Profile, separate 62,980-byte literal native exact-tree verifier, 497 case groups including isolated native execution and both local MCP generations. Next R28-G native admission/staging/publication/recovery for this candidate; activation and production authority remain open.
 
 - Added [R24-E independent native CSV Profile](research/R24-E.md): 2,724 B static x86-64 CLI (1,354 B literal caller; eight exact reusable SDK components), strict UTF-8 CSV parsing and JSON counts, actual v1 defect and one-byte native forward/inverse repair, 2,224 test groups including real isolated rebuild/execution, syscall denials and local MCP. 90 native-only resource trials; no C comparison. R27-C external gates remain open.

@@ -1,0 +1,31 @@
+r28b/deploy_layout.py: OK
+r28b/recovery_layout.py: OK
+r24a/byte_layout.py: OK
+r28f/verify_release.py: OK
+r28f/dbes-verify-tree: OK
+r28e/dbes-deploy-rc2: OK
+r23ke/gunzip-native: OK
+r28f/dist/project-zero-dbes-1.1.0-rc.1-lab-linux-x86_64.tar.gz: OK
+r28e/dist/project-zero-dbes-1.0.0-rc.2-lab-linux-x86_64.tar.gz: OK
+ABI.md: OK
+PLAN.md: OK
+README.md: OK
+SOURCE-SHA256SUMS: OK
+catalog.py: OK
+deploy_layout.py: OK
+recovery_layout.py: OK
+test.py: OK
+test_extra.py: OK
+dbes-deploy: OK
+dbes-deploy.hex: OK
+dbes-recovery: OK
+dbes-recovery.hex: OK
+cases.csv: OK
+extra-cases.csv: OK
+verify.sh: OK
+138161 ade0e114485c9cd262e25f88d379b7ada727090feacc1034405a31d017124d87
+47859 0a20038487fd6031987e0c46bb4ed2b0b3a6a757f596096c41ce09c5daa5b655
+Both static ELF/hex artifacts exact; RX load and non-executable stack.
+287 native lifecycle case groups passed
+61 extended case groups passed
+R28-G deterministic native lifecycle replay passed; unsigned lab only.
