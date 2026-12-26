@@ -134,6 +134,14 @@ Core 1.0.0-lab: 27,264-byte self-contained native pz-core dispatches all seven f
 
 Inventory Tally v2 (5,261 B static ELF, raw X11) reuses exact R26-B read_some/write_all via the native selector. Three independent counters, +/- and Shift bulk step with zero/max saturation, reset, explicit CSV export, close and redraw. Actual authenticated loopback-only Xorg dummy display and XTest clicks in private network namespace, native app in no-library/no-procfs chroot. Real v1 reset defect observed before explicit native one-byte repair and inverse through R27-A MCP build/save. 58 case groups passed; actual screenshot retained. Native Unix connection positive acceptance, window-manager/accessibility, physical Ubuntu and hosted provider acceptance remain open; no C benchmark.
 
+## R28-F · Current DBES integrated candidate and native tree verification — lab verified
+
+[R28-F integrated DBES 1.1 candidate](research/R28-F.md) is unsigned lab-verified: 222,799-byte deterministic archive, 164 files/42 directories, full preserved legacy RC2 and current SDK, current native author gateway and CSV Profile, separate 62,980-byte literal native exact-tree verifier, 497 case groups including isolated native execution and both local MCP generations. Next R28-G native admission/staging/publication/recovery for this candidate; activation and production authority remain open. [Distribution](r28f/dist/) · [Reproduce](r28f/verify.sh). Old signed laboratory authority remains frozen on RC1/RC2.
+
+## R28-G · Native admission, staging, publication and recovery — pending
+
+Implement exact compressed/expanded archive admission and native guarded stage/publish/recovery for the separate DBES 1.1 candidate; preserve the earlier release domains. Test actual interruption, syscall failures, identity conflicts and isolated native execution before activation work.
+
 ## R28-A · DBES production distribution integration — lab verified
 
 [Report](research/R28-A.md) · [Distribution](r28a/dist/)

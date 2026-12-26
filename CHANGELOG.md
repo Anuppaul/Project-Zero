@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added [R28-F integrated DBES 1.1 candidate](research/R28-F.md) is unsigned lab-verified: 222,799-byte deterministic archive, 164 files/42 directories, full preserved legacy RC2 and current SDK, current native author gateway and CSV Profile, separate 62,980-byte literal native exact-tree verifier, 497 case groups including isolated native execution and both local MCP generations. Next R28-G native admission/staging/publication/recovery for this candidate; activation and production authority remain open.
+
 - Added [R24-E independent native CSV Profile](research/R24-E.md): 2,724 B static x86-64 CLI (1,354 B literal caller; eight exact reusable SDK components), strict UTF-8 CSV parsing and JSON counts, actual v1 defect and one-byte native forward/inverse repair, 2,224 test groups including real isolated rebuild/execution, syscall denials and local MCP. 90 native-only resource trials; no C comparison. R27-C external gates remain open.
 
 - Added [R27-C partial actual-client acceptance](research/R27-C.md): 59 independent Node MCP wire groups, including exact 1 MiB native ELF build/inspect/save, 2 MiB patch payload and concurrent exclusive publication; 16 actual Codex CLI/app-server discovery groups. Actual read-only Codex thread blocked by bubblewrap namespace permissions; strict verification refuses completion while blocked. Corrected R27-B catalog filename display metadata; 126 prior cases replay byte-exact. Hosted model generation and physical desktop acceptance open.

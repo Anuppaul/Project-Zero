@@ -1,0 +1,42 @@
+ABI.md: OK
+PLAN.md: OK
+PACKAGE.md: OK
+README.md: OK
+SOURCE-PINS.json: OK
+pack.py: OK
+verify_release.py: OK
+layout.py: OK
+dbes-verify-tree: OK
+dbes-verify-tree.hex: OK
+test.py: OK
+cases.csv: OK
+verify.sh: OK
+dist/MANIFEST.json: OK
+dist/SHA256SUMS: OK
+dist/project-zero-dbes-1.1.0-rc.1-lab-linux-x86_64.tar.gz: OK
+dist/release.json: OK
+project-zero-dbes-1.1.0-rc.1-lab-linux-x86_64.tar.gz: OK
+MANIFEST.json: OK
+{
+  "archive": "project-zero-dbes-1.1.0-rc.1-lab-linux-x86_64.tar.gz",
+  "archive_bytes": 222799,
+  "archive_sha256": "b77cff878928e07b3e9765427eac20acdc06162902370d5b5ffdf435307815d5",
+  "expanded_bytes": 1310720,
+  "expanded_sha256": "ed1a932c29dd6a8ded1da5bd381fb9096638531bfb5ce702b9fecc903fefeb9e",
+  "manifest_sha256": "f91d7dd9f626b4c4a373912fc2aa86c127e8e5ba5e927f52e44e1a37d6076739",
+  "file_count": 164,
+  "directory_count": 42,
+  "installed_file_bytes": 1164126,
+  "native_elf_count": 39,
+  "native_elf_bytes": 195356,
+  "optional_host_python_bytes": 45180,
+  "legacy_file_bytes": 515753,
+  "sdk_file_bytes": 490434
+}
+62980 3af915e1d84ae13639c7d3b82d4cb9199e102cbe86f47dba873e48a4e7818d21
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pydantic_settings/sources/utils.py:47: IncompleteFieldDefinitionWarning: Field 'lifespan' has an incomplete definition: its annotation contains an unresolved forward reference, so settings sources may fail to correctly resolve its value. Call `model_rebuild()` on the model where the field is defined, once all the referenced types are defined.
+  warnings.warn(
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/pydantic_settings/sources/utils.py:47: IncompleteFieldDefinitionWarning: Field 'lifespan' has an incomplete definition: its annotation contains an unresolved forward reference, so settings sources may fail to correctly resolve its value. Call `model_rebuild()` on the model where the field is defined, once all the referenced types are defined.
+  warnings.warn(
+497 case groups PASS
+R28-F exact archive, native verifier, runtime and case matrix reproduced; unsigned lab only.

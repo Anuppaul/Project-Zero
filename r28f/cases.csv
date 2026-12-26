@@ -1,0 +1,498 @@
+case,status
+exact archive pins and inventory,PASS
+wrong archive pin,PASS
+wrong manifest pin,PASS
+truncated archive,PASS
+repinned altered member,PASS
+repinned missing member,PASS
+repinned extra member,PASS
+repinned traversal,PASS
+repinned absolute path,PASS
+repinned directory mode,PASS
+repinned executable mode,PASS
+legacy RC2 archive identity,PASS
+legacy exact dir legacy-rc2,PASS
+legacy exact dir legacy-rc2/brand,PASS
+legacy exact dir legacy-rc2/framework,PASS
+legacy exact dir legacy-rc2/host,PASS
+legacy exact dir legacy-rc2/licenses,PASS
+legacy exact dir legacy-rc2/r24a,PASS
+legacy exact dir legacy-rc2/r24a/app,PASS
+legacy exact dir legacy-rc2/r24b,PASS
+legacy exact dir legacy-rc2/r24b/app,PASS
+legacy exact dir legacy-rc2/r24c,PASS
+legacy exact dir legacy-rc2/r24c/app,PASS
+legacy exact dir legacy-rc2/r24d,PASS
+legacy exact dir legacy-rc2/r24d/fixtures,PASS
+legacy exact dir legacy-rc2/r25b,PASS
+legacy exact dir legacy-rc2/r25c,PASS
+legacy exact dir legacy-rc2/r25d,PASS
+legacy exact dir legacy-rc2/r25g,PASS
+legacy exact dir legacy-rc2/r25g/fixtures,PASS
+legacy exact dir legacy-rc2/r26a,PASS
+legacy exact dir legacy-rc2/r26a/fixtures,PASS
+legacy exact dir legacy-rc2/r26b,PASS
+legacy exact dir legacy-rc2/r26b/fixtures,PASS
+legacy exact dir legacy-rc2/r26c,PASS
+legacy exact dir legacy-rc2/r26c/fixtures,PASS
+legacy exact dir legacy-rc2/r27a,PASS
+legacy exact dir legacy-rc2/r27a/fixtures,PASS
+legacy exact dir legacy-rc2/sdk,PASS
+legacy exact dir legacy-rc2/sdk/bin,PASS
+legacy exact dir legacy-rc2/sdk/lib,PASS
+legacy exact file legacy-rc2/DEPENDENCIES.md,PASS
+legacy exact file legacy-rc2/LICENSE,PASS
+legacy exact file legacy-rc2/MANIFEST.json,PASS
+legacy exact file legacy-rc2/NOTICE,PASS
+legacy exact file legacy-rc2/README.md,PASS
+legacy exact file legacy-rc2/RELEASE-GATES.md,PASS
+legacy exact file legacy-rc2/SHA256SUMS,PASS
+legacy exact file legacy-rc2/brand/README.md,PASS
+legacy exact file legacy-rc2/framework/PROTOCOL.md,PASS
+legacy exact file legacy-rc2/host/ABI.md,PASS
+legacy exact file legacy-rc2/host/SECURITY.md,PASS
+legacy exact file legacy-rc2/host/author.py,PASS
+legacy exact file legacy-rc2/host/dbes-host-gate,PASS
+legacy exact file legacy-rc2/host/host_gate.py,PASS
+legacy exact file legacy-rc2/host/legacy_contract.py,PASS
+legacy exact file legacy-rc2/host/optional-mcp-observed-versions.txt,PASS
+legacy exact file legacy-rc2/host/requirements.txt,PASS
+legacy exact file legacy-rc2/host/server.py,PASS
+legacy exact file legacy-rc2/host/transport.py,PASS
+legacy exact file legacy-rc2/licenses/Apache-2.0.txt,PASS
+legacy exact file legacy-rc2/licenses/CC-BY-4.0.txt,PASS
+legacy exact file legacy-rc2/licenses/CC0-1.0.txt,PASS
+legacy exact file legacy-rc2/licenses/README.md,PASS
+legacy exact file legacy-rc2/r24a/ABI.md,PASS
+legacy exact file legacy-rc2/r24a/app/SPEC.md,PASS
+legacy exact file legacy-rc2/r24a/app/logcount-v2,PASS
+legacy exact file legacy-rc2/r24a/app/logcount-v2.pzb,PASS
+legacy exact file legacy-rc2/r24a/pz-decode,PASS
+legacy exact file legacy-rc2/r24b/app/SPEC.md,PASS
+legacy exact file legacy-rc2/r24b/app/byteaudit-v2,PASS
+legacy exact file legacy-rc2/r24b/app/byteaudit-v2.json,PASS
+legacy exact file legacy-rc2/r24c/app/SPEC.md,PASS
+legacy exact file legacy-rc2/r24c/app/notevault-v2,PASS
+legacy exact file legacy-rc2/r24c/app/notevault-v2.json,PASS
+legacy exact file legacy-rc2/r24d/ABI.md,PASS
+legacy exact file legacy-rc2/r24d/fixtures/forward.pzp,PASS
+legacy exact file legacy-rc2/r24d/fixtures/reverse.pzp,PASS
+legacy exact file legacy-rc2/r24d/fixtures/v1.pzs,PASS
+legacy exact file legacy-rc2/r24d/fixtures/v2.elf,PASS
+legacy exact file legacy-rc2/r24d/fixtures/v2.pzs,PASS
+legacy exact file legacy-rc2/r25b/ABI.md,PASS
+legacy exact file legacy-rc2/r25c/ABI.md,PASS
+legacy exact file legacy-rc2/r25d/ABI.md,PASS
+legacy exact file legacy-rc2/r25g/ABI.md,PASS
+legacy exact file legacy-rc2/r25g/fixtures/forward.pzir,PASS
+legacy exact file legacy-rc2/r25g/fixtures/forward.pzp,PASS
+legacy exact file legacy-rc2/r25g/fixtures/reverse.pzp,PASS
+legacy exact file legacy-rc2/r25g/fixtures/streamdigest-v2.elf,PASS
+legacy exact file legacy-rc2/r25g/manifest.json,PASS
+legacy exact file legacy-rc2/r25g/pz-core,PASS
+legacy exact file legacy-rc2/r26a/ABI.md,PASS
+legacy exact file legacy-rc2/r26a/fixtures/catalog.pzc,PASS
+legacy exact file legacy-rc2/r26a/fixtures/v10.elf,PASS
+legacy exact file legacy-rc2/r26a/fixtures/v10.pzs,PASS
+legacy exact file legacy-rc2/r26a/inventory.json,PASS
+legacy exact file legacy-rc2/r26a/pz-sdk,PASS
+legacy exact file legacy-rc2/r26b/ABI.md,PASS
+legacy exact file legacy-rc2/r26b/fixtures/monotonic_ns.bin,PASS
+legacy exact file legacy-rc2/r26b/fixtures/pread_some.bin,PASS
+legacy exact file legacy-rc2/r26b/fixtures/pwrite_some.bin,PASS
+legacy exact file legacy-rc2/r26b/fixtures/read_some.bin,PASS
+legacy exact file legacy-rc2/r26b/fixtures/relay.elf,PASS
+legacy exact file legacy-rc2/r26b/fixtures/relay.pzs,PASS
+legacy exact file legacy-rc2/r26b/fixtures/services.pzc,PASS
+legacy exact file legacy-rc2/r26b/fixtures/wait_fd_until.bin,PASS
+legacy exact file legacy-rc2/r26b/fixtures/write_all.bin,PASS
+legacy exact file legacy-rc2/r26b/services.json,PASS
+legacy exact file legacy-rc2/r26c/ABI.md,PASS
+legacy exact file legacy-rc2/r26c/fixtures/mirror.elf,PASS
+legacy exact file legacy-rc2/r26c/fixtures/mirror.pzs,PASS
+legacy exact file legacy-rc2/r27a/ABI.md,PASS
+legacy exact file legacy-rc2/r27a/MODEL.md,PASS
+legacy exact file legacy-rc2/r27a/fixtures/forward.pzp,PASS
+legacy exact file legacy-rc2/r27a/fixtures/reverse.pzp,PASS
+legacy exact file legacy-rc2/r27a/fixtures/v1.pzs,PASS
+legacy exact file legacy-rc2/r27a/fixtures/v2.elf,PASS
+legacy exact file legacy-rc2/r27a/fixtures/v2.pzs,PASS
+legacy exact file legacy-rc2/sdk/ABI.md,PASS
+legacy exact file legacy-rc2/sdk/DEPENDENCIES.md,PASS
+legacy exact file legacy-rc2/sdk/bin/local-exchange,PASS
+legacy exact file legacy-rc2/sdk/bin/store-check,PASS
+legacy exact file legacy-rc2/sdk/bin/store-commit,PASS
+legacy exact file legacy-rc2/sdk/bin/store-get,PASS
+legacy exact file legacy-rc2/sdk/bin/store-recover,PASS
+legacy exact file legacy-rc2/sdk/bin/store-snapshot,PASS
+legacy exact file legacy-rc2/sdk/lib/loader.bin,PASS
+legacy exact file legacy-rc2/sdk/lib/network-sdk-v1.0.bin,PASS
+legacy exact file legacy-rc2/sdk/lib/network-sdk-v1.1.bin,PASS
+legacy exact file legacy-rc2/sdk/lib/resolver.bin,PASS
+legacy exact file legacy-rc2/sdk/lib/sha256.bin,PASS
+legacy exact file legacy-rc2/sdk/profile.json,PASS
+SDK archive identity,PASS
+SDK exact file LICENSE,PASS
+SDK exact file NOTICE,PASS
+SDK exact file README.md,PASS
+SDK exact file abi/catalog-inventory.json,PASS
+SDK exact file abi/core.md,PASS
+SDK exact file abi/r23a-ABI.md,PASS
+SDK exact file abi/r23a-DEPENDENCIES.md,PASS
+SDK exact file abi/r26a.md,PASS
+SDK exact file abi/r26b.md,PASS
+SDK exact file abi/r26c.md,PASS
+SDK exact file abi/r26d.md,PASS
+SDK exact file abi/r26e.md,PASS
+SDK exact file abi/r26f.md,PASS
+SDK exact file abi/r26g.md,PASS
+SDK exact file abi/services.json,PASS
+SDK exact file bin/local-exchange,PASS
+SDK exact file bin/pz-core,PASS
+SDK exact file bin/pz-sdk,PASS
+SDK exact file bin/store-check,PASS
+SDK exact file bin/store-commit,PASS
+SDK exact file bin/store-get,PASS
+SDK exact file bin/store-recover,PASS
+SDK exact file bin/store-snapshot,PASS
+SDK exact file catalogs/catalog.pzc,PASS
+SDK exact file catalogs/r26a-add64.pzc,PASS
+SDK exact file catalogs/r26a.pzc,PASS
+SDK exact file catalogs/r26b.pzc,PASS
+SDK exact file catalogs/r26d.pzc,PASS
+SDK exact file catalogs/r26e.pzc,PASS
+SDK exact file examples/add64,PASS
+SDK exact file examples/exportquery-v10,PASS
+SDK exact file examples/exportquery-v11,PASS
+SDK exact file examples/native-relay,PASS
+SDK exact file examples/note-mirror,PASS
+SDK exact file examples/service-probe,PASS
+SDK exact file examples/signal-panel,PASS
+SDK exact file examples/text-fingerprint,PASS
+SDK exact file examples/text-summary,PASS
+SDK exact file examples/textcount,PASS
+SDK exact file lib/network-sdk-v1.0.bin,PASS
+SDK exact file lib/network-sdk-v1.1.bin,PASS
+SDK exact file licenses/CC-BY-4.0.txt,PASS
+SDK exact file licenses/README.md,PASS
+SDK exact file manifest.json,PASS
+SDK exact file requests/add64.pzs,PASS
+SDK exact file requests/exportquery-v10.pzs,PASS
+SDK exact file requests/exportquery-v11.pzs,PASS
+SDK exact file requests/native-relay.pzs,PASS
+SDK exact file requests/note-mirror.pzs,PASS
+SDK exact file requests/service-probe.pzs,PASS
+SDK exact file requests/signal-panel.pzs,PASS
+SDK exact file requests/text-fingerprint.pzs,PASS
+SDK exact file requests/text-summary.pzs,PASS
+SDK exact file requests/textcount.pzs,PASS
+fresh external exact extraction,PASS
+no-replace external extraction,PASS
+native exact tree,PASS
+native extra arguments,PASS
+native FD3 regular file,PASS
+new native verifier refuses legacy root,PASS
+old native admission exact executable,PASS
+old RC2 native admission rejects new candidate,PASS
+old RC2 admission creates no residue,PASS
+native missing FD3,PASS
+native byte mutation LICENSE,PASS
+native byte mutation MANIFEST.json,PASS
+native byte mutation NOTICE,PASS
+native byte mutation README.md,PASS
+native byte mutation apps/csv-profile,PASS
+native byte mutation authoring/csv-profile-v1,PASS
+native byte mutation authoring/csv-profile-v1.pzs,PASS
+native byte mutation authoring/csv-profile-v2.pzs,PASS
+native byte mutation authoring/forward.pzp,PASS
+native byte mutation authoring/reverse.pzp,PASS
+native byte mutation docs/csv-PLAN.md,PASS
+native byte mutation docs/csv-README.md,PASS
+native byte mutation host/SECURITY.md,PASS
+native byte mutation host/author.py,PASS
+native byte mutation host/dbes-host-gate,PASS
+native byte mutation host/host_gate.py,PASS
+native byte mutation host/requirements.txt,PASS
+native byte mutation host/server.py,PASS
+native byte mutation host/transport.py,PASS
+native byte mutation legacy-rc2/DEPENDENCIES.md,PASS
+native byte mutation legacy-rc2/LICENSE,PASS
+native byte mutation legacy-rc2/MANIFEST.json,PASS
+native byte mutation legacy-rc2/NOTICE,PASS
+native byte mutation legacy-rc2/README.md,PASS
+native byte mutation legacy-rc2/RELEASE-GATES.md,PASS
+native byte mutation legacy-rc2/SHA256SUMS,PASS
+native byte mutation legacy-rc2/brand/README.md,PASS
+native byte mutation legacy-rc2/framework/PROTOCOL.md,PASS
+native byte mutation legacy-rc2/host/ABI.md,PASS
+native byte mutation legacy-rc2/host/SECURITY.md,PASS
+native byte mutation legacy-rc2/host/author.py,PASS
+native byte mutation legacy-rc2/host/dbes-host-gate,PASS
+native byte mutation legacy-rc2/host/host_gate.py,PASS
+native byte mutation legacy-rc2/host/legacy_contract.py,PASS
+native byte mutation legacy-rc2/host/optional-mcp-observed-versions.txt,PASS
+native byte mutation legacy-rc2/host/requirements.txt,PASS
+native byte mutation legacy-rc2/host/server.py,PASS
+native byte mutation legacy-rc2/host/transport.py,PASS
+native byte mutation legacy-rc2/licenses/Apache-2.0.txt,PASS
+native byte mutation legacy-rc2/licenses/CC-BY-4.0.txt,PASS
+native byte mutation legacy-rc2/licenses/CC0-1.0.txt,PASS
+native byte mutation legacy-rc2/licenses/README.md,PASS
+native byte mutation legacy-rc2/r24a/ABI.md,PASS
+native byte mutation legacy-rc2/r24a/app/SPEC.md,PASS
+native byte mutation legacy-rc2/r24a/app/logcount-v2,PASS
+native byte mutation legacy-rc2/r24a/app/logcount-v2.pzb,PASS
+native byte mutation legacy-rc2/r24a/pz-decode,PASS
+native byte mutation legacy-rc2/r24b/app/SPEC.md,PASS
+native byte mutation legacy-rc2/r24b/app/byteaudit-v2,PASS
+native byte mutation legacy-rc2/r24b/app/byteaudit-v2.json,PASS
+native byte mutation legacy-rc2/r24c/app/SPEC.md,PASS
+native byte mutation legacy-rc2/r24c/app/notevault-v2,PASS
+native byte mutation legacy-rc2/r24c/app/notevault-v2.json,PASS
+native byte mutation legacy-rc2/r24d/ABI.md,PASS
+native byte mutation legacy-rc2/r24d/fixtures/forward.pzp,PASS
+native byte mutation legacy-rc2/r24d/fixtures/reverse.pzp,PASS
+native byte mutation legacy-rc2/r24d/fixtures/v1.pzs,PASS
+native byte mutation legacy-rc2/r24d/fixtures/v2.elf,PASS
+native byte mutation legacy-rc2/r24d/fixtures/v2.pzs,PASS
+native byte mutation legacy-rc2/r25b/ABI.md,PASS
+native byte mutation legacy-rc2/r25c/ABI.md,PASS
+native byte mutation legacy-rc2/r25d/ABI.md,PASS
+native byte mutation legacy-rc2/r25g/ABI.md,PASS
+native byte mutation legacy-rc2/r25g/fixtures/forward.pzir,PASS
+native byte mutation legacy-rc2/r25g/fixtures/forward.pzp,PASS
+native byte mutation legacy-rc2/r25g/fixtures/reverse.pzp,PASS
+native byte mutation legacy-rc2/r25g/fixtures/streamdigest-v2.elf,PASS
+native byte mutation legacy-rc2/r25g/manifest.json,PASS
+native byte mutation legacy-rc2/r25g/pz-core,PASS
+native byte mutation legacy-rc2/r26a/ABI.md,PASS
+native byte mutation legacy-rc2/r26a/fixtures/catalog.pzc,PASS
+native byte mutation legacy-rc2/r26a/fixtures/v10.elf,PASS
+native byte mutation legacy-rc2/r26a/fixtures/v10.pzs,PASS
+native byte mutation legacy-rc2/r26a/inventory.json,PASS
+native byte mutation legacy-rc2/r26a/pz-sdk,PASS
+native byte mutation legacy-rc2/r26b/ABI.md,PASS
+native byte mutation legacy-rc2/r26b/fixtures/monotonic_ns.bin,PASS
+native byte mutation legacy-rc2/r26b/fixtures/pread_some.bin,PASS
+native byte mutation legacy-rc2/r26b/fixtures/pwrite_some.bin,PASS
+native byte mutation legacy-rc2/r26b/fixtures/read_some.bin,PASS
+native byte mutation legacy-rc2/r26b/fixtures/relay.elf,PASS
+native byte mutation legacy-rc2/r26b/fixtures/relay.pzs,PASS
+native byte mutation legacy-rc2/r26b/fixtures/services.pzc,PASS
+native byte mutation legacy-rc2/r26b/fixtures/wait_fd_until.bin,PASS
+native byte mutation legacy-rc2/r26b/fixtures/write_all.bin,PASS
+native byte mutation legacy-rc2/r26b/services.json,PASS
+native byte mutation legacy-rc2/r26c/ABI.md,PASS
+native byte mutation legacy-rc2/r26c/fixtures/mirror.elf,PASS
+native byte mutation legacy-rc2/r26c/fixtures/mirror.pzs,PASS
+native byte mutation legacy-rc2/r27a/ABI.md,PASS
+native byte mutation legacy-rc2/r27a/MODEL.md,PASS
+native byte mutation legacy-rc2/r27a/fixtures/forward.pzp,PASS
+native byte mutation legacy-rc2/r27a/fixtures/reverse.pzp,PASS
+native byte mutation legacy-rc2/r27a/fixtures/v1.pzs,PASS
+native byte mutation legacy-rc2/r27a/fixtures/v2.elf,PASS
+native byte mutation legacy-rc2/r27a/fixtures/v2.pzs,PASS
+native byte mutation legacy-rc2/sdk/ABI.md,PASS
+native byte mutation legacy-rc2/sdk/DEPENDENCIES.md,PASS
+native byte mutation legacy-rc2/sdk/bin/local-exchange,PASS
+native byte mutation legacy-rc2/sdk/bin/store-check,PASS
+native byte mutation legacy-rc2/sdk/bin/store-commit,PASS
+native byte mutation legacy-rc2/sdk/bin/store-get,PASS
+native byte mutation legacy-rc2/sdk/bin/store-recover,PASS
+native byte mutation legacy-rc2/sdk/bin/store-snapshot,PASS
+native byte mutation legacy-rc2/sdk/lib/loader.bin,PASS
+native byte mutation legacy-rc2/sdk/lib/network-sdk-v1.0.bin,PASS
+native byte mutation legacy-rc2/sdk/lib/network-sdk-v1.1.bin,PASS
+native byte mutation legacy-rc2/sdk/lib/resolver.bin,PASS
+native byte mutation legacy-rc2/sdk/lib/sha256.bin,PASS
+native byte mutation legacy-rc2/sdk/profile.json,PASS
+native byte mutation sdk/LICENSE,PASS
+native byte mutation sdk/NOTICE,PASS
+native byte mutation sdk/README.md,PASS
+native byte mutation sdk/abi/catalog-inventory.json,PASS
+native byte mutation sdk/abi/core.md,PASS
+native byte mutation sdk/abi/r23a-ABI.md,PASS
+native byte mutation sdk/abi/r23a-DEPENDENCIES.md,PASS
+native byte mutation sdk/abi/r26a.md,PASS
+native byte mutation sdk/abi/r26b.md,PASS
+native byte mutation sdk/abi/r26c.md,PASS
+native byte mutation sdk/abi/r26d.md,PASS
+native byte mutation sdk/abi/r26e.md,PASS
+native byte mutation sdk/abi/r26f.md,PASS
+native byte mutation sdk/abi/r26g.md,PASS
+native byte mutation sdk/abi/services.json,PASS
+native byte mutation sdk/bin/local-exchange,PASS
+native byte mutation sdk/bin/pz-core,PASS
+native byte mutation sdk/bin/pz-sdk,PASS
+native byte mutation sdk/bin/store-check,PASS
+native byte mutation sdk/bin/store-commit,PASS
+native byte mutation sdk/bin/store-get,PASS
+native byte mutation sdk/bin/store-recover,PASS
+native byte mutation sdk/bin/store-snapshot,PASS
+native byte mutation sdk/catalogs/catalog.pzc,PASS
+native byte mutation sdk/catalogs/r26a-add64.pzc,PASS
+native byte mutation sdk/catalogs/r26a.pzc,PASS
+native byte mutation sdk/catalogs/r26b.pzc,PASS
+native byte mutation sdk/catalogs/r26d.pzc,PASS
+native byte mutation sdk/catalogs/r26e.pzc,PASS
+native byte mutation sdk/examples/add64,PASS
+native byte mutation sdk/examples/exportquery-v10,PASS
+native byte mutation sdk/examples/exportquery-v11,PASS
+native byte mutation sdk/examples/native-relay,PASS
+native byte mutation sdk/examples/note-mirror,PASS
+native byte mutation sdk/examples/service-probe,PASS
+native byte mutation sdk/examples/signal-panel,PASS
+native byte mutation sdk/examples/text-fingerprint,PASS
+native byte mutation sdk/examples/text-summary,PASS
+native byte mutation sdk/examples/textcount,PASS
+native byte mutation sdk/lib/network-sdk-v1.0.bin,PASS
+native byte mutation sdk/lib/network-sdk-v1.1.bin,PASS
+native byte mutation sdk/licenses/CC-BY-4.0.txt,PASS
+native byte mutation sdk/licenses/README.md,PASS
+native byte mutation sdk/manifest.json,PASS
+native byte mutation sdk/requests/add64.pzs,PASS
+native byte mutation sdk/requests/exportquery-v10.pzs,PASS
+native byte mutation sdk/requests/exportquery-v11.pzs,PASS
+native byte mutation sdk/requests/native-relay.pzs,PASS
+native byte mutation sdk/requests/note-mirror.pzs,PASS
+native byte mutation sdk/requests/service-probe.pzs,PASS
+native byte mutation sdk/requests/signal-panel.pzs,PASS
+native byte mutation sdk/requests/text-fingerprint.pzs,PASS
+native byte mutation sdk/requests/text-summary.pzs,PASS
+native byte mutation sdk/requests/textcount.pzs,PASS
+native directory mode root,PASS
+native directory mode apps,PASS
+native directory mode authoring,PASS
+native directory mode docs,PASS
+native directory mode host,PASS
+native directory mode legacy-rc2,PASS
+native directory mode legacy-rc2/brand,PASS
+native directory mode legacy-rc2/framework,PASS
+native directory mode legacy-rc2/host,PASS
+native directory mode legacy-rc2/licenses,PASS
+native directory mode legacy-rc2/r24a,PASS
+native directory mode legacy-rc2/r24a/app,PASS
+native directory mode legacy-rc2/r24b,PASS
+native directory mode legacy-rc2/r24b/app,PASS
+native directory mode legacy-rc2/r24c,PASS
+native directory mode legacy-rc2/r24c/app,PASS
+native directory mode legacy-rc2/r24d,PASS
+native directory mode legacy-rc2/r24d/fixtures,PASS
+native directory mode legacy-rc2/r25b,PASS
+native directory mode legacy-rc2/r25c,PASS
+native directory mode legacy-rc2/r25d,PASS
+native directory mode legacy-rc2/r25g,PASS
+native directory mode legacy-rc2/r25g/fixtures,PASS
+native directory mode legacy-rc2/r26a,PASS
+native directory mode legacy-rc2/r26a/fixtures,PASS
+native directory mode legacy-rc2/r26b,PASS
+native directory mode legacy-rc2/r26b/fixtures,PASS
+native directory mode legacy-rc2/r26c,PASS
+native directory mode legacy-rc2/r26c/fixtures,PASS
+native directory mode legacy-rc2/r27a,PASS
+native directory mode legacy-rc2/r27a/fixtures,PASS
+native directory mode legacy-rc2/sdk,PASS
+native directory mode legacy-rc2/sdk/bin,PASS
+native directory mode legacy-rc2/sdk/lib,PASS
+native directory mode sdk,PASS
+native directory mode sdk/abi,PASS
+native directory mode sdk/bin,PASS
+native directory mode sdk/catalogs,PASS
+native directory mode sdk/examples,PASS
+native directory mode sdk/lib,PASS
+native directory mode sdk/licenses,PASS
+native directory mode sdk/requests,PASS
+native wrong executable mode,PASS
+native truncated file,PASS
+native missing file,PASS
+native symlink file,PASS
+native FIFO file,PASS
+native external hardlink,PASS
+native extra file,PASS
+native extra directory,PASS
+native missing directory,PASS
+native symlink directory,PASS
+native contended lock,PASS
+native exact tree after restoration,PASS
+native verifier in no-library chroot,PASS
+current exact isolated rebuild exportquery-v10,PASS
+current strict native inspect exportquery-v10,PASS
+current exact isolated rebuild exportquery-v11,PASS
+current strict native inspect exportquery-v11,PASS
+current exact isolated rebuild add64,PASS
+current strict native inspect add64,PASS
+current exact isolated rebuild native-relay,PASS
+current strict native inspect native-relay,PASS
+current exact isolated rebuild service-probe,PASS
+current strict native inspect service-probe,PASS
+current exact isolated rebuild note-mirror,PASS
+current strict native inspect note-mirror,PASS
+current exact isolated rebuild textcount,PASS
+current strict native inspect textcount,PASS
+current exact isolated rebuild signal-panel,PASS
+current strict native inspect signal-panel,PASS
+current exact isolated rebuild text-summary,PASS
+current strict native inspect text-summary,PASS
+current exact isolated rebuild text-fingerprint,PASS
+current strict native inspect text-fingerprint,PASS
+current exact isolated rebuild csv-profile,PASS
+current strict native inspect csv-profile,PASS
+legacy isolated exact rebuild r27a/fixtures/v2,PASS
+legacy isolated exact rebuild r24d/fixtures/v2,PASS
+legacy isolated exact rebuild r26a/fixtures/v10,PASS
+legacy isolated exact rebuild r26b/fixtures/relay,PASS
+legacy isolated exact rebuild r26c/fixtures/mirror,PASS
+legacy LogCount runtime,PASS
+legacy ByteAudit runtime,PASS
+legacy ByteTally runtime,PASS
+current TextCount runtime,PASS
+current TextSummary runtime,PASS
+current TextFingerprint runtime,PASS
+current CSV runtime,PASS
+current CSV malformed refusal,PASS
+current add64 runtime,PASS
+current native relay,PASS
+current exact relayed bytes,PASS
+current store commit,PASS
+current NoteMirror runtime,PASS
+current store readback,PASS
+current store-check,PASS
+current store-recover,PASS
+current store snapshot,PASS
+legacy NoteVault put,PASS
+legacy NoteVault get,PASS
+legacy NoteVault delete,PASS
+legacy NoteVault history,PASS
+legacy NoteVault latest deleted,PASS
+current authenticated Xorg GUI 9 groups,PASS
+current CLI canonical contract,PASS
+legacy CLI contract,PASS
+current CLI build,PASS
+legacy CLI build,PASS
+current installed MCP exact inventory,PASS
+current pz_author contract,PASS
+current pz_author build,PASS
+current pz_author validate,PASS
+current pz_author repair,PASS
+current pz_author no implicit output,PASS
+current pz_author exact save,PASS
+current pz_author duplicate refusal,PASS
+current pz_author_v2 contract,PASS
+current pz_author_v2 build,PASS
+current pz_author_v2 validate,PASS
+current pz_author_v2 repair,PASS
+current pz_author_v2 no implicit output,PASS
+current pz_author_v2 exact save,PASS
+current pz_author_v2 duplicate refusal,PASS
+legacy installed MCP exact inventory,PASS
+legacy pz_author contract,PASS
+legacy pz_author build,PASS
+legacy pz_author validate,PASS
+legacy pz_author repair,PASS
+legacy pz_author no implicit output,PASS
+legacy pz_author exact save,PASS
+legacy pz_author duplicate refusal,PASS
+legacy PZ-BGF contract,PASS
+legacy PZ-BGF validate,PASS
+legacy PZ-BGF save,PASS
+final native exact tree after runtime tests,PASS
