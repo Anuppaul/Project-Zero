@@ -1,0 +1,1736 @@
+{
+  "native_ELFs": {
+    "dynamic_count": 2,
+    "elf_path_bytes": 866460,
+    "elf_path_count": 73,
+    "executable_mode_count": 72,
+    "rows": [
+      {
+        "direct_needed": [
+          "libsodium.so.23"
+        ],
+        "interpreter": "/lib64/ld-linux-x86-64.so.2",
+        "kind": "dynamic",
+        "mode": 493,
+        "plane": "control",
+        "relative_path": "author/dbes-author-lease",
+        "sha256": "58534f587eb131246ea539b02891a5f2bd0ed8675e675fd48b08ae56959a310a",
+        "size": 65712
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "control",
+        "relative_path": "native/dbes-deploy",
+        "sha256": "ade0e114485c9cd262e25f88d379b7ada727090feacc1034405a31d017124d87",
+        "size": 138161
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "control",
+        "relative_path": "native/dbes-deploy-rc2",
+        "sha256": "6ff43c5f8f6acadfd893057d9fec659d5f760480eb7047178ae6900eec5f7698",
+        "size": 78400
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "control",
+        "relative_path": "native/dbes-recovery",
+        "sha256": "0a20038487fd6031987e0c46bb4ed2b0b3a6a757f596096c41ce09c5daa5b655",
+        "size": 47859
+      },
+      {
+        "direct_needed": [
+          "libsodium.so.23"
+        ],
+        "interpreter": "/lib64/ld-linux-x86-64.so.2",
+        "kind": "dynamic",
+        "mode": 493,
+        "plane": "control",
+        "relative_path": "native/dbes-transition-11",
+        "sha256": "b71da516c697f5630c7485bc28b5433851d38c0272d55cf324d767d4bd6067ed",
+        "size": 102576
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "overlay",
+        "relative_path": "r28l/dbes-control-run",
+        "sha256": "972c55ad6dbcd9984b7f82af5c33958b9e195c247fbe387b8655aa6027b1d749",
+        "size": 25357
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "launch",
+        "relative_path": "launch/dbes-host-overlay-admit",
+        "sha256": "26d457e7ef26b4c8ba85a803f69f1e8e2eeefac4928f72b3870346d91c84cc78",
+        "size": 10216
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-current",
+        "relative_path": "apps/csv-profile",
+        "sha256": "aeae9a2f6247be282e4dd8500d60c8db5fb1d4b693cc0eb01937be1fa6491caf",
+        "size": 2724
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 420,
+        "plane": "managed-current",
+        "relative_path": "authoring/csv-profile-v1",
+        "sha256": "848a161193ceaabf7b61bfaaf09b194e6d58eecfd1d345b2cefead9fb5c7c438",
+        "size": 2724
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-current",
+        "relative_path": "host/dbes-host-gate",
+        "sha256": "ed1d8a0aa4aa89af6446c5bd25b6ea7c9875695ad53e3b583a67845fd844ac45",
+        "size": 5920
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-current",
+        "relative_path": "legacy-rc2/host/dbes-host-gate",
+        "sha256": "9eda0552c4d9ccc3a2cef8678b64984757a81c2f7ff30aa2b33f61e554240a49",
+        "size": 5913
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-current",
+        "relative_path": "legacy-rc2/r24a/app/logcount-v2",
+        "sha256": "a0055bcdf04568e3cbae35969dbb4f4263676e271612c35b08d682c0154a19e8",
+        "size": 877
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-current",
+        "relative_path": "legacy-rc2/r24a/pz-decode",
+        "sha256": "0e7a34b1aa907893e64c85e57e0e1ab1960949c92a2cd18bd4720c670c716e9c",
+        "size": 1526
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-current",
+        "relative_path": "legacy-rc2/r24b/app/byteaudit-v2",
+        "sha256": "9ddd6fb63f88675934efe50c365dc349e6aa0698e2f28947dbb6b23da07f0e22",
+        "size": 715
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-current",
+        "relative_path": "legacy-rc2/r24c/app/notevault-v2",
+        "sha256": "e47883aebea9ac6d1fdd4a5f5a81387b744a328f966a61b780e6651287d1dd66",
+        "size": 1265
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-current",
+        "relative_path": "legacy-rc2/r24d/fixtures/v2.elf",
+        "sha256": "84a8b0828a288890fdced854beee343fa1ec1e91f8318340eac28c4fd175014a",
+        "size": 5261
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-current",
+        "relative_path": "legacy-rc2/r25g/fixtures/streamdigest-v2.elf",
+        "sha256": "230f322a6449e4e71f46ef66c130bafcdffbf5895d37141bba956c33d64eda0a",
+        "size": 8192
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-current",
+        "relative_path": "legacy-rc2/r25g/pz-core",
+        "sha256": "665f9e559db192c1518dd8aa666fa0ef0fae43b5f2cdb1c613bf9fe957462e1e",
+        "size": 27264
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-current",
+        "relative_path": "legacy-rc2/r26a/fixtures/v10.elf",
+        "sha256": "e81e58f2682a3fb7620bd75e9f77754ec9e7e58df7bdf6daa009738a80936b3d",
+        "size": 12288
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-current",
+        "relative_path": "legacy-rc2/r26a/pz-sdk",
+        "sha256": "6cebef8720686b2b95f59788b2ff8864f6a6a4ed3b5bc72c60bdbe36723d02cb",
+        "size": 7037
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-current",
+        "relative_path": "legacy-rc2/r26b/fixtures/relay.elf",
+        "sha256": "91664d5a01ec954242a1d35e5c16a50bc0d73740f18c6f98c87b86cbfaefda65",
+        "size": 4096
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-current",
+        "relative_path": "legacy-rc2/r26c/fixtures/mirror.elf",
+        "sha256": "540f5b1e7ee6b85b7be19477381b1b553723793c31321c72253837b02da222f2",
+        "size": 2551
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-current",
+        "relative_path": "legacy-rc2/r27a/fixtures/v2.elf",
+        "sha256": "890650e075f4fcee14269c42102a40a3810ebed25e9886d43e67a71f0443fe32",
+        "size": 685
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-current",
+        "relative_path": "legacy-rc2/sdk/bin/local-exchange",
+        "sha256": "1b70e23ba20f8d53f5eeeac173689977ae8de7342f8276be6b418596816ba61c",
+        "size": 4131
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-current",
+        "relative_path": "legacy-rc2/sdk/bin/store-check",
+        "sha256": "ba8c08a6c33a4dbcc5d73134afc42dc29b3beb45969c937df01093545aa68e7e",
+        "size": 1834
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-current",
+        "relative_path": "legacy-rc2/sdk/bin/store-commit",
+        "sha256": "a4e6c1da0240b8b3f96510185121e49f11485dec1513d31e1fdc50bd68489da4",
+        "size": 1834
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-current",
+        "relative_path": "legacy-rc2/sdk/bin/store-get",
+        "sha256": "10291948be286fb028a9ac6263199d72957810eef142e60cf6bc74f77954ee56",
+        "size": 1834
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-current",
+        "relative_path": "legacy-rc2/sdk/bin/store-recover",
+        "sha256": "8ad79fb8ff1fcfcadb2632734c9ed2b6113be5ae6e86deb90293e716ec692361",
+        "size": 1834
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-current",
+        "relative_path": "legacy-rc2/sdk/bin/store-snapshot",
+        "sha256": "9a9cd168afb6774511a0e8edb8f73c77b6f53cecceb82fcd1e58281aef1bc55a",
+        "size": 1834
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-current",
+        "relative_path": "sdk/bin/local-exchange",
+        "sha256": "1b70e23ba20f8d53f5eeeac173689977ae8de7342f8276be6b418596816ba61c",
+        "size": 4131
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-current",
+        "relative_path": "sdk/bin/pz-core",
+        "sha256": "665f9e559db192c1518dd8aa666fa0ef0fae43b5f2cdb1c613bf9fe957462e1e",
+        "size": 27264
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-current",
+        "relative_path": "sdk/bin/pz-sdk",
+        "sha256": "6cebef8720686b2b95f59788b2ff8864f6a6a4ed3b5bc72c60bdbe36723d02cb",
+        "size": 7037
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-current",
+        "relative_path": "sdk/bin/store-check",
+        "sha256": "ba8c08a6c33a4dbcc5d73134afc42dc29b3beb45969c937df01093545aa68e7e",
+        "size": 1834
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-current",
+        "relative_path": "sdk/bin/store-commit",
+        "sha256": "a4e6c1da0240b8b3f96510185121e49f11485dec1513d31e1fdc50bd68489da4",
+        "size": 1834
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-current",
+        "relative_path": "sdk/bin/store-get",
+        "sha256": "10291948be286fb028a9ac6263199d72957810eef142e60cf6bc74f77954ee56",
+        "size": 1834
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-current",
+        "relative_path": "sdk/bin/store-recover",
+        "sha256": "8ad79fb8ff1fcfcadb2632734c9ed2b6113be5ae6e86deb90293e716ec692361",
+        "size": 1834
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-current",
+        "relative_path": "sdk/bin/store-snapshot",
+        "sha256": "9a9cd168afb6774511a0e8edb8f73c77b6f53cecceb82fcd1e58281aef1bc55a",
+        "size": 1834
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-current",
+        "relative_path": "sdk/examples/add64",
+        "sha256": "670dde34c9f56f3e36434feb48e5791a72b171d49d5fe067186e890e8ca2fae3",
+        "size": 501
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-current",
+        "relative_path": "sdk/examples/exportquery-v10",
+        "sha256": "e81e58f2682a3fb7620bd75e9f77754ec9e7e58df7bdf6daa009738a80936b3d",
+        "size": 12288
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-current",
+        "relative_path": "sdk/examples/exportquery-v11",
+        "sha256": "cb02f3a4859bf4b271501bbd4d59fcfb4d690ba63207e19505ca97b6d7df45ba",
+        "size": 12288
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-current",
+        "relative_path": "sdk/examples/native-relay",
+        "sha256": "91664d5a01ec954242a1d35e5c16a50bc0d73740f18c6f98c87b86cbfaefda65",
+        "size": 4096
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-current",
+        "relative_path": "sdk/examples/note-mirror",
+        "sha256": "540f5b1e7ee6b85b7be19477381b1b553723793c31321c72253837b02da222f2",
+        "size": 2551
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-current",
+        "relative_path": "sdk/examples/service-probe",
+        "sha256": "9441c2e4b13b3193844d64a455b006aede2c916fb717cecabe42c342000575d8",
+        "size": 4096
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-current",
+        "relative_path": "sdk/examples/signal-panel",
+        "sha256": "a8361e8b0802e4d78e1f14157fe3fadc90fea4429c4b3c291049555adac9479c",
+        "size": 3318
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-current",
+        "relative_path": "sdk/examples/text-fingerprint",
+        "sha256": "9aa9e7cf920207a9b383f333155d5064851dc95b7c7f7f892980c727a37a1483",
+        "size": 2949
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-current",
+        "relative_path": "sdk/examples/text-summary",
+        "sha256": "65107460da5307846139e6e926a9b23b445a152f5c3eb6e23c1f0681a6605475",
+        "size": 1956
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-current",
+        "relative_path": "sdk/examples/textcount",
+        "sha256": "94052d2852bd15ffedc68a797a0477ae984fe84faac5e788b78d0415cff98242",
+        "size": 4096
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-rc2",
+        "relative_path": "host/dbes-host-gate",
+        "sha256": "9eda0552c4d9ccc3a2cef8678b64984757a81c2f7ff30aa2b33f61e554240a49",
+        "size": 5913
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-rc2",
+        "relative_path": "r24a/app/logcount-v2",
+        "sha256": "a0055bcdf04568e3cbae35969dbb4f4263676e271612c35b08d682c0154a19e8",
+        "size": 877
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-rc2",
+        "relative_path": "r24a/pz-decode",
+        "sha256": "0e7a34b1aa907893e64c85e57e0e1ab1960949c92a2cd18bd4720c670c716e9c",
+        "size": 1526
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-rc2",
+        "relative_path": "r24b/app/byteaudit-v2",
+        "sha256": "9ddd6fb63f88675934efe50c365dc349e6aa0698e2f28947dbb6b23da07f0e22",
+        "size": 715
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-rc2",
+        "relative_path": "r24c/app/notevault-v2",
+        "sha256": "e47883aebea9ac6d1fdd4a5f5a81387b744a328f966a61b780e6651287d1dd66",
+        "size": 1265
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-rc2",
+        "relative_path": "r24d/fixtures/v2.elf",
+        "sha256": "84a8b0828a288890fdced854beee343fa1ec1e91f8318340eac28c4fd175014a",
+        "size": 5261
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-rc2",
+        "relative_path": "r25g/fixtures/streamdigest-v2.elf",
+        "sha256": "230f322a6449e4e71f46ef66c130bafcdffbf5895d37141bba956c33d64eda0a",
+        "size": 8192
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-rc2",
+        "relative_path": "r25g/pz-core",
+        "sha256": "665f9e559db192c1518dd8aa666fa0ef0fae43b5f2cdb1c613bf9fe957462e1e",
+        "size": 27264
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-rc2",
+        "relative_path": "r26a/fixtures/v10.elf",
+        "sha256": "e81e58f2682a3fb7620bd75e9f77754ec9e7e58df7bdf6daa009738a80936b3d",
+        "size": 12288
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-rc2",
+        "relative_path": "r26a/pz-sdk",
+        "sha256": "6cebef8720686b2b95f59788b2ff8864f6a6a4ed3b5bc72c60bdbe36723d02cb",
+        "size": 7037
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-rc2",
+        "relative_path": "r26b/fixtures/relay.elf",
+        "sha256": "91664d5a01ec954242a1d35e5c16a50bc0d73740f18c6f98c87b86cbfaefda65",
+        "size": 4096
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-rc2",
+        "relative_path": "r26c/fixtures/mirror.elf",
+        "sha256": "540f5b1e7ee6b85b7be19477381b1b553723793c31321c72253837b02da222f2",
+        "size": 2551
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-rc2",
+        "relative_path": "r27a/fixtures/v2.elf",
+        "sha256": "890650e075f4fcee14269c42102a40a3810ebed25e9886d43e67a71f0443fe32",
+        "size": 685
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-rc2",
+        "relative_path": "sdk/bin/local-exchange",
+        "sha256": "1b70e23ba20f8d53f5eeeac173689977ae8de7342f8276be6b418596816ba61c",
+        "size": 4131
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-rc2",
+        "relative_path": "sdk/bin/store-check",
+        "sha256": "ba8c08a6c33a4dbcc5d73134afc42dc29b3beb45969c937df01093545aa68e7e",
+        "size": 1834
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-rc2",
+        "relative_path": "sdk/bin/store-commit",
+        "sha256": "a4e6c1da0240b8b3f96510185121e49f11485dec1513d31e1fdc50bd68489da4",
+        "size": 1834
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-rc2",
+        "relative_path": "sdk/bin/store-get",
+        "sha256": "10291948be286fb028a9ac6263199d72957810eef142e60cf6bc74f77954ee56",
+        "size": 1834
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-rc2",
+        "relative_path": "sdk/bin/store-recover",
+        "sha256": "8ad79fb8ff1fcfcadb2632734c9ed2b6113be5ae6e86deb90293e716ec692361",
+        "size": 1834
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "managed-rc2",
+        "relative_path": "sdk/bin/store-snapshot",
+        "sha256": "9a9cd168afb6774511a0e8edb8f73c77b6f53cecceb82fcd1e58281aef1bc55a",
+        "size": 1834
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "release",
+        "relative_path": "dbes-control-deploy",
+        "sha256": "5620494b1c7a1e5f747cb6c8eb14eb520ff1dce20a93dcad3038f5bbf0360ea4",
+        "size": 27399
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "release",
+        "relative_path": "dbes-control-recovery",
+        "sha256": "c9125df00092b2c3c1ad911b76d723de5e1636082b197a84c512ba15219eaabc",
+        "size": 9909
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "release",
+        "relative_path": "dbes-host-launch-kit-deploy",
+        "sha256": "5d1922e945d85534bd65ee591f916877fe279159a42b70b06ae8c289dffe17fe",
+        "size": 21548
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "release",
+        "relative_path": "dbes-host-launch-kit-recovery",
+        "sha256": "33969914fb6bff08fb3b948285d71559b72d2f1288fe0129da6c53e9faa4876b",
+        "size": 7909
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "release",
+        "relative_path": "dbes-host-overlay-deploy",
+        "sha256": "140d93f151bb78421b36341aea2ef394a1070aea433c3adfef188933c20a4899",
+        "size": 21479
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "release",
+        "relative_path": "dbes-host-overlay-recovery",
+        "sha256": "16da78c5993fc19096d43c0d50024e0df6af4381976a36086f098670d460af63",
+        "size": 7852
+      },
+      {
+        "direct_needed": [],
+        "interpreter": null,
+        "kind": "static",
+        "mode": 493,
+        "plane": "standalone-bootstrap",
+        "relative_path": "dbes-release-run",
+        "sha256": "823df8c1626a11a2a85cae1c619aeda3adedd805bafafa9f8975eeb0464f1fe5",
+        "size": 13032
+      }
+    ],
+    "static_count": 71,
+    "unique_elf_bytes": 708952,
+    "unique_elf_count": 43
+  },
+  "observed_mappings": {
+    "loader_resolved_disk_bytes": 2596384,
+    "loader_resolved_disk_files": {
+      "ld-linux-x86-64.so.2": 225672,
+      "libc.so.6": 1995216,
+      "libsodium.so.23": 375496
+    },
+    "method": "file-backed virtual address ranges from actual /proc maps, deduplicated file disk bytes; excludes anonymous/memfd mappings; not RSS/PSS or runtime resource maximum",
+    "native_transition": {
+      "reason": "proc maps access denied; no policy bypass",
+      "status": "BLOCKED"
+    },
+    "optional_mcp_process": {
+      "mapped_file_names": [
+        {
+          "mapped_virtual_bytes": 368640,
+          "name": "LC_CTYPE",
+          "on_disk_bytes": 367708,
+          "segments": 1
+        },
+        {
+          "mapped_virtual_bytes": 77824,
+          "name": "_asyncio.cpython-312-x86_64-linux-gnu.so",
+          "on_disk_bytes": 113976,
+          "segments": 4
+        },
+        {
+          "mapped_virtual_bytes": 28672,
+          "name": "_bisect.cpython-312-x86_64-linux-gnu.so",
+          "on_disk_bytes": 25528,
+          "segments": 4
+        },
+        {
+          "mapped_virtual_bytes": 53248,
+          "name": "_blake2.cpython-312-x86_64-linux-gnu.so",
+          "on_disk_bytes": 59600,
+          "segments": 4
+        },
+        {
+          "mapped_virtual_bytes": 114688,
+          "name": "_bz2.cpython-312-x86_64-linux-gnu.so",
+          "on_disk_bytes": 134760,
+          "segments": 4
+        },
+        {
+          "mapped_virtual_bytes": 16384,
+          "name": "_contextvars.cpython-312-x86_64-linux-gnu.so",
+          "on_disk_bytes": 8720,
+          "segments": 4
+        },
+        {
+          "mapped_virtual_bytes": 45056,
+          "name": "_csv.cpython-312-x86_64-linux-gnu.so",
+          "on_disk_bytes": 55408,
+          "segments": 4
+        },
+        {
+          "mapped_virtual_bytes": 114688,
+          "name": "_datetime.cpython-312-x86_64-linux-gnu.so",
+          "on_disk_bytes": 181088,
+          "segments": 4
+        },
+        {
+          "mapped_virtual_bytes": 323584,
+          "name": "_decimal.cpython-312-x86_64-linux-gnu.so",
+          "on_disk_bytes": 520176,
+          "segments": 4
+        },
+        {
+          "mapped_virtual_bytes": 5292032,
+          "name": "_hashlib.cpython-312-x86_64-linux-gnu.so",
+          "on_disk_bytes": 8813576,
+          "segments": 4
+        },
+        {
+          "mapped_virtual_bytes": 28672,
+          "name": "_heapq.cpython-312-x86_64-linux-gnu.so",
+          "on_disk_bytes": 26016,
+          "segments": 4
+        },
+        {
+          "mapped_virtual_bytes": 49152,
+          "name": "_json.cpython-312-x86_64-linux-gnu.so",
+          "on_disk_bytes": 61224,
+          "segments": 4
+        },
+        {
+          "mapped_virtual_bytes": 196608,
+          "name": "_lzma.cpython-312-x86_64-linux-gnu.so",
+          "on_disk_bytes": 259824,
+          "segments": 4
+        },
+        {
+          "mapped_virtual_bytes": 28672,
+          "name": "_multiprocessing.cpython-312-x86_64-linux-gnu.so",
+          "on_disk_bytes": 30328,
+          "segments": 4
+        },
+        {
+          "mapped_virtual_bytes": 20480,
+          "name": "_opcode.cpython-312-x86_64-linux-gnu.so",
+          "on_disk_bytes": 11632,
+          "segments": 4
+        },
+        {
+          "mapped_virtual_bytes": 135168,
+          "name": "_pickle.cpython-312-x86_64-linux-gnu.so",
+          "on_disk_bytes": 195416,
+          "segments": 4
+        },
+        {
+          "mapped_virtual_bytes": 32768,
+          "name": "_posixsubprocess.cpython-312-x86_64-linux-gnu.so",
+          "on_disk_bytes": 29576,
+          "segments": 4
+        },
+        {
+          "mapped_virtual_bytes": 4763648,
+          "name": "_pydantic_core.cpython-312-x86_64-linux-gnu.so",
+          "on_disk_bytes": 4752552,
+          "segments": 4
+        },
+        {
+          "mapped_virtual_bytes": 28672,
+          "name": "_queue.cpython-312-x86_64-linux-gnu.so",
+          "on_disk_bytes": 24760,
+          "segments": 4
+        },
+        {
+          "mapped_virtual_bytes": 28672,
+          "name": "_random.cpython-312-x86_64-linux-gnu.so",
+          "on_disk_bytes": 23280,
+          "segments": 4
+        },
+        {
+          "mapped_virtual_bytes": 61440,
+          "name": "_sha2.cpython-312-x86_64-linux-gnu.so",
+          "on_disk_bytes": 67664,
+          "segments": 4
+        },
+        {
+          "mapped_virtual_bytes": 106496,
+          "name": "_socket.cpython-312-x86_64-linux-gnu.so",
+          "on_disk_bytes": 181112,
+          "segments": 4
+        },
+        {
+          "mapped_virtual_bytes": 6373376,
+          "name": "_ssl.cpython-312-x86_64-linux-gnu.so",
+          "on_disk_bytes": 10829528,
+          "segments": 4
+        },
+        {
+          "mapped_virtual_bytes": 61440,
+          "name": "_struct.cpython-312-x86_64-linux-gnu.so",
+          "on_disk_bytes": 82496,
+          "segments": 4
+        },
+        {
+          "mapped_virtual_bytes": 20480,
+          "name": "_uuid.cpython-312-x86_64-linux-gnu.so",
+          "on_disk_bytes": 17848,
+          "segments": 4
+        },
+        {
+          "mapped_virtual_bytes": 45056,
+          "name": "_zoneinfo.cpython-312-x86_64-linux-gnu.so",
+          "on_disk_bytes": 53776,
+          "segments": 4
+        },
+        {
+          "mapped_virtual_bytes": 69632,
+          "name": "array.cpython-312-x86_64-linux-gnu.so",
+          "on_disk_bytes": 95656,
+          "segments": 4
+        },
+        {
+          "mapped_virtual_bytes": 962560,
+          "name": "backend_c.cpython-312-x86_64-linux-gnu.so",
+          "on_disk_bytes": 11552544,
+          "segments": 6
+        },
+        {
+          "mapped_virtual_bytes": 53248,
+          "name": "binascii.cpython-312-x86_64-linux-gnu.so",
+          "on_disk_bytes": 59352,
+          "segments": 4
+        },
+        {
+          "mapped_virtual_bytes": 28672,
+          "name": "fcntl.cpython-312-x86_64-linux-gnu.so",
+          "on_disk_bytes": 32024,
+          "segments": 4
+        },
+        {
+          "mapped_virtual_bytes": 28672,
+          "name": "gconv-modules.cache",
+          "on_disk_bytes": 27028,
+          "segments": 1
+        },
+        {
+          "mapped_virtual_bytes": 225280,
+          "name": "ld-linux-x86-64.so.2",
+          "on_disk_bytes": 225672,
+          "segments": 5
+        },
+        {
+          "mapped_virtual_bytes": 1994752,
+          "name": "libc.so.6",
+          "on_disk_bytes": 1995216,
+          "segments": 5
+        },
+        {
+          "mapped_virtual_bytes": 20480,
+          "name": "libdl.so.2",
+          "on_disk_bytes": 14408,
+          "segments": 5
+        },
+        {
+          "mapped_virtual_bytes": 184320,
+          "name": "libgcc_s.so.1",
+          "on_disk_bytes": 182856,
+          "segments": 5
+        },
+        {
+          "mapped_virtual_bytes": 983040,
+          "name": "libm.so.6",
+          "on_disk_bytes": 977112,
+          "segments": 5
+        },
+        {
+          "mapped_virtual_bytes": 20480,
+          "name": "libpthread.so.0",
+          "on_disk_bytes": 14408,
+          "segments": 5
+        },
+        {
+          "mapped_virtual_bytes": 20480,
+          "name": "librt.so.1",
+          "on_disk_bytes": 14552,
+          "segments": 5
+        },
+        {
+          "mapped_virtual_bytes": 20480,
+          "name": "libutil.so.1",
+          "on_disk_bytes": 14408,
+          "segments": 5
+        },
+        {
+          "mapped_virtual_bytes": 77824,
+          "name": "math.cpython-312-x86_64-linux-gnu.so",
+          "on_disk_bytes": 125368,
+          "segments": 4
+        },
+        {
+          "mapped_virtual_bytes": 12369920,
+          "name": "python3.12",
+          "on_disk_bytes": 13363368,
+          "segments": 6
+        },
+        {
+          "mapped_virtual_bytes": 708608,
+          "name": "rpds.cpython-312-x86_64-linux-gnu.so",
+          "on_disk_bytes": 966896,
+          "segments": 4
+        },
+        {
+          "mapped_virtual_bytes": 40960,
+          "name": "select.cpython-312-x86_64-linux-gnu.so",
+          "on_disk_bytes": 49080,
+          "segments": 4
+        },
+        {
+          "mapped_virtual_bytes": 1138688,
+          "name": "unicodedata.cpython-312-x86_64-linux-gnu.so",
+          "on_disk_bytes": 1152160,
+          "segments": 4
+        },
+        {
+          "mapped_virtual_bytes": 126976,
+          "name": "zlib.cpython-312-x86_64-linux-gnu.so",
+          "on_disk_bytes": 161512,
+          "segments": 4
+        }
+      ],
+      "mapped_file_virtual_bytes": 37490688,
+      "status": "PASS",
+      "unique_mapped_file_bytes_on_disk": 57951192
+    }
+  },
+  "optional_mcp": {
+    "attestation": "Installed RECORD consistency only; no independent wheel hashes, vulnerability or legal attestation.",
+    "edge_count": 47,
+    "edges": [
+      {
+        "from": "anyio",
+        "specifier": ">=2.8",
+        "to": "idna"
+      },
+      {
+        "from": "anyio",
+        "specifier": ">=4.5",
+        "to": "typing-extensions"
+      },
+      {
+        "from": "cffi",
+        "specifier": "",
+        "to": "pycparser"
+      },
+      {
+        "from": "cryptography",
+        "specifier": ">=2.0.0",
+        "to": "cffi"
+      },
+      {
+        "from": "httpcore",
+        "specifier": "",
+        "to": "certifi"
+      },
+      {
+        "from": "httpcore",
+        "specifier": ">=0.16",
+        "to": "h11"
+      },
+      {
+        "from": "httpx",
+        "specifier": "",
+        "to": "anyio"
+      },
+      {
+        "from": "httpx",
+        "specifier": "",
+        "to": "certifi"
+      },
+      {
+        "from": "httpx",
+        "specifier": "==1.*",
+        "to": "httpcore"
+      },
+      {
+        "from": "httpx",
+        "specifier": "",
+        "to": "idna"
+      },
+      {
+        "from": "jsonschema",
+        "specifier": ">=22.2.0",
+        "to": "attrs"
+      },
+      {
+        "from": "jsonschema",
+        "specifier": ">=2023.03.6",
+        "to": "jsonschema-specifications"
+      },
+      {
+        "from": "jsonschema",
+        "specifier": ">=0.28.4",
+        "to": "referencing"
+      },
+      {
+        "from": "jsonschema",
+        "specifier": ">=0.25.0",
+        "to": "rpds-py"
+      },
+      {
+        "from": "jsonschema-specifications",
+        "specifier": ">=0.31.0",
+        "to": "referencing"
+      },
+      {
+        "from": "mcp",
+        "specifier": ">=4.5",
+        "to": "anyio"
+      },
+      {
+        "from": "mcp",
+        "specifier": "<1.0.0,>=0.27.1",
+        "to": "httpx"
+      },
+      {
+        "from": "mcp",
+        "specifier": ">=0.4",
+        "to": "httpx-sse"
+      },
+      {
+        "from": "mcp",
+        "specifier": ">=4.20.0",
+        "to": "jsonschema"
+      },
+      {
+        "from": "mcp",
+        "specifier": "<3.0.0,>=2.11.0",
+        "to": "pydantic"
+      },
+      {
+        "from": "mcp",
+        "specifier": ">=2.5.2",
+        "to": "pydantic-settings"
+      },
+      {
+        "from": "mcp",
+        "specifier": ">=2.10.1",
+        "to": "pyjwt"
+      },
+      {
+        "from": "mcp",
+        "specifier": ">=0.0.9",
+        "to": "python-multipart"
+      },
+      {
+        "from": "mcp",
+        "specifier": ">=1.6.1",
+        "to": "sse-starlette"
+      },
+      {
+        "from": "mcp",
+        "specifier": ">=0.27",
+        "to": "starlette"
+      },
+      {
+        "from": "mcp",
+        "specifier": ">=4.9.0",
+        "to": "typing-extensions"
+      },
+      {
+        "from": "mcp",
+        "specifier": ">=0.4.1",
+        "to": "typing-inspection"
+      },
+      {
+        "from": "mcp",
+        "specifier": ">=0.31.1",
+        "to": "uvicorn"
+      },
+      {
+        "from": "pydantic",
+        "specifier": ">=0.6.0",
+        "to": "annotated-types"
+      },
+      {
+        "from": "pydantic",
+        "specifier": "==2.46.4",
+        "to": "pydantic-core"
+      },
+      {
+        "from": "pydantic",
+        "specifier": ">=4.14.1",
+        "to": "typing-extensions"
+      },
+      {
+        "from": "pydantic",
+        "specifier": ">=0.4.2",
+        "to": "typing-inspection"
+      },
+      {
+        "from": "pydantic-core",
+        "specifier": ">=4.14.1",
+        "to": "typing-extensions"
+      },
+      {
+        "from": "pydantic-settings",
+        "specifier": ">=2.7.0",
+        "to": "pydantic"
+      },
+      {
+        "from": "pydantic-settings",
+        "specifier": ">=0.21.0",
+        "to": "python-dotenv"
+      },
+      {
+        "from": "pydantic-settings",
+        "specifier": ">=0.4.0",
+        "to": "typing-inspection"
+      },
+      {
+        "from": "pyjwt",
+        "specifier": ">=3.4.0",
+        "to": "cryptography"
+      },
+      {
+        "from": "referencing",
+        "specifier": ">=22.2.0",
+        "to": "attrs"
+      },
+      {
+        "from": "referencing",
+        "specifier": ">=0.7.0",
+        "to": "rpds-py"
+      },
+      {
+        "from": "referencing",
+        "specifier": ">=4.4.0",
+        "to": "typing-extensions"
+      },
+      {
+        "from": "sse-starlette",
+        "specifier": ">=4.7.0",
+        "to": "anyio"
+      },
+      {
+        "from": "sse-starlette",
+        "specifier": ">=0.49.1",
+        "to": "starlette"
+      },
+      {
+        "from": "starlette",
+        "specifier": "<5,>=3.6.2",
+        "to": "anyio"
+      },
+      {
+        "from": "starlette",
+        "specifier": ">=4.10.0",
+        "to": "typing-extensions"
+      },
+      {
+        "from": "typing-inspection",
+        "specifier": ">=4.15.0",
+        "to": "typing-extensions"
+      },
+      {
+        "from": "uvicorn",
+        "specifier": ">=7.0",
+        "to": "click"
+      },
+      {
+        "from": "uvicorn",
+        "specifier": ">=0.8",
+        "to": "h11"
+      }
+    ],
+    "hashed_record_entries": 957,
+    "issues": [
+      {
+        "issue": "RECORD digest or size mismatch",
+        "member": "certifi/cacert.pem",
+        "package": "certifi"
+      }
+    ],
+    "package_count": 29,
+    "packages": [
+      {
+        "extras": [],
+        "hashed": 7,
+        "license_expression": "MIT",
+        "license_file_refs": [
+          "annotated_types-0.8.0.dist-info/licenses/LICENSE"
+        ],
+        "missing_hashed": 0,
+        "name": "annotated-types",
+        "present_file_bytes": 67568,
+        "record_entries": 10,
+        "unhashed": 3,
+        "verified": 7,
+        "version": "0.8.0"
+      },
+      {
+        "extras": [],
+        "hashed": 53,
+        "license_expression": "MIT",
+        "license_file_refs": [
+          "anyio-4.14.2.dist-info/licenses/LICENSE"
+        ],
+        "missing_hashed": 0,
+        "name": "anyio",
+        "present_file_bytes": 1218654,
+        "record_entries": 97,
+        "unhashed": 44,
+        "verified": 53,
+        "version": "4.14.2"
+      },
+      {
+        "extras": [],
+        "hashed": 36,
+        "license_expression": "MIT",
+        "license_file_refs": [
+          "attrs-26.1.0.dist-info/licenses/LICENSE"
+        ],
+        "missing_hashed": 0,
+        "name": "attrs",
+        "present_file_bytes": 443170,
+        "record_entries": 56,
+        "unhashed": 20,
+        "verified": 36,
+        "version": "26.1.0"
+      },
+      {
+        "extras": [],
+        "hashed": 13,
+        "license_expression": null,
+        "license_file_refs": [
+          "certifi-2026.10.19.dist-info/licenses/LICENSE"
+        ],
+        "missing_hashed": 0,
+        "name": "certifi",
+        "present_file_bytes": 242149,
+        "record_entries": 19,
+        "unhashed": 6,
+        "verified": 12,
+        "version": "2026.10.19"
+      },
+      {
+        "extras": [],
+        "hashed": 32,
+        "license_expression": "MIT-0",
+        "license_file_refs": [
+          "cffi-2.1.1.dist-info/licenses/LICENSE"
+        ],
+        "missing_hashed": 0,
+        "name": "cffi",
+        "present_file_bytes": 1159761,
+        "record_entries": 53,
+        "unhashed": 21,
+        "verified": 32,
+        "version": "2.1.1"
+      },
+      {
+        "extras": [],
+        "hashed": 23,
+        "license_expression": "BSD-3-Clause",
+        "license_file_refs": [
+          "click-8.4.2.dist-info/licenses/LICENSE.txt"
+        ],
+        "missing_hashed": 0,
+        "name": "click",
+        "present_file_bytes": 915371,
+        "record_entries": 41,
+        "unhashed": 18,
+        "verified": 23,
+        "version": "8.4.2"
+      },
+      {
+        "extras": [],
+        "hashed": 121,
+        "license_expression": "Apache-2.0 OR BSD-3-Clause",
+        "license_file_refs": [
+          "cryptography-50.0.0.dist-info/licenses/LICENSE",
+          "cryptography-50.0.0.dist-info/licenses/LICENSE.APACHE",
+          "cryptography-50.0.0.dist-info/licenses/LICENSE.BSD"
+        ],
+        "missing_hashed": 0,
+        "name": "cryptography",
+        "present_file_bytes": 15500028,
+        "record_entries": 200,
+        "unhashed": 79,
+        "verified": 121,
+        "version": "50.0.0"
+      },
+      {
+        "extras": [],
+        "hashed": 18,
+        "license_expression": null,
+        "license_file_refs": [
+          "h11-0.16.0.dist-info/licenses/LICENSE.txt"
+        ],
+        "missing_hashed": 0,
+        "name": "h11",
+        "present_file_bytes": 186037,
+        "record_entries": 30,
+        "unhashed": 12,
+        "verified": 18,
+        "version": "0.16.0"
+      },
+      {
+        "extras": [],
+        "hashed": 37,
+        "license_expression": "BSD-3-Clause",
+        "license_file_refs": [
+          "httpcore-1.0.9.dist-info/licenses/LICENSE.md"
+        ],
+        "missing_hashed": 0,
+        "name": "httpcore",
+        "present_file_bytes": 627653,
+        "record_entries": 69,
+        "unhashed": 32,
+        "verified": 37,
+        "version": "1.0.9"
+      },
+      {
+        "extras": [],
+        "hashed": 31,
+        "license_expression": null,
+        "license_file_refs": [
+          "httpx-0.28.1.dist-info/licenses/LICENSE.md"
+        ],
+        "missing_hashed": 0,
+        "name": "httpx",
+        "present_file_bytes": 635989,
+        "record_entries": 55,
+        "unhashed": 24,
+        "verified": 31,
+        "version": "0.28.1"
+      },
+      {
+        "extras": [],
+        "hashed": 12,
+        "license_expression": null,
+        "license_file_refs": [
+          "httpx_sse-0.4.3.dist-info/licenses/LICENSE"
+        ],
+        "missing_hashed": 0,
+        "name": "httpx-sse",
+        "present_file_bytes": 34272,
+        "record_entries": 18,
+        "unhashed": 6,
+        "verified": 12,
+        "version": "0.4.3"
+      },
+      {
+        "extras": [],
+        "hashed": 18,
+        "license_expression": "BSD-3-Clause",
+        "license_file_refs": [
+          "idna-3.18.dist-info/licenses/LICENSE.md"
+        ],
+        "missing_hashed": 0,
+        "name": "idna",
+        "present_file_bytes": 491728,
+        "record_entries": 29,
+        "unhashed": 11,
+        "verified": 18,
+        "version": "3.18"
+      },
+      {
+        "extras": [],
+        "hashed": 45,
+        "license_expression": "MIT",
+        "license_file_refs": [
+          "jsonschema-4.26.0.dist-info/licenses/COPYING"
+        ],
+        "missing_hashed": 0,
+        "name": "jsonschema",
+        "present_file_bytes": 951194,
+        "record_entries": 83,
+        "unhashed": 38,
+        "verified": 45,
+        "version": "4.26.0"
+      },
+      {
+        "extras": [],
+        "hashed": 29,
+        "license_expression": "MIT",
+        "license_file_refs": [
+          "jsonschema_specifications-2025.9.1.dist-info/licenses/COPYING"
+        ],
+        "missing_hashed": 0,
+        "name": "jsonschema-specifications",
+        "present_file_bytes": 52078,
+        "record_entries": 34,
+        "unhashed": 5,
+        "verified": 29,
+        "version": "2025.9.1"
+      },
+      {
+        "extras": [],
+        "hashed": 118,
+        "license_expression": null,
+        "license_file_refs": [
+          "mcp-1.29.0.dist-info/licenses/LICENSE"
+        ],
+        "missing_hashed": 0,
+        "name": "mcp",
+        "present_file_bytes": 1752247,
+        "record_entries": 229,
+        "unhashed": 111,
+        "verified": 118,
+        "version": "1.29.0"
+      },
+      {
+        "extras": [],
+        "hashed": 14,
+        "license_expression": "BSD-3-Clause",
+        "license_file_refs": [
+          "pycparser-3.0.dist-info/licenses/LICENSE"
+        ],
+        "missing_hashed": 0,
+        "name": "pycparser",
+        "present_file_bytes": 433390,
+        "record_entries": 22,
+        "unhashed": 8,
+        "verified": 14,
+        "version": "3.0"
+      },
+      {
+        "extras": [],
+        "hashed": 112,
+        "license_expression": "MIT",
+        "license_file_refs": [
+          "pydantic-2.13.4.dist-info/licenses/LICENSE"
+        ],
+        "missing_hashed": 0,
+        "name": "pydantic",
+        "present_file_bytes": 3787608,
+        "record_entries": 218,
+        "unhashed": 106,
+        "verified": 112,
+        "version": "2.13.4"
+      },
+      {
+        "extras": [],
+        "hashed": 11,
+        "license_expression": "MIT",
+        "license_file_refs": [
+          "pydantic_core-2.46.4.dist-info/licenses/LICENSE"
+        ],
+        "missing_hashed": 0,
+        "name": "pydantic-core",
+        "present_file_bytes": 5252789,
+        "record_entries": 14,
+        "unhashed": 3,
+        "verified": 11,
+        "version": "2.46.4"
+      },
+      {
+        "extras": [],
+        "hashed": 28,
+        "license_expression": "MIT",
+        "license_file_refs": [
+          "pydantic_settings-2.15.0.dist-info/licenses/LICENSE"
+        ],
+        "missing_hashed": 0,
+        "name": "pydantic-settings",
+        "present_file_bytes": 534485,
+        "record_entries": 51,
+        "unhashed": 23,
+        "verified": 28,
+        "version": "2.15.0"
+      },
+      {
+        "extras": [
+          "crypto"
+        ],
+        "hashed": 20,
+        "license_expression": "MIT",
+        "license_file_refs": [
+          "pyjwt-2.13.0.dist-info/licenses/AUTHORS.rst",
+          "pyjwt-2.13.0.dist-info/licenses/LICENSE"
+        ],
+        "missing_hashed": 0,
+        "name": "pyjwt",
+        "present_file_bytes": 230785,
+        "record_entries": 33,
+        "unhashed": 13,
+        "verified": 20,
+        "version": "2.13.0"
+      },
+      {
+        "extras": [],
+        "hashed": 17,
+        "license_expression": null,
+        "license_file_refs": [
+          "python_dotenv-1.2.2.dist-info/licenses/LICENSE"
+        ],
+        "missing_hashed": 0,
+        "name": "python-dotenv",
+        "present_file_bytes": 112512,
+        "record_entries": 26,
+        "unhashed": 9,
+        "verified": 17,
+        "version": "1.2.2"
+      },
+      {
+        "extras": [],
+        "hashed": 14,
+        "license_expression": "Apache-2.0",
+        "license_file_refs": [
+          "python_multipart-0.0.32.dist-info/licenses/LICENSE.txt"
+        ],
+        "missing_hashed": 0,
+        "name": "python-multipart",
+        "present_file_bytes": 187345,
+        "record_entries": 23,
+        "unhashed": 9,
+        "verified": 14,
+        "version": "0.0.32"
+      },
+      {
+        "extras": [],
+        "hashed": 20,
+        "license_expression": "MIT",
+        "license_file_refs": [
+          "referencing-0.37.0.dist-info/licenses/COPYING"
+        ],
+        "missing_hashed": 0,
+        "name": "referencing",
+        "present_file_bytes": 266150,
+        "record_entries": 34,
+        "unhashed": 14,
+        "verified": 20,
+        "version": "0.37.0"
+      },
+      {
+        "extras": [],
+        "hashed": 10,
+        "license_expression": "MIT",
+        "license_file_refs": [
+          "rpds_py-2026.6.3.dist-info/licenses/LICENSE"
+        ],
+        "missing_hashed": 0,
+        "name": "rpds-py",
+        "present_file_bytes": 996886,
+        "record_entries": 12,
+        "unhashed": 2,
+        "verified": 10,
+        "version": "2026.6.3"
+      },
+      {
+        "extras": [],
+        "hashed": 12,
+        "license_expression": "BSD-3-Clause",
+        "license_file_refs": [
+          "sse_starlette-3.4.8.dist-info/licenses/AUTHORS",
+          "sse_starlette-3.4.8.dist-info/licenses/LICENSE"
+        ],
+        "missing_hashed": 0,
+        "name": "sse-starlette",
+        "present_file_bytes": 72598,
+        "record_entries": 17,
+        "unhashed": 5,
+        "verified": 12,
+        "version": "3.4.8"
+      },
+      {
+        "extras": [],
+        "hashed": 41,
+        "license_expression": "BSD-3-Clause",
+        "license_file_refs": [
+          "starlette-1.6.0.dist-info/licenses/LICENSE.md"
+        ],
+        "missing_hashed": 0,
+        "name": "starlette",
+        "present_file_bytes": 623602,
+        "record_entries": 77,
+        "unhashed": 36,
+        "verified": 41,
+        "version": "1.6.0"
+      },
+      {
+        "extras": [],
+        "hashed": 5,
+        "license_expression": "PSF-2.0",
+        "license_file_refs": [
+          "typing_extensions-4.16.0.dist-info/licenses/LICENSE"
+        ],
+        "missing_hashed": 0,
+        "name": "typing-extensions",
+        "present_file_bytes": 349535,
+        "record_entries": 7,
+        "unhashed": 2,
+        "verified": 5,
+        "version": "4.16.0"
+      },
+      {
+        "extras": [],
+        "hashed": 10,
+        "license_expression": "MIT",
+        "license_file_refs": [
+          "typing_inspection-0.4.3.dist-info/licenses/LICENSE"
+        ],
+        "missing_hashed": 0,
+        "name": "typing-inspection",
+        "present_file_bytes": 89723,
+        "record_entries": 14,
+        "unhashed": 4,
+        "verified": 10,
+        "version": "0.4.3"
+      },
+      {
+        "extras": [],
+        "hashed": 50,
+        "license_expression": "BSD-3-Clause",
+        "license_file_refs": [
+          "uvicorn-0.52.1.dist-info/licenses/LICENSE.md"
+        ],
+        "missing_hashed": 0,
+        "name": "uvicorn",
+        "present_file_bytes": 616380,
+        "record_entries": 93,
+        "unhashed": 43,
+        "verified": 50,
+        "version": "0.52.1"
+      }
+    ],
+    "present_file_bytes_sum": 37831687,
+    "root": "mcp",
+    "unique_present_file_bytes": 37831687,
+    "verified_record_entries": 956
+  },
+  "python": "3.12.16",
+  "schema": "PZDBES-DEPENDENCY-AUDIT-1"
+}

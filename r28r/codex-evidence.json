@@ -1,0 +1,72 @@
+{
+  "client": "codex-cli 0.172.0-alpha.2",
+  "credential_scope": "fresh private CODEX_HOME; no model turns",
+  "thread_acceptance": "BLOCKED",
+  "blocker": "Read-only Codex thread creation blocked by bubblewrap/namespace permissions; no sandbox fallback.",
+  "results": [
+    {
+      "case": "isolated Codex CLI MCP registration",
+      "status": "PASS"
+    },
+    {
+      "case": "actual Codex app-server initialize",
+      "status": "PASS"
+    },
+    {
+      "case": "actual Codex discovers single server",
+      "status": "PASS"
+    },
+    {
+      "case": "actual Codex discovers ten tools",
+      "status": "PASS"
+    },
+    {
+      "case": "Codex schema pz_author_build",
+      "status": "PASS"
+    },
+    {
+      "case": "Codex schema pz_author_contract",
+      "status": "PASS"
+    },
+    {
+      "case": "Codex schema pz_author_repair",
+      "status": "PASS"
+    },
+    {
+      "case": "Codex schema pz_author_save",
+      "status": "PASS"
+    },
+    {
+      "case": "Codex schema pz_author_v2_build",
+      "status": "PASS"
+    },
+    {
+      "case": "Codex schema pz_author_v2_contract",
+      "status": "PASS"
+    },
+    {
+      "case": "Codex schema pz_author_v2_repair",
+      "status": "PASS"
+    },
+    {
+      "case": "Codex schema pz_author_v2_save",
+      "status": "PASS"
+    },
+    {
+      "case": "Codex schema pz_author_v2_validate",
+      "status": "PASS"
+    },
+    {
+      "case": "Codex schema pz_author_validate",
+      "status": "PASS"
+    },
+    {
+      "case": "Codex discovery creates no candidate",
+      "status": "PASS"
+    },
+    {
+      "case": "isolated Codex config removal",
+      "status": "PASS"
+    }
+  ]
+}

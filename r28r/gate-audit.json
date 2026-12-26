@@ -1,0 +1,154 @@
+{
+  "baseline_commit": "dbbeeeb678d1e51e3b24104ae98dd7b5294fdd5c",
+  "counts": {
+    "codex": 16,
+    "node": 63,
+    "receipt_contract": 17
+  },
+  "dbes_production": "NOT_ACCEPTED",
+  "gates": [
+    {
+      "evidence": "R18..R22 evidence; R18 typing CPU 3.999% not 1%",
+      "gate": "search-characterization",
+      "phase": 1,
+      "remaining": "Physical repeated latency/CPU and final optimization/comparisons",
+      "status": "LAB_PARTIAL"
+    },
+    {
+      "evidence": "R25-G 7/7 bounded Core gates",
+      "gate": "core-functional",
+      "phase": 2,
+      "remaining": "Not universal generation or production security",
+      "status": "LAB_VERIFIED"
+    },
+    {
+      "evidence": "R26-G 7/7 bounded SDK gates",
+      "gate": "sdk-functional",
+      "phase": 2,
+      "remaining": "Versioned Linux x86-64 subset only",
+      "status": "LAB_VERIFIED"
+    },
+    {
+      "evidence": "R24-A..E and R25-G/R26-F/G independent CLI/GUI/storage/network and maintenance",
+      "gate": "independent-apps",
+      "phase": 3,
+      "remaining": "Physical/accessibility, final fair baseline comparisons",
+      "status": "LAB_VERIFIED"
+    },
+    {
+      "evidence": "R27-B, R28-I..Q signed active authoring, explicit repair and exclusive save",
+      "gate": "native-authoring",
+      "phase": 4,
+      "remaining": "No arbitrary candidate execution or universal unsupported hosts",
+      "status": "LAB_VERIFIED"
+    },
+    {
+      "evidence": "63 current native-installed Node cases",
+      "gate": "current-node-wire",
+      "phase": 4,
+      "remaining": "Local protocol not a model",
+      "status": "LAB_VERIFIED"
+    },
+    {
+      "evidence": "Actual installed Codex discovery, 10 tools and schemas",
+      "gate": "codex-discovery",
+      "phase": 4,
+      "remaining": "Thread and provider separately",
+      "status": "LAB_VERIFIED"
+    },
+    {
+      "evidence": "16 actual client cases; thread BLOCKED",
+      "gate": "codex-thread",
+      "phase": 4,
+      "remaining": "Actual supported read-only thread calls if blocked; no sandbox bypass",
+      "status": "BLOCKED"
+    },
+    {
+      "evidence": "Synthetic challenge receipt only; exact native replay and isolated known-byte execution",
+      "gate": "hosted-model",
+      "phase": 4,
+      "remaining": "Actual provider-generated artifact and independently reviewable provenance/telemetry",
+      "status": "OPEN"
+    },
+    {
+      "evidence": "R28-Q 16-member set, 26 selectors, signed active lab lifecycle, exact recovery",
+      "gate": "flat-delivery",
+      "phase": 5,
+      "remaining": "Production trust and external environments",
+      "status": "LAB_VERIFIED"
+    },
+    {
+      "evidence": "R28-H..Q sealed bytes, descriptors, locks, fail-closed and recovery",
+      "gate": "runtime-security",
+      "phase": 5,
+      "remaining": "Hostile same UID/namespace, external threat/production review",
+      "status": "LAB_VERIFIED"
+    },
+    {
+      "evidence": "956/957 verified installed RECORD; 1 issues",
+      "gate": "dependency-record",
+      "phase": 5,
+      "remaining": "Independent wheel hashes, resolve discrepancy without modifying managed environment",
+      "status": "BLOCKED"
+    },
+    {
+      "evidence": "Actual installed ELF/closure, loader-resolved disk and available process maps",
+      "gate": "dependency-footprint",
+      "phase": 5,
+      "remaining": "No RSS/PSS/peak guarantee; blocked maps not zero",
+      "status": "LAB_PARTIAL"
+    },
+    {
+      "evidence": "License-file references only",
+      "gate": "legal-vulnerability",
+      "phase": 5,
+      "remaining": "Independent SBOM/legal/security attestations",
+      "status": "OPEN"
+    },
+    {
+      "evidence": "Public laboratory root/release records; digest-pinned detached bootstraps",
+      "gate": "production-signing",
+      "phase": 5,
+      "remaining": "Trusted production provisioning, private key custody, revocation, external monotonic freshness",
+      "status": "OPEN"
+    },
+    {
+      "evidence": "Physical preflight/owner receipt BLOCKED",
+      "gate": "physical-desktop",
+      "phase": 5,
+      "remaining": "Actual target machine and independent review; no auto hardware claim",
+      "status": "BLOCKED"
+    },
+    {
+      "evidence": "R24-D fixed GUI; keyboard-only/AT-SPI and WM_DELETE_WINDOW absent",
+      "gate": "accessibility",
+      "phase": 5,
+      "remaining": "Native keyboard and focus, WM close, independently tested accessibility and real compositor",
+      "status": "OPEN"
+    },
+    {
+      "evidence": "Lab fsync/rename/SIGKILL and recovery only",
+      "gate": "physical-durability",
+      "phase": 5,
+      "remaining": "Actual power-loss with disposable image/device and independent evidence",
+      "status": "OPEN"
+    },
+    {
+      "evidence": "Native-only historical metrics; no final matched C benchmark",
+      "gate": "final-fair-comparison",
+      "phase": 5,
+      "remaining": "Functional release first, matched reuse/model telemetry/resource measurements",
+      "status": "DEFERRED"
+    },
+    {
+      "evidence": "Original OS direction retained; DBES production gates open",
+      "gate": "original-os",
+      "phase": 6,
+      "remaining": "Start VM-only binary-authored OS program after phase 5",
+      "status": "NOT_STARTED"
+    }
+  ],
+  "project_complete": false,
+  "schema": "PZDBES-RELEASE-ACCEPTANCE-AUDIT-1",
+  "trust": "Local evidence ledger, not external attestation"
+}

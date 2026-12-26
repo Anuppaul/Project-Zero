@@ -1,0 +1,7 @@
+# R28-R acceptance audit (frozen baseline R28-Q)
+Hypothesis: independent protocol clients and a real installed Codex client can consume the unchanged unified native delivery, while separate audited dependency and external-gate evidence prevent overstating acceptance.
+1. Reconcile master GOAL gates against published evidence; distinguish bounded functional tests from release/OS acceptance.
+2. Reproduce native clean R28-Q installation and signed public-lab activation. Independent Node wire conformance against actual installed R28-O launcher, fixed catalogs/ABI, both author interfaces, receipts, large bounded payload, repair/save and contention; real isolated Codex registration/discovery and strict thread test, preserving blockers.
+3. Inspect exact installed ELF inventory, optional host dependency closure/RECORD integrity, dynamic native loader dependency and actual process mapped-file footprint without exposing private paths. No wheel/security/legal attestation claim.
+4. Provide independently runnable physical Ubuntu GUI observation and challenge-bound hosted-model artifact workflow receipts; report physical/hosted open if prerequisites/provenance unavailable. No arbitrary candidate execution, no sandbox/credential bypass.
+5. Replay R28-Q and freeze evidence; no new native executable instructions for this audit. Next milestone address identified feasible functional accessibility gap in a distinct native GUI revision, before production.
