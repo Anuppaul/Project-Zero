@@ -170,9 +170,13 @@ Inventory Tally v2 (5,261 B static ELF, raw X11) reuses exact R26-B read_some/wr
 
 [R28-N detached reproducible host-overlay distribution](research/R28-N.md) is digest-pinned public lab verified: 28,645-byte canonical archive, 13 files/4 directories, exact R28-M host scripts and unchanged R28-L dispatcher, new literal native deploy (21,479 B) and recovery (7,852 B) with separate PZHOIR01 domain, strict compatibility/bootstrap metadata. 225 new package/native/integration groups, 140 installed R28-M and 218 R28-L prior groups replayed exactly. Separate trusted bootstrap, not production signature; optional host source/interpreter remains trusted after inspection. Next R28-O verified host-overlay execution admission and exact source handoff.
 
-## R28-O · Verified host-overlay execution admission — pending
+## R28-O · Verified host-overlay execution admission — lab verified
 
-Qualify separately trusted host-overlay launch and exact host source handoff; preserve frozen package bytes, native dispatcher and R28-M authoring operation semantics.
+[R28-O native verified host-overlay source admission](research/R28-O.md) is public lab verified: 10,216-byte static literal admitter, full 13-file/4-directory verification, 30,144-byte sealed exact source snapshot, separately trusted optional launcher independently checks immutable received source bytes, overlay lifetime leases, descriptor-rooted dispatcher and disjoint overlay authority guard. 203 new groups, full 583-group R28-N prior regression replayed; original archive, host source and native dispatcher unchanged. Optional trusted interpreter/dependencies and procfs anchor remain. Next R28-P reproducible detached verified host-launch kit and trust/compatibility metadata.
+
+## R28-P · Detached verified host-launch kit — pending
+
+Build reproducible separately trusted native-admitter and optional host-launch distribution with independent exact compatibility and bootstrap metadata. Preserve frozen package and native gates.
 
 ## R28-A · DBES production distribution integration — lab verified
 

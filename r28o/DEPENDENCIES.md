@@ -1,0 +1,6 @@
+# Dependencies · R28-O
+
+- Native admitter: Linux x86-64 syscall ABI, close_range, private directory descriptors, nonblocking flock, fstatat/getdents64/pread, memfd NONEXEC_SEAL and six seals. Static one RX load/NX stack, no interpreter, libc or procfs. Exact 965-byte canonical SDK SHA-256 reused; frozen archive catalog and literal R28-L patterns.
+- Trusted optional host launcher: Python 3 standard library, -I -B and -S supported for CLI; procfs /proc/self/fd for anchored dispatcher path in optional host only. Native interpreter itself remains trusted; MCP uses optional mcp==1.29.0 as previously. Python compilation is only interpreter loading of exact frozen optional adapter source, not native candidate generation. No installed Python source file imports during launcher execution.
+- Frozen R28-N host overlay, R28-L dispatcher, R28-K exact control/payloads, R28-H/R28-J signed lifecycle and authoring dependencies unchanged. Native transition still trusts OS loader/libsodium/libc.
+- External verification: Python, cryptography public lab oracle, MCP client, Linux namespace/chroot/seccomp. Real MCP emits existing Pydantic incomplete lifespan annotation warning, tests pass. No dependency legal/security attestation, production interpreter identity pin or hosted certification.
