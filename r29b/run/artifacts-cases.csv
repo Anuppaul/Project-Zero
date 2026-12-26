@@ -1,0 +1,34 @@
+case,result
+deterministic native keyring manager rebuild,PASS
+deterministic probe-layout-created,PASS
+deterministic probe-layout-written,PASS
+deterministic probe-layout-file-synced,PASS
+deterministic probe-layout-before-rename,PASS
+deterministic probe-layout-after-rename,PASS
+deterministic probe-layout-after-sync,PASS
+deterministic probe-layout-keyring-created,PASS
+deterministic probe-layout-keyring-written,PASS
+deterministic probe-layout-keyring-file-synced,PASS
+deterministic probe-layout-keyring-before-rename,PASS
+deterministic probe-layout-keyring-after-rename,PASS
+deterministic probe-layout-keyring-after-sync,PASS
+deterministic probe-layout-fail-file-sync,PASS
+deterministic probe-layout-fail-parent-sync,PASS
+deterministic probe-layout-fail-keyring-file-sync,PASS
+deterministic probe-layout-fail-keyring-parent-sync,PASS
+exact manager size and sha256,PASS
+hex file matches binary,PASS
+executable mode,PASS
+ELF64 x86-64 executable header,PASS
+exact ELF program header layout,PASS
+RX/RW loads and no W+X,PASS
+GNU_STACK RW non-executable,PASS
+GNU_RELRO covers dynamic section,PASS
+fixed ELF interpreter,PASS
+exact direct NEEDED libsodium only,PASS
+loader resolves libsodium and glibc only,PASS
+pinned root public key embedded and private seeds absent,PASS
+independent Ed25519 root oracle accepts valid keyring,PASS
+independent root oracle rejects mutations and wrong root,PASS
+independent release-key oracle accepts active signed state,PASS
+independent release oracle rejects wrong/revoked/unknown key,PASS

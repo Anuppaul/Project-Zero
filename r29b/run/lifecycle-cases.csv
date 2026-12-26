@@ -1,0 +1,28 @@
+case,result
+stage/publish/inspect project-zero-dbes-1.0.0-rc.1-lab-linux-x86_64,PASS
+stage/publish/inspect project-zero-dbes-1.0.0-rc.2-lab-linux-x86_64,PASS
+native published RC2 exact tree,PASS
+fresh state and keyring absent,PASS
+activate-refused-before-bootstrap,PASS
+root-signed trusted keyring bootstrap,PASS
+empty state after bootstrap,PASS
+actual RC1 signed activation,PASS
+signed state status,PASS
+RC1 to RC2 signed upgrade,PASS
+RC2 active Core version,PASS
+RC2 active Core build,PASS
+RC2 active Core catalog,PASS
+RC2 active Core inspect,PASS
+RC2 to RC1 signed rollback,PASS
+rotation adds active release key B,PASS
+transition signed by rotated key B,PASS
+revocation of A preserves state signed by B,PASS
+revoked A cannot authorize transitions,PASS
+RC2 to RC1 signed rollback by B after revocation,PASS
+rotation adds active release key C,PASS
+deactivation signed by rotated key C,PASS
+direct RC2 activation signed by C,PASS
+RC2 deactivation signed by C,PASS
+revocation of B preserves state signed by C,PASS
+all-revoked keyring fails state authority closed,PASS
+RC2 release remains exact,PASS
