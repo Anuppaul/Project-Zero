@@ -14,7 +14,7 @@ The SDK is not a competing product, a conventional compiler, a programming langu
 
 ## SDK development contract
 
-**SDK functional priority:** [SDK acceptance plan](research/SDK-PLAN.md). R28-E recovery and R29-D release authority remain recorded as verified lab checkpoints. [R26-D Unicode text primitive](research/R26-D.md) and [R26-E reusable GUI primitives](research/R26-E.md) are lab verified. R26-E adds three native components (144 B), Signal Panel (3,318 B), 518 ABI/protocol and nine authenticated live Xorg case groups per run, deterministic replay with unchanged Core/SDK and twelve preserved catalog entries. Next R26-F reusable application resource/lifecycle; physical, hosted and production gates remain open; final C comparisons deferred.
+**SDK functional priority:** [SDK acceptance plan](research/SDK-PLAN.md). R28-E recovery and R29-D release authority remain recorded as verified lab checkpoints. [R26-D Unicode text](research/R26-D.md), [R26-E GUI primitives](research/R26-E.md) and [R26-F application resource/lifecycle](research/R26-F.md) are lab verified. R26-F adds five native components (512 B) and independent Text Summary (1,956 B), 770 case groups per final run, including actual kernel mapping/FD lifetime, failure cleanup and interruption; exact parent catalog entries, selector and Core are preserved. Next R26-G integrated SDK kit and regression acceptance; physical, hosted and production gates remain open; final C comparisons deferred.
 
 The intended SDK supplies:
 

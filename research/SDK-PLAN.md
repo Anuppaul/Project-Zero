@@ -14,7 +14,7 @@ until functional DBES acceptance.
 | R26-C | Independent storage/local-network integration | Lab verified |
 | R26-D | Reusable strict UTF-8 scalar counting | Lab verified |
 | R26-E | Reusable geometry, drawing and widget state primitives; independent GUI consumer | Lab verified |
-| R26-F | Reusable application resource and lifecycle interfaces; independent multi-component application | Pending |
+| R26-F | Reusable application resource and lifecycle interfaces; independent multi-component application | Lab verified |
 | R26-G | Versioned integrated SDK kit, clean build and regression acceptance with independent applications | Pending |
 
 These gates are bounded lab deliverables, not a universal SDK completeness claim.

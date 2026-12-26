@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added [R26-F application resource and lifecycle SDK](research/R26-F.md): IDs 110–114 (512 B total), native Text Summary (1,956 B), 770 actual ABI and application test groups per final run, including kernel syscall denial, partial acquisition, cleanup failure, interruption and restart. Frozen Core/selector and 15 prior entries preserved. Next R26-G.
+
 - Added [R26-E reusable native GUI primitives](research/R26-E.md): IDs 107–109 (144 B combined), 3,318-byte Signal Panel, 518 ABI/protocol and nine authenticated live Xorg case groups per run, byte-exact deterministic rebuild and preserved prior catalog/selector/Core. Next R26-F.
 
 - Added [R26-D Unicode text primitive](research/R26-D.md): 331-byte native strict UTF-8 scalar counter, 4,096-byte native fixture, 2,782 case groups in each deterministic run; unchanged Core/SDK selector and prior catalog entries. [SDK acceptance plan](research/SDK-PLAN.md) prioritizes remaining functional SDK work.

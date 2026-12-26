@@ -46,7 +46,13 @@ Native NoteMirror (2,551 B ELF) uses R26-B read/write/pread through the unchange
 
 [Report](research/R26-E.md) · [Reproduce](r26e/)
 
-Three native geometry, X11 rectangle drawing and state components (144 B total) and a 3,318-byte native Signal Panel independently built via the unchanged SDK selector. 518 ABI/protocol groups and nine actual authenticated Xorg pixel/click groups per run; prior twelve entries preserved. Next R26-F application resource/lifecycle interfaces. Physical desktop/Wayland/accessibility remain open.
+Three native geometry, X11 rectangle drawing and state components (144 B total) and a 3,318-byte native Signal Panel independently built via the unchanged SDK selector. 518 ABI/protocol groups and nine actual authenticated Xorg pixel/click groups per run; prior twelve entries preserved. Physical desktop/Wayland/accessibility remain open.
+
+## R26-F · Application resource and lifecycle SDK — lab verified
+
+[Report](research/R26-F.md) · [Reproduce](r26f/)
+
+Five native primitives (512 B) for memory ownership, descriptor acquisition/release and resource-aware lifecycle transitions; independent Text Summary (1,956 B). 770 groups per final run, including actual kernel resource lifetime, partial-acquisition and cleanup failure paths. All 15 prior catalog entries and frozen Core/selector preserved. Next R26-G integrated SDK kit and regression acceptance.
 
 ## R27-A · Model-neutral AI authoring integration — lab verified
 
