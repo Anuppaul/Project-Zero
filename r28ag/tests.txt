@@ -1,0 +1,14 @@
+summary 48 actual native consumer reports replayed across isolated fd3 including 3120 rows
+summary every source byte tested with non-digit mutations/truncation; numeric changes, excess and row count
+summary receipt integrity/domain/semantic errors refused with no proof
+profile 48 actual native consumer reports replayed across isolated fd3 including 3120 rows
+profile every source byte tested with non-digit mutations/truncation; numeric changes, excess and row count
+profile receipt integrity/domain/semantic errors refused with no proof
+summary aggregate collision accepted but exact CSV digests distinct
+profile aggregate collision accepted but exact CSV digests distinct
+fragmented receipt and pipe source; no proof before EOF; unchanged borrowed flags
+actual connected UNIX source stream exact proof
+actual filesystem FIFO source exact proof
+nonblocking empty source fails IO; invalid receipt rejects before source read
+missing and unreadable directory source fail IO
+closed proof output fails IO without SIGPIPE

@@ -810,6 +810,10 @@ The current build establishes feasibility on one platform. The comparative study
 
 [R28-AF native report-semantic verification](research/R28-AF.md) is bounded cloud verified: distinct literal-native receipt-v3 (25,093 B) and inspect-v3 (4,293 B) share canonical grammar and summary/profile feasibility gates at publication, resync and inspection. 36 candidate groups (22 semantic/admission, 4 actual private Xorg, 10 installed native author), including 116 actual consumer reports, 405 exhaustive extrema tuples, 384 profile field mutations and a separate zero-exit impossible-report probe. V3 checks feasibility, not authenticated provenance; frozen v1/v2 and external dispositions unchanged, acceptance baseline 2,993.
 
+## R28-AG · Native receipt replay and source binding — bounded cloud verified
+
+[R28-AG native receipt replay and source binding](research/R28-AG.md) is bounded cloud verified: new 5,125-byte literal native receipt-replay validator with explicit fd3 CSV and stdin v3 receipt, recomputed report metrics and 128-byte content binding record. 23 candidate groups (14 replay/descriptor including 96 actual consumer reports, 3 actual private Xorg independent capture/comparison, 6 installed author). Exact CSV hashes distinguish aggregate collisions; no same-session capture or authenticated provenance claim. Frozen release and 2,993 acceptance baseline unchanged; no external gate promoted.
+
 ## Planned experiments
 
 | ID | Deliverable | Evidence needed to finish |

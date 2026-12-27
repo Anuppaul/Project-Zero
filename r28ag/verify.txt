@@ -1,0 +1,120 @@
+r24a/byte_layout.py: OK
+r24d/gui_test.py: OK
+r24d/xorg.conf: OK
+r24e/fixtures/csv-profile-v2: OK
+r28aa/SOURCE-SHA256SUMS: OK
+r28aa/fixtures/receipt-inspect.elf: OK
+r28aa/fixtures/receipt-inspect.hex: OK
+r28aa/fixtures/receipt-inspect.pzs: OK
+r28aa/fixtures/receipt-publisher.elf: OK
+r28aa/fixtures/receipt-publisher.hex: OK
+r28aa/fixtures/receipt-publisher.pzs: OK
+r28aa/layout.py: OK
+r28aa/publish_test.py: OK
+r28ac-fix/verify.sh: OK
+r28ac-fix/verify.txt: OK
+r28ad/SHA256SUMS: OK
+r28ad/SOURCE-SHA256SUMS: OK
+r28ad/layout.py: OK
+r28ad/test.py: OK
+r28ad/verify.sh: OK
+r28ad/verify.txt: OK
+r28ae/SHA256SUMS: OK
+r28ae/SOURCE-SHA256SUMS: OK
+r28ae/fixtures/inspect-v2.elf: OK
+r28ae/fixtures/inspect-v2.hex: OK
+r28ae/fixtures/inspect-v2.pzs: OK
+r28ae/fixtures/receipt-v2-probe.elf: OK
+r28ae/fixtures/receipt-v2-probe.hex: OK
+r28ae/fixtures/receipt-v2-probe.pzs: OK
+r28ae/fixtures/receipt-v2.elf: OK
+r28ae/fixtures/receipt-v2.hex: OK
+r28ae/fixtures/receipt-v2.pzs: OK
+r28ae/fixtures/strict-v8-probe.elf: OK
+r28ae/fixtures/strict-v8-probe.hex: OK
+r28ae/fixtures/strict-v8-probe.pzs: OK
+r28ae/fixtures/strict-v8.elf: OK
+r28ae/fixtures/strict-v8.hex: OK
+r28ae/fixtures/strict-v8.pzs: OK
+r28ae/layout.py: OK
+r28ae/test.py: OK
+r28ae/verify.sh: OK
+r28ae/verify.txt: OK
+r28af/SHA256SUMS: OK
+r28af/SOURCE-SHA256SUMS: OK
+r28af/fixtures/inspect-v3.elf: OK
+r28af/fixtures/inspect-v3.hex: OK
+r28af/fixtures/inspect-v3.pzs: OK
+r28af/fixtures/receipt-v3-probe.elf: OK
+r28af/fixtures/receipt-v3-probe.hex: OK
+r28af/fixtures/receipt-v3-probe.pzs: OK
+r28af/fixtures/receipt-v3.elf: OK
+r28af/fixtures/receipt-v3.hex: OK
+r28af/fixtures/receipt-v3.pzs: OK
+r28af/layout.py: OK
+r28af/test.py: OK
+r28af/verify.sh: OK
+r28af/verify.txt: OK
+r28r/lab_setup.py: OK
+r28s/gui_test.py: OK
+r28t/gui_test.py: OK
+r28t/peer_test.py: OK
+r28v/deadline_test.py: OK
+r28v/fixtures/v6.elf: OK
+r28v/fixtures/v6.pzs: OK
+r28w/export_test.py: OK
+r28w/fixtures/forward.pzp: OK
+r28w/fixtures/progress.elf: OK
+r28w/fixtures/progress.hex: OK
+r28w/fixtures/progress.pzs: OK
+r28w/fixtures/reverse.pzp: OK
+r28w/fixtures/v7.elf: OK
+r28w/fixtures/v7.hex: OK
+r28w/fixtures/v7.pzs: OK
+r28w/layout.py: OK
+r28x/fixtures/inventory-summary.elf: OK
+r28x/sinks.py: OK
+r28x/workflow.py: OK
+r28y/supervisor_test.py: OK
+./ABI.md: OK
+./README.md: OK
+./SOURCE-SHA256SUMS: OK
+./author.txt: OK
+./author_test.py: OK
+./fixtures/receipt-replay.elf: OK
+./fixtures/receipt-replay.hex: OK
+./fixtures/receipt-replay.pzs: OK
+./layout.py: OK
+./test.py: OK
+./tests.txt: OK
+./verify.sh: OK
+./xorg.txt: OK
+./xorg_test.py: OK
+receipt-replay.elf 5125 b2f6e44085e575d607d1836f8a8d0ea05685c1bff0d85c155698bf5dfbaea671
+receipt-replay.pzs 19905 22d75f9bf1850cac987472490ce0a6c878abbb30bb8a938a588f59ce15a84514
+receipt-replay.hex 15375 280da7ba29c10f2a6c340315e151a7778d7a43cc2139d6c033a4d551d99856a3
+summary 48 actual native consumer reports replayed across isolated fd3 including 3120 rows
+summary every source byte tested with non-digit mutations/truncation; numeric changes, excess and row count
+summary receipt integrity/domain/semantic errors refused with no proof
+profile 48 actual native consumer reports replayed across isolated fd3 including 3120 rows
+profile every source byte tested with non-digit mutations/truncation; numeric changes, excess and row count
+profile receipt integrity/domain/semantic errors refused with no proof
+summary aggregate collision accepted but exact CSV digests distinct
+profile aggregate collision accepted but exact CSV digests distinct
+fragmented receipt and pipe source; no proof before EOF; unchanged borrowed flags
+actual connected UNIX source stream exact proof
+actual filesystem FIFO source exact proof
+nonblocking empty source fails IO; invalid receipt rejects before source read
+missing and unreadable directory source fail IO
+closed proof output fails IO without SIGPIPE
+actual private Xorg strict-v8 independent stdout capture exact 63 bytes
+actual private Xorg summary independently captured matching stream proof; missing row rejected
+actual private Xorg profile independently captured matching stream proof; missing row rejected
+Native unified lab fixture installed, activated and verified.
+ten exact installed tools
+pinned v1 catalog and active authority
+receipt-replay exact native build
+receipt-replay strict validation
+receipt-replay exact nonexecutable save
+receipt-replay duplicate refused
+R28-AG: 14 replay/descriptor groups, 3 actual private Xorg groups, 6 native-author groups; no external acceptance promotion.
