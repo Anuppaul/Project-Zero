@@ -1,0 +1,21 @@
+summary old failure exact receipt disposition
+summary empty exact receipt disposition
+summary normal exact receipt disposition
+summary zero failure exact receipt disposition
+summary probe success exact receipt disposition
+summary probe failure exact receipt disposition
+profile old failure exact receipt disposition
+profile empty exact receipt disposition
+profile normal exact receipt disposition
+profile zero failure exact receipt disposition
+profile probe success exact receipt disposition
+profile probe failure exact receipt disposition
+pipe strict probe real prefix then permanent failure exit 6
+FIFO strict probe real prefix then permanent failure exit 6
+UNIX strict probe real prefix then permanent failure exit 6
+IPv4 strict probe real prefix then permanent failure exit 6
+IPv6 strict probe real prefix then permanent failure exit 6
+pipe strict exact row then saturation failure exit 6
+IPv4 strict exact row then saturation failure exit 6
+summary all representative receipt byte high-bit mutations refused
+profile all representative receipt byte high-bit mutations refused

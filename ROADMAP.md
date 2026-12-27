@@ -802,6 +802,10 @@ The current build establishes feasibility on one platform. The comparative study
 
 [R28-AD controlled export progress](research/R28-AD.md) is bounded cloud verified: six real FIFO/IPv4/IPv6 backpressure groups on exact frozen v7 and ten test-only literal-native split/partial-prefix groups. Real 7-byte kernel prefix followed by restrictive continuation denial proves the partial latch across retries/reset/resize. Natural short return from an unmodified 21-byte request remains unobserved; no new external acceptance gate, frozen release unchanged, 2,993 acceptance baseline unchanged.
 
+## R28-AE · Fail-closed receipt sessions — bounded cloud verified
+
+[R28-AE fail-closed receipt sessions](research/R28-AE.md) is bounded cloud verified: new literal-native strict-v8 (12,365 B), receipt-v2 (22,853 B), inspect-v2 (2,053 B). Reproduced frozen v1 empty receipt after failed export; separate v2 permanently latches any terminal export failure, returns nonzero on normal close and refuses publication. 39 candidate groups (21 sink/admission/inspection, 4 actual private Xorg, 14 installed native MCP author), distinct probe domain and v1/v2 mutual rejection. All frozen releases remain unchanged; no new external gate, natural unmodified short transfer unobserved, 2,993 acceptance baseline unchanged.
+
 ## Planned experiments
 
 | ID | Deliverable | Evidence needed to finish |
