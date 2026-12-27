@@ -1,5 +1,8 @@
 # Roadmap
 
+[R28-AI native atomic session bundle publication](research/R28-AI.md) is bounded cloud verified: 25,797-byte literal native publisher and 5,317-byte independent inspector; same-session PZWSES01 bundle, explicit directory authority, anonymous owner-only staging, no-replace link, file and directory sync. 41 candidate groups (27 publication/inspection, 4 actual private Xorg, 10 installed native author). Post-link failure is uncertain, no native resync yet; no physical/power-cut or authenticated provenance claim. Frozen releases and 2,993 acceptance baseline unchanged; external gates remain open.
+
+
 [Research question](RESEARCH.md) · [Protocol](METHODOLOGY.md) · [Evidence](experiments/PZ-001.md) · [DBES and SDK](DBES.md)
 
 Project Zero DBES (Direct Binary Engineering System) is the overall deliverable. Native SDK work is its developer-facing component kit, and Project Zero OS follows DBES production acceptance. Earlier framework terminology and existing milestone IDs remain historical evidence.

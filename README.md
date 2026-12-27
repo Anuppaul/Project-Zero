@@ -8,6 +8,9 @@
   <a href="#development-progress">Progress</a> · <a href="#applications">Applications</a> · <a href="#run">Run locally</a> · <a href="#studies">Research map</a> · <a href="research/evidence/README.md">Evidence archive</a> · <a href="ROADMAP.md">Roadmap</a> · <a href="CITATION.cff">Cite</a>
 </p>
 
+[R28-AI native atomic session bundle publication](research/R28-AI.md) is bounded cloud verified: 25,797-byte literal native publisher and 5,317-byte independent inspector; same-session PZWSES01 bundle, explicit directory authority, anonymous owner-only staging, no-replace link, file and directory sync. 41 candidate groups (27 publication/inspection, 4 actual private Xorg, 10 installed native author). Post-link failure is uncertain, no native resync yet; no physical/power-cut or authenticated provenance claim. Frozen releases and 2,993 acceptance baseline unchanged; external gates remain open.
+
+
 **Project Zero DBES** is the complete direct-binary software engineering system under development. The **Project Zero SDK** is its versioned developer-facing kit of reusable native binary components, interfaces and verified tools; **Project Zero OS** is the separately scoped future operating system. See [DBES and SDK architecture](DBES.md).
 
 Two calculators, a three-tab editor and a task board run on Linux x86-64. The application instructions were written as machine bytes. Linux loads the programs, and system libraries draw the interface. The research now asks whether larger applications can preserve user data and remain maintainable as features grow.
