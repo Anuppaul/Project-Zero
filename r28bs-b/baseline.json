@@ -1,0 +1,910 @@
+{
+  "caller_options_unchanged_count": 0,
+  "cases": [
+    {
+      "case": "expired",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode"
+    },
+    {
+      "case": "future_nbf",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode"
+    },
+    {
+      "case": "future_iat",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode"
+    },
+    {
+      "case": "wrong_issuer",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode"
+    },
+    {
+      "case": "wrong_audience",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode"
+    },
+    {
+      "case": "wrong_subject",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode"
+    },
+    {
+      "case": "wrong_signature",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode",
+      "reused_options_refused_invalid": true,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode"
+    },
+    {
+      "case": "expired",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode_complete"
+    },
+    {
+      "case": "future_nbf",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode_complete"
+    },
+    {
+      "case": "future_iat",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode_complete"
+    },
+    {
+      "case": "wrong_issuer",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode_complete"
+    },
+    {
+      "case": "wrong_audience",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode_complete"
+    },
+    {
+      "case": "wrong_subject",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode_complete"
+    },
+    {
+      "case": "wrong_signature",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode",
+      "reused_options_refused_invalid": true,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode_complete"
+    },
+    {
+      "case": "expired",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode"
+    },
+    {
+      "case": "future_nbf",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode"
+    },
+    {
+      "case": "future_iat",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode"
+    },
+    {
+      "case": "wrong_issuer",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode"
+    },
+    {
+      "case": "wrong_audience",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode"
+    },
+    {
+      "case": "wrong_subject",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode"
+    },
+    {
+      "case": "wrong_signature",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode",
+      "reused_options_refused_invalid": true,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode"
+    },
+    {
+      "case": "expired",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode_complete"
+    },
+    {
+      "case": "future_nbf",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode_complete"
+    },
+    {
+      "case": "future_iat",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode_complete"
+    },
+    {
+      "case": "wrong_issuer",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode_complete"
+    },
+    {
+      "case": "wrong_audience",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode_complete"
+    },
+    {
+      "case": "wrong_subject",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode_complete"
+    },
+    {
+      "case": "wrong_signature",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode",
+      "reused_options_refused_invalid": true,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode_complete"
+    },
+    {
+      "case": "expired",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode_complete",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode"
+    },
+    {
+      "case": "future_nbf",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode_complete",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode"
+    },
+    {
+      "case": "future_iat",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode_complete",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode"
+    },
+    {
+      "case": "wrong_issuer",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode_complete",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode"
+    },
+    {
+      "case": "wrong_audience",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode_complete",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode"
+    },
+    {
+      "case": "wrong_subject",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode_complete",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode"
+    },
+    {
+      "case": "wrong_signature",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode_complete",
+      "reused_options_refused_invalid": true,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode"
+    },
+    {
+      "case": "expired",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode_complete",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode_complete"
+    },
+    {
+      "case": "future_nbf",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode_complete",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode_complete"
+    },
+    {
+      "case": "future_iat",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode_complete",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode_complete"
+    },
+    {
+      "case": "wrong_issuer",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode_complete",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode_complete"
+    },
+    {
+      "case": "wrong_audience",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode_complete",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode_complete"
+    },
+    {
+      "case": "wrong_subject",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode_complete",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode_complete"
+    },
+    {
+      "case": "wrong_signature",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode_complete",
+      "reused_options_refused_invalid": true,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode_complete"
+    },
+    {
+      "case": "expired",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode_complete",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode"
+    },
+    {
+      "case": "future_nbf",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode_complete",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode"
+    },
+    {
+      "case": "future_iat",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode_complete",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode"
+    },
+    {
+      "case": "wrong_issuer",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode_complete",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode"
+    },
+    {
+      "case": "wrong_audience",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode_complete",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode"
+    },
+    {
+      "case": "wrong_subject",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode_complete",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode"
+    },
+    {
+      "case": "wrong_signature",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode_complete",
+      "reused_options_refused_invalid": true,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode"
+    },
+    {
+      "case": "expired",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode_complete",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode_complete"
+    },
+    {
+      "case": "future_nbf",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode_complete",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode_complete"
+    },
+    {
+      "case": "future_iat",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode_complete",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode_complete"
+    },
+    {
+      "case": "wrong_issuer",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode_complete",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode_complete"
+    },
+    {
+      "case": "wrong_audience",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode_complete",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode_complete"
+    },
+    {
+      "case": "wrong_subject",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode_complete",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode_complete"
+    },
+    {
+      "case": "wrong_signature",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "module.decode_complete",
+      "reused_options_refused_invalid": true,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode_complete"
+    },
+    {
+      "case": "expired",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode"
+    },
+    {
+      "case": "future_nbf",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode"
+    },
+    {
+      "case": "future_iat",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode"
+    },
+    {
+      "case": "wrong_issuer",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode"
+    },
+    {
+      "case": "wrong_audience",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode"
+    },
+    {
+      "case": "wrong_subject",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode"
+    },
+    {
+      "case": "wrong_signature",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode",
+      "reused_options_refused_invalid": true,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode"
+    },
+    {
+      "case": "expired",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode_complete"
+    },
+    {
+      "case": "future_nbf",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode_complete"
+    },
+    {
+      "case": "future_iat",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode_complete"
+    },
+    {
+      "case": "wrong_issuer",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode_complete"
+    },
+    {
+      "case": "wrong_audience",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode_complete"
+    },
+    {
+      "case": "wrong_subject",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode_complete"
+    },
+    {
+      "case": "wrong_signature",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode",
+      "reused_options_refused_invalid": true,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode_complete"
+    },
+    {
+      "case": "expired",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode"
+    },
+    {
+      "case": "future_nbf",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode"
+    },
+    {
+      "case": "future_iat",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode"
+    },
+    {
+      "case": "wrong_issuer",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode"
+    },
+    {
+      "case": "wrong_audience",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode"
+    },
+    {
+      "case": "wrong_subject",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode"
+    },
+    {
+      "case": "wrong_signature",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode",
+      "reused_options_refused_invalid": true,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode"
+    },
+    {
+      "case": "expired",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode_complete"
+    },
+    {
+      "case": "future_nbf",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode_complete"
+    },
+    {
+      "case": "future_iat",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode_complete"
+    },
+    {
+      "case": "wrong_issuer",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode_complete"
+    },
+    {
+      "case": "wrong_audience",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode_complete"
+    },
+    {
+      "case": "wrong_subject",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode_complete"
+    },
+    {
+      "case": "wrong_signature",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode",
+      "reused_options_refused_invalid": true,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode_complete"
+    },
+    {
+      "case": "expired",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode_complete",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode"
+    },
+    {
+      "case": "future_nbf",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode_complete",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode"
+    },
+    {
+      "case": "future_iat",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode_complete",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode"
+    },
+    {
+      "case": "wrong_issuer",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode_complete",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode"
+    },
+    {
+      "case": "wrong_audience",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode_complete",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode"
+    },
+    {
+      "case": "wrong_subject",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode_complete",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode"
+    },
+    {
+      "case": "wrong_signature",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode_complete",
+      "reused_options_refused_invalid": true,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode"
+    },
+    {
+      "case": "expired",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode_complete",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode_complete"
+    },
+    {
+      "case": "future_nbf",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode_complete",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode_complete"
+    },
+    {
+      "case": "future_iat",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode_complete",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode_complete"
+    },
+    {
+      "case": "wrong_issuer",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode_complete",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode_complete"
+    },
+    {
+      "case": "wrong_audience",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode_complete",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode_complete"
+    },
+    {
+      "case": "wrong_subject",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode_complete",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode_complete"
+    },
+    {
+      "case": "wrong_signature",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode_complete",
+      "reused_options_refused_invalid": true,
+      "unverified_options_unchanged": false,
+      "verify": "module.decode_complete"
+    },
+    {
+      "case": "expired",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode_complete",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode"
+    },
+    {
+      "case": "future_nbf",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode_complete",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode"
+    },
+    {
+      "case": "future_iat",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode_complete",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode"
+    },
+    {
+      "case": "wrong_issuer",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode_complete",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode"
+    },
+    {
+      "case": "wrong_audience",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode_complete",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode"
+    },
+    {
+      "case": "wrong_subject",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode_complete",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode"
+    },
+    {
+      "case": "wrong_signature",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode_complete",
+      "reused_options_refused_invalid": true,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode"
+    },
+    {
+      "case": "expired",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode_complete",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode_complete"
+    },
+    {
+      "case": "future_nbf",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode_complete",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode_complete"
+    },
+    {
+      "case": "future_iat",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode_complete",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode_complete"
+    },
+    {
+      "case": "wrong_issuer",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode_complete",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode_complete"
+    },
+    {
+      "case": "wrong_audience",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode_complete",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode_complete"
+    },
+    {
+      "case": "wrong_subject",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode_complete",
+      "reused_options_refused_invalid": false,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode_complete"
+    },
+    {
+      "case": "wrong_signature",
+      "fresh_strict_options_refused_invalid": true,
+      "parse": "instance.decode_complete",
+      "reused_options_refused_invalid": true,
+      "unverified_options_unchanged": false,
+      "verify": "instance.decode_complete"
+    }
+  ],
+  "fresh_osv_query_performed": false,
+  "fresh_strict_refused_count": 112,
+  "gate_promoted": false,
+  "production": "NOT_ACCEPTED",
+  "reused_options_refused_count": 16,
+  "schema": "PZDBES-PYJWT-LOCAL-CLAIMS-MATRIX-1",
+  "scope": "SYNTHETIC_LOCAL_SIGNED_TOKENS_ONLY",
+  "test_count": 112,
+  "version": "2.13.0"
+}
