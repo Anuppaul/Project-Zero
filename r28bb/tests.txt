@@ -1,0 +1,20 @@
+actual supervised envelope published exact 0600 bytes, independently inspected, source unchanged
+all actual envelope byte corruptions refused before staging
+all truncations and trailing bytes refused before staging
+rehashed malformed frames and each context mismatch refused before staging
+four distinct safe owner directories and canonical publication basename required
+existing regular, symlink, FIFO and directory refused without replacement
+actual anonymous open, chmod, write, pread and link failures leave no name
+actual three ordered syncs: anonymous inode, linked inode, destination directory
+actual sync faults distinguish prelink failure from postlink uncertainty
+actual SIGKILL at each sync boundary preserves linked evidence without success
+actual racing name creation preserved; atomic link cannot replace
+all eight postlink byte, metadata and namespace mutations at both barriers uncertain
+all four authority mutations at all three sync barriers fail closed
+held destination pathname rename publishes only to original directory identity
+post-publication report failure distinct; existing evidence retained
+blocking regular source accepted; nonblocking source refused without flag modification
+complete report followed by actual SIGKILL is not normal publication exit
+all five actual supervised historical non-success envelopes published with exit 10
+maximum publication name and context widths supported
+no target recovery, subprocess, unlink, rename or lock; historical publication only
