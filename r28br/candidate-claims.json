@@ -1,0 +1,21 @@
+{
+  "candidate_imports_from_venv": true,
+  "claim_tests": {
+    "caller_options_unchanged_after_unverified_parse": true,
+    "invalid_cases_refused": {
+      "expired": true,
+      "missing_expiry": true,
+      "not_yet_valid": true,
+      "wrong_audience": true,
+      "wrong_issuer": true,
+      "wrong_signing_key": true,
+      "wrong_subject": true
+    },
+    "mitigation_scope": "fresh strict options; no unverified parse in verification path",
+    "valid_claims_accepted": true
+  },
+  "isolated_distribution_count": 29,
+  "jwt_version": "2.15.0",
+  "mcp_version": "1.30.0",
+  "schema": "PZDBES-CANDIDATE-CLAIM-TEST-1"
+}
