@@ -798,6 +798,10 @@ The current build establishes feasibility on one platform. The comparative study
 
 [R28-AC-FIX external collector correction](research/R28-AC-FIX.md) is bounded cloud-verified: actual xauth whitespace bug corrected without changing frozen R28-AB/AA; normalized unique cookie parsing, stage-specific and report-mismatch diagnostics. 26 correction groups (21 parser/diagnostic, 5 actual private Xorg), prior R28-AC diagnostic and R28-AB new-only replay reproduced exactly. Mouse and keyboard-only expected native receipts passed in private Xorg; deliberately mismatched aggregate retained as integrity-valid but FAIL. Owner-reported physical GUI and partial receipt not independently verified; external acceptance remains BLOCKED. No new acceptance gate or production release; previously supported count 2,993.
 
+## R28-AD · Controlled export progress — bounded cloud verified
+
+[R28-AD controlled export progress](research/R28-AD.md) is bounded cloud verified: six real FIFO/IPv4/IPv6 backpressure groups on exact frozen v7 and ten test-only literal-native split/partial-prefix groups. Real 7-byte kernel prefix followed by restrictive continuation denial proves the partial latch across retries/reset/resize. Natural short return from an unmodified 21-byte request remains unobserved; no new external acceptance gate, frozen release unchanged, 2,993 acceptance baseline unchanged.
+
 ## Planned experiments
 
 | ID | Deliverable | Evidence needed to finish |

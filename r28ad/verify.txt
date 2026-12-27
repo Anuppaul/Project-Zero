@@ -1,0 +1,51 @@
+r24a/byte_layout.py: OK
+r24d/gui_test.py: OK
+r28ac-fix/verify.sh: OK
+r28ac-fix/verify.txt: OK
+r28s/gui_test.py: OK
+r28t/gui_test.py: OK
+r28t/peer_test.py: OK
+r28v/deadline_test.py: OK
+r28v/fixtures/v6.elf: OK
+r28v/fixtures/v6.pzs: OK
+r28w/export_test.py: OK
+r28w/fixtures/forward.pzp: OK
+r28w/fixtures/progress.elf: OK
+r28w/fixtures/progress.hex: OK
+r28w/fixtures/progress.pzs: OK
+r28w/fixtures/reverse.pzp: OK
+r28w/fixtures/v7.elf: OK
+r28w/fixtures/v7.hex: OK
+r28w/fixtures/v7.pzs: OK
+r28w/layout.py: OK
+r28x/sinks.py: OK
+r28x/workflow.py: OK
+./README.md: OK
+./SOURCE-SHA256SUMS: OK
+./fixtures/short-probe.elf: OK
+./fixtures/short-probe.hex: OK
+./fixtures/short-probe.pzs: OK
+./layout.py: OK
+./test.py: OK
+./tests.txt: OK
+./verify.sh: OK
+short-probe.elf 12365 f9d313ba650735175822ac50d3f0c78e7e5cfa4a7ae97d7f931bdcba0beef5ed
+short-probe.pzs 27978 577fb2e06835c2e308dd40b1993bf3ae7f6373d6bbd5d0c99febd425c1c26537
+short-probe.hex 37095 c6a08b1abe1ece8e86c3f186d45fe6cd6257082320dbda8e25f70c7888768c15
+FIFO frozen deadline no partial row and retry
+FIFO frozen delayed-drain exact row
+IPv4 frozen deadline no partial row and retry
+IPv4 frozen delayed-drain exact row
+IPv6 frozen deadline no partial row and retry
+IPv6 frozen delayed-drain exact row
+pipe probe split requests reconstruct exact repeated rows
+pipe probe actual 7-byte prefix then denied continuation; latch survives reset and resize
+FIFO probe split requests reconstruct exact repeated rows
+FIFO probe actual 7-byte prefix then denied continuation; latch survives reset and resize
+UNIX probe split requests reconstruct exact repeated rows
+UNIX probe actual 7-byte prefix then denied continuation; latch survives reset and resize
+IPv4 probe split requests reconstruct exact repeated rows
+IPv4 probe actual 7-byte prefix then denied continuation; latch survives reset and resize
+IPv6 probe split requests reconstruct exact repeated rows
+IPv6 probe actual 7-byte prefix then denied continuation; latch survives reset and resize
+R28-AD: 6 frozen sink groups and 10 test-only probe groups reproduced; no new external gate.
