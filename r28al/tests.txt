@@ -1,0 +1,36 @@
+both absent and empty inventory
+summary 0 row exact valid pair
+summary 1 row exact valid pair
+summary 3120 row exact valid pair
+profile 0 row exact valid pair
+profile 1 row exact valid pair
+profile 3120 row exact valid pair
+journal only structurally valid, no bundle proof assertion
+bundle only content consistent, no authority assertion
+independently valid substituted bundle mismatched
+complete 3x3 absent/valid/invalid state matrix
+bundle symlink independently unadmitted
+bundle directory independently unadmitted
+bundle fifo independently unadmitted
+bundle hardlink independently unadmitted
+bundle wrong mode independently unadmitted
+journal symlink independently unadmitted
+journal directory independently unadmitted
+journal fifo independently unadmitted
+journal hardlink independently unadmitted
+journal wrong mode independently unadmitted
+all journal bytes mutated: structural invalidity vs valid-header proof mismatch
+every bundle byte independently corrupted and refused
+journal pread fault indeterminate not absent
+bundle read fault indeterminate not absent
+bundle rewind fault indeterminate not absent
+nofollow open fault indeterminate not absent
+all filesystem sync denied: classification remains read only
+actual bundle mutation at reread boundary indeterminate
+actual journal mutation at final read boundary indeterminate
+invalid arguments and directory authority fail closed
+regular stdout refused without changing sentinel
+sorted canonical union, dedup and borrowed directory offsets unchanged
+unsupported names fail closed with no partial inventory
+256-name cap succeeds, 257th refuses without prefix
+getdents denial no inventory output
