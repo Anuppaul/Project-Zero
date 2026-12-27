@@ -1,0 +1,30 @@
+summary empty exact repeatable resync
+summary mixed exact repeatable resync
+summary max exact repeatable resync
+profile empty exact repeatable resync
+profile mixed exact repeatable resync
+profile max exact repeatable resync
+invalid names and noncanonical proof arguments refused
+missing file never created
+symlink refused without replacement
+directory refused without replacement
+fifo refused without replacement
+hardlink refused without replacement
+wrong mode refused without replacement
+missing, non-directory, O_PATH and writable directory authority refused
+valid bundle but wrong expected proof refused
+every truncated prefix and one-bit-per-byte corruption plus trailing and oversized data refused
+open fault leaves exact inode, retry succeeds
+read fault leaves exact inode, retry succeeds
+file sync fault leaves exact inode, retry succeeds
+directory sync fault leaves exact inode, retry succeeds
+rewind fault leaves exact inode, retry succeeds
+file sync crash fault leaves exact inode, retry succeeds
+directory sync crash fault leaves exact inode, retry succeeds
+actual post-sync replace race rejected without repair or overwrite
+actual post-sync mutate race rejected without repair or overwrite
+actual post-sync append race rejected without repair or overwrite
+actual post-sync hardlink race rejected without repair or overwrite
+actual post-sync directory mode race rejected without repair or overwrite
+summary actual publisher uncertain link recovered
+profile actual publisher uncertain link recovered

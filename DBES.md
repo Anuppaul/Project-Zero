@@ -1,5 +1,7 @@
 # Project Zero — Direct Binary Engineering System (DBES)
 
+[R28-AJ native exact-proof bundle recovery](research/R28-AJ.md) is bounded cloud verified: 6,533-byte literal native static resync executable validates expected PZWRPL01 proof, held file and explicit directory identity, performs file/directory fsync and exact full-byte reread without replacement. 40 candidate groups (30 recovery/fault/race, 4 actual private Xorg, 6 installed native author), real post-link uncertainty recovery and deterministic concurrent mutation refusal. No authentication, physical durability, or external acceptance promotion; frozen releases and 2,993 acceptance baseline unchanged.
+
 [R28-AI native atomic session bundle publication](research/R28-AI.md) is bounded cloud verified: 25,797-byte literal native publisher and 5,317-byte independent inspector; same-session PZWSES01 bundle, explicit directory authority, anonymous owner-only staging, no-replace link, file and directory sync. 41 candidate groups (27 publication/inspection, 4 actual private Xorg, 10 installed native author). Post-link failure is uncertain, no native resync yet; no physical/power-cut or authenticated provenance claim. Frozen releases and 2,993 acceptance baseline unchanged; external gates remain open.
 
 
