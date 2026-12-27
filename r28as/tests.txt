@@ -1,0 +1,26 @@
+exact sealed executor and verifier output envelope, independent digest, raw statuses and repeat bytes
+verified stale token non-success, no sync reached
+verified cooperative busy status, borrowed caller lease preserved
+verified invalid evidence status, preserved files
+verified recovery lease I/O fault status
+actual failure at every guarded sync stage yields verified uncertain envelope
+actual mutation during executor sync admitted as uncertainty, not success
+both exact sealed child execveat failures suppress envelope
+memfd, seal, pipe, fork, descriptor closure and clock failures suppress envelope
+actual producer delivery failure yields no supervised report
+independent verifier input failure suppresses envelope
+actual recovery SIGKILL at sync or post-receipt exit refuses envelope
+actual independent verifier SIGKILL prevents success
+absolute deadline and SIGINT/SIGTERM cancel owned child at actual sync barrier
+supervisor SIGKILL at active sync triggers child parent-death kill and releases leases
+two actual sealed execveat calls in no-procfs chroot, exact envelope
+actual add/get seals for both executable images and captured receipt
+captured receipt seal denial after successful recovery suppresses envelope
+second fork denial after producer completion suppresses envelope
+inherited ignored SIGCHLD reset before tracked child wait
+final actual splice only after both owned children ended; historical lease boundary explicit
+output splice failure distinguished from recovery result
+actual full output pipe respects deadline and retains borrowed flags
+actual closed output pipe returns delivery failure
+strict timeout name token directory and regular output preflight
+both selectors zero and 3120 rows and maximum basename
