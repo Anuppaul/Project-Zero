@@ -1,0 +1,25 @@
+active publisher exclusive both directory leases, competing operations fail closed
+disjoint domains independent, partial acquisition on overlap released
+advisory protocol does not claim exclusion of uncooperative writes
+normal exclusive publication and recovery then shared inventory
+borrowed exclusive authority lock preserved, second acquisition releases first
+borrowed shared lock not converted or released
+shared inventory scanner barrier allows reader and excludes writers through completion
+shared inventory final report pipe write barrier allows reader and excludes writers through completion
+exclusive recovery held through actual file sync
+recovery SIGKILL releases both leases
+inventory SIGKILL releases both leases
+publisher SIGKILL while producer active releases both leases without linked files
+flock denial fails closed for all operations and releases leases
+second exclusive flock denial releases first
+sealed inventory child exec failure releases both leases
+actual post-link uncertain publication releases lease and recovers
+actual bundle-link crash releases lease; journal-only state remains visible
+no lockfiles or other visible residue
+directory rename retains inode-scoped lease and authority
+summary max preserved native publication boundary with leases
+summary overflow preserved native publication boundary with leases
+profile max preserved native publication boundary with leases
+profile overflow preserved native publication boundary with leases
+256 maximal names under shared operation-lifetime lease
+uncooperative mutation detected by retained observed-stability check
