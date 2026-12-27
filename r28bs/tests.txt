@@ -1,0 +1,8 @@
+PASS actual HTTP capture and all 29 exact candidate results; zero returned references
+PASS wrong version, ordering, extra query data and changed unauthorized inventory refused
+PASS missing/extra result coverage and unknown response fields refused
+PASS pagination, malformed token, malformed vulnerability list and unknown result field refused
+PASS nonempty references retained by parser; duplicate reference refused
+PASS changed capture hash, rehashed nonempty unreviewed result and unsuccessful HTTP refused
+PASS duplicate JSON refusal and scoped screen without deployment or production promotion
+PASS strict external gate exit 3 even with completed authorized scan
