@@ -1,0 +1,19 @@
+actual supervisor output independently verified with exact reconstructed JSON
+every byte corruption of actual complete envelope refused
+every truncation, trailing and oversized envelope refused
+rehashed invalid header, exact executable pins, lengths and raw waits refused
+all 336 embedded record corruptions with valid outer digest refused
+every inner JSON byte mutation and alternate framing with valid outer digest refused
+1344 fully rehashed status-counter and canonical JSON combinations
+fully coherent rehash cannot hide invalid historical/device/child status relationships
+every expected context and actual supervisor wait mismatch refused
+malformed and overflowing invocation refused
+held descriptor ownership, distinction and identity independently checked
+blocking regular input accepted and nonblocking input refused
+actual I/O faults fail closed; no target open, sync, fork, lock, link, unlink, chmod or exec
+actual supervised partial sync outcomes independently inspected
+actual complete envelope followed by supervisor SIGKILL refused
+actual supervised I/O, mismatch, absent and malformed storage outcomes inspected
+all five actual supervised historical non-success records inspected
+maximum name and identity widths correctly reconstructed
+inspection historical, independent of current target content and held-directory pathname
