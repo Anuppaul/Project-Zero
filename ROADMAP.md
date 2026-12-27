@@ -814,6 +814,10 @@ The current build establishes feasibility on one platform. The comparative study
 
 [R28-AG native receipt replay and source binding](research/R28-AG.md) is bounded cloud verified: new 5,125-byte literal native receipt-replay validator with explicit fd3 CSV and stdin v3 receipt, recomputed report metrics and 128-byte content binding record. 23 candidate groups (14 replay/descriptor including 96 actual consumer reports, 3 actual private Xorg independent capture/comparison, 6 installed author). Exact CSV hashes distinguish aggregate collisions; no same-session capture or authenticated provenance claim. Frozen release and 2,993 acceptance baseline unchanged; no external gate promoted.
 
+## R28-AH · Native same-session source capture — bounded cloud verified
+
+[R28-AH native same-session source capture](research/R28-AH.md) is bounded cloud verified: 24,965-byte literal native supervisor captures actual strict-v8 stdout, seals and rewinds identical captured source for exact consumer, requires both child statuses zero, independently verifies v3 receipt/replay metrics, outputs one bounded PZWSES01 bundle. 33 candidate groups (23 capture/fault, 4 actual private Xorg, 6 installed native author); both modes at 3,120 rows and 3,121 rejection, actual partial output cancellation. Unkeyed pipe bundle not durable or authenticated; frozen releases and 2,993 acceptance baseline unchanged, no external gate promoted.
+
 ## Planned experiments
 
 | ID | Deliverable | Evidence needed to finish |
