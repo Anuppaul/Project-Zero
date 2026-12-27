@@ -1,0 +1,21 @@
+planner-issued token exact successful sync, same evidence and repeat token
+actual four sync kernel barriers: journal, authority dir, bundle, bundle dir; exclusive through completion
+first middle last token alterations refused before any fsync
+strict lowercase token and canonical name grammar
+same-byte inode replacement of either target invalidates old token
+metadata-only changes to either file invalidate token
+new independently matched proof requires fresh intent
+changed bundle with valid but mismatched independent journal refuses even oracle token
+altered independent proof refused even if token recomputed
+missing, symlink and FIFO targets fail before sync, no recreation
+failure at each of four actual sync stages is uncertain and preserves evidence
+lease denial and second-lock contention preserve caller lock and release first
+same or missing directory authority and role swap refused
+metadata mutation of held bundle or journal at first sync stops subsequent syncs
+mutation at each later sync boundary produces uncertainty and stops remaining syncs
+same-byte namespace replacement at admitted sync barrier preserves replacement and retained inode
+actual pread barrier mutation before token admission refuses stale token
+SIGKILL at sync boundary releases both leases; explicit retry works
+both report selectors at zero and maximum 3120 rows
+directory rename retains token-bound explicit inode authority
+token binds independent authority directory inode
