@@ -1,0 +1,20 @@
+exact supervised native envelope, actual child waits, both pins and repeat bytes
+actual pre-admission mismatch and I/O refusal independently verified
+actual both sync faults produce verified uncertainty envelope
+actual post-sync read faults retain completed but unchecked stages
+memfd, pipe, fork, descriptor closure, clock and seal faults fail closed
+both sealed exec failures and child delivery/input failures suppress envelope
+actual producer killed during sync or after receipt before exit refused
+actual verifier SIGKILL refuses supervision envelope
+deadline and SIGINT/SIGTERM cancel actual owned resync child
+actual supervisor death cancels active child via parent-death guard
+both actual sealed execveat paths in no-procfs chroot
+actual add and get seals on both executable memfds and receipt
+receipt seal and second fork failures after producer completion fail closed
+inherited SIGCHLD ignore reset; final splice failure distinct
+strict all argument and three-directory preflight before child launch
+authority mutation before verifier child admission prevents envelope
+actual closed full and nonblocking output pipes fail without changing borrowed flags
+actual absent and malformed target outcomes verified
+all five historical non-success outcomes independently supervised
+maximum argument widths and JSON report bound
