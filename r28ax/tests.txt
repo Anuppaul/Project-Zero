@@ -1,0 +1,24 @@
+actual published and inspected evidence yields exact 336-byte SHA-256 success record and unchanged metadata
+all five historical non-success outcomes preserve full resync counters and exit 10
+actual prior publisher uncertainty recorded as fresh completed resync; prelink absent zero counters
+wrong expected digest or identity and stale same-byte replacement recorded as nonadmitted
+malformed invocation no receipt; valid max-width identities preserved in refusal record
+619 stored corruption positions produce exact zero-stage invalid-evidence records
+619 truncations and trailing/oversized data produce exact refusal records
+rehashed inconsistent evidence and wrong historical context report zero stages
+absent and unsafe file shapes reported without sync or modification
+invalid name and initial directory authority produce no record
+actual pre-sync I/O outcome recorded; pre-report setup failure silent
+actual ordered fsync raw record counters match both kernel barriers
+actual failed fsync stages record attempted but not completed or checked
+actual post-sync reread faults record completed but not checked
+pre-sync second-read mutation reported as nonadmitted uncertainty
+all actual file mutation races record exact completed-but-not-checked stage
+all three authority mutations at both sync stages record exact uncertainty
+SIGKILL at both sync boundaries no receipt; retry yields full record
+held storage directory rename preserves receipt identity
+receipt delivery failure distinct exit 14 for success and refusal
+actual closed pipe exit 14; regular and nonblocking sinks refused before sync
+actual complete receipt followed by SIGKILL before exit is not normal completion
+no target recovery, flock fork link unlink chmod or child exec
+maximum stored basename record exact padding and digest
