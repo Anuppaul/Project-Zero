@@ -1,0 +1,274 @@
+{
+  "artifact": {
+    "bytes": 136509,
+    "sha256": "292013dca90551fe5c73b2d9f6629240f9a9c6940d20ac43e3a62329176c7cb0"
+  },
+  "cases": [
+    {
+      "case": "empty_verify",
+      "exit": 3
+    },
+    {
+      "case": "unknown_selector",
+      "exit": 1
+    },
+    {
+      "case": "resync_missing_ack",
+      "exit": 1
+    },
+    {
+      "case": "resync_wrong_ack",
+      "exit": 1
+    },
+    {
+      "case": "install_extra",
+      "exit": 1
+    },
+    {
+      "case": "wrong_control_mode",
+      "exit": 1
+    },
+    {
+      "case": "opath_control",
+      "exit": 1
+    },
+    {
+      "case": "shared_control_lock",
+      "exit": 40
+    },
+    {
+      "case": "control_flock_fault",
+      "exit": 41
+    },
+    {
+      "case": "install",
+      "exit": 0
+    },
+    {
+      "case": "verify",
+      "exit": 0
+    },
+    {
+      "case": "duplicate_install",
+      "exit": 2
+    },
+    {
+      "case": "resync",
+      "exit": 0
+    },
+    {
+      "case": "runtime_missing",
+      "exit": 3,
+      "no_report": true
+    },
+    {
+      "case": "handoff_disabled",
+      "exit": 0,
+      "record_exact": true,
+      "state": 1
+    },
+    {
+      "case": "active_missing",
+      "exit": 2,
+      "no_report": true
+    },
+    {
+      "case": "aliased_parents",
+      "exit": 1,
+      "no_report": true
+    },
+    {
+      "case": "runtime_is_control_tree",
+      "exit": 1,
+      "no_report": true
+    },
+    {
+      "case": "regular_stdout",
+      "exit": 1,
+      "no_report": true
+    },
+    {
+      "case": "wrong_runtime_mode",
+      "exit": 1,
+      "no_report": true
+    },
+    {
+      "case": "opath_runtime",
+      "exit": 1,
+      "no_report": true
+    },
+    {
+      "case": "shared_runtime_lock",
+      "exit": 40,
+      "no_report": true
+    },
+    {
+      "case": "runtime_flock_fault",
+      "exit": 41,
+      "no_report": true
+    },
+    {
+      "case": "handoff_active",
+      "exit": 0,
+      "record_exact": true,
+      "state": 2
+    },
+    {
+      "case": "decoder_truncated",
+      "rejected": true
+    },
+    {
+      "case": "decoder_magic",
+      "rejected": true
+    },
+    {
+      "case": "decoder_scope",
+      "rejected": true
+    },
+    {
+      "case": "decoder_pin",
+      "rejected": true
+    },
+    {
+      "case": "installed_control_dispatch",
+      "payload_sha256": "1413fe490ed48988f6eebd739e0cc66f673b6904bd3e14f66997739e2eec3a80",
+      "verified": true
+    },
+    {
+      "case": "installed_inspect",
+      "payload_sha256": "d2e8c3fb98a2fec0e4fec4a5910b4d4cd5fd1ed592f72e2786300aba27b081b1",
+      "verified": true
+    },
+    {
+      "case": "live_runtime_busy",
+      "exit": 40,
+      "no_report": true
+    },
+    {
+      "case": "installed_root_crash_recovery",
+      "exit": 50,
+      "retry_exact": true
+    },
+    {
+      "case": "real_release_intent_block",
+      "exit": 54,
+      "no_report": true
+    },
+    {
+      "case": "after_owner_release_quarantine",
+      "exit": 0,
+      "record_exact": true,
+      "state": 2
+    },
+    {
+      "case": "installed_release_recovery",
+      "retry_exact": true
+    },
+    {
+      "case": "postrollback_disabled",
+      "exit": 0,
+      "record_exact": true,
+      "state": 1
+    },
+    {
+      "case": "postrollback_active_refusal",
+      "exit": 2,
+      "no_report": true
+    },
+    {
+      "case": "authority_unchanged",
+      "verified": true
+    },
+    {
+      "case": "old_manager",
+      "exit": 3,
+      "no_report": true
+    },
+    {
+      "case": "same_size_dispatch",
+      "exit": 3,
+      "no_report": true
+    },
+    {
+      "case": "extra_control",
+      "exit": 3,
+      "no_report": true
+    },
+    {
+      "case": "missing_helper",
+      "exit": 3,
+      "no_report": true
+    },
+    {
+      "case": "runtime_mixed_unmarked",
+      "exit": 3,
+      "no_report": true
+    },
+    {
+      "case": "runtime_extra",
+      "exit": 3,
+      "no_report": true
+    },
+    {
+      "case": "runtime_symlink",
+      "exit": 3,
+      "no_report": true
+    },
+    {
+      "case": "runtime_other_state",
+      "exit": 2,
+      "no_report": true
+    },
+    {
+      "case": "runtime_stage",
+      "exit": 2,
+      "no_report": true
+    },
+    {
+      "case": "runtime_marker_symlink",
+      "exit": 54,
+      "no_report": true
+    },
+    {
+      "case": "runtime_marker_empty",
+      "exit": 54,
+      "no_report": true
+    },
+    {
+      "case": "stale_control_stage",
+      "exit": 2,
+      "no_report": true
+    },
+    {
+      "case": "control_file_sync",
+      "exit": 4,
+      "stage_preserved": true
+    },
+    {
+      "case": "control_rename_fault",
+      "exit": 4,
+      "stage_preserved": true
+    },
+    {
+      "case": "control_partial_signal",
+      "exit": -25,
+      "stage_preserved": true
+    },
+    {
+      "case": "control_postcommit_sync",
+      "exact_preserved": true,
+      "exit": 5,
+      "resync_success": true
+    },
+    {
+      "case": "resynced_control_handoff",
+      "exit": 0,
+      "record_exact": true,
+      "state": 2
+    }
+  ],
+  "gate_promoted": false,
+  "owner_physical_acceptance": false,
+  "production": "NOT_ACCEPTED",
+  "schema": "PZDBES-COMPATIBLE-HANDOFF-LAB-1"
+}
