@@ -1,0 +1,246 @@
+{
+  "authority_unchanged": true,
+  "cases": [
+    {
+      "case": "known_success",
+      "exit": 0,
+      "source_sha256": "c15cddb3f84601ead99fef6c8c78d24caa04a25ad7996ed3a5bbd0ec75db8a32",
+      "unchanged": true
+    },
+    {
+      "case": "unknown_success",
+      "exit": 8,
+      "source_sha256": "c15cddb3f84601ead99fef6c8c78d24caa04a25ad7996ed3a5bbd0ec75db8a32",
+      "unchanged": true
+    },
+    {
+      "case": "wrong_exit",
+      "exit": 2,
+      "source_sha256": "c15cddb3f84601ead99fef6c8c78d24caa04a25ad7996ed3a5bbd0ec75db8a32",
+      "unchanged": true
+    },
+    {
+      "case": "wrong_selector",
+      "exit": 2,
+      "source_sha256": "c15cddb3f84601ead99fef6c8c78d24caa04a25ad7996ed3a5bbd0ec75db8a32",
+      "unchanged": true
+    },
+    {
+      "case": "unknown_exit_suffix",
+      "exit": 1,
+      "source_sha256": "c15cddb3f84601ead99fef6c8c78d24caa04a25ad7996ed3a5bbd0ec75db8a32",
+      "unchanged": true
+    },
+    {
+      "case": "confirm_sync_fault",
+      "exit": 5,
+      "source_sha256": "c15cddb3f84601ead99fef6c8c78d24caa04a25ad7996ed3a5bbd0ec75db8a32",
+      "unchanged": true
+    },
+    {
+      "case": "confirm_opath",
+      "exit": 1,
+      "source_sha256": "c15cddb3f84601ead99fef6c8c78d24caa04a25ad7996ed3a5bbd0ec75db8a32",
+      "unchanged": true
+    },
+    {
+      "case": "confirm_wrong_ack",
+      "exit": 1,
+      "unchanged": true
+    },
+    {
+      "case": "confirm_ack_suffix",
+      "exit": 1,
+      "unchanged": true
+    },
+    {
+      "case": "known_negative",
+      "exit": 0,
+      "source_sha256": "b417aa76f6b8c97afea64297398e1d29c84daae44c95f222acfdeec7e5963ffa",
+      "unchanged": true
+    },
+    {
+      "case": "postcommit_success",
+      "exit": 26,
+      "final_present": true,
+      "injected": true,
+      "source_sha256": "47c68a191e66291e9ca2eae0656c987b1e2d58b3263a0e9cde21ec3d6e2b028a"
+    },
+    {
+      "case": "postcommit_success_unknown_resync",
+      "exit": 8,
+      "retry_collision_preserved": true,
+      "source_sha256": "47c68a191e66291e9ca2eae0656c987b1e2d58b3263a0e9cde21ec3d6e2b028a",
+      "unchanged": true
+    },
+    {
+      "case": "postcommit_negative",
+      "exit": 26,
+      "final_present": true,
+      "injected": true,
+      "source_sha256": "c15c14130a887ddc2e0d15f5d0d4135020533b5e592e4350c59a695dc2638d93"
+    },
+    {
+      "case": "postcommit_negative_unknown_resync",
+      "exit": 8,
+      "retry_collision_preserved": true,
+      "source_sha256": "c15c14130a887ddc2e0d15f5d0d4135020533b5e592e4350c59a695dc2638d93",
+      "unchanged": true
+    },
+    {
+      "case": "actual_capture_fault",
+      "exit": 34,
+      "injected": true,
+      "source_bytes": 1048736
+    },
+    {
+      "case": "actual_stage_signal",
+      "exit": -25,
+      "injected": true,
+      "source_bytes": 100
+    },
+    {
+      "case": "capture_quarantine",
+      "exit": 0,
+      "preserved": true,
+      "retry_exact": true,
+      "source_bytes": 1048736,
+      "source_sha256": "dd3f6ee5a266082053cf655ff0de5f2e606788e02bbd2e6465bb68438410f6ce"
+    },
+    {
+      "case": "stage_quarantine",
+      "exit": 0,
+      "preserved": true,
+      "retry_exact": true,
+      "source_bytes": 100,
+      "source_sha256": "2929f06ae74ecc2ca085447675ac0f8bc2a62cb049eac97adbbefa93edbc81ad"
+    },
+    {
+      "case": "quarantine_sync_fault",
+      "exit": 5,
+      "preserved": true,
+      "retry_exact": true,
+      "source_bytes": 7,
+      "source_sha256": "9834a14ab9bcaa0f6a8da71073617eac8f004e596a3fa11d807b84631b825d9d"
+    },
+    {
+      "case": "capture_collision",
+      "exit": 3,
+      "preserved": true,
+      "source_bytes": 6,
+      "source_sha256": "41cf6794ba4200b839c53531555f0f3998df4cbb01a4d5cb0b94e3ca5e23947d"
+    },
+    {
+      "case": "stage_collision",
+      "exit": 3,
+      "preserved": true,
+      "source_bytes": 6,
+      "source_sha256": "41cf6794ba4200b839c53531555f0f3998df4cbb01a4d5cb0b94e3ca5e23947d"
+    },
+    {
+      "case": "different_inode",
+      "exit": 2,
+      "no_quarantine": true
+    },
+    {
+      "case": "absent_name",
+      "exit": 2,
+      "no_quarantine": true
+    },
+    {
+      "case": "symlink_name",
+      "exit": 2,
+      "no_quarantine": true
+    },
+    {
+      "case": "hardlink_source",
+      "exit": 1,
+      "no_quarantine": true
+    },
+    {
+      "case": "wrong_mode",
+      "exit": 1,
+      "no_quarantine": true
+    },
+    {
+      "case": "write_fd",
+      "exit": 1,
+      "no_quarantine": true
+    },
+    {
+      "case": "opath_dir",
+      "exit": 1,
+      "no_quarantine": true
+    },
+    {
+      "case": "wrong_ack",
+      "exit": 1,
+      "no_quarantine": true
+    },
+    {
+      "case": "ack_suffix",
+      "exit": 1,
+      "no_quarantine": true
+    },
+    {
+      "case": "oversize",
+      "exit": 1,
+      "no_quarantine": true
+    },
+    {
+      "case": "confirm_other_inode",
+      "exit": 4,
+      "source_sha256": "c15cddb3f84601ead99fef6c8c78d24caa04a25ad7996ed3a5bbd0ec75db8a32",
+      "unchanged": true
+    },
+    {
+      "case": "confirm_missing",
+      "exit": 4,
+      "source_sha256": "c15cddb3f84601ead99fef6c8c78d24caa04a25ad7996ed3a5bbd0ec75db8a32",
+      "unchanged": true
+    },
+    {
+      "case": "confirm_symlink",
+      "exit": 4,
+      "source_sha256": "c15cddb3f84601ead99fef6c8c78d24caa04a25ad7996ed3a5bbd0ec75db8a32",
+      "unchanged": true
+    },
+    {
+      "case": "confirm_hardlink",
+      "exit": 1,
+      "source_sha256": "c15cddb3f84601ead99fef6c8c78d24caa04a25ad7996ed3a5bbd0ec75db8a32",
+      "unchanged": true
+    },
+    {
+      "case": "confirm_mode",
+      "exit": 1,
+      "source_sha256": "c15cddb3f84601ead99fef6c8c78d24caa04a25ad7996ed3a5bbd0ec75db8a32",
+      "unchanged": true
+    },
+    {
+      "case": "confirm_tampered",
+      "exit": 2,
+      "source_sha256": "ac73ec0bd222d9d073c92f9a755453b4326871460ab198892948ed357e10c36b",
+      "unchanged": true
+    },
+    {
+      "case": "confirm_partial",
+      "exit": 2,
+      "source_sha256": "39042d3306365f5ce6b4fd23f7da7b78d962cfea9c2b279c4a21a586411ec35d",
+      "unchanged": true
+    },
+    {
+      "case": "confirm_write_fd",
+      "exit": 1,
+      "source_sha256": "c15cddb3f84601ead99fef6c8c78d24caa04a25ad7996ed3a5bbd0ec75db8a32",
+      "unchanged": true
+    }
+  ],
+  "confirm_bytes": 3967,
+  "confirm_sha256": "a5cf6b66b672fde246c0b9d0f4391011c344841064e06e6faef2861412f316cb",
+  "gate_promoted": false,
+  "production": "NOT_ACCEPTED",
+  "quarantine_bytes": 1255,
+  "quarantine_sha256": "7d3b7006628bf7915b1fad2090fbfb21aed3e6a35f5687777c330b0b8da118ac",
+  "schema": "PZDBES-OWNER-RECOVERY-LAB-1"
+}

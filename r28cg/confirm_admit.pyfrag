@@ -1,0 +1,14 @@
+    L("read")
+    UID,UNBOUND,DEV,INO,SSIZE,SCRATCH=164,168,216,224,232,0x102000
+    sc(107);store(UID)
+    h("bf03000000");addr("rsi",ST);sc(5);h("4885c0");nz("usage")
+    cmp(ST+24,0o40700);nz("usage");load(UID);h("413b8424"+imm(ST+28));nz("usage")
+    h("bf03000000 be03000000 31d2");sc(72);h("4885c0");neg("usage");h("a900002000");nz("usage")
+    h("31ff be03000000 31d2");sc(72);h("4885c0");neg("usage");h("a903002000");nz("usage")
+    h("31ff");addr("rsi",ST);sc(5);h("4885c0");nz("usage")
+    cmp(ST+24,0o100600);nz("usage");cmpq(ST+16,1);nz("usage")
+    load(UID);h("413b8424"+imm(ST+28));nz("usage")
+    loadq(ST);h("49898424"+imm(DEV));loadq(ST+8);h("49898424"+imm(INO));loadq(ST+48);h("49898424"+imm(SSIZE))
+    call("identity")
+    h("bf04000000 beffffffff 31d2");sc(436);h("4885c0");nz("io")
+    # Continue unchanged pinned CC bounded verification of that FD.
