@@ -1,0 +1,568 @@
+{
+  "authority_unchanged": true,
+  "cases": [
+    {
+      "build": {
+        "deadline_killed": false,
+        "exit_code": 0,
+        "profile": {
+          "as": 67108864,
+          "core": 0,
+          "cpu": 2,
+          "fsize": 4194304,
+          "nofile": 512
+        },
+        "readbacks": [
+          {
+            "image_kind": "dispatcher",
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 512
+            }
+          },
+          {
+            "image_kind": "sealed_memfd",
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 512
+            }
+          }
+        ],
+        "selector": "author-build-v2",
+        "stderr_bytes": 0,
+        "stdout_bytes": 1048576,
+        "stdout_sha256": "1413fe490ed48988f6eebd739e0cc66f673b6904bd3e14f66997739e2eec3a80"
+      },
+      "case": "initial_bounded_build",
+      "inspect": {
+        "deadline_killed": false,
+        "exit_code": 0,
+        "profile": {
+          "as": 67108864,
+          "core": 0,
+          "cpu": 2,
+          "fsize": 4194304,
+          "nofile": 512
+        },
+        "readbacks": [
+          {
+            "image_kind": "dispatcher",
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 512
+            }
+          },
+          {
+            "image_kind": "sealed_memfd",
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 512
+            }
+          }
+        ],
+        "selector": "author-inspect",
+        "stderr_bytes": 0,
+        "stdout_bytes": 80,
+        "stdout_sha256": "d2e8c3fb98a2fec0e4fec4a5910b4d4cd5fd1ed592f72e2786300aba27b081b1"
+      }
+    },
+    {
+      "case": "address_space_exhaustion",
+      "failed_output_discarded": true,
+      "failure": {
+        "deadline_killed": false,
+        "exit_code": 127,
+        "profile": {
+          "as": 2097152,
+          "core": 0,
+          "cpu": 2,
+          "fsize": 4194304,
+          "nofile": 512
+        },
+        "readbacks": [
+          {
+            "image_kind": "dispatcher",
+            "soft_and_hard": {
+              "as": 2097152,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 512
+            }
+          },
+          {
+            "image_kind": "sealed_memfd",
+            "soft_and_hard": {
+              "as": 2097152,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 512
+            }
+          }
+        ],
+        "selector": "author-build-v2",
+        "stderr_bytes": 109,
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "build": {
+        "deadline_killed": false,
+        "exit_code": 0,
+        "profile": {
+          "as": 67108864,
+          "core": 0,
+          "cpu": 2,
+          "fsize": 4194304,
+          "nofile": 512
+        },
+        "readbacks": [
+          {
+            "image_kind": "dispatcher",
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 512
+            }
+          },
+          {
+            "image_kind": "sealed_memfd",
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 512
+            }
+          }
+        ],
+        "selector": "author-build-v2",
+        "stderr_bytes": 0,
+        "stdout_bytes": 1048576,
+        "stdout_sha256": "1413fe490ed48988f6eebd739e0cc66f673b6904bd3e14f66997739e2eec3a80"
+      },
+      "case": "recovery_after_address_space_exhaustion",
+      "inspect": {
+        "deadline_killed": false,
+        "exit_code": 0,
+        "profile": {
+          "as": 67108864,
+          "core": 0,
+          "cpu": 2,
+          "fsize": 4194304,
+          "nofile": 512
+        },
+        "readbacks": [
+          {
+            "image_kind": "dispatcher",
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 512
+            }
+          },
+          {
+            "image_kind": "sealed_memfd",
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 512
+            }
+          }
+        ],
+        "selector": "author-inspect",
+        "stderr_bytes": 0,
+        "stdout_bytes": 80,
+        "stdout_sha256": "d2e8c3fb98a2fec0e4fec4a5910b4d4cd5fd1ed592f72e2786300aba27b081b1"
+      }
+    },
+    {
+      "case": "regular_output_file_limit",
+      "failed_output_discarded": true,
+      "failure": {
+        "deadline_killed": false,
+        "exit_code": 8,
+        "profile": {
+          "as": 67108864,
+          "core": 0,
+          "cpu": 2,
+          "fsize": 524288,
+          "nofile": 512
+        },
+        "readbacks": [
+          {
+            "image_kind": "dispatcher",
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 524288,
+              "nofile": 512
+            }
+          },
+          {
+            "image_kind": "sealed_memfd",
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 524288,
+              "nofile": 512
+            }
+          }
+        ],
+        "selector": "author-build-v2",
+        "stderr_bytes": 0,
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "build": {
+        "deadline_killed": false,
+        "exit_code": 0,
+        "profile": {
+          "as": 67108864,
+          "core": 0,
+          "cpu": 2,
+          "fsize": 4194304,
+          "nofile": 512
+        },
+        "readbacks": [
+          {
+            "image_kind": "dispatcher",
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 512
+            }
+          },
+          {
+            "image_kind": "sealed_memfd",
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 512
+            }
+          }
+        ],
+        "selector": "author-build-v2",
+        "stderr_bytes": 0,
+        "stdout_bytes": 1048576,
+        "stdout_sha256": "1413fe490ed48988f6eebd739e0cc66f673b6904bd3e14f66997739e2eec3a80"
+      },
+      "case": "recovery_after_regular_output_file_limit",
+      "inspect": {
+        "deadline_killed": false,
+        "exit_code": 0,
+        "profile": {
+          "as": 67108864,
+          "core": 0,
+          "cpu": 2,
+          "fsize": 4194304,
+          "nofile": 512
+        },
+        "readbacks": [
+          {
+            "image_kind": "dispatcher",
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 512
+            }
+          },
+          {
+            "image_kind": "sealed_memfd",
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 512
+            }
+          }
+        ],
+        "selector": "author-inspect",
+        "stderr_bytes": 0,
+        "stdout_bytes": 80,
+        "stdout_sha256": "d2e8c3fb98a2fec0e4fec4a5910b4d4cd5fd1ed592f72e2786300aba27b081b1"
+      }
+    },
+    {
+      "case": "descriptor_limit",
+      "failed_output_discarded": true,
+      "failure": {
+        "deadline_killed": false,
+        "exit_code": 1,
+        "profile": {
+          "as": 67108864,
+          "core": 0,
+          "cpu": 2,
+          "fsize": 4194304,
+          "nofile": 128
+        },
+        "readbacks": [
+          {
+            "image_kind": "dispatcher",
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 128
+            }
+          },
+          {
+            "image_kind": "sealed_memfd",
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 128
+            }
+          }
+        ],
+        "selector": "author-build-v2",
+        "stderr_bytes": 0,
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "build": {
+        "deadline_killed": false,
+        "exit_code": 0,
+        "profile": {
+          "as": 67108864,
+          "core": 0,
+          "cpu": 2,
+          "fsize": 4194304,
+          "nofile": 512
+        },
+        "readbacks": [
+          {
+            "image_kind": "dispatcher",
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 512
+            }
+          },
+          {
+            "image_kind": "sealed_memfd",
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 512
+            }
+          }
+        ],
+        "selector": "author-build-v2",
+        "stderr_bytes": 0,
+        "stdout_bytes": 1048576,
+        "stdout_sha256": "1413fe490ed48988f6eebd739e0cc66f673b6904bd3e14f66997739e2eec3a80"
+      },
+      "case": "recovery_after_descriptor_limit",
+      "inspect": {
+        "deadline_killed": false,
+        "exit_code": 0,
+        "profile": {
+          "as": 67108864,
+          "core": 0,
+          "cpu": 2,
+          "fsize": 4194304,
+          "nofile": 512
+        },
+        "readbacks": [
+          {
+            "image_kind": "dispatcher",
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 512
+            }
+          },
+          {
+            "image_kind": "sealed_memfd",
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 512
+            }
+          }
+        ],
+        "selector": "author-inspect",
+        "stderr_bytes": 0,
+        "stdout_bytes": 80,
+        "stdout_sha256": "d2e8c3fb98a2fec0e4fec4a5910b4d4cd5fd1ed592f72e2786300aba27b081b1"
+      }
+    },
+    {
+      "case": "blocked_input_deadline",
+      "failed_output_discarded": true,
+      "failure": {
+        "deadline_killed": true,
+        "exit_code": -9,
+        "profile": {
+          "as": 67108864,
+          "core": 0,
+          "cpu": 2,
+          "fsize": 4194304,
+          "nofile": 512
+        },
+        "readbacks": [
+          {
+            "image_kind": "dispatcher",
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 512
+            }
+          },
+          {
+            "image_kind": "sealed_memfd",
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 512
+            }
+          }
+        ],
+        "selector": "author-build-v2",
+        "stderr_bytes": 0,
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "build": {
+        "deadline_killed": false,
+        "exit_code": 0,
+        "profile": {
+          "as": 67108864,
+          "core": 0,
+          "cpu": 2,
+          "fsize": 4194304,
+          "nofile": 512
+        },
+        "readbacks": [
+          {
+            "image_kind": "dispatcher",
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 512
+            }
+          },
+          {
+            "image_kind": "sealed_memfd",
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 512
+            }
+          }
+        ],
+        "selector": "author-build-v2",
+        "stderr_bytes": 0,
+        "stdout_bytes": 1048576,
+        "stdout_sha256": "1413fe490ed48988f6eebd739e0cc66f673b6904bd3e14f66997739e2eec3a80"
+      },
+      "case": "recovery_after_blocked_input_deadline",
+      "inspect": {
+        "deadline_killed": false,
+        "exit_code": 0,
+        "profile": {
+          "as": 67108864,
+          "core": 0,
+          "cpu": 2,
+          "fsize": 4194304,
+          "nofile": 512
+        },
+        "readbacks": [
+          {
+            "image_kind": "dispatcher",
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 512
+            }
+          },
+          {
+            "image_kind": "sealed_memfd",
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 512
+            }
+          }
+        ],
+        "selector": "author-inspect",
+        "stderr_bytes": 0,
+        "stdout_bytes": 80,
+        "stdout_sha256": "d2e8c3fb98a2fec0e4fec4a5910b4d4cd5fd1ed592f72e2786300aba27b081b1"
+      }
+    }
+  ],
+  "cgroup_limit": "UNAVAILABLE",
+  "cpu_exhaustion": "NOT_TESTED",
+  "gate_promoted": false,
+  "managed_modified": false,
+  "normal_profile": {
+    "as": 67108864,
+    "core": 0,
+    "cpu": 2,
+    "fsize": 4194304,
+    "nofile": 512
+  },
+  "production": "NOT_ACCEPTED",
+  "schema": "PZDBES-NATIVE-RESOURCE-LIMIT-LAB-1",
+  "scope": "EXTERNAL_PRLIMIT_OWNED_NATIVE_CHILD_ONLY"
+}
