@@ -1,0 +1,227 @@
+{
+  "artifacts": {
+    "dbes-active-release-dispatch": {
+      "bytes": 66152,
+      "sha256": "2ecdb9e99e8d2d92a5fac5cfd539330def5e16971d1fcdf15cc8c88f35cfaac9"
+    },
+    "dbes-lifetime-release-manager": {
+      "bytes": 62486,
+      "sha256": "e6fd0015cb0cddfbabcafcf949ddc54755077ea7f7b039838afae9ce9df89591"
+    },
+    "dbes-release-intent-quarantine": {
+      "bytes": 1656,
+      "sha256": "66b6150588ed71dae6334c5fa95c7c658654000ecb54583aa5d92cb98d1f0db5"
+    }
+  },
+  "authority_unchanged": true,
+  "cases": [
+    {
+      "case": "disabled_refusal",
+      "exit": 61
+    },
+    {
+      "case": "unknown",
+      "exit": 60
+    },
+    {
+      "case": "guard_extra",
+      "exit": 60
+    },
+    {
+      "case": "guard_bad",
+      "exit": 60
+    },
+    {
+      "case": "confirm_bad_exit",
+      "exit": 60
+    },
+    {
+      "case": "quarantine_bad_ack",
+      "exit": 60
+    },
+    {
+      "case": "state_wrong_ack",
+      "exit": 60
+    },
+    {
+      "case": "no_selector",
+      "exit": 60
+    },
+    {
+      "case": "parent_alias",
+      "exit": 60
+    },
+    {
+      "case": "active_alias",
+      "exit": 60
+    },
+    {
+      "case": "shared_ofd_busy",
+      "exit": 64
+    },
+    {
+      "case": "lease_fault",
+      "exit": 65
+    },
+    {
+      "case": "seal_fault",
+      "exit": 63
+    },
+    {
+      "case": "initial_authority",
+      "exit": 0,
+      "payload_sha256": "fa7ec3c4def334e85bbc549bc62868cad60a5c29901648f0b33c6882df32b159",
+      "verified": true
+    },
+    {
+      "case": "initial_build",
+      "exit": 0,
+      "payload_sha256": "1413fe490ed48988f6eebd739e0cc66f673b6904bd3e14f66997739e2eec3a80",
+      "verified": true
+    },
+    {
+      "case": "initial_inspect",
+      "exit": 0,
+      "payload_sha256": "d2e8c3fb98a2fec0e4fec4a5910b4d4cd5fd1ed592f72e2786300aba27b081b1",
+      "verified": true
+    },
+    {
+      "case": "installed_confirm",
+      "exit": 0
+    },
+    {
+      "case": "unknown_exit_confirm",
+      "exit": 8
+    },
+    {
+      "case": "installed_snapshot",
+      "exit": 0,
+      "report_exact": true
+    },
+    {
+      "case": "installed_reconcile",
+      "exit": 0,
+      "report_exact": true
+    },
+    {
+      "case": "negative_as",
+      "exit": 10,
+      "payload_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "verified": true
+    },
+    {
+      "case": "negative_fsize",
+      "exit": 10,
+      "payload_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "verified": true
+    },
+    {
+      "case": "negative_nofile",
+      "exit": 10,
+      "payload_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "verified": true
+    },
+    {
+      "case": "negative_timeout",
+      "exit": 11,
+      "payload_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "verified": true
+    },
+    {
+      "case": "data_intent_quarantine",
+      "exit": 0
+    },
+    {
+      "case": "data_recovery_exact",
+      "verified": true
+    },
+    {
+      "case": "tree_mixed_unselected",
+      "exit": 62
+    },
+    {
+      "case": "tree_extra",
+      "exit": 62
+    },
+    {
+      "case": "tree_symlink",
+      "exit": 62
+    },
+    {
+      "case": "mixed_state",
+      "exit": 61
+    },
+    {
+      "case": "empty_marker",
+      "exit": 66
+    },
+    {
+      "case": "symlink_marker",
+      "exit": 66
+    },
+    {
+      "case": "directory_marker",
+      "exit": 66
+    },
+    {
+      "blocked": true,
+      "case": "release_sync_fault",
+      "exit": 67,
+      "owner_quarantine": true
+    },
+    {
+      "blocked": true,
+      "case": "release_file_sync",
+      "exit": 67,
+      "owner_quarantine": true
+    },
+    {
+      "blocked": true,
+      "case": "release_unlink_fault",
+      "exit": 67,
+      "owner_quarantine": true
+    },
+    {
+      "case": "release_postunlink",
+      "exit": 68,
+      "final_preserved": true,
+      "owner_resync": true,
+      "site_injected": true,
+      "unknown_confirm": 8
+    },
+    {
+      "case": "release_quarantine_refusals",
+      "collision": 3,
+      "preserved": true,
+      "wrong_ack": 1,
+      "wrong_inode": 2
+    },
+    {
+      "case": "live_runtime",
+      "descendants_gone": true,
+      "exact_retry": true,
+      "exit": 50,
+      "live_transition_blocked": true,
+      "release_marker_retained": false,
+      "verified_sealed_installed": true
+    },
+    {
+      "case": "dispatcher_loss",
+      "descendants_gone": true,
+      "exact_retry": true,
+      "exit": -9,
+      "live_transition_blocked": true,
+      "release_marker_retained": true,
+      "verified_sealed_installed": true
+    },
+    {
+      "case": "final_authority",
+      "exit": 0,
+      "payload_sha256": "fa7ec3c4def334e85bbc549bc62868cad60a5c29901648f0b33c6882df32b159",
+      "verified": true
+    }
+  ],
+  "gate_promoted": false,
+  "production": "NOT_ACCEPTED",
+  "schema": "PZDBES-ACTIVE-DISPATCH-LAB-1"
+}
