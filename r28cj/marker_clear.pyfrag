@@ -1,0 +1,4 @@
+    # ECHILD is the only clean-drain path that can retire this intent.
+    call("marker.identity");call("marker.reread")
+    h("bf06000000");j("488d35","marker.name");h("31d2");sc(263);zero("marker.uncertain")
+    h("bf06000000");sc(74);zero("marker.removal.uncertain")

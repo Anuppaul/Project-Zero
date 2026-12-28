@@ -1,0 +1,24 @@
+    # Persist an intent before any child exists. Presence, not marker contents,
+    # is the admission authority after crash; malformed/partial names also block.
+    MF,MD,MI,SELECT_ID,MARK,RECHECK=328,336,344,324,B,B+128
+    addr("rdi",MARK);h("31c0 b910000000 f348ab")
+    j("488d35","marker.magic");addr("rdi",MARK);h("b908000000 f3a4")
+    put(MARK+8,1);put(MARK+12,128);put(MARK+16,1 if lab else 0)
+    for src,dst in ((SELECT_ID,20),(PARENT,24),(UID,28)):
+        load(src);store(MARK+dst)
+    loadq(DEV);storeq(MARK+32);loadq(INO);storeq(MARK+40)
+    call("now");error("setup");storeq(MARK+48)
+    j("488d35","marker.pin");addr("rdi",MARK+56);h("b920000000 f3a4")
+    addr("rdi",MARK+88);h("be10000000 31d2");sc(318);h("83f810");nz("setup")
+    h("bf3f000000");sc(95)
+    h("bf06000000");j("488d35","marker.name");h("bac2000a00 41ba80010000");sc(257)
+    h("4883f8ef");z("marker.block");error("marker.uncertain");store(MF)
+    edi(MF);addr("rsi",ST);sc(5);zero("marker.uncertain")
+    loadq(ST);storeq(MD);loadq(ST+8);storeq(MI)
+    cmp(ST+24,0o100600);nz("marker.uncertain");h("4983bc24"+imm(ST+16)+"01");nz("marker.uncertain")
+    h("4983bc24"+imm(ST+48)+"00");nz("marker.uncertain");load(UID);h("413b8424"+imm(ST+28));nz("marker.uncertain")
+    # Single small bounded write, short write fails closed and leaves marker.
+    edi(MF);addr("rsi",MARK);h("ba80000000");sc(1);h("3d80000000");nz("marker.uncertain")
+    edi(MF);sc(74);zero("marker.uncertain")
+    call("marker.identity");call("marker.reread")
+    h("bf06000000");sc(74);zero("marker.uncertain")
