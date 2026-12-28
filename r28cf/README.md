@@ -1,0 +1,9 @@
+# R28-CF — Native integrated supervised receipt publication
+
+40,070-byte static literal Linux x86-64 runner embeds exact R28-CB (32,431 bytes) and R28-CE (3,990 bytes) executables. No compiler, assembler, scripting runtime, dynamic linker, arbitrary executable path or user-supplied exit status in native orchestration. Python is external byte packing/testing only. Frozen release, guard, supervisor, verifier and publisher unchanged.
+
+Direct fork/execveat, parent-death setup, CLOCK_MONOTONIC and owned-child wait4. Captures CB receipt in an exclusive private regular inode; binds actual normal exit 0/10/11, identity-checks/unlinks capture then passes the same open file to CE. CE's frozen inline verification and no-replace publication are retained. Outer 8-second deadline per child phase, bounded reaping and explicit uncertain publication statuses, no real-time or full process-tree guarantee.
+
+36 actual isolated case groups: 16 genuine integrated published receipts, including four exact 1 MiB build/80-byte inspect recovery pairs after AS/FSIZE/NOFILE/inner-timeout failures and unchanged authority; seven admission refusals; six name collisions; one kernel FSIZE setup refusal; two externally injected direct supervisor child interventions (SIGKILL and SIGSTOP causing outer deadline, observed/reaped, capture cleaned); four concurrent races with exactly one published receipt. Independent /proc exact sealed images and seal masks for both component types observed; each published receipt checked by frozen CC using actual pipeline exit. All fresh fixture checks pass. No verification of publisher timeout/postcommit uncertainty, power-loss, stale recovery, hostile same-UID or descendant containment. No managed changes, physical acceptance or historical full suite rerun.
+
+Run `./r28cf/verify.sh` for fresh isolated replay; strict external acceptance remains exit 3. See ABI.md, observation.json and verify.txt.
