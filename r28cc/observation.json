@@ -1,0 +1,898 @@
+{
+  "authority_unchanged": true,
+  "cases": [
+    {
+      "bytes": 872,
+      "case": "authority_before",
+      "kind": "actual",
+      "selector": 2,
+      "supervisor_exit": 0,
+      "verifier_exit": 0
+    },
+    {
+      "bytes": 872,
+      "case": "authority_before_wrong_selector",
+      "kind": "actual_negative",
+      "selector": 3,
+      "supervisor_exit": 0,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 872,
+      "case": "authority_before_wrong_exit",
+      "kind": "actual_negative",
+      "selector": 2,
+      "supervisor_exit": 10,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 1048736,
+      "case": "initial",
+      "kind": "actual",
+      "selector": 0,
+      "supervisor_exit": 0,
+      "verifier_exit": 0
+    },
+    {
+      "bytes": 1048736,
+      "case": "initial_wrong_selector",
+      "kind": "actual_negative",
+      "selector": 1,
+      "supervisor_exit": 0,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 1048736,
+      "case": "initial_wrong_exit",
+      "kind": "actual_negative",
+      "selector": 0,
+      "supervisor_exit": 10,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 240,
+      "case": "initial_inspect",
+      "kind": "actual",
+      "selector": 1,
+      "supervisor_exit": 0,
+      "verifier_exit": 0
+    },
+    {
+      "bytes": 240,
+      "case": "initial_inspect_wrong_selector",
+      "kind": "actual_negative",
+      "selector": 2,
+      "supervisor_exit": 0,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 240,
+      "case": "initial_inspect_wrong_exit",
+      "kind": "actual_negative",
+      "selector": 1,
+      "supervisor_exit": 10,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 160,
+      "case": "as",
+      "kind": "actual",
+      "selector": 3,
+      "supervisor_exit": 10,
+      "verifier_exit": 0
+    },
+    {
+      "bytes": 160,
+      "case": "as_wrong_selector",
+      "kind": "actual_negative",
+      "selector": 4,
+      "supervisor_exit": 10,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 160,
+      "case": "as_wrong_exit",
+      "kind": "actual_negative",
+      "selector": 3,
+      "supervisor_exit": 0,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 1048736,
+      "case": "recovery_as",
+      "kind": "actual",
+      "selector": 0,
+      "supervisor_exit": 0,
+      "verifier_exit": 0
+    },
+    {
+      "bytes": 1048736,
+      "case": "recovery_as_wrong_selector",
+      "kind": "actual_negative",
+      "selector": 1,
+      "supervisor_exit": 0,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 1048736,
+      "case": "recovery_as_wrong_exit",
+      "kind": "actual_negative",
+      "selector": 0,
+      "supervisor_exit": 10,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 240,
+      "case": "recovery_as_inspect",
+      "kind": "actual",
+      "selector": 1,
+      "supervisor_exit": 0,
+      "verifier_exit": 0
+    },
+    {
+      "bytes": 240,
+      "case": "recovery_as_inspect_wrong_selector",
+      "kind": "actual_negative",
+      "selector": 2,
+      "supervisor_exit": 0,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 240,
+      "case": "recovery_as_inspect_wrong_exit",
+      "kind": "actual_negative",
+      "selector": 1,
+      "supervisor_exit": 10,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 160,
+      "case": "fsize",
+      "kind": "actual",
+      "selector": 4,
+      "supervisor_exit": 10,
+      "verifier_exit": 0
+    },
+    {
+      "bytes": 160,
+      "case": "fsize_wrong_selector",
+      "kind": "actual_negative",
+      "selector": 5,
+      "supervisor_exit": 10,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 160,
+      "case": "fsize_wrong_exit",
+      "kind": "actual_negative",
+      "selector": 4,
+      "supervisor_exit": 0,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 1048736,
+      "case": "recovery_fsize",
+      "kind": "actual",
+      "selector": 0,
+      "supervisor_exit": 0,
+      "verifier_exit": 0
+    },
+    {
+      "bytes": 1048736,
+      "case": "recovery_fsize_wrong_selector",
+      "kind": "actual_negative",
+      "selector": 1,
+      "supervisor_exit": 0,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 1048736,
+      "case": "recovery_fsize_wrong_exit",
+      "kind": "actual_negative",
+      "selector": 0,
+      "supervisor_exit": 10,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 240,
+      "case": "recovery_fsize_inspect",
+      "kind": "actual",
+      "selector": 1,
+      "supervisor_exit": 0,
+      "verifier_exit": 0
+    },
+    {
+      "bytes": 240,
+      "case": "recovery_fsize_inspect_wrong_selector",
+      "kind": "actual_negative",
+      "selector": 2,
+      "supervisor_exit": 0,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 240,
+      "case": "recovery_fsize_inspect_wrong_exit",
+      "kind": "actual_negative",
+      "selector": 1,
+      "supervisor_exit": 10,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 160,
+      "case": "nofile",
+      "kind": "actual",
+      "selector": 5,
+      "supervisor_exit": 10,
+      "verifier_exit": 0
+    },
+    {
+      "bytes": 160,
+      "case": "nofile_wrong_selector",
+      "kind": "actual_negative",
+      "selector": 6,
+      "supervisor_exit": 10,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 160,
+      "case": "nofile_wrong_exit",
+      "kind": "actual_negative",
+      "selector": 5,
+      "supervisor_exit": 0,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 1048736,
+      "case": "recovery_nofile",
+      "kind": "actual",
+      "selector": 0,
+      "supervisor_exit": 0,
+      "verifier_exit": 0
+    },
+    {
+      "bytes": 1048736,
+      "case": "recovery_nofile_wrong_selector",
+      "kind": "actual_negative",
+      "selector": 1,
+      "supervisor_exit": 0,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 1048736,
+      "case": "recovery_nofile_wrong_exit",
+      "kind": "actual_negative",
+      "selector": 0,
+      "supervisor_exit": 10,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 240,
+      "case": "recovery_nofile_inspect",
+      "kind": "actual",
+      "selector": 1,
+      "supervisor_exit": 0,
+      "verifier_exit": 0
+    },
+    {
+      "bytes": 240,
+      "case": "recovery_nofile_inspect_wrong_selector",
+      "kind": "actual_negative",
+      "selector": 2,
+      "supervisor_exit": 0,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 240,
+      "case": "recovery_nofile_inspect_wrong_exit",
+      "kind": "actual_negative",
+      "selector": 1,
+      "supervisor_exit": 10,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 160,
+      "case": "timeout",
+      "kind": "actual",
+      "selector": 6,
+      "supervisor_exit": 11,
+      "verifier_exit": 0
+    },
+    {
+      "bytes": 160,
+      "case": "timeout_wrong_selector",
+      "kind": "actual_negative",
+      "selector": 0,
+      "supervisor_exit": 11,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 160,
+      "case": "timeout_wrong_exit",
+      "kind": "actual_negative",
+      "selector": 6,
+      "supervisor_exit": 0,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 1048736,
+      "case": "recovery_timeout",
+      "kind": "actual",
+      "selector": 0,
+      "supervisor_exit": 0,
+      "verifier_exit": 0
+    },
+    {
+      "bytes": 1048736,
+      "case": "recovery_timeout_wrong_selector",
+      "kind": "actual_negative",
+      "selector": 1,
+      "supervisor_exit": 0,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 1048736,
+      "case": "recovery_timeout_wrong_exit",
+      "kind": "actual_negative",
+      "selector": 0,
+      "supervisor_exit": 10,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 240,
+      "case": "recovery_timeout_inspect",
+      "kind": "actual",
+      "selector": 1,
+      "supervisor_exit": 0,
+      "verifier_exit": 0
+    },
+    {
+      "bytes": 240,
+      "case": "recovery_timeout_inspect_wrong_selector",
+      "kind": "actual_negative",
+      "selector": 2,
+      "supervisor_exit": 0,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 240,
+      "case": "recovery_timeout_inspect_wrong_exit",
+      "kind": "actual_negative",
+      "selector": 1,
+      "supervisor_exit": 10,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 872,
+      "case": "authority_after",
+      "kind": "actual",
+      "selector": 2,
+      "supervisor_exit": 0,
+      "verifier_exit": 0
+    },
+    {
+      "bytes": 872,
+      "case": "authority_after_wrong_selector",
+      "kind": "actual_negative",
+      "selector": 3,
+      "supervisor_exit": 0,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 872,
+      "case": "authority_after_wrong_exit",
+      "kind": "actual_negative",
+      "selector": 2,
+      "supervisor_exit": 10,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 161,
+      "case": "min_success",
+      "kind": "synthetic_valid",
+      "selector": 0,
+      "supervisor_exit": 0,
+      "verifier_exit": 0
+    },
+    {
+      "bytes": 1048736,
+      "case": "max_success",
+      "kind": "synthetic_valid",
+      "selector": 0,
+      "supervisor_exit": 0,
+      "verifier_exit": 0
+    },
+    {
+      "bytes": 240,
+      "case": "inspect_success",
+      "kind": "synthetic_valid",
+      "selector": 1,
+      "supervisor_exit": 0,
+      "verifier_exit": 0
+    },
+    {
+      "bytes": 872,
+      "case": "snapshot_success",
+      "kind": "synthetic_valid",
+      "selector": 2,
+      "supervisor_exit": 0,
+      "verifier_exit": 0
+    },
+    {
+      "bytes": 161,
+      "case": "lab_short_success",
+      "kind": "synthetic_valid",
+      "selector": 6,
+      "supervisor_exit": 0,
+      "verifier_exit": 0
+    },
+    {
+      "bytes": 160,
+      "case": "nonzero_exit",
+      "kind": "synthetic_valid",
+      "selector": 0,
+      "supervisor_exit": 10,
+      "verifier_exit": 0
+    },
+    {
+      "bytes": 160,
+      "case": "signal_core",
+      "kind": "synthetic_valid",
+      "selector": 0,
+      "supervisor_exit": 10,
+      "verifier_exit": 0
+    },
+    {
+      "bytes": 160,
+      "case": "signal_max",
+      "kind": "synthetic_valid",
+      "selector": 0,
+      "supervisor_exit": 10,
+      "verifier_exit": 0
+    },
+    {
+      "bytes": 160,
+      "case": "deadline_exact",
+      "kind": "synthetic_valid",
+      "selector": 6,
+      "supervisor_exit": 11,
+      "verifier_exit": 0
+    },
+    {
+      "bytes": 160,
+      "case": "deadline_late_reap_zero",
+      "kind": "synthetic_valid",
+      "selector": 0,
+      "supervisor_exit": 11,
+      "verifier_exit": 0
+    },
+    {
+      "bytes": 160,
+      "case": "deadline_late_nonzero",
+      "kind": "synthetic_valid",
+      "selector": 0,
+      "supervisor_exit": 11,
+      "verifier_exit": 0
+    },
+    {
+      "bytes": 160,
+      "case": "invalid_empty",
+      "kind": "synthetic_valid",
+      "selector": 0,
+      "supervisor_exit": 10,
+      "verifier_exit": 0
+    },
+    {
+      "bytes": 160,
+      "case": "invalid_stderr",
+      "kind": "synthetic_valid",
+      "selector": 0,
+      "supervisor_exit": 10,
+      "verifier_exit": 0
+    },
+    {
+      "bytes": 160,
+      "case": "invalid_big",
+      "kind": "synthetic_valid",
+      "selector": 0,
+      "supervisor_exit": 10,
+      "verifier_exit": 0
+    },
+    {
+      "bytes": 160,
+      "case": "invalid_inspect_size",
+      "kind": "synthetic_valid",
+      "selector": 1,
+      "supervisor_exit": 10,
+      "verifier_exit": 0
+    },
+    {
+      "bytes": 160,
+      "case": "invalid_snapshot_size",
+      "kind": "synthetic_valid",
+      "selector": 2,
+      "supervisor_exit": 10,
+      "verifier_exit": 0
+    },
+    {
+      "bytes": 0,
+      "case": "empty",
+      "kind": "synthetic_invalid",
+      "selector": 0,
+      "supervisor_exit": 0,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 127,
+      "case": "short_header",
+      "kind": "synthetic_invalid",
+      "selector": 0,
+      "supervisor_exit": 0,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 160,
+      "case": "truncated",
+      "kind": "synthetic_invalid",
+      "selector": 0,
+      "supervisor_exit": 0,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 162,
+      "case": "trailing",
+      "kind": "synthetic_invalid",
+      "selector": 0,
+      "supervisor_exit": 0,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 1048737,
+      "case": "oversize",
+      "kind": "synthetic_invalid",
+      "selector": 0,
+      "supervisor_exit": 0,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 161,
+      "case": "magic",
+      "kind": "synthetic_invalid",
+      "selector": 0,
+      "supervisor_exit": 0,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 161,
+      "case": "version",
+      "kind": "synthetic_invalid",
+      "selector": 0,
+      "supervisor_exit": 0,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 161,
+      "case": "header_size",
+      "kind": "synthetic_invalid",
+      "selector": 0,
+      "supervisor_exit": 0,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 161,
+      "case": "selector",
+      "kind": "synthetic_invalid",
+      "selector": 0,
+      "supervisor_exit": 0,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 161,
+      "case": "outcome",
+      "kind": "synthetic_invalid",
+      "selector": 0,
+      "supervisor_exit": 0,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 161,
+      "case": "deadline",
+      "kind": "synthetic_invalid",
+      "selector": 0,
+      "supervisor_exit": 0,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 161,
+      "case": "deadline_short",
+      "kind": "synthetic_invalid",
+      "selector": 6,
+      "supervisor_exit": 0,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 161,
+      "case": "stdout_cap",
+      "kind": "synthetic_invalid",
+      "selector": 0,
+      "supervisor_exit": 0,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 161,
+      "case": "stderr_cap",
+      "kind": "synthetic_invalid",
+      "selector": 0,
+      "supervisor_exit": 0,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 161,
+      "case": "payload_cap",
+      "kind": "synthetic_invalid",
+      "selector": 0,
+      "supervisor_exit": 0,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 161,
+      "case": "payload_length",
+      "kind": "synthetic_invalid",
+      "selector": 0,
+      "supervisor_exit": 0,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 161,
+      "case": "guard_pin",
+      "kind": "synthetic_invalid",
+      "selector": 0,
+      "supervisor_exit": 0,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 161,
+      "case": "payload_hash",
+      "kind": "synthetic_invalid",
+      "selector": 0,
+      "supervisor_exit": 0,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 161,
+      "case": "header_hash",
+      "kind": "synthetic_invalid",
+      "selector": 0,
+      "supervisor_exit": 0,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 161,
+      "case": "payload_byte",
+      "kind": "synthetic_invalid",
+      "selector": 0,
+      "supervisor_exit": 0,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 161,
+      "case": "success_raw",
+      "kind": "synthetic_invalid",
+      "selector": 0,
+      "supervisor_exit": 0,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 161,
+      "case": "success_stderr",
+      "kind": "synthetic_invalid",
+      "selector": 0,
+      "supervisor_exit": 0,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 160,
+      "case": "success_empty",
+      "kind": "synthetic_invalid",
+      "selector": 0,
+      "supervisor_exit": 0,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 161,
+      "case": "success_count",
+      "kind": "synthetic_invalid",
+      "selector": 0,
+      "supervisor_exit": 0,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 161,
+      "case": "success_late",
+      "kind": "synthetic_invalid",
+      "selector": 0,
+      "supervisor_exit": 0,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 239,
+      "case": "inspect_short",
+      "kind": "synthetic_invalid",
+      "selector": 1,
+      "supervisor_exit": 0,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 871,
+      "case": "snapshot_short",
+      "kind": "synthetic_invalid",
+      "selector": 2,
+      "supervisor_exit": 0,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 160,
+      "case": "failure_zero",
+      "kind": "synthetic_invalid",
+      "selector": 0,
+      "supervisor_exit": 10,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 161,
+      "case": "failure_payload",
+      "kind": "synthetic_invalid",
+      "selector": 0,
+      "supervisor_exit": 10,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 160,
+      "case": "failure_late",
+      "kind": "synthetic_invalid",
+      "selector": 0,
+      "supervisor_exit": 10,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 160,
+      "case": "timeout_early",
+      "kind": "synthetic_invalid",
+      "selector": 0,
+      "supervisor_exit": 11,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 161,
+      "case": "timeout_payload",
+      "kind": "synthetic_invalid",
+      "selector": 0,
+      "supervisor_exit": 11,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 160,
+      "case": "invalid_nonzero",
+      "kind": "synthetic_invalid",
+      "selector": 0,
+      "supervisor_exit": 10,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 160,
+      "case": "invalid_valid_output",
+      "kind": "synthetic_invalid",
+      "selector": 0,
+      "supervisor_exit": 10,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 161,
+      "case": "invalid_payload",
+      "kind": "synthetic_invalid",
+      "selector": 0,
+      "supervisor_exit": 10,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 160,
+      "case": "invalid_late",
+      "kind": "synthetic_invalid",
+      "selector": 0,
+      "supervisor_exit": 10,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 160,
+      "case": "raw_0x80",
+      "kind": "synthetic_invalid",
+      "selector": 0,
+      "supervisor_exit": 10,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 160,
+      "case": "raw_0x180",
+      "kind": "synthetic_invalid",
+      "selector": 0,
+      "supervisor_exit": 10,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 160,
+      "case": "raw_0x10009",
+      "kind": "synthetic_invalid",
+      "selector": 0,
+      "supervisor_exit": 10,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 160,
+      "case": "raw_0x109",
+      "kind": "synthetic_invalid",
+      "selector": 0,
+      "supervisor_exit": 10,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 160,
+      "case": "raw_0x41",
+      "kind": "synthetic_invalid",
+      "selector": 0,
+      "supervisor_exit": 10,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 160,
+      "case": "raw_0x7f",
+      "kind": "synthetic_invalid",
+      "selector": 0,
+      "supervisor_exit": 10,
+      "verifier_exit": 2
+    },
+    {
+      "bytes": 160,
+      "case": "raw_0xffff",
+      "kind": "synthetic_invalid",
+      "selector": 0,
+      "supervisor_exit": 10,
+      "verifier_exit": 2
+    },
+    {
+      "case": "pipe",
+      "kind": "admission",
+      "verifier_exit": 1
+    },
+    {
+      "case": "missing_args",
+      "kind": "admission",
+      "verifier_exit": 1
+    },
+    {
+      "case": "unknown_selector",
+      "kind": "admission",
+      "verifier_exit": 1
+    },
+    {
+      "case": "unknown_exit",
+      "kind": "admission",
+      "verifier_exit": 1
+    },
+    {
+      "case": "extra_arg",
+      "kind": "admission",
+      "verifier_exit": 1
+    }
+  ],
+  "counts": {
+    "actual": 16,
+    "actual_negative": 32,
+    "admission": 5,
+    "synthetic_invalid": 43,
+    "synthetic_valid": 16
+  },
+  "gate_promoted": false,
+  "production": "NOT_ACCEPTED",
+  "schema": "PZDBES-NATIVE-RECEIPT-VERIFY-LAB-1",
+  "verifier_bytes": 2936,
+  "verifier_sha256": "3a256806fbf2790fda6ca80b39c36cb579dcb9892ba30f0fb40d58cbd167ea03"
+}
