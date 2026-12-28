@@ -1,0 +1,9 @@
+# R28-CE — Native atomic receipt publication
+
+3,990-byte static literal Linux x86-64 publisher. Pinned R28-CC verifier byte-layout source is reused exactly up to the successful verification branch; publication is a separate literal sequence using the same verified private buffer. Frozen CB supervisor, CC verifier, CA guard and release unchanged. No compiler, assembler, interpreter or external executable in runtime. Python is external layout, test and verification only.
+
+Two fixed names in an explicit private FD3 directory. Exclusive mode-0600 stage, complete write, fsync, exact byte reread and EOF check, inode/owner/mode/link-count/size checks, atomic no-replace rename and directory fsync. Partial writes or invalid frames cannot become final through the normal code path. Stale stages are refused, not auto-removed. Directory sync failure after rename is distinct from precommit failure. No arbitrary pathname or payload execution.
+
+39 actual isolated publication case groups: seven genuine frozen supervisor receipts (including four negative outcomes), seven stage/final collision forms, 12 malformed/mismatched receipts, four invalid destination descriptors/modes, three kernel FSIZE write-failure/cleanup/exact recovery groups, six concurrent publisher races. Exactly one winner in each race; final equals one complete actual receipt and stage absent. Existing file/symlink/directory/hardlink protected. Independent frozen CC verification of positive published receipt bytes, unchanged authority and exact fresh fixture. No injected power failure, postcommit fsync failure, uncertain cleanup, hostile same-UID race, managed deployment, physical acceptance, or full historical regression rerun.
+
+Run `./r28ce/verify.sh` in an isolated fresh fixture. Strict external acceptance remains exit 3. See ABI.md, observation.json and verify.txt.
