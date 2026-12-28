@@ -1,0 +1,44 @@
+{
+  "authority": "SYNTHETIC_LAB_ONLY",
+  "checks": [
+    "production scope denied",
+    "production backup refused",
+    "missing backup denies readiness",
+    "missing backup denies restore",
+    "exact independent backup",
+    "backup overwrite refused",
+    "exact disabled lab preflight",
+    "state mismatch denies readiness",
+    "backup is independent inode",
+    "damaged backup denies readiness",
+    "damaged backup denies restore",
+    "selected lab denies readiness",
+    "selected lab denies restore",
+    "original installation corruption detected",
+    "damaged original disabled",
+    "damaged original denies readiness",
+    "stale restore denied",
+    "production restore denied",
+    "backup-only fresh restore exact",
+    "original remains disabled and damaged",
+    "restore overwrite refused",
+    "interrupted restore disabled",
+    "partial restore not reusable",
+    "restored dependency closure",
+    "112 restored JWT cases",
+    "63 restored stdio cases",
+    "final exact backup and disabled restoration"
+  ],
+  "identity": "802abc03772e8b2f1c39366d4c703d9819a5f1f5c2d30a55cd08fb9f77d308f2",
+  "managed_modified": false,
+  "original_state": {
+    "epoch": 2,
+    "selected": "DISABLED"
+  },
+  "production": "NOT_ACCEPTED",
+  "restored_state": {
+    "epoch": 0,
+    "selected": "DISABLED"
+  },
+  "schema": "PZDBES-LAB-RECOVERY-1"
+}
