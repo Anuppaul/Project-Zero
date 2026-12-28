@@ -1,5 +1,7 @@
 # Roadmap
 
+[R28-CR automated target desktop qualification](research/R28-CR.md): External Xlib/XTEST automation of both unchanged native session modes, exact export rows and native origin recheck; actual private authenticated Xorg both modes passed. Guarded window-target input; actual owner-target automated result pending, no human witness or production promotion.
+
 [R28-CQ selected Xauthority empty-display compatibility](research/R28-CQ.md): Owner-reported eight sealed native images passed but selected MIT records had empty display-number suffixes. Actual generated xauth authority reproduces both records and frozen refusal; corrected external launcher admits selected empty-number records and exact matching explicit records only with one unique normalized cookie, refuses ambiguity/wrong display/malformed input. Native authentication, binary identities and owner/reviewer protocol unchanged; no physical acceptance or gate promotion, strict exit 3.
 
 [R28-CP exact exported-row desktop rehearsal](research/R28-CP.md): External summary-only diagnostic using frozen native bundle publisher and inspector; exact exported rows, missing/extra/order/value mismatches and stable private packet path. Two actual native-publisher runs with simulated X11 peer (exact Shift+Enter sequence and prior aggregate mismatch pattern), seven native-validated row diagnostics, six malformed/corrupt refusals, blocked missing DISPLAY. No new runtime, physical witness or gate promotion; strict production exit 3.
