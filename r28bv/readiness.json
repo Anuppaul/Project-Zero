@@ -1,0 +1,256 @@
+{
+  "candidate": {
+    "dependency_edges": 47,
+    "files": 973,
+    "historical_missing_fixed_event_groups": 1,
+    "historical_osv_returned_references": 0,
+    "identity": "802abc03772e8b2f1c39366d4c703d9819a5f1f5c2d30a55cd08fb9f77d308f2",
+    "managed_deployment_authorized": false,
+    "packages": 29,
+    "production_backup_verified": false,
+    "tag_signature_reason": "bad_cert",
+    "tag_signature_verified": false
+  },
+  "category_counts": {
+    "DEFERRED": 2,
+    "EXTERNAL": 2,
+    "LAB_SCOPE": 7,
+    "MIXED": 10,
+    "OWNER_EXTERNAL": 6
+  },
+  "gate_promoted": false,
+  "gates": [
+    {
+      "category": "MIXED",
+      "gate": "search-characterization",
+      "next_evidence": "Repeat matched target measurements and finish optimization",
+      "phase": 1,
+      "recent_progress": "No new acceptance evidence",
+      "status": "LAB_PARTIAL"
+    },
+    {
+      "category": "LAB_SCOPE",
+      "gate": "core-functional",
+      "next_evidence": "Preserve versioned core; universal generation not established",
+      "phase": 2,
+      "recent_progress": "No new acceptance evidence",
+      "status": "LAB_VERIFIED"
+    },
+    {
+      "category": "LAB_SCOPE",
+      "gate": "sdk-functional",
+      "next_evidence": "Preserve tested Linux x86-64 SDK subset",
+      "phase": 2,
+      "recent_progress": "No new acceptance evidence",
+      "status": "LAB_VERIFIED"
+    },
+    {
+      "category": "MIXED",
+      "gate": "independent-apps",
+      "next_evidence": "Target desktop, accessibility and matched comparison",
+      "phase": 3,
+      "recent_progress": "No new acceptance evidence",
+      "status": "LAB_VERIFIED"
+    },
+    {
+      "category": "LAB_SCOPE",
+      "gate": "native-authoring",
+      "next_evidence": "Stay within pinned supported catalog and authority model",
+      "phase": 4,
+      "recent_progress": "No new acceptance evidence",
+      "status": "LAB_VERIFIED"
+    },
+    {
+      "category": "LAB_SCOPE",
+      "gate": "current-node-wire",
+      "next_evidence": "Local protocol evidence only; not provider behavior",
+      "phase": 4,
+      "recent_progress": "63 isolated candidate cases exact; 63 restored candidate cases exact",
+      "status": "LAB_VERIFIED"
+    },
+    {
+      "category": "LAB_SCOPE",
+      "gate": "codex-discovery",
+      "next_evidence": "Installed discovery evidence only; thread separate",
+      "phase": 4,
+      "recent_progress": "No new acceptance evidence",
+      "status": "LAB_VERIFIED"
+    },
+    {
+      "category": "EXTERNAL",
+      "gate": "codex-thread",
+      "next_evidence": "Actual supported read-only thread; no bypass",
+      "phase": 4,
+      "recent_progress": "No new acceptance evidence",
+      "status": "BLOCKED"
+    },
+    {
+      "category": "EXTERNAL",
+      "gate": "hosted-model",
+      "next_evidence": "Actual provider artifact with independently reviewable provenance",
+      "phase": 4,
+      "recent_progress": "No new acceptance evidence",
+      "status": "OPEN"
+    },
+    {
+      "category": "MIXED",
+      "gate": "flat-delivery",
+      "next_evidence": "Target environment qualification and production trust",
+      "phase": 5,
+      "recent_progress": "973 package files; same-host private installation, disabled rollback and backup-only restoration; not portable or production",
+      "status": "LAB_VERIFIED"
+    },
+    {
+      "category": "MIXED",
+      "gate": "runtime-security",
+      "next_evidence": "Independent threat review and explicit trust boundary",
+      "phase": 5,
+      "recent_progress": "No new acceptance evidence",
+      "status": "LAB_VERIFIED"
+    },
+    {
+      "category": "MIXED",
+      "gate": "dependency-record",
+      "next_evidence": "Authorized managed discrepancy resolution; exact target closure; upstream tag trust",
+      "phase": 5,
+      "recent_progress": "Exact certifi wheel and publisher attestation; updated 29-package closure; CA authorization and upstream tag signature remain unresolved",
+      "status": "BLOCKED"
+    },
+    {
+      "category": "MIXED",
+      "gate": "dependency-footprint",
+      "next_evidence": "Target process memory and loader measurements; no unavailable-as-zero",
+      "phase": 5,
+      "recent_progress": "No new acceptance evidence",
+      "status": "LAB_PARTIAL"
+    },
+    {
+      "category": "MIXED",
+      "gate": "legal-vulnerability",
+      "next_evidence": "Candidate license/SBOM inventory and independent legal/security review",
+      "phase": 5,
+      "recent_progress": "Authorized historical candidate OSV: zero references returned; one historical group lacks complete fixed event; no legal/security certification",
+      "status": "OPEN"
+    },
+    {
+      "category": "OWNER_EXTERNAL",
+      "gate": "production-signing",
+      "next_evidence": "Owner trust root, private custody, revocation, freshness",
+      "phase": 5,
+      "recent_progress": "No new acceptance evidence",
+      "status": "OPEN"
+    },
+    {
+      "category": "OWNER_EXTERNAL",
+      "gate": "physical-desktop",
+      "next_evidence": "Actual local session and independent owner witness",
+      "phase": 5,
+      "recent_progress": "No new acceptance evidence",
+      "status": "BLOCKED"
+    },
+    {
+      "category": "OWNER_EXTERNAL",
+      "gate": "accessibility",
+      "next_evidence": "Authorized target compositor and assistive-technology evaluation",
+      "phase": 5,
+      "recent_progress": "No new acceptance evidence",
+      "status": "LAB_PARTIAL"
+    },
+    {
+      "category": "OWNER_EXTERNAL",
+      "gate": "physical-durability",
+      "next_evidence": "Independent safe disposable-device durability evaluation",
+      "phase": 5,
+      "recent_progress": "No new acceptance evidence",
+      "status": "OPEN"
+    },
+    {
+      "category": "DEFERRED",
+      "gate": "final-fair-comparison",
+      "next_evidence": "After functional release; use matched workload/resources",
+      "phase": 5,
+      "recent_progress": "No new acceptance evidence",
+      "status": "DEFERRED"
+    },
+    {
+      "category": "DEFERRED",
+      "gate": "original-os",
+      "next_evidence": "Only after accepted DBES phase 5; VM-only original architecture",
+      "phase": 6,
+      "recent_progress": "No new acceptance evidence",
+      "status": "NOT_STARTED"
+    },
+    {
+      "category": "MIXED",
+      "gate": "native-application-workflow",
+      "next_evidence": "Target execution and general integration; no auto physical claim",
+      "phase": 5,
+      "recent_progress": "No new acceptance evidence",
+      "status": "LAB_VERIFIED"
+    },
+    {
+      "category": "MIXED",
+      "gate": "native-export-sinks",
+      "next_evidence": "Real supported kernel short-transfer evidence where feasible",
+      "phase": 5,
+      "recent_progress": "No new acceptance evidence",
+      "status": "LAB_PARTIAL"
+    },
+    {
+      "category": "OWNER_EXTERNAL",
+      "gate": "actual-local-display-path",
+      "next_evidence": "Authorized real target local display path",
+      "phase": 5,
+      "recent_progress": "No new acceptance evidence",
+      "status": "BLOCKED"
+    },
+    {
+      "category": "LAB_SCOPE",
+      "gate": "native-sealed-supervision",
+      "next_evidence": "No arbitrary execution or hostile same-UID exclusion",
+      "phase": 5,
+      "recent_progress": "No new acceptance evidence",
+      "status": "LAB_VERIFIED"
+    },
+    {
+      "category": "MIXED",
+      "gate": "native-report-publication",
+      "next_evidence": "Target filesystem and independent durability evidence",
+      "phase": 5,
+      "recent_progress": "No new acceptance evidence",
+      "status": "LAB_VERIFIED"
+    },
+    {
+      "category": "LAB_SCOPE",
+      "gate": "native-admission-receipt",
+      "next_evidence": "Consistency only; authenticated origin requires separate ledger",
+      "phase": 5,
+      "recent_progress": "No new acceptance evidence",
+      "status": "LAB_VERIFIED"
+    },
+    {
+      "category": "OWNER_EXTERNAL",
+      "gate": "authenticated-evidence-ledger",
+      "next_evidence": "Owner-approved root, real reviewer and retained checkpoint",
+      "phase": 5,
+      "recent_progress": "No new acceptance evidence",
+      "status": "OPEN"
+    }
+  ],
+  "historical_supported_lab_baseline": 2993,
+  "new_external_acceptance_passes": 0,
+  "next_cloud_action": "Candidate license/SBOM inventory and bounded dependency footprint evidence",
+  "owner_action": "Actual authorized physical/reviewer and production target evidence; separate managed change authorization",
+  "production": "NOT_ACCEPTED",
+  "project_complete": false,
+  "schema": "PZDBES-RELEASE-GATE-CONSOLIDATION-1",
+  "scope": "PINNED_HISTORICAL_AND_LAB_EVIDENCE",
+  "status_counts": {
+    "BLOCKED": 4,
+    "DEFERRED": 1,
+    "LAB_PARTIAL": 4,
+    "LAB_VERIFIED": 12,
+    "NOT_STARTED": 1,
+    "OPEN": 5
+  }
+}
