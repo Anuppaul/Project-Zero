@@ -1,0 +1,9 @@
+# Lab-only PZRSLAB1 receipt
+
+Not a PZRSUP01 production-format receipt. The lab supervisor is a separately named direct-machine-code derivative of pinned R28-CB layout; exact text transformation changes only fixed selector table, embedded image length/pin/path, names and wire magic. Supervisor control-flow is otherwise unchanged; the worker is a fixed synthetic stimulus, not R28-CA guard or frozen dispatcher.
+
+Same field positions and framing as PZRSUP01; magic PZRSLAB1, 32-byte identity is the lab worker digest, selector ordinal order and deadlines:
+0 cpu-soft (6000 ms); 1 short-inspect (2000); 2 short (2000); 3 cpu-hard (6000); 4 stderr (2000); 5 oversize (2000); 6 late-reap (250); 7 success (2000); 8 wall (250); 9 empty (2000).
+Only exact fixed stimuli. FD0–5 admission and FD1 private regular-file delivery match CB. Worker uses fixed self-limit profiles, direct prlimit64 with no inherited ceiling increase and readback, default/unblocked SIGXCPU, no_new_privs and close_range. CPU hard=1, soft=1 for cpu-hard; other modes soft=1, hard=2. Core=0, FSIZE=4 MiB, NOFILE=64, AS=64 MiB. CPU spin is bounded by those limits, independent 6-second supervisor wall deadline and external watchdog in qualification. Never run the worker standalone outside the qualification procedure.
+
+For lab late-reap, external harness stops owned supervisor after observing exact sealed worker and limits, confirms stop via waitpid, releases worker input, observes zombie, delays past deadline, resumes supervisor. For lab delivery failure, external harness stops supervisor, lowers its FSIZE to 100 after executable creation, inherits ignored SIGXFSZ, releases worker, resumes. This yields a partial 100-byte non-receipt and exit 14. Neither intervention is supported production use. Frozen CC verifier rejects the distinct lab format and partial frame. No authentication or claim of an exact CPU-time kill bound.

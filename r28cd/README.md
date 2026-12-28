@@ -1,0 +1,9 @@
+# R28-CD — Actual native supervisor failure-path qualification
+
+New 2,086-byte direct-machine-code fixed lab worker and 6,716-byte lab supervisor derivative. The original R28-CB supervisor, R28-CA guard, R28-CC verifier and frozen release are unchanged. Lab artifact is distinct PZRSLAB1 (not a production receipt). External Python emits literal byte layout, tests and performs controlled fault injection only; no delivered scripting runtime/compiler/assembler.
+
+11 actual lab stimulus groups: success; CPU soft-limit SIGXCPU and hard-limit SIGKILL with independent /proc readback, exact sealed worker bytes and no_new_privs; five raw-zero invalid outputs (empty, wrong inspect length, wrong snapshot length, stderr, oversize); late observed reap with raw-zero status and no payload; wall timeout with SIGKILL; partial receipt delivery with exit 14. The late-reap and delivery conditions are externally induced in the isolated lab. Readback and aggregate supervisor wait4 CPU usage are evidence of exhaustion behavior on this host, not an exact CPU time bound or measurement of child alone. Lab worker has a hard CPU limit and supervisor wall fallback.
+
+Each actual lab stimulus is followed by an exact 1 MiB rebuild and 80-byte inspect via the unmodified frozen CB path, with native CC verifier acceptance; genuine lab receipts and the partial frame are rejected by frozen CC. Before/after authority snapshot and fixture exact. No production deployment or historical full suite rerun. Setup syscall failure injection, unreapable child, full process-tree containment, independent receipt authenticity, physical desktop and production acceptance remain unqualified. Actual branch evidence concerns the pinned lab derivative, not forced execution of those branches in the unmodified production artifact.
+
+Run only `./r28cd/verify.sh` to reproduce private isolated qualification. Strict external acceptance stays exit 3. See ABI.md, observation.json and verify.txt.
