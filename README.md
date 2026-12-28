@@ -8,6 +8,8 @@
   <a href="#development-progress">Progress</a> · <a href="#applications">Applications</a> · <a href="#run">Run locally</a> · <a href="#studies">Research map</a> · <a href="research/evidence/README.md">Evidence archive</a> · <a href="ROADMAP.md">Roadmap</a> · <a href="CITATION.cff">Cite</a>
 </p>
 
+[R28-CS reparented desktop window selection](research/R28-CS.md): Owner R28-CR multiple-title failure. New external selector requires native window properties and one ancestor chain; unrelated matches refused. Real authenticated private Xorg normal and same-title reparented summary/profile both pass existing exact native origin verification. Actual Ubuntu rerun pending, no native change or owner/production promotion.
+
 [R28-CR automated target desktop qualification](research/R28-CR.md): External Xlib/XTEST automation of both unchanged native session modes, exact export rows and native origin recheck; actual private authenticated Xorg both modes passed. Guarded window-target input; actual owner-target automated result pending, no human witness or production promotion.
 
 [R28-CQ selected Xauthority empty-display compatibility](research/R28-CQ.md): Owner-reported eight sealed native images passed but selected MIT records had empty display-number suffixes. Actual generated xauth authority reproduces both records and frozen refusal; corrected external launcher admits selected empty-number records and exact matching explicit records only with one unique normalized cookie, refuses ambiguity/wrong display/malformed input. Native authentication, binary identities and owner/reviewer protocol unchanged; no physical acceptance or gate promotion, strict exit 3.
