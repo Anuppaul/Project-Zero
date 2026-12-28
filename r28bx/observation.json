@@ -1,0 +1,2702 @@
+{
+  "candidate_identity": "802abc03772e8b2f1c39366d4c703d9819a5f1f5c2d30a55cd08fb9f77d308f2",
+  "gate_promoted": false,
+  "managed_modified": false,
+  "production": "NOT_ACCEPTED",
+  "repeats": 3,
+  "runs": [
+    {
+      "client": "independent Node.js MCP against native-installed R28-Q launch kit",
+      "maxRequestBytes": 2796626,
+      "maxResponseBytes": 1399516,
+      "measurements": [
+        {
+          "elf_files": [
+            {
+              "bytes": 225672,
+              "name": "ld-linux-x86-64.so.2",
+              "scope": "host",
+              "sha256": "b2df024c2ba0a5885e975534a53531a4af5294a1427deb5518ceea2280e8fdd5"
+            },
+            {
+              "bytes": 1995216,
+              "name": "libc.so.6",
+              "scope": "host",
+              "sha256": "c66a84daaeb6dc9e981282f22685037ba36914860f749c45dff6ab4273f4ffde"
+            },
+            {
+              "bytes": 14408,
+              "name": "libdl.so.2",
+              "scope": "host",
+              "sha256": "295fa521a03cd2faa99974f378c9e23dd622021ec7d32bcad4f8ea61aec8a872"
+            },
+            {
+              "bytes": 977112,
+              "name": "libm.so.6",
+              "scope": "host",
+              "sha256": "6d567d53e895273ca14a1f9dc164fc6c8d39aed2f60aa46a733c2784228915f3"
+            },
+            {
+              "bytes": 14408,
+              "name": "libpthread.so.0",
+              "scope": "host",
+              "sha256": "85e21f7dba0394411d00959176fd18b470e575b0b05f1f4f41e5636802ce0500"
+            },
+            {
+              "bytes": 14408,
+              "name": "libutil.so.1",
+              "scope": "host",
+              "sha256": "e3981d10efd152a53f083e38f5f9ddde7a049c85d0ab388a5eec91b52fc98a11"
+            },
+            {
+              "bytes": 13363368,
+              "name": "python3.12",
+              "scope": "host",
+              "sha256": "ffa91f4fb142089dcfe1b2b874ce8641ef1a6f55c2505b8a81ca687ed7b8e796"
+            }
+          ],
+          "elf_logical_bytes": 16604592,
+          "label": "idle_interpreter",
+          "memory": {
+            "peak_rss_kib": 5788,
+            "private_kib": 4748,
+            "pss_kib": 4916,
+            "rss_kib": 5788,
+            "swap_kib": 0
+          },
+          "unresolved_mapped_files": 0
+        },
+        {
+          "elf_files": [
+            {
+              "bytes": 4752552,
+              "name": "lib/python3.12/site-packages/pydantic_core/_pydantic_core.cpython-312-x86_64-linux-gnu.so",
+              "scope": "candidate",
+              "sha256": "7b3b21e8e6fc722fa6913a893d1f82968542135b0119f83c7cede35fc71c4a2f"
+            },
+            {
+              "bytes": 966896,
+              "name": "lib/python3.12/site-packages/rpds/rpds.cpython-312-x86_64-linux-gnu.so",
+              "scope": "candidate",
+              "sha256": "8022895ab80b26f9e40fd5160223cfdfb41d421d6fecbc93ef49199c750a45ab"
+            },
+            {
+              "bytes": 113976,
+              "name": "_asyncio.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "1a319443e50194081f332c1cf66302608627d4e05cd8720e04814ffa3d23cd5b"
+            },
+            {
+              "bytes": 25528,
+              "name": "_bisect.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "3eb0dd97e0c8f28de7f090c8bc9a9054c9c2a792c1302abc2bf8c00b9a427aa6"
+            },
+            {
+              "bytes": 59600,
+              "name": "_blake2.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "3c8712a0b3b7e4b16108a7ec3df61a00b7a4542028ab29c7b53fe3a897a8023c"
+            },
+            {
+              "bytes": 134760,
+              "name": "_bz2.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "464264ab27704f3e84093621b5f61135c42d5cd95b1cea5e777711a7838d60c9"
+            },
+            {
+              "bytes": 8720,
+              "name": "_contextvars.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "2e8cb2f041cf7d02fd90cddb4cb66cc3d00bbdbffe2fbe4ae5fc21a7c9f632f8"
+            },
+            {
+              "bytes": 55408,
+              "name": "_csv.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "70f5022b923cda294788e877fd7851ee6049cb680220e31e5236a92331d7f34d"
+            },
+            {
+              "bytes": 181088,
+              "name": "_datetime.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "c8dc9896be16e4355b15469af5e410113b7a98fe469b316473045a881ccc9866"
+            },
+            {
+              "bytes": 520176,
+              "name": "_decimal.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "0276e68869185d62866907257ceb0096bad0a1862b0a8b8588799de89cce3d1e"
+            },
+            {
+              "bytes": 8813576,
+              "name": "_hashlib.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "09d00efaa9bfb9d13729a696d04e23d4e219a9e7ea2e71aa86762b39c7949bd5"
+            },
+            {
+              "bytes": 26016,
+              "name": "_heapq.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "bc26381f5cd4b05813980b3dd350cc5980840a09e8542a5b27298fb71a86cd30"
+            },
+            {
+              "bytes": 61224,
+              "name": "_json.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "3ddee9d7edcca27fabd855b8c272fbef1a060f1b4e39788969c5e33264ddb1ac"
+            },
+            {
+              "bytes": 259824,
+              "name": "_lzma.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "1828cf4a9ecf21f76706925bddea27f706c5429eee26ded4a72b618543072d21"
+            },
+            {
+              "bytes": 30328,
+              "name": "_multiprocessing.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "48f6dcc3f22cc83b762a234052d9043100a90feaa32141d4e4856c0efb58be59"
+            },
+            {
+              "bytes": 11632,
+              "name": "_opcode.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "68f6a17d02a038fdb1504ffa5af0a681ca18e8cddc4f122b0f09c6f059a2d98b"
+            },
+            {
+              "bytes": 195416,
+              "name": "_pickle.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "11f2a45176030886277486a204b6a866099d8f1e0f149d801eaedd5d9ea8cabb"
+            },
+            {
+              "bytes": 29576,
+              "name": "_posixsubprocess.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "cf8aeb5f3507b1dd0e4e5df6cf07486d7a66a722ec9fdf28c725720004c2731b"
+            },
+            {
+              "bytes": 24760,
+              "name": "_queue.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "efdac29b9781771a4fa748d629cc3744b32c4b096a67febfbc4cd6d12bcb5d37"
+            },
+            {
+              "bytes": 23280,
+              "name": "_random.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "6f18761a939b230fcd062c0214ec38b6cb019c66a9a6799c2029600b8fa45c77"
+            },
+            {
+              "bytes": 67664,
+              "name": "_sha2.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "f42638f9a206a14adc56ac918586ada04368bd44725f1bcadc882990b523ea83"
+            },
+            {
+              "bytes": 181112,
+              "name": "_socket.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "2905f5a1731fc56d74009d841fcb12256f085994f40dc58e1a7e945669869852"
+            },
+            {
+              "bytes": 10829528,
+              "name": "_ssl.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "5a39a714bce71efb446b3e63c935838e6dd37c71597895e04a8769e6faf870b5"
+            },
+            {
+              "bytes": 82496,
+              "name": "_struct.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "39c483065ae183f3faa414455eb05744302d43fd2cd1d01ac7e52e113343f0bf"
+            },
+            {
+              "bytes": 17848,
+              "name": "_uuid.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "104640b8cbb7ab153eef847061d4f88a27adfdf659529916e5319f5fcb6ee144"
+            },
+            {
+              "bytes": 53776,
+              "name": "_zoneinfo.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "41a3019ca5ea91ac9a7faf2539db4760bf392fa44f693fcbc43a946f31b953ff"
+            },
+            {
+              "bytes": 95656,
+              "name": "array.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "69d41b9f2c03bcba3e50f27aa8348cc0478bc52fd54c8613f54cc6836c96a10c"
+            },
+            {
+              "bytes": 59352,
+              "name": "binascii.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "7d455f1a874accef2c5f08d033ca194b6b32cdce84534737b12134f7937ccc21"
+            },
+            {
+              "bytes": 32024,
+              "name": "fcntl.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "2cd3c1d47c0435adff01889690a45905cf526b0f05a50700fc6002a7c7dd2f0f"
+            },
+            {
+              "bytes": 225672,
+              "name": "ld-linux-x86-64.so.2",
+              "scope": "host",
+              "sha256": "b2df024c2ba0a5885e975534a53531a4af5294a1427deb5518ceea2280e8fdd5"
+            },
+            {
+              "bytes": 1995216,
+              "name": "libc.so.6",
+              "scope": "host",
+              "sha256": "c66a84daaeb6dc9e981282f22685037ba36914860f749c45dff6ab4273f4ffde"
+            },
+            {
+              "bytes": 14408,
+              "name": "libdl.so.2",
+              "scope": "host",
+              "sha256": "295fa521a03cd2faa99974f378c9e23dd622021ec7d32bcad4f8ea61aec8a872"
+            },
+            {
+              "bytes": 182856,
+              "name": "libgcc_s.so.1",
+              "scope": "host",
+              "sha256": "30c61ab012a4241bed033725a09b61f5fdd3bb7df95ee852d0b096520524c7af"
+            },
+            {
+              "bytes": 977112,
+              "name": "libm.so.6",
+              "scope": "host",
+              "sha256": "6d567d53e895273ca14a1f9dc164fc6c8d39aed2f60aa46a733c2784228915f3"
+            },
+            {
+              "bytes": 14408,
+              "name": "libpthread.so.0",
+              "scope": "host",
+              "sha256": "85e21f7dba0394411d00959176fd18b470e575b0b05f1f4f41e5636802ce0500"
+            },
+            {
+              "bytes": 14552,
+              "name": "librt.so.1",
+              "scope": "host",
+              "sha256": "7b7b84d1aedda0e0b2bdfc68844362782132180b8f02be1300e21e77572e514b"
+            },
+            {
+              "bytes": 14408,
+              "name": "libutil.so.1",
+              "scope": "host",
+              "sha256": "e3981d10efd152a53f083e38f5f9ddde7a049c85d0ab388a5eec91b52fc98a11"
+            },
+            {
+              "bytes": 125368,
+              "name": "math.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "6ba6a17ee7be0b8d22c92e492d57c1c5843c2e0b0180930286a5d8437ddcdbb3"
+            },
+            {
+              "bytes": 13363368,
+              "name": "python3.12",
+              "scope": "host",
+              "sha256": "ffa91f4fb142089dcfe1b2b874ce8641ef1a6f55c2505b8a81ca687ed7b8e796"
+            },
+            {
+              "bytes": 49080,
+              "name": "select.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "ab0267e44317aadf2eb8e2150f9342f31b3401fde276d90867c5b5d2ba610603"
+            },
+            {
+              "bytes": 1152160,
+              "name": "unicodedata.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "8a46f39f436aef1a5e713fcb1cd3a4b099d77ee3d6a3a5ee667ba4b80d2f1990"
+            },
+            {
+              "bytes": 161512,
+              "name": "zlib.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "fa0c6f2a3d71060a0517ede1b0ffab3f1283d81dc1baae793008644468fc9422"
+            }
+          ],
+          "elf_logical_bytes": 46003912,
+          "label": "initialized_server",
+          "memory": {
+            "peak_rss_kib": 57580,
+            "private_kib": 55624,
+            "pss_kib": 55849,
+            "rss_kib": 56828,
+            "swap_kib": 0
+          },
+          "unresolved_mapped_files": 0
+        },
+        {
+          "elf_files": [
+            {
+              "bytes": 4752552,
+              "name": "lib/python3.12/site-packages/pydantic_core/_pydantic_core.cpython-312-x86_64-linux-gnu.so",
+              "scope": "candidate",
+              "sha256": "7b3b21e8e6fc722fa6913a893d1f82968542135b0119f83c7cede35fc71c4a2f"
+            },
+            {
+              "bytes": 966896,
+              "name": "lib/python3.12/site-packages/rpds/rpds.cpython-312-x86_64-linux-gnu.so",
+              "scope": "candidate",
+              "sha256": "8022895ab80b26f9e40fd5160223cfdfb41d421d6fecbc93ef49199c750a45ab"
+            },
+            {
+              "bytes": 113976,
+              "name": "_asyncio.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "1a319443e50194081f332c1cf66302608627d4e05cd8720e04814ffa3d23cd5b"
+            },
+            {
+              "bytes": 25528,
+              "name": "_bisect.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "3eb0dd97e0c8f28de7f090c8bc9a9054c9c2a792c1302abc2bf8c00b9a427aa6"
+            },
+            {
+              "bytes": 59600,
+              "name": "_blake2.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "3c8712a0b3b7e4b16108a7ec3df61a00b7a4542028ab29c7b53fe3a897a8023c"
+            },
+            {
+              "bytes": 134760,
+              "name": "_bz2.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "464264ab27704f3e84093621b5f61135c42d5cd95b1cea5e777711a7838d60c9"
+            },
+            {
+              "bytes": 8720,
+              "name": "_contextvars.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "2e8cb2f041cf7d02fd90cddb4cb66cc3d00bbdbffe2fbe4ae5fc21a7c9f632f8"
+            },
+            {
+              "bytes": 55408,
+              "name": "_csv.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "70f5022b923cda294788e877fd7851ee6049cb680220e31e5236a92331d7f34d"
+            },
+            {
+              "bytes": 181088,
+              "name": "_datetime.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "c8dc9896be16e4355b15469af5e410113b7a98fe469b316473045a881ccc9866"
+            },
+            {
+              "bytes": 520176,
+              "name": "_decimal.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "0276e68869185d62866907257ceb0096bad0a1862b0a8b8588799de89cce3d1e"
+            },
+            {
+              "bytes": 8813576,
+              "name": "_hashlib.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "09d00efaa9bfb9d13729a696d04e23d4e219a9e7ea2e71aa86762b39c7949bd5"
+            },
+            {
+              "bytes": 26016,
+              "name": "_heapq.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "bc26381f5cd4b05813980b3dd350cc5980840a09e8542a5b27298fb71a86cd30"
+            },
+            {
+              "bytes": 61224,
+              "name": "_json.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "3ddee9d7edcca27fabd855b8c272fbef1a060f1b4e39788969c5e33264ddb1ac"
+            },
+            {
+              "bytes": 259824,
+              "name": "_lzma.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "1828cf4a9ecf21f76706925bddea27f706c5429eee26ded4a72b618543072d21"
+            },
+            {
+              "bytes": 30328,
+              "name": "_multiprocessing.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "48f6dcc3f22cc83b762a234052d9043100a90feaa32141d4e4856c0efb58be59"
+            },
+            {
+              "bytes": 11632,
+              "name": "_opcode.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "68f6a17d02a038fdb1504ffa5af0a681ca18e8cddc4f122b0f09c6f059a2d98b"
+            },
+            {
+              "bytes": 195416,
+              "name": "_pickle.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "11f2a45176030886277486a204b6a866099d8f1e0f149d801eaedd5d9ea8cabb"
+            },
+            {
+              "bytes": 29576,
+              "name": "_posixsubprocess.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "cf8aeb5f3507b1dd0e4e5df6cf07486d7a66a722ec9fdf28c725720004c2731b"
+            },
+            {
+              "bytes": 24760,
+              "name": "_queue.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "efdac29b9781771a4fa748d629cc3744b32c4b096a67febfbc4cd6d12bcb5d37"
+            },
+            {
+              "bytes": 23280,
+              "name": "_random.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "6f18761a939b230fcd062c0214ec38b6cb019c66a9a6799c2029600b8fa45c77"
+            },
+            {
+              "bytes": 67664,
+              "name": "_sha2.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "f42638f9a206a14adc56ac918586ada04368bd44725f1bcadc882990b523ea83"
+            },
+            {
+              "bytes": 181112,
+              "name": "_socket.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "2905f5a1731fc56d74009d841fcb12256f085994f40dc58e1a7e945669869852"
+            },
+            {
+              "bytes": 10829528,
+              "name": "_ssl.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "5a39a714bce71efb446b3e63c935838e6dd37c71597895e04a8769e6faf870b5"
+            },
+            {
+              "bytes": 82496,
+              "name": "_struct.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "39c483065ae183f3faa414455eb05744302d43fd2cd1d01ac7e52e113343f0bf"
+            },
+            {
+              "bytes": 17848,
+              "name": "_uuid.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "104640b8cbb7ab153eef847061d4f88a27adfdf659529916e5319f5fcb6ee144"
+            },
+            {
+              "bytes": 53776,
+              "name": "_zoneinfo.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "41a3019ca5ea91ac9a7faf2539db4760bf392fa44f693fcbc43a946f31b953ff"
+            },
+            {
+              "bytes": 95656,
+              "name": "array.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "69d41b9f2c03bcba3e50f27aa8348cc0478bc52fd54c8613f54cc6836c96a10c"
+            },
+            {
+              "bytes": 59352,
+              "name": "binascii.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "7d455f1a874accef2c5f08d033ca194b6b32cdce84534737b12134f7937ccc21"
+            },
+            {
+              "bytes": 32024,
+              "name": "fcntl.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "2cd3c1d47c0435adff01889690a45905cf526b0f05a50700fc6002a7c7dd2f0f"
+            },
+            {
+              "bytes": 225672,
+              "name": "ld-linux-x86-64.so.2",
+              "scope": "host",
+              "sha256": "b2df024c2ba0a5885e975534a53531a4af5294a1427deb5518ceea2280e8fdd5"
+            },
+            {
+              "bytes": 1995216,
+              "name": "libc.so.6",
+              "scope": "host",
+              "sha256": "c66a84daaeb6dc9e981282f22685037ba36914860f749c45dff6ab4273f4ffde"
+            },
+            {
+              "bytes": 14408,
+              "name": "libdl.so.2",
+              "scope": "host",
+              "sha256": "295fa521a03cd2faa99974f378c9e23dd622021ec7d32bcad4f8ea61aec8a872"
+            },
+            {
+              "bytes": 182856,
+              "name": "libgcc_s.so.1",
+              "scope": "host",
+              "sha256": "30c61ab012a4241bed033725a09b61f5fdd3bb7df95ee852d0b096520524c7af"
+            },
+            {
+              "bytes": 977112,
+              "name": "libm.so.6",
+              "scope": "host",
+              "sha256": "6d567d53e895273ca14a1f9dc164fc6c8d39aed2f60aa46a733c2784228915f3"
+            },
+            {
+              "bytes": 14408,
+              "name": "libpthread.so.0",
+              "scope": "host",
+              "sha256": "85e21f7dba0394411d00959176fd18b470e575b0b05f1f4f41e5636802ce0500"
+            },
+            {
+              "bytes": 14552,
+              "name": "librt.so.1",
+              "scope": "host",
+              "sha256": "7b7b84d1aedda0e0b2bdfc68844362782132180b8f02be1300e21e77572e514b"
+            },
+            {
+              "bytes": 14408,
+              "name": "libutil.so.1",
+              "scope": "host",
+              "sha256": "e3981d10efd152a53f083e38f5f9ddde7a049c85d0ab388a5eec91b52fc98a11"
+            },
+            {
+              "bytes": 125368,
+              "name": "math.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "6ba6a17ee7be0b8d22c92e492d57c1c5843c2e0b0180930286a5d8437ddcdbb3"
+            },
+            {
+              "bytes": 13363368,
+              "name": "python3.12",
+              "scope": "host",
+              "sha256": "ffa91f4fb142089dcfe1b2b874ce8641ef1a6f55c2505b8a81ca687ed7b8e796"
+            },
+            {
+              "bytes": 49080,
+              "name": "select.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "ab0267e44317aadf2eb8e2150f9342f31b3401fde276d90867c5b5d2ba610603"
+            },
+            {
+              "bytes": 1152160,
+              "name": "unicodedata.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "8a46f39f436aef1a5e713fcb1cd3a4b099d77ee3d6a3a5ee667ba4b80d2f1990"
+            },
+            {
+              "bytes": 161512,
+              "name": "zlib.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "fa0c6f2a3d71060a0517ede1b0ffab3f1283d81dc1baae793008644468fc9422"
+            }
+          ],
+          "elf_logical_bytes": 46003912,
+          "label": "after_workload_before_shutdown",
+          "memory": {
+            "peak_rss_kib": 79604,
+            "private_kib": 66840,
+            "pss_kib": 67065,
+            "rss_kib": 68044,
+            "swap_kib": 0
+          },
+          "unresolved_mapped_files": 0
+        }
+      ],
+      "node": "v24.24.0",
+      "results": [
+        {
+          "case": "MCP negotiation",
+          "status": "PASS"
+        },
+        {
+          "case": "ten declared tools",
+          "status": "PASS"
+        },
+        {
+          "case": "annotation pz_author_contract",
+          "status": "PASS"
+        },
+        {
+          "case": "annotation pz_author_build",
+          "status": "PASS"
+        },
+        {
+          "case": "annotation pz_author_validate",
+          "status": "PASS"
+        },
+        {
+          "case": "annotation pz_author_repair",
+          "status": "PASS"
+        },
+        {
+          "case": "annotation pz_author_save",
+          "status": "PASS"
+        },
+        {
+          "case": "annotation pz_author_v2_contract",
+          "status": "PASS"
+        },
+        {
+          "case": "annotation pz_author_v2_build",
+          "status": "PASS"
+        },
+        {
+          "case": "annotation pz_author_v2_validate",
+          "status": "PASS"
+        },
+        {
+          "case": "annotation pz_author_v2_repair",
+          "status": "PASS"
+        },
+        {
+          "case": "annotation pz_author_v2_save",
+          "status": "PASS"
+        },
+        {
+          "case": "contract pz_author",
+          "status": "PASS"
+        },
+        {
+          "case": "authenticated receipt pz_author",
+          "status": "PASS"
+        },
+        {
+          "case": "catalog filename pz_author",
+          "status": "PASS"
+        },
+        {
+          "case": "catalog descriptors pz_author",
+          "status": "PASS"
+        },
+        {
+          "case": "ABI document count pz_author",
+          "status": "PASS"
+        },
+        {
+          "case": "ABI bytes pz_author core.md",
+          "status": "PASS"
+        },
+        {
+          "case": "ABI bytes pz_author r23a-ABI.md",
+          "status": "PASS"
+        },
+        {
+          "case": "ABI bytes pz_author r26a.md",
+          "status": "PASS"
+        },
+        {
+          "case": "ABI bytes pz_author r26b.md",
+          "status": "PASS"
+        },
+        {
+          "case": "build authority receipt pz_author",
+          "status": "PASS"
+        },
+        {
+          "case": "exact build pz_author",
+          "status": "PASS"
+        },
+        {
+          "case": "exact validate pz_author",
+          "status": "PASS"
+        },
+        {
+          "case": "historical repair pz_author",
+          "status": "PASS"
+        },
+        {
+          "case": "no implicit publication pz_author",
+          "status": "PASS"
+        },
+        {
+          "case": "wrong save hash pz_author",
+          "status": "PASS"
+        },
+        {
+          "case": "concurrent exclusive publication pz_author",
+          "status": "PASS"
+        },
+        {
+          "case": "saved exact nonexecutable bytes pz_author",
+          "status": "PASS"
+        },
+        {
+          "case": "contract pz_author_v2",
+          "status": "PASS"
+        },
+        {
+          "case": "authenticated receipt pz_author_v2",
+          "status": "PASS"
+        },
+        {
+          "case": "catalog filename pz_author_v2",
+          "status": "PASS"
+        },
+        {
+          "case": "catalog descriptors pz_author_v2",
+          "status": "PASS"
+        },
+        {
+          "case": "ABI document count pz_author_v2",
+          "status": "PASS"
+        },
+        {
+          "case": "ABI bytes pz_author_v2 core.md",
+          "status": "PASS"
+        },
+        {
+          "case": "ABI bytes pz_author_v2 r23a-ABI.md",
+          "status": "PASS"
+        },
+        {
+          "case": "ABI bytes pz_author_v2 r26a.md",
+          "status": "PASS"
+        },
+        {
+          "case": "ABI bytes pz_author_v2 r26b.md",
+          "status": "PASS"
+        },
+        {
+          "case": "ABI bytes pz_author_v2 r26d.md",
+          "status": "PASS"
+        },
+        {
+          "case": "ABI bytes pz_author_v2 r26e.md",
+          "status": "PASS"
+        },
+        {
+          "case": "ABI bytes pz_author_v2 r26f.md",
+          "status": "PASS"
+        },
+        {
+          "case": "ABI bytes pz_author_v2 r26g.md",
+          "status": "PASS"
+        },
+        {
+          "case": "build authority receipt pz_author_v2",
+          "status": "PASS"
+        },
+        {
+          "case": "exact build pz_author_v2",
+          "status": "PASS"
+        },
+        {
+          "case": "exact validate pz_author_v2",
+          "status": "PASS"
+        },
+        {
+          "case": "historical repair pz_author_v2",
+          "status": "PASS"
+        },
+        {
+          "case": "no implicit publication pz_author_v2",
+          "status": "PASS"
+        },
+        {
+          "case": "wrong save hash pz_author_v2",
+          "status": "PASS"
+        },
+        {
+          "case": "concurrent exclusive publication pz_author_v2",
+          "status": "PASS"
+        },
+        {
+          "case": "saved exact nonexecutable bytes pz_author_v2",
+          "status": "PASS"
+        },
+        {
+          "case": "foreign catalog refused",
+          "status": "PASS"
+        },
+        {
+          "case": "foreign catalog refused inverse",
+          "status": "PASS"
+        },
+        {
+          "case": "missing argument MCP schema refusal",
+          "status": "PASS"
+        },
+        {
+          "case": "invalid base64 refused",
+          "status": "PASS"
+        },
+        {
+          "case": "1 MiB native build over wire",
+          "status": "PASS"
+        },
+        {
+          "case": "1 MiB exact literal and identity",
+          "status": "PASS"
+        },
+        {
+          "case": "1 MiB native inspect over wire",
+          "status": "PASS"
+        },
+        {
+          "case": "2 MiB native patch wire round trip",
+          "status": "PASS"
+        },
+        {
+          "case": "oversize ELF refused",
+          "status": "PASS"
+        },
+        {
+          "case": "large no implicit output",
+          "status": "PASS"
+        },
+        {
+          "case": "1 MiB explicit save",
+          "status": "PASS"
+        },
+        {
+          "case": "output clean",
+          "status": "PASS"
+        },
+        {
+          "case": "server clean shutdown",
+          "status": "PASS"
+        }
+      ],
+      "serverProtocol": "2025-03-26",
+      "stderrBytes": 0
+    },
+    {
+      "client": "independent Node.js MCP against native-installed R28-Q launch kit",
+      "maxRequestBytes": 2796626,
+      "maxResponseBytes": 1399516,
+      "measurements": [
+        {
+          "elf_files": [
+            {
+              "bytes": 225672,
+              "name": "ld-linux-x86-64.so.2",
+              "scope": "host",
+              "sha256": "b2df024c2ba0a5885e975534a53531a4af5294a1427deb5518ceea2280e8fdd5"
+            },
+            {
+              "bytes": 1995216,
+              "name": "libc.so.6",
+              "scope": "host",
+              "sha256": "c66a84daaeb6dc9e981282f22685037ba36914860f749c45dff6ab4273f4ffde"
+            },
+            {
+              "bytes": 14408,
+              "name": "libdl.so.2",
+              "scope": "host",
+              "sha256": "295fa521a03cd2faa99974f378c9e23dd622021ec7d32bcad4f8ea61aec8a872"
+            },
+            {
+              "bytes": 977112,
+              "name": "libm.so.6",
+              "scope": "host",
+              "sha256": "6d567d53e895273ca14a1f9dc164fc6c8d39aed2f60aa46a733c2784228915f3"
+            },
+            {
+              "bytes": 14408,
+              "name": "libpthread.so.0",
+              "scope": "host",
+              "sha256": "85e21f7dba0394411d00959176fd18b470e575b0b05f1f4f41e5636802ce0500"
+            },
+            {
+              "bytes": 14408,
+              "name": "libutil.so.1",
+              "scope": "host",
+              "sha256": "e3981d10efd152a53f083e38f5f9ddde7a049c85d0ab388a5eec91b52fc98a11"
+            },
+            {
+              "bytes": 13363368,
+              "name": "python3.12",
+              "scope": "host",
+              "sha256": "ffa91f4fb142089dcfe1b2b874ce8641ef1a6f55c2505b8a81ca687ed7b8e796"
+            }
+          ],
+          "elf_logical_bytes": 16604592,
+          "label": "idle_interpreter",
+          "memory": {
+            "peak_rss_kib": 5792,
+            "private_kib": 4752,
+            "pss_kib": 4920,
+            "rss_kib": 5792,
+            "swap_kib": 0
+          },
+          "unresolved_mapped_files": 0
+        },
+        {
+          "elf_files": [
+            {
+              "bytes": 4752552,
+              "name": "lib/python3.12/site-packages/pydantic_core/_pydantic_core.cpython-312-x86_64-linux-gnu.so",
+              "scope": "candidate",
+              "sha256": "7b3b21e8e6fc722fa6913a893d1f82968542135b0119f83c7cede35fc71c4a2f"
+            },
+            {
+              "bytes": 966896,
+              "name": "lib/python3.12/site-packages/rpds/rpds.cpython-312-x86_64-linux-gnu.so",
+              "scope": "candidate",
+              "sha256": "8022895ab80b26f9e40fd5160223cfdfb41d421d6fecbc93ef49199c750a45ab"
+            },
+            {
+              "bytes": 113976,
+              "name": "_asyncio.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "1a319443e50194081f332c1cf66302608627d4e05cd8720e04814ffa3d23cd5b"
+            },
+            {
+              "bytes": 25528,
+              "name": "_bisect.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "3eb0dd97e0c8f28de7f090c8bc9a9054c9c2a792c1302abc2bf8c00b9a427aa6"
+            },
+            {
+              "bytes": 59600,
+              "name": "_blake2.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "3c8712a0b3b7e4b16108a7ec3df61a00b7a4542028ab29c7b53fe3a897a8023c"
+            },
+            {
+              "bytes": 134760,
+              "name": "_bz2.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "464264ab27704f3e84093621b5f61135c42d5cd95b1cea5e777711a7838d60c9"
+            },
+            {
+              "bytes": 8720,
+              "name": "_contextvars.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "2e8cb2f041cf7d02fd90cddb4cb66cc3d00bbdbffe2fbe4ae5fc21a7c9f632f8"
+            },
+            {
+              "bytes": 55408,
+              "name": "_csv.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "70f5022b923cda294788e877fd7851ee6049cb680220e31e5236a92331d7f34d"
+            },
+            {
+              "bytes": 181088,
+              "name": "_datetime.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "c8dc9896be16e4355b15469af5e410113b7a98fe469b316473045a881ccc9866"
+            },
+            {
+              "bytes": 520176,
+              "name": "_decimal.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "0276e68869185d62866907257ceb0096bad0a1862b0a8b8588799de89cce3d1e"
+            },
+            {
+              "bytes": 8813576,
+              "name": "_hashlib.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "09d00efaa9bfb9d13729a696d04e23d4e219a9e7ea2e71aa86762b39c7949bd5"
+            },
+            {
+              "bytes": 26016,
+              "name": "_heapq.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "bc26381f5cd4b05813980b3dd350cc5980840a09e8542a5b27298fb71a86cd30"
+            },
+            {
+              "bytes": 61224,
+              "name": "_json.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "3ddee9d7edcca27fabd855b8c272fbef1a060f1b4e39788969c5e33264ddb1ac"
+            },
+            {
+              "bytes": 259824,
+              "name": "_lzma.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "1828cf4a9ecf21f76706925bddea27f706c5429eee26ded4a72b618543072d21"
+            },
+            {
+              "bytes": 30328,
+              "name": "_multiprocessing.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "48f6dcc3f22cc83b762a234052d9043100a90feaa32141d4e4856c0efb58be59"
+            },
+            {
+              "bytes": 11632,
+              "name": "_opcode.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "68f6a17d02a038fdb1504ffa5af0a681ca18e8cddc4f122b0f09c6f059a2d98b"
+            },
+            {
+              "bytes": 195416,
+              "name": "_pickle.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "11f2a45176030886277486a204b6a866099d8f1e0f149d801eaedd5d9ea8cabb"
+            },
+            {
+              "bytes": 29576,
+              "name": "_posixsubprocess.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "cf8aeb5f3507b1dd0e4e5df6cf07486d7a66a722ec9fdf28c725720004c2731b"
+            },
+            {
+              "bytes": 24760,
+              "name": "_queue.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "efdac29b9781771a4fa748d629cc3744b32c4b096a67febfbc4cd6d12bcb5d37"
+            },
+            {
+              "bytes": 23280,
+              "name": "_random.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "6f18761a939b230fcd062c0214ec38b6cb019c66a9a6799c2029600b8fa45c77"
+            },
+            {
+              "bytes": 67664,
+              "name": "_sha2.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "f42638f9a206a14adc56ac918586ada04368bd44725f1bcadc882990b523ea83"
+            },
+            {
+              "bytes": 181112,
+              "name": "_socket.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "2905f5a1731fc56d74009d841fcb12256f085994f40dc58e1a7e945669869852"
+            },
+            {
+              "bytes": 10829528,
+              "name": "_ssl.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "5a39a714bce71efb446b3e63c935838e6dd37c71597895e04a8769e6faf870b5"
+            },
+            {
+              "bytes": 82496,
+              "name": "_struct.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "39c483065ae183f3faa414455eb05744302d43fd2cd1d01ac7e52e113343f0bf"
+            },
+            {
+              "bytes": 17848,
+              "name": "_uuid.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "104640b8cbb7ab153eef847061d4f88a27adfdf659529916e5319f5fcb6ee144"
+            },
+            {
+              "bytes": 53776,
+              "name": "_zoneinfo.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "41a3019ca5ea91ac9a7faf2539db4760bf392fa44f693fcbc43a946f31b953ff"
+            },
+            {
+              "bytes": 95656,
+              "name": "array.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "69d41b9f2c03bcba3e50f27aa8348cc0478bc52fd54c8613f54cc6836c96a10c"
+            },
+            {
+              "bytes": 59352,
+              "name": "binascii.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "7d455f1a874accef2c5f08d033ca194b6b32cdce84534737b12134f7937ccc21"
+            },
+            {
+              "bytes": 32024,
+              "name": "fcntl.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "2cd3c1d47c0435adff01889690a45905cf526b0f05a50700fc6002a7c7dd2f0f"
+            },
+            {
+              "bytes": 225672,
+              "name": "ld-linux-x86-64.so.2",
+              "scope": "host",
+              "sha256": "b2df024c2ba0a5885e975534a53531a4af5294a1427deb5518ceea2280e8fdd5"
+            },
+            {
+              "bytes": 1995216,
+              "name": "libc.so.6",
+              "scope": "host",
+              "sha256": "c66a84daaeb6dc9e981282f22685037ba36914860f749c45dff6ab4273f4ffde"
+            },
+            {
+              "bytes": 14408,
+              "name": "libdl.so.2",
+              "scope": "host",
+              "sha256": "295fa521a03cd2faa99974f378c9e23dd622021ec7d32bcad4f8ea61aec8a872"
+            },
+            {
+              "bytes": 182856,
+              "name": "libgcc_s.so.1",
+              "scope": "host",
+              "sha256": "30c61ab012a4241bed033725a09b61f5fdd3bb7df95ee852d0b096520524c7af"
+            },
+            {
+              "bytes": 977112,
+              "name": "libm.so.6",
+              "scope": "host",
+              "sha256": "6d567d53e895273ca14a1f9dc164fc6c8d39aed2f60aa46a733c2784228915f3"
+            },
+            {
+              "bytes": 14408,
+              "name": "libpthread.so.0",
+              "scope": "host",
+              "sha256": "85e21f7dba0394411d00959176fd18b470e575b0b05f1f4f41e5636802ce0500"
+            },
+            {
+              "bytes": 14552,
+              "name": "librt.so.1",
+              "scope": "host",
+              "sha256": "7b7b84d1aedda0e0b2bdfc68844362782132180b8f02be1300e21e77572e514b"
+            },
+            {
+              "bytes": 14408,
+              "name": "libutil.so.1",
+              "scope": "host",
+              "sha256": "e3981d10efd152a53f083e38f5f9ddde7a049c85d0ab388a5eec91b52fc98a11"
+            },
+            {
+              "bytes": 125368,
+              "name": "math.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "6ba6a17ee7be0b8d22c92e492d57c1c5843c2e0b0180930286a5d8437ddcdbb3"
+            },
+            {
+              "bytes": 13363368,
+              "name": "python3.12",
+              "scope": "host",
+              "sha256": "ffa91f4fb142089dcfe1b2b874ce8641ef1a6f55c2505b8a81ca687ed7b8e796"
+            },
+            {
+              "bytes": 49080,
+              "name": "select.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "ab0267e44317aadf2eb8e2150f9342f31b3401fde276d90867c5b5d2ba610603"
+            },
+            {
+              "bytes": 1152160,
+              "name": "unicodedata.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "8a46f39f436aef1a5e713fcb1cd3a4b099d77ee3d6a3a5ee667ba4b80d2f1990"
+            },
+            {
+              "bytes": 161512,
+              "name": "zlib.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "fa0c6f2a3d71060a0517ede1b0ffab3f1283d81dc1baae793008644468fc9422"
+            }
+          ],
+          "elf_logical_bytes": 46003912,
+          "label": "initialized_server",
+          "memory": {
+            "peak_rss_kib": 57568,
+            "private_kib": 55644,
+            "pss_kib": 55869,
+            "rss_kib": 56848,
+            "swap_kib": 0
+          },
+          "unresolved_mapped_files": 0
+        },
+        {
+          "elf_files": [
+            {
+              "bytes": 4752552,
+              "name": "lib/python3.12/site-packages/pydantic_core/_pydantic_core.cpython-312-x86_64-linux-gnu.so",
+              "scope": "candidate",
+              "sha256": "7b3b21e8e6fc722fa6913a893d1f82968542135b0119f83c7cede35fc71c4a2f"
+            },
+            {
+              "bytes": 966896,
+              "name": "lib/python3.12/site-packages/rpds/rpds.cpython-312-x86_64-linux-gnu.so",
+              "scope": "candidate",
+              "sha256": "8022895ab80b26f9e40fd5160223cfdfb41d421d6fecbc93ef49199c750a45ab"
+            },
+            {
+              "bytes": 113976,
+              "name": "_asyncio.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "1a319443e50194081f332c1cf66302608627d4e05cd8720e04814ffa3d23cd5b"
+            },
+            {
+              "bytes": 25528,
+              "name": "_bisect.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "3eb0dd97e0c8f28de7f090c8bc9a9054c9c2a792c1302abc2bf8c00b9a427aa6"
+            },
+            {
+              "bytes": 59600,
+              "name": "_blake2.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "3c8712a0b3b7e4b16108a7ec3df61a00b7a4542028ab29c7b53fe3a897a8023c"
+            },
+            {
+              "bytes": 134760,
+              "name": "_bz2.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "464264ab27704f3e84093621b5f61135c42d5cd95b1cea5e777711a7838d60c9"
+            },
+            {
+              "bytes": 8720,
+              "name": "_contextvars.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "2e8cb2f041cf7d02fd90cddb4cb66cc3d00bbdbffe2fbe4ae5fc21a7c9f632f8"
+            },
+            {
+              "bytes": 55408,
+              "name": "_csv.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "70f5022b923cda294788e877fd7851ee6049cb680220e31e5236a92331d7f34d"
+            },
+            {
+              "bytes": 181088,
+              "name": "_datetime.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "c8dc9896be16e4355b15469af5e410113b7a98fe469b316473045a881ccc9866"
+            },
+            {
+              "bytes": 520176,
+              "name": "_decimal.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "0276e68869185d62866907257ceb0096bad0a1862b0a8b8588799de89cce3d1e"
+            },
+            {
+              "bytes": 8813576,
+              "name": "_hashlib.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "09d00efaa9bfb9d13729a696d04e23d4e219a9e7ea2e71aa86762b39c7949bd5"
+            },
+            {
+              "bytes": 26016,
+              "name": "_heapq.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "bc26381f5cd4b05813980b3dd350cc5980840a09e8542a5b27298fb71a86cd30"
+            },
+            {
+              "bytes": 61224,
+              "name": "_json.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "3ddee9d7edcca27fabd855b8c272fbef1a060f1b4e39788969c5e33264ddb1ac"
+            },
+            {
+              "bytes": 259824,
+              "name": "_lzma.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "1828cf4a9ecf21f76706925bddea27f706c5429eee26ded4a72b618543072d21"
+            },
+            {
+              "bytes": 30328,
+              "name": "_multiprocessing.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "48f6dcc3f22cc83b762a234052d9043100a90feaa32141d4e4856c0efb58be59"
+            },
+            {
+              "bytes": 11632,
+              "name": "_opcode.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "68f6a17d02a038fdb1504ffa5af0a681ca18e8cddc4f122b0f09c6f059a2d98b"
+            },
+            {
+              "bytes": 195416,
+              "name": "_pickle.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "11f2a45176030886277486a204b6a866099d8f1e0f149d801eaedd5d9ea8cabb"
+            },
+            {
+              "bytes": 29576,
+              "name": "_posixsubprocess.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "cf8aeb5f3507b1dd0e4e5df6cf07486d7a66a722ec9fdf28c725720004c2731b"
+            },
+            {
+              "bytes": 24760,
+              "name": "_queue.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "efdac29b9781771a4fa748d629cc3744b32c4b096a67febfbc4cd6d12bcb5d37"
+            },
+            {
+              "bytes": 23280,
+              "name": "_random.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "6f18761a939b230fcd062c0214ec38b6cb019c66a9a6799c2029600b8fa45c77"
+            },
+            {
+              "bytes": 67664,
+              "name": "_sha2.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "f42638f9a206a14adc56ac918586ada04368bd44725f1bcadc882990b523ea83"
+            },
+            {
+              "bytes": 181112,
+              "name": "_socket.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "2905f5a1731fc56d74009d841fcb12256f085994f40dc58e1a7e945669869852"
+            },
+            {
+              "bytes": 10829528,
+              "name": "_ssl.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "5a39a714bce71efb446b3e63c935838e6dd37c71597895e04a8769e6faf870b5"
+            },
+            {
+              "bytes": 82496,
+              "name": "_struct.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "39c483065ae183f3faa414455eb05744302d43fd2cd1d01ac7e52e113343f0bf"
+            },
+            {
+              "bytes": 17848,
+              "name": "_uuid.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "104640b8cbb7ab153eef847061d4f88a27adfdf659529916e5319f5fcb6ee144"
+            },
+            {
+              "bytes": 53776,
+              "name": "_zoneinfo.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "41a3019ca5ea91ac9a7faf2539db4760bf392fa44f693fcbc43a946f31b953ff"
+            },
+            {
+              "bytes": 95656,
+              "name": "array.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "69d41b9f2c03bcba3e50f27aa8348cc0478bc52fd54c8613f54cc6836c96a10c"
+            },
+            {
+              "bytes": 59352,
+              "name": "binascii.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "7d455f1a874accef2c5f08d033ca194b6b32cdce84534737b12134f7937ccc21"
+            },
+            {
+              "bytes": 32024,
+              "name": "fcntl.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "2cd3c1d47c0435adff01889690a45905cf526b0f05a50700fc6002a7c7dd2f0f"
+            },
+            {
+              "bytes": 225672,
+              "name": "ld-linux-x86-64.so.2",
+              "scope": "host",
+              "sha256": "b2df024c2ba0a5885e975534a53531a4af5294a1427deb5518ceea2280e8fdd5"
+            },
+            {
+              "bytes": 1995216,
+              "name": "libc.so.6",
+              "scope": "host",
+              "sha256": "c66a84daaeb6dc9e981282f22685037ba36914860f749c45dff6ab4273f4ffde"
+            },
+            {
+              "bytes": 14408,
+              "name": "libdl.so.2",
+              "scope": "host",
+              "sha256": "295fa521a03cd2faa99974f378c9e23dd622021ec7d32bcad4f8ea61aec8a872"
+            },
+            {
+              "bytes": 182856,
+              "name": "libgcc_s.so.1",
+              "scope": "host",
+              "sha256": "30c61ab012a4241bed033725a09b61f5fdd3bb7df95ee852d0b096520524c7af"
+            },
+            {
+              "bytes": 977112,
+              "name": "libm.so.6",
+              "scope": "host",
+              "sha256": "6d567d53e895273ca14a1f9dc164fc6c8d39aed2f60aa46a733c2784228915f3"
+            },
+            {
+              "bytes": 14408,
+              "name": "libpthread.so.0",
+              "scope": "host",
+              "sha256": "85e21f7dba0394411d00959176fd18b470e575b0b05f1f4f41e5636802ce0500"
+            },
+            {
+              "bytes": 14552,
+              "name": "librt.so.1",
+              "scope": "host",
+              "sha256": "7b7b84d1aedda0e0b2bdfc68844362782132180b8f02be1300e21e77572e514b"
+            },
+            {
+              "bytes": 14408,
+              "name": "libutil.so.1",
+              "scope": "host",
+              "sha256": "e3981d10efd152a53f083e38f5f9ddde7a049c85d0ab388a5eec91b52fc98a11"
+            },
+            {
+              "bytes": 125368,
+              "name": "math.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "6ba6a17ee7be0b8d22c92e492d57c1c5843c2e0b0180930286a5d8437ddcdbb3"
+            },
+            {
+              "bytes": 13363368,
+              "name": "python3.12",
+              "scope": "host",
+              "sha256": "ffa91f4fb142089dcfe1b2b874ce8641ef1a6f55c2505b8a81ca687ed7b8e796"
+            },
+            {
+              "bytes": 49080,
+              "name": "select.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "ab0267e44317aadf2eb8e2150f9342f31b3401fde276d90867c5b5d2ba610603"
+            },
+            {
+              "bytes": 1152160,
+              "name": "unicodedata.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "8a46f39f436aef1a5e713fcb1cd3a4b099d77ee3d6a3a5ee667ba4b80d2f1990"
+            },
+            {
+              "bytes": 161512,
+              "name": "zlib.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "fa0c6f2a3d71060a0517ede1b0ffab3f1283d81dc1baae793008644468fc9422"
+            }
+          ],
+          "elf_logical_bytes": 46003912,
+          "label": "after_workload_before_shutdown",
+          "memory": {
+            "peak_rss_kib": 79364,
+            "private_kib": 66748,
+            "pss_kib": 66973,
+            "rss_kib": 67952,
+            "swap_kib": 0
+          },
+          "unresolved_mapped_files": 0
+        }
+      ],
+      "node": "v24.24.0",
+      "results": [
+        {
+          "case": "MCP negotiation",
+          "status": "PASS"
+        },
+        {
+          "case": "ten declared tools",
+          "status": "PASS"
+        },
+        {
+          "case": "annotation pz_author_contract",
+          "status": "PASS"
+        },
+        {
+          "case": "annotation pz_author_build",
+          "status": "PASS"
+        },
+        {
+          "case": "annotation pz_author_validate",
+          "status": "PASS"
+        },
+        {
+          "case": "annotation pz_author_repair",
+          "status": "PASS"
+        },
+        {
+          "case": "annotation pz_author_save",
+          "status": "PASS"
+        },
+        {
+          "case": "annotation pz_author_v2_contract",
+          "status": "PASS"
+        },
+        {
+          "case": "annotation pz_author_v2_build",
+          "status": "PASS"
+        },
+        {
+          "case": "annotation pz_author_v2_validate",
+          "status": "PASS"
+        },
+        {
+          "case": "annotation pz_author_v2_repair",
+          "status": "PASS"
+        },
+        {
+          "case": "annotation pz_author_v2_save",
+          "status": "PASS"
+        },
+        {
+          "case": "contract pz_author",
+          "status": "PASS"
+        },
+        {
+          "case": "authenticated receipt pz_author",
+          "status": "PASS"
+        },
+        {
+          "case": "catalog filename pz_author",
+          "status": "PASS"
+        },
+        {
+          "case": "catalog descriptors pz_author",
+          "status": "PASS"
+        },
+        {
+          "case": "ABI document count pz_author",
+          "status": "PASS"
+        },
+        {
+          "case": "ABI bytes pz_author core.md",
+          "status": "PASS"
+        },
+        {
+          "case": "ABI bytes pz_author r23a-ABI.md",
+          "status": "PASS"
+        },
+        {
+          "case": "ABI bytes pz_author r26a.md",
+          "status": "PASS"
+        },
+        {
+          "case": "ABI bytes pz_author r26b.md",
+          "status": "PASS"
+        },
+        {
+          "case": "build authority receipt pz_author",
+          "status": "PASS"
+        },
+        {
+          "case": "exact build pz_author",
+          "status": "PASS"
+        },
+        {
+          "case": "exact validate pz_author",
+          "status": "PASS"
+        },
+        {
+          "case": "historical repair pz_author",
+          "status": "PASS"
+        },
+        {
+          "case": "no implicit publication pz_author",
+          "status": "PASS"
+        },
+        {
+          "case": "wrong save hash pz_author",
+          "status": "PASS"
+        },
+        {
+          "case": "concurrent exclusive publication pz_author",
+          "status": "PASS"
+        },
+        {
+          "case": "saved exact nonexecutable bytes pz_author",
+          "status": "PASS"
+        },
+        {
+          "case": "contract pz_author_v2",
+          "status": "PASS"
+        },
+        {
+          "case": "authenticated receipt pz_author_v2",
+          "status": "PASS"
+        },
+        {
+          "case": "catalog filename pz_author_v2",
+          "status": "PASS"
+        },
+        {
+          "case": "catalog descriptors pz_author_v2",
+          "status": "PASS"
+        },
+        {
+          "case": "ABI document count pz_author_v2",
+          "status": "PASS"
+        },
+        {
+          "case": "ABI bytes pz_author_v2 core.md",
+          "status": "PASS"
+        },
+        {
+          "case": "ABI bytes pz_author_v2 r23a-ABI.md",
+          "status": "PASS"
+        },
+        {
+          "case": "ABI bytes pz_author_v2 r26a.md",
+          "status": "PASS"
+        },
+        {
+          "case": "ABI bytes pz_author_v2 r26b.md",
+          "status": "PASS"
+        },
+        {
+          "case": "ABI bytes pz_author_v2 r26d.md",
+          "status": "PASS"
+        },
+        {
+          "case": "ABI bytes pz_author_v2 r26e.md",
+          "status": "PASS"
+        },
+        {
+          "case": "ABI bytes pz_author_v2 r26f.md",
+          "status": "PASS"
+        },
+        {
+          "case": "ABI bytes pz_author_v2 r26g.md",
+          "status": "PASS"
+        },
+        {
+          "case": "build authority receipt pz_author_v2",
+          "status": "PASS"
+        },
+        {
+          "case": "exact build pz_author_v2",
+          "status": "PASS"
+        },
+        {
+          "case": "exact validate pz_author_v2",
+          "status": "PASS"
+        },
+        {
+          "case": "historical repair pz_author_v2",
+          "status": "PASS"
+        },
+        {
+          "case": "no implicit publication pz_author_v2",
+          "status": "PASS"
+        },
+        {
+          "case": "wrong save hash pz_author_v2",
+          "status": "PASS"
+        },
+        {
+          "case": "concurrent exclusive publication pz_author_v2",
+          "status": "PASS"
+        },
+        {
+          "case": "saved exact nonexecutable bytes pz_author_v2",
+          "status": "PASS"
+        },
+        {
+          "case": "foreign catalog refused",
+          "status": "PASS"
+        },
+        {
+          "case": "foreign catalog refused inverse",
+          "status": "PASS"
+        },
+        {
+          "case": "missing argument MCP schema refusal",
+          "status": "PASS"
+        },
+        {
+          "case": "invalid base64 refused",
+          "status": "PASS"
+        },
+        {
+          "case": "1 MiB native build over wire",
+          "status": "PASS"
+        },
+        {
+          "case": "1 MiB exact literal and identity",
+          "status": "PASS"
+        },
+        {
+          "case": "1 MiB native inspect over wire",
+          "status": "PASS"
+        },
+        {
+          "case": "2 MiB native patch wire round trip",
+          "status": "PASS"
+        },
+        {
+          "case": "oversize ELF refused",
+          "status": "PASS"
+        },
+        {
+          "case": "large no implicit output",
+          "status": "PASS"
+        },
+        {
+          "case": "1 MiB explicit save",
+          "status": "PASS"
+        },
+        {
+          "case": "output clean",
+          "status": "PASS"
+        },
+        {
+          "case": "server clean shutdown",
+          "status": "PASS"
+        }
+      ],
+      "serverProtocol": "2025-03-26",
+      "stderrBytes": 0
+    },
+    {
+      "client": "independent Node.js MCP against native-installed R28-Q launch kit",
+      "maxRequestBytes": 2796626,
+      "maxResponseBytes": 1399516,
+      "measurements": [
+        {
+          "elf_files": [
+            {
+              "bytes": 225672,
+              "name": "ld-linux-x86-64.so.2",
+              "scope": "host",
+              "sha256": "b2df024c2ba0a5885e975534a53531a4af5294a1427deb5518ceea2280e8fdd5"
+            },
+            {
+              "bytes": 1995216,
+              "name": "libc.so.6",
+              "scope": "host",
+              "sha256": "c66a84daaeb6dc9e981282f22685037ba36914860f749c45dff6ab4273f4ffde"
+            },
+            {
+              "bytes": 14408,
+              "name": "libdl.so.2",
+              "scope": "host",
+              "sha256": "295fa521a03cd2faa99974f378c9e23dd622021ec7d32bcad4f8ea61aec8a872"
+            },
+            {
+              "bytes": 977112,
+              "name": "libm.so.6",
+              "scope": "host",
+              "sha256": "6d567d53e895273ca14a1f9dc164fc6c8d39aed2f60aa46a733c2784228915f3"
+            },
+            {
+              "bytes": 14408,
+              "name": "libpthread.so.0",
+              "scope": "host",
+              "sha256": "85e21f7dba0394411d00959176fd18b470e575b0b05f1f4f41e5636802ce0500"
+            },
+            {
+              "bytes": 14408,
+              "name": "libutil.so.1",
+              "scope": "host",
+              "sha256": "e3981d10efd152a53f083e38f5f9ddde7a049c85d0ab388a5eec91b52fc98a11"
+            },
+            {
+              "bytes": 13363368,
+              "name": "python3.12",
+              "scope": "host",
+              "sha256": "ffa91f4fb142089dcfe1b2b874ce8641ef1a6f55c2505b8a81ca687ed7b8e796"
+            }
+          ],
+          "elf_logical_bytes": 16604592,
+          "label": "idle_interpreter",
+          "memory": {
+            "peak_rss_kib": 5796,
+            "private_kib": 4756,
+            "pss_kib": 4924,
+            "rss_kib": 5796,
+            "swap_kib": 0
+          },
+          "unresolved_mapped_files": 0
+        },
+        {
+          "elf_files": [
+            {
+              "bytes": 4752552,
+              "name": "lib/python3.12/site-packages/pydantic_core/_pydantic_core.cpython-312-x86_64-linux-gnu.so",
+              "scope": "candidate",
+              "sha256": "7b3b21e8e6fc722fa6913a893d1f82968542135b0119f83c7cede35fc71c4a2f"
+            },
+            {
+              "bytes": 966896,
+              "name": "lib/python3.12/site-packages/rpds/rpds.cpython-312-x86_64-linux-gnu.so",
+              "scope": "candidate",
+              "sha256": "8022895ab80b26f9e40fd5160223cfdfb41d421d6fecbc93ef49199c750a45ab"
+            },
+            {
+              "bytes": 113976,
+              "name": "_asyncio.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "1a319443e50194081f332c1cf66302608627d4e05cd8720e04814ffa3d23cd5b"
+            },
+            {
+              "bytes": 25528,
+              "name": "_bisect.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "3eb0dd97e0c8f28de7f090c8bc9a9054c9c2a792c1302abc2bf8c00b9a427aa6"
+            },
+            {
+              "bytes": 59600,
+              "name": "_blake2.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "3c8712a0b3b7e4b16108a7ec3df61a00b7a4542028ab29c7b53fe3a897a8023c"
+            },
+            {
+              "bytes": 134760,
+              "name": "_bz2.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "464264ab27704f3e84093621b5f61135c42d5cd95b1cea5e777711a7838d60c9"
+            },
+            {
+              "bytes": 8720,
+              "name": "_contextvars.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "2e8cb2f041cf7d02fd90cddb4cb66cc3d00bbdbffe2fbe4ae5fc21a7c9f632f8"
+            },
+            {
+              "bytes": 55408,
+              "name": "_csv.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "70f5022b923cda294788e877fd7851ee6049cb680220e31e5236a92331d7f34d"
+            },
+            {
+              "bytes": 181088,
+              "name": "_datetime.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "c8dc9896be16e4355b15469af5e410113b7a98fe469b316473045a881ccc9866"
+            },
+            {
+              "bytes": 520176,
+              "name": "_decimal.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "0276e68869185d62866907257ceb0096bad0a1862b0a8b8588799de89cce3d1e"
+            },
+            {
+              "bytes": 8813576,
+              "name": "_hashlib.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "09d00efaa9bfb9d13729a696d04e23d4e219a9e7ea2e71aa86762b39c7949bd5"
+            },
+            {
+              "bytes": 26016,
+              "name": "_heapq.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "bc26381f5cd4b05813980b3dd350cc5980840a09e8542a5b27298fb71a86cd30"
+            },
+            {
+              "bytes": 61224,
+              "name": "_json.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "3ddee9d7edcca27fabd855b8c272fbef1a060f1b4e39788969c5e33264ddb1ac"
+            },
+            {
+              "bytes": 259824,
+              "name": "_lzma.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "1828cf4a9ecf21f76706925bddea27f706c5429eee26ded4a72b618543072d21"
+            },
+            {
+              "bytes": 30328,
+              "name": "_multiprocessing.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "48f6dcc3f22cc83b762a234052d9043100a90feaa32141d4e4856c0efb58be59"
+            },
+            {
+              "bytes": 11632,
+              "name": "_opcode.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "68f6a17d02a038fdb1504ffa5af0a681ca18e8cddc4f122b0f09c6f059a2d98b"
+            },
+            {
+              "bytes": 195416,
+              "name": "_pickle.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "11f2a45176030886277486a204b6a866099d8f1e0f149d801eaedd5d9ea8cabb"
+            },
+            {
+              "bytes": 29576,
+              "name": "_posixsubprocess.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "cf8aeb5f3507b1dd0e4e5df6cf07486d7a66a722ec9fdf28c725720004c2731b"
+            },
+            {
+              "bytes": 24760,
+              "name": "_queue.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "efdac29b9781771a4fa748d629cc3744b32c4b096a67febfbc4cd6d12bcb5d37"
+            },
+            {
+              "bytes": 23280,
+              "name": "_random.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "6f18761a939b230fcd062c0214ec38b6cb019c66a9a6799c2029600b8fa45c77"
+            },
+            {
+              "bytes": 67664,
+              "name": "_sha2.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "f42638f9a206a14adc56ac918586ada04368bd44725f1bcadc882990b523ea83"
+            },
+            {
+              "bytes": 181112,
+              "name": "_socket.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "2905f5a1731fc56d74009d841fcb12256f085994f40dc58e1a7e945669869852"
+            },
+            {
+              "bytes": 10829528,
+              "name": "_ssl.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "5a39a714bce71efb446b3e63c935838e6dd37c71597895e04a8769e6faf870b5"
+            },
+            {
+              "bytes": 82496,
+              "name": "_struct.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "39c483065ae183f3faa414455eb05744302d43fd2cd1d01ac7e52e113343f0bf"
+            },
+            {
+              "bytes": 17848,
+              "name": "_uuid.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "104640b8cbb7ab153eef847061d4f88a27adfdf659529916e5319f5fcb6ee144"
+            },
+            {
+              "bytes": 53776,
+              "name": "_zoneinfo.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "41a3019ca5ea91ac9a7faf2539db4760bf392fa44f693fcbc43a946f31b953ff"
+            },
+            {
+              "bytes": 95656,
+              "name": "array.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "69d41b9f2c03bcba3e50f27aa8348cc0478bc52fd54c8613f54cc6836c96a10c"
+            },
+            {
+              "bytes": 59352,
+              "name": "binascii.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "7d455f1a874accef2c5f08d033ca194b6b32cdce84534737b12134f7937ccc21"
+            },
+            {
+              "bytes": 32024,
+              "name": "fcntl.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "2cd3c1d47c0435adff01889690a45905cf526b0f05a50700fc6002a7c7dd2f0f"
+            },
+            {
+              "bytes": 225672,
+              "name": "ld-linux-x86-64.so.2",
+              "scope": "host",
+              "sha256": "b2df024c2ba0a5885e975534a53531a4af5294a1427deb5518ceea2280e8fdd5"
+            },
+            {
+              "bytes": 1995216,
+              "name": "libc.so.6",
+              "scope": "host",
+              "sha256": "c66a84daaeb6dc9e981282f22685037ba36914860f749c45dff6ab4273f4ffde"
+            },
+            {
+              "bytes": 14408,
+              "name": "libdl.so.2",
+              "scope": "host",
+              "sha256": "295fa521a03cd2faa99974f378c9e23dd622021ec7d32bcad4f8ea61aec8a872"
+            },
+            {
+              "bytes": 182856,
+              "name": "libgcc_s.so.1",
+              "scope": "host",
+              "sha256": "30c61ab012a4241bed033725a09b61f5fdd3bb7df95ee852d0b096520524c7af"
+            },
+            {
+              "bytes": 977112,
+              "name": "libm.so.6",
+              "scope": "host",
+              "sha256": "6d567d53e895273ca14a1f9dc164fc6c8d39aed2f60aa46a733c2784228915f3"
+            },
+            {
+              "bytes": 14408,
+              "name": "libpthread.so.0",
+              "scope": "host",
+              "sha256": "85e21f7dba0394411d00959176fd18b470e575b0b05f1f4f41e5636802ce0500"
+            },
+            {
+              "bytes": 14552,
+              "name": "librt.so.1",
+              "scope": "host",
+              "sha256": "7b7b84d1aedda0e0b2bdfc68844362782132180b8f02be1300e21e77572e514b"
+            },
+            {
+              "bytes": 14408,
+              "name": "libutil.so.1",
+              "scope": "host",
+              "sha256": "e3981d10efd152a53f083e38f5f9ddde7a049c85d0ab388a5eec91b52fc98a11"
+            },
+            {
+              "bytes": 125368,
+              "name": "math.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "6ba6a17ee7be0b8d22c92e492d57c1c5843c2e0b0180930286a5d8437ddcdbb3"
+            },
+            {
+              "bytes": 13363368,
+              "name": "python3.12",
+              "scope": "host",
+              "sha256": "ffa91f4fb142089dcfe1b2b874ce8641ef1a6f55c2505b8a81ca687ed7b8e796"
+            },
+            {
+              "bytes": 49080,
+              "name": "select.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "ab0267e44317aadf2eb8e2150f9342f31b3401fde276d90867c5b5d2ba610603"
+            },
+            {
+              "bytes": 1152160,
+              "name": "unicodedata.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "8a46f39f436aef1a5e713fcb1cd3a4b099d77ee3d6a3a5ee667ba4b80d2f1990"
+            },
+            {
+              "bytes": 161512,
+              "name": "zlib.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "fa0c6f2a3d71060a0517ede1b0ffab3f1283d81dc1baae793008644468fc9422"
+            }
+          ],
+          "elf_logical_bytes": 46003912,
+          "label": "initialized_server",
+          "memory": {
+            "peak_rss_kib": 57692,
+            "private_kib": 55676,
+            "pss_kib": 55901,
+            "rss_kib": 56880,
+            "swap_kib": 0
+          },
+          "unresolved_mapped_files": 0
+        },
+        {
+          "elf_files": [
+            {
+              "bytes": 4752552,
+              "name": "lib/python3.12/site-packages/pydantic_core/_pydantic_core.cpython-312-x86_64-linux-gnu.so",
+              "scope": "candidate",
+              "sha256": "7b3b21e8e6fc722fa6913a893d1f82968542135b0119f83c7cede35fc71c4a2f"
+            },
+            {
+              "bytes": 966896,
+              "name": "lib/python3.12/site-packages/rpds/rpds.cpython-312-x86_64-linux-gnu.so",
+              "scope": "candidate",
+              "sha256": "8022895ab80b26f9e40fd5160223cfdfb41d421d6fecbc93ef49199c750a45ab"
+            },
+            {
+              "bytes": 113976,
+              "name": "_asyncio.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "1a319443e50194081f332c1cf66302608627d4e05cd8720e04814ffa3d23cd5b"
+            },
+            {
+              "bytes": 25528,
+              "name": "_bisect.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "3eb0dd97e0c8f28de7f090c8bc9a9054c9c2a792c1302abc2bf8c00b9a427aa6"
+            },
+            {
+              "bytes": 59600,
+              "name": "_blake2.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "3c8712a0b3b7e4b16108a7ec3df61a00b7a4542028ab29c7b53fe3a897a8023c"
+            },
+            {
+              "bytes": 134760,
+              "name": "_bz2.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "464264ab27704f3e84093621b5f61135c42d5cd95b1cea5e777711a7838d60c9"
+            },
+            {
+              "bytes": 8720,
+              "name": "_contextvars.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "2e8cb2f041cf7d02fd90cddb4cb66cc3d00bbdbffe2fbe4ae5fc21a7c9f632f8"
+            },
+            {
+              "bytes": 55408,
+              "name": "_csv.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "70f5022b923cda294788e877fd7851ee6049cb680220e31e5236a92331d7f34d"
+            },
+            {
+              "bytes": 181088,
+              "name": "_datetime.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "c8dc9896be16e4355b15469af5e410113b7a98fe469b316473045a881ccc9866"
+            },
+            {
+              "bytes": 520176,
+              "name": "_decimal.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "0276e68869185d62866907257ceb0096bad0a1862b0a8b8588799de89cce3d1e"
+            },
+            {
+              "bytes": 8813576,
+              "name": "_hashlib.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "09d00efaa9bfb9d13729a696d04e23d4e219a9e7ea2e71aa86762b39c7949bd5"
+            },
+            {
+              "bytes": 26016,
+              "name": "_heapq.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "bc26381f5cd4b05813980b3dd350cc5980840a09e8542a5b27298fb71a86cd30"
+            },
+            {
+              "bytes": 61224,
+              "name": "_json.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "3ddee9d7edcca27fabd855b8c272fbef1a060f1b4e39788969c5e33264ddb1ac"
+            },
+            {
+              "bytes": 259824,
+              "name": "_lzma.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "1828cf4a9ecf21f76706925bddea27f706c5429eee26ded4a72b618543072d21"
+            },
+            {
+              "bytes": 30328,
+              "name": "_multiprocessing.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "48f6dcc3f22cc83b762a234052d9043100a90feaa32141d4e4856c0efb58be59"
+            },
+            {
+              "bytes": 11632,
+              "name": "_opcode.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "68f6a17d02a038fdb1504ffa5af0a681ca18e8cddc4f122b0f09c6f059a2d98b"
+            },
+            {
+              "bytes": 195416,
+              "name": "_pickle.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "11f2a45176030886277486a204b6a866099d8f1e0f149d801eaedd5d9ea8cabb"
+            },
+            {
+              "bytes": 29576,
+              "name": "_posixsubprocess.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "cf8aeb5f3507b1dd0e4e5df6cf07486d7a66a722ec9fdf28c725720004c2731b"
+            },
+            {
+              "bytes": 24760,
+              "name": "_queue.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "efdac29b9781771a4fa748d629cc3744b32c4b096a67febfbc4cd6d12bcb5d37"
+            },
+            {
+              "bytes": 23280,
+              "name": "_random.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "6f18761a939b230fcd062c0214ec38b6cb019c66a9a6799c2029600b8fa45c77"
+            },
+            {
+              "bytes": 67664,
+              "name": "_sha2.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "f42638f9a206a14adc56ac918586ada04368bd44725f1bcadc882990b523ea83"
+            },
+            {
+              "bytes": 181112,
+              "name": "_socket.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "2905f5a1731fc56d74009d841fcb12256f085994f40dc58e1a7e945669869852"
+            },
+            {
+              "bytes": 10829528,
+              "name": "_ssl.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "5a39a714bce71efb446b3e63c935838e6dd37c71597895e04a8769e6faf870b5"
+            },
+            {
+              "bytes": 82496,
+              "name": "_struct.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "39c483065ae183f3faa414455eb05744302d43fd2cd1d01ac7e52e113343f0bf"
+            },
+            {
+              "bytes": 17848,
+              "name": "_uuid.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "104640b8cbb7ab153eef847061d4f88a27adfdf659529916e5319f5fcb6ee144"
+            },
+            {
+              "bytes": 53776,
+              "name": "_zoneinfo.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "41a3019ca5ea91ac9a7faf2539db4760bf392fa44f693fcbc43a946f31b953ff"
+            },
+            {
+              "bytes": 95656,
+              "name": "array.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "69d41b9f2c03bcba3e50f27aa8348cc0478bc52fd54c8613f54cc6836c96a10c"
+            },
+            {
+              "bytes": 59352,
+              "name": "binascii.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "7d455f1a874accef2c5f08d033ca194b6b32cdce84534737b12134f7937ccc21"
+            },
+            {
+              "bytes": 32024,
+              "name": "fcntl.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "2cd3c1d47c0435adff01889690a45905cf526b0f05a50700fc6002a7c7dd2f0f"
+            },
+            {
+              "bytes": 225672,
+              "name": "ld-linux-x86-64.so.2",
+              "scope": "host",
+              "sha256": "b2df024c2ba0a5885e975534a53531a4af5294a1427deb5518ceea2280e8fdd5"
+            },
+            {
+              "bytes": 1995216,
+              "name": "libc.so.6",
+              "scope": "host",
+              "sha256": "c66a84daaeb6dc9e981282f22685037ba36914860f749c45dff6ab4273f4ffde"
+            },
+            {
+              "bytes": 14408,
+              "name": "libdl.so.2",
+              "scope": "host",
+              "sha256": "295fa521a03cd2faa99974f378c9e23dd622021ec7d32bcad4f8ea61aec8a872"
+            },
+            {
+              "bytes": 182856,
+              "name": "libgcc_s.so.1",
+              "scope": "host",
+              "sha256": "30c61ab012a4241bed033725a09b61f5fdd3bb7df95ee852d0b096520524c7af"
+            },
+            {
+              "bytes": 977112,
+              "name": "libm.so.6",
+              "scope": "host",
+              "sha256": "6d567d53e895273ca14a1f9dc164fc6c8d39aed2f60aa46a733c2784228915f3"
+            },
+            {
+              "bytes": 14408,
+              "name": "libpthread.so.0",
+              "scope": "host",
+              "sha256": "85e21f7dba0394411d00959176fd18b470e575b0b05f1f4f41e5636802ce0500"
+            },
+            {
+              "bytes": 14552,
+              "name": "librt.so.1",
+              "scope": "host",
+              "sha256": "7b7b84d1aedda0e0b2bdfc68844362782132180b8f02be1300e21e77572e514b"
+            },
+            {
+              "bytes": 14408,
+              "name": "libutil.so.1",
+              "scope": "host",
+              "sha256": "e3981d10efd152a53f083e38f5f9ddde7a049c85d0ab388a5eec91b52fc98a11"
+            },
+            {
+              "bytes": 125368,
+              "name": "math.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "6ba6a17ee7be0b8d22c92e492d57c1c5843c2e0b0180930286a5d8437ddcdbb3"
+            },
+            {
+              "bytes": 13363368,
+              "name": "python3.12",
+              "scope": "host",
+              "sha256": "ffa91f4fb142089dcfe1b2b874ce8641ef1a6f55c2505b8a81ca687ed7b8e796"
+            },
+            {
+              "bytes": 49080,
+              "name": "select.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "ab0267e44317aadf2eb8e2150f9342f31b3401fde276d90867c5b5d2ba610603"
+            },
+            {
+              "bytes": 1152160,
+              "name": "unicodedata.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "8a46f39f436aef1a5e713fcb1cd3a4b099d77ee3d6a3a5ee667ba4b80d2f1990"
+            },
+            {
+              "bytes": 161512,
+              "name": "zlib.cpython-312-x86_64-linux-gnu.so",
+              "scope": "host",
+              "sha256": "fa0c6f2a3d71060a0517ede1b0ffab3f1283d81dc1baae793008644468fc9422"
+            }
+          ],
+          "elf_logical_bytes": 46003912,
+          "label": "after_workload_before_shutdown",
+          "memory": {
+            "peak_rss_kib": 79712,
+            "private_kib": 66904,
+            "pss_kib": 67129,
+            "rss_kib": 68108,
+            "swap_kib": 0
+          },
+          "unresolved_mapped_files": 0
+        }
+      ],
+      "node": "v24.24.0",
+      "results": [
+        {
+          "case": "MCP negotiation",
+          "status": "PASS"
+        },
+        {
+          "case": "ten declared tools",
+          "status": "PASS"
+        },
+        {
+          "case": "annotation pz_author_contract",
+          "status": "PASS"
+        },
+        {
+          "case": "annotation pz_author_build",
+          "status": "PASS"
+        },
+        {
+          "case": "annotation pz_author_validate",
+          "status": "PASS"
+        },
+        {
+          "case": "annotation pz_author_repair",
+          "status": "PASS"
+        },
+        {
+          "case": "annotation pz_author_save",
+          "status": "PASS"
+        },
+        {
+          "case": "annotation pz_author_v2_contract",
+          "status": "PASS"
+        },
+        {
+          "case": "annotation pz_author_v2_build",
+          "status": "PASS"
+        },
+        {
+          "case": "annotation pz_author_v2_validate",
+          "status": "PASS"
+        },
+        {
+          "case": "annotation pz_author_v2_repair",
+          "status": "PASS"
+        },
+        {
+          "case": "annotation pz_author_v2_save",
+          "status": "PASS"
+        },
+        {
+          "case": "contract pz_author",
+          "status": "PASS"
+        },
+        {
+          "case": "authenticated receipt pz_author",
+          "status": "PASS"
+        },
+        {
+          "case": "catalog filename pz_author",
+          "status": "PASS"
+        },
+        {
+          "case": "catalog descriptors pz_author",
+          "status": "PASS"
+        },
+        {
+          "case": "ABI document count pz_author",
+          "status": "PASS"
+        },
+        {
+          "case": "ABI bytes pz_author core.md",
+          "status": "PASS"
+        },
+        {
+          "case": "ABI bytes pz_author r23a-ABI.md",
+          "status": "PASS"
+        },
+        {
+          "case": "ABI bytes pz_author r26a.md",
+          "status": "PASS"
+        },
+        {
+          "case": "ABI bytes pz_author r26b.md",
+          "status": "PASS"
+        },
+        {
+          "case": "build authority receipt pz_author",
+          "status": "PASS"
+        },
+        {
+          "case": "exact build pz_author",
+          "status": "PASS"
+        },
+        {
+          "case": "exact validate pz_author",
+          "status": "PASS"
+        },
+        {
+          "case": "historical repair pz_author",
+          "status": "PASS"
+        },
+        {
+          "case": "no implicit publication pz_author",
+          "status": "PASS"
+        },
+        {
+          "case": "wrong save hash pz_author",
+          "status": "PASS"
+        },
+        {
+          "case": "concurrent exclusive publication pz_author",
+          "status": "PASS"
+        },
+        {
+          "case": "saved exact nonexecutable bytes pz_author",
+          "status": "PASS"
+        },
+        {
+          "case": "contract pz_author_v2",
+          "status": "PASS"
+        },
+        {
+          "case": "authenticated receipt pz_author_v2",
+          "status": "PASS"
+        },
+        {
+          "case": "catalog filename pz_author_v2",
+          "status": "PASS"
+        },
+        {
+          "case": "catalog descriptors pz_author_v2",
+          "status": "PASS"
+        },
+        {
+          "case": "ABI document count pz_author_v2",
+          "status": "PASS"
+        },
+        {
+          "case": "ABI bytes pz_author_v2 core.md",
+          "status": "PASS"
+        },
+        {
+          "case": "ABI bytes pz_author_v2 r23a-ABI.md",
+          "status": "PASS"
+        },
+        {
+          "case": "ABI bytes pz_author_v2 r26a.md",
+          "status": "PASS"
+        },
+        {
+          "case": "ABI bytes pz_author_v2 r26b.md",
+          "status": "PASS"
+        },
+        {
+          "case": "ABI bytes pz_author_v2 r26d.md",
+          "status": "PASS"
+        },
+        {
+          "case": "ABI bytes pz_author_v2 r26e.md",
+          "status": "PASS"
+        },
+        {
+          "case": "ABI bytes pz_author_v2 r26f.md",
+          "status": "PASS"
+        },
+        {
+          "case": "ABI bytes pz_author_v2 r26g.md",
+          "status": "PASS"
+        },
+        {
+          "case": "build authority receipt pz_author_v2",
+          "status": "PASS"
+        },
+        {
+          "case": "exact build pz_author_v2",
+          "status": "PASS"
+        },
+        {
+          "case": "exact validate pz_author_v2",
+          "status": "PASS"
+        },
+        {
+          "case": "historical repair pz_author_v2",
+          "status": "PASS"
+        },
+        {
+          "case": "no implicit publication pz_author_v2",
+          "status": "PASS"
+        },
+        {
+          "case": "wrong save hash pz_author_v2",
+          "status": "PASS"
+        },
+        {
+          "case": "concurrent exclusive publication pz_author_v2",
+          "status": "PASS"
+        },
+        {
+          "case": "saved exact nonexecutable bytes pz_author_v2",
+          "status": "PASS"
+        },
+        {
+          "case": "foreign catalog refused",
+          "status": "PASS"
+        },
+        {
+          "case": "foreign catalog refused inverse",
+          "status": "PASS"
+        },
+        {
+          "case": "missing argument MCP schema refusal",
+          "status": "PASS"
+        },
+        {
+          "case": "invalid base64 refused",
+          "status": "PASS"
+        },
+        {
+          "case": "1 MiB native build over wire",
+          "status": "PASS"
+        },
+        {
+          "case": "1 MiB exact literal and identity",
+          "status": "PASS"
+        },
+        {
+          "case": "1 MiB native inspect over wire",
+          "status": "PASS"
+        },
+        {
+          "case": "2 MiB native patch wire round trip",
+          "status": "PASS"
+        },
+        {
+          "case": "oversize ELF refused",
+          "status": "PASS"
+        },
+        {
+          "case": "large no implicit output",
+          "status": "PASS"
+        },
+        {
+          "case": "1 MiB explicit save",
+          "status": "PASS"
+        },
+        {
+          "case": "output clean",
+          "status": "PASS"
+        },
+        {
+          "case": "server clean shutdown",
+          "status": "PASS"
+        }
+      ],
+      "serverProtocol": "2025-03-26",
+      "stderrBytes": 0
+    }
+  ],
+  "schema": "PZDBES-CANDIDATE-PROCESS-FOOTPRINT-1",
+  "scope": "SAME_HOST_OWNED_WIRE_SERVER_PROCESSES_ONLY",
+  "summary": {
+    "after_workload_before_shutdown": {
+      "candidate_elf_counts": [
+        2,
+        2,
+        2
+      ],
+      "mapped_elf_counts": [
+        42,
+        42,
+        42
+      ],
+      "mapped_elf_logical_bytes": [
+        46003912,
+        46003912,
+        46003912
+      ],
+      "metrics_kib": {
+        "peak_rss_kib": {
+          "max": 79712,
+          "median": 79604,
+          "min": 79364
+        },
+        "private_kib": {
+          "max": 66904,
+          "median": 66840,
+          "min": 66748
+        },
+        "pss_kib": {
+          "max": 67129,
+          "median": 67065,
+          "min": 66973
+        },
+        "rss_kib": {
+          "max": 68108,
+          "median": 68044,
+          "min": 67952
+        },
+        "swap_kib": {
+          "max": 0,
+          "median": 0,
+          "min": 0
+        }
+      }
+    },
+    "idle_interpreter": {
+      "candidate_elf_counts": [
+        0,
+        0,
+        0
+      ],
+      "mapped_elf_counts": [
+        7,
+        7,
+        7
+      ],
+      "mapped_elf_logical_bytes": [
+        16604592,
+        16604592,
+        16604592
+      ],
+      "metrics_kib": {
+        "peak_rss_kib": {
+          "max": 5796,
+          "median": 5792,
+          "min": 5788
+        },
+        "private_kib": {
+          "max": 4756,
+          "median": 4752,
+          "min": 4748
+        },
+        "pss_kib": {
+          "max": 4924,
+          "median": 4920,
+          "min": 4916
+        },
+        "rss_kib": {
+          "max": 5796,
+          "median": 5792,
+          "min": 5788
+        },
+        "swap_kib": {
+          "max": 0,
+          "median": 0,
+          "min": 0
+        }
+      }
+    },
+    "initialized_server": {
+      "candidate_elf_counts": [
+        2,
+        2,
+        2
+      ],
+      "mapped_elf_counts": [
+        42,
+        42,
+        42
+      ],
+      "mapped_elf_logical_bytes": [
+        46003912,
+        46003912,
+        46003912
+      ],
+      "metrics_kib": {
+        "peak_rss_kib": {
+          "max": 57692,
+          "median": 57580,
+          "min": 57568
+        },
+        "private_kib": {
+          "max": 55676,
+          "median": 55644,
+          "min": 55624
+        },
+        "pss_kib": {
+          "max": 55901,
+          "median": 55869,
+          "min": 55849
+        },
+        "rss_kib": {
+          "max": 56880,
+          "median": 56848,
+          "min": 56828
+        },
+        "swap_kib": {
+          "max": 0,
+          "median": 0,
+          "min": 0
+        }
+      }
+    }
+  },
+  "wire_cases_per_run": 63
+}
