@@ -1,0 +1,749 @@
+{
+  "artifact_corruption_refusals": 3,
+  "authority_unchanged": true,
+  "cases": [
+    {
+      "build": {
+        "deadline_killed": false,
+        "exit_code": 0,
+        "readbacks": [
+          {
+            "executable_bytes": 25357,
+            "executable_sha256": "972c55ad6dbcd9984b7f82af5c33958b9e195c247fbe387b8655aa6027b1d749",
+            "image_kind": "embedded_dispatcher",
+            "no_new_privs": true,
+            "seals": 63,
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 512
+            },
+            "unrelated_fd_closed": true
+          },
+          {
+            "executable_bytes": 65712,
+            "executable_sha256": "58534f587eb131246ea539b02891a5f2bd0ed8675e675fd48b08ae56959a310a",
+            "image_kind": "sealed_delegate",
+            "no_new_privs": true,
+            "seals": 63,
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 512
+            },
+            "unrelated_fd_closed": true
+          }
+        ],
+        "selector": "build-v2",
+        "stderr_bytes": 0,
+        "stdout_bytes": 1048576,
+        "stdout_sha256": "1413fe490ed48988f6eebd739e0cc66f673b6904bd3e14f66997739e2eec3a80"
+      },
+      "case": "initial_build",
+      "inspect": {
+        "deadline_killed": false,
+        "exit_code": 0,
+        "readbacks": [
+          {
+            "executable_bytes": 25357,
+            "executable_sha256": "972c55ad6dbcd9984b7f82af5c33958b9e195c247fbe387b8655aa6027b1d749",
+            "image_kind": "embedded_dispatcher",
+            "no_new_privs": true,
+            "seals": 63,
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 512
+            },
+            "unrelated_fd_closed": true
+          },
+          {
+            "executable_bytes": 65712,
+            "executable_sha256": "58534f587eb131246ea539b02891a5f2bd0ed8675e675fd48b08ae56959a310a",
+            "image_kind": "sealed_delegate",
+            "no_new_privs": true,
+            "seals": 63,
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 512
+            },
+            "unrelated_fd_closed": true
+          }
+        ],
+        "selector": "inspect",
+        "stderr_bytes": 0,
+        "stdout_bytes": 80,
+        "stdout_sha256": "d2e8c3fb98a2fec0e4fec4a5910b4d4cd5fd1ed592f72e2786300aba27b081b1"
+      }
+    },
+    {
+      "case": "as_refusal",
+      "failed_output_discarded": true,
+      "failure": {
+        "deadline_killed": false,
+        "exit_code": 127,
+        "readbacks": [
+          {
+            "executable_bytes": 25357,
+            "executable_sha256": "972c55ad6dbcd9984b7f82af5c33958b9e195c247fbe387b8655aa6027b1d749",
+            "image_kind": "embedded_dispatcher",
+            "no_new_privs": true,
+            "seals": 63,
+            "soft_and_hard": {
+              "as": 2097152,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 512
+            },
+            "unrelated_fd_closed": true
+          },
+          {
+            "executable_bytes": 65712,
+            "executable_sha256": "58534f587eb131246ea539b02891a5f2bd0ed8675e675fd48b08ae56959a310a",
+            "image_kind": "sealed_delegate",
+            "no_new_privs": true,
+            "seals": 63,
+            "soft_and_hard": {
+              "as": 2097152,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 512
+            },
+            "unrelated_fd_closed": true
+          }
+        ],
+        "selector": "lab-as2m",
+        "stderr_bytes": 109,
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "build": {
+        "deadline_killed": false,
+        "exit_code": 0,
+        "readbacks": [
+          {
+            "executable_bytes": 25357,
+            "executable_sha256": "972c55ad6dbcd9984b7f82af5c33958b9e195c247fbe387b8655aa6027b1d749",
+            "image_kind": "embedded_dispatcher",
+            "no_new_privs": true,
+            "seals": 63,
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 512
+            },
+            "unrelated_fd_closed": true
+          },
+          {
+            "executable_bytes": 65712,
+            "executable_sha256": "58534f587eb131246ea539b02891a5f2bd0ed8675e675fd48b08ae56959a310a",
+            "image_kind": "sealed_delegate",
+            "no_new_privs": true,
+            "seals": 63,
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 512
+            },
+            "unrelated_fd_closed": true
+          }
+        ],
+        "selector": "build-v2",
+        "stderr_bytes": 0,
+        "stdout_bytes": 1048576,
+        "stdout_sha256": "1413fe490ed48988f6eebd739e0cc66f673b6904bd3e14f66997739e2eec3a80"
+      },
+      "case": "recovery_as_refusal",
+      "inspect": {
+        "deadline_killed": false,
+        "exit_code": 0,
+        "readbacks": [
+          {
+            "executable_bytes": 25357,
+            "executable_sha256": "972c55ad6dbcd9984b7f82af5c33958b9e195c247fbe387b8655aa6027b1d749",
+            "image_kind": "embedded_dispatcher",
+            "no_new_privs": true,
+            "seals": 63,
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 512
+            },
+            "unrelated_fd_closed": true
+          },
+          {
+            "executable_bytes": 65712,
+            "executable_sha256": "58534f587eb131246ea539b02891a5f2bd0ed8675e675fd48b08ae56959a310a",
+            "image_kind": "sealed_delegate",
+            "no_new_privs": true,
+            "seals": 63,
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 512
+            },
+            "unrelated_fd_closed": true
+          }
+        ],
+        "selector": "inspect",
+        "stderr_bytes": 0,
+        "stdout_bytes": 80,
+        "stdout_sha256": "d2e8c3fb98a2fec0e4fec4a5910b4d4cd5fd1ed592f72e2786300aba27b081b1"
+      }
+    },
+    {
+      "case": "fsize_refusal",
+      "failed_output_discarded": true,
+      "failure": {
+        "deadline_killed": false,
+        "exit_code": 8,
+        "readbacks": [
+          {
+            "executable_bytes": 25357,
+            "executable_sha256": "972c55ad6dbcd9984b7f82af5c33958b9e195c247fbe387b8655aa6027b1d749",
+            "image_kind": "embedded_dispatcher",
+            "no_new_privs": true,
+            "seals": 63,
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 524288,
+              "nofile": 512
+            },
+            "unrelated_fd_closed": true
+          },
+          {
+            "executable_bytes": 65712,
+            "executable_sha256": "58534f587eb131246ea539b02891a5f2bd0ed8675e675fd48b08ae56959a310a",
+            "image_kind": "sealed_delegate",
+            "no_new_privs": true,
+            "seals": 63,
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 524288,
+              "nofile": 512
+            },
+            "unrelated_fd_closed": true
+          }
+        ],
+        "selector": "lab-fsize512k",
+        "stderr_bytes": 0,
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "build": {
+        "deadline_killed": false,
+        "exit_code": 0,
+        "readbacks": [
+          {
+            "executable_bytes": 25357,
+            "executable_sha256": "972c55ad6dbcd9984b7f82af5c33958b9e195c247fbe387b8655aa6027b1d749",
+            "image_kind": "embedded_dispatcher",
+            "no_new_privs": true,
+            "seals": 63,
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 512
+            },
+            "unrelated_fd_closed": true
+          },
+          {
+            "executable_bytes": 65712,
+            "executable_sha256": "58534f587eb131246ea539b02891a5f2bd0ed8675e675fd48b08ae56959a310a",
+            "image_kind": "sealed_delegate",
+            "no_new_privs": true,
+            "seals": 63,
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 512
+            },
+            "unrelated_fd_closed": true
+          }
+        ],
+        "selector": "build-v2",
+        "stderr_bytes": 0,
+        "stdout_bytes": 1048576,
+        "stdout_sha256": "1413fe490ed48988f6eebd739e0cc66f673b6904bd3e14f66997739e2eec3a80"
+      },
+      "case": "recovery_fsize_refusal",
+      "inspect": {
+        "deadline_killed": false,
+        "exit_code": 0,
+        "readbacks": [
+          {
+            "executable_bytes": 25357,
+            "executable_sha256": "972c55ad6dbcd9984b7f82af5c33958b9e195c247fbe387b8655aa6027b1d749",
+            "image_kind": "embedded_dispatcher",
+            "no_new_privs": true,
+            "seals": 63,
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 512
+            },
+            "unrelated_fd_closed": true
+          },
+          {
+            "executable_bytes": 65712,
+            "executable_sha256": "58534f587eb131246ea539b02891a5f2bd0ed8675e675fd48b08ae56959a310a",
+            "image_kind": "sealed_delegate",
+            "no_new_privs": true,
+            "seals": 63,
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 512
+            },
+            "unrelated_fd_closed": true
+          }
+        ],
+        "selector": "inspect",
+        "stderr_bytes": 0,
+        "stdout_bytes": 80,
+        "stdout_sha256": "d2e8c3fb98a2fec0e4fec4a5910b4d4cd5fd1ed592f72e2786300aba27b081b1"
+      }
+    },
+    {
+      "case": "nofile_refusal",
+      "failed_output_discarded": true,
+      "failure": {
+        "deadline_killed": false,
+        "exit_code": 1,
+        "readbacks": [
+          {
+            "executable_bytes": 25357,
+            "executable_sha256": "972c55ad6dbcd9984b7f82af5c33958b9e195c247fbe387b8655aa6027b1d749",
+            "image_kind": "embedded_dispatcher",
+            "no_new_privs": true,
+            "seals": 63,
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 128
+            },
+            "unrelated_fd_closed": true
+          },
+          {
+            "executable_bytes": 65712,
+            "executable_sha256": "58534f587eb131246ea539b02891a5f2bd0ed8675e675fd48b08ae56959a310a",
+            "image_kind": "sealed_delegate",
+            "no_new_privs": true,
+            "seals": 63,
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 128
+            },
+            "unrelated_fd_closed": true
+          }
+        ],
+        "selector": "lab-nofile128",
+        "stderr_bytes": 0,
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "build": {
+        "deadline_killed": false,
+        "exit_code": 0,
+        "readbacks": [
+          {
+            "executable_bytes": 25357,
+            "executable_sha256": "972c55ad6dbcd9984b7f82af5c33958b9e195c247fbe387b8655aa6027b1d749",
+            "image_kind": "embedded_dispatcher",
+            "no_new_privs": true,
+            "seals": 63,
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 512
+            },
+            "unrelated_fd_closed": true
+          },
+          {
+            "executable_bytes": 65712,
+            "executable_sha256": "58534f587eb131246ea539b02891a5f2bd0ed8675e675fd48b08ae56959a310a",
+            "image_kind": "sealed_delegate",
+            "no_new_privs": true,
+            "seals": 63,
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 512
+            },
+            "unrelated_fd_closed": true
+          }
+        ],
+        "selector": "build-v2",
+        "stderr_bytes": 0,
+        "stdout_bytes": 1048576,
+        "stdout_sha256": "1413fe490ed48988f6eebd739e0cc66f673b6904bd3e14f66997739e2eec3a80"
+      },
+      "case": "recovery_nofile_refusal",
+      "inspect": {
+        "deadline_killed": false,
+        "exit_code": 0,
+        "readbacks": [
+          {
+            "executable_bytes": 25357,
+            "executable_sha256": "972c55ad6dbcd9984b7f82af5c33958b9e195c247fbe387b8655aa6027b1d749",
+            "image_kind": "embedded_dispatcher",
+            "no_new_privs": true,
+            "seals": 63,
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 512
+            },
+            "unrelated_fd_closed": true
+          },
+          {
+            "executable_bytes": 65712,
+            "executable_sha256": "58534f587eb131246ea539b02891a5f2bd0ed8675e675fd48b08ae56959a310a",
+            "image_kind": "sealed_delegate",
+            "no_new_privs": true,
+            "seals": 63,
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 512
+            },
+            "unrelated_fd_closed": true
+          }
+        ],
+        "selector": "inspect",
+        "stderr_bytes": 0,
+        "stdout_bytes": 80,
+        "stdout_sha256": "d2e8c3fb98a2fec0e4fec4a5910b4d4cd5fd1ed592f72e2786300aba27b081b1"
+      }
+    },
+    {
+      "case": "external_deadline",
+      "failed_output_discarded": true,
+      "failure": {
+        "deadline_killed": true,
+        "exit_code": -9,
+        "readbacks": [
+          {
+            "executable_bytes": 25357,
+            "executable_sha256": "972c55ad6dbcd9984b7f82af5c33958b9e195c247fbe387b8655aa6027b1d749",
+            "image_kind": "embedded_dispatcher",
+            "no_new_privs": true,
+            "seals": 63,
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 512
+            },
+            "unrelated_fd_closed": true
+          },
+          {
+            "executable_bytes": 65712,
+            "executable_sha256": "58534f587eb131246ea539b02891a5f2bd0ed8675e675fd48b08ae56959a310a",
+            "image_kind": "sealed_delegate",
+            "no_new_privs": true,
+            "seals": 63,
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 512
+            },
+            "unrelated_fd_closed": true
+          }
+        ],
+        "selector": "build-v2",
+        "stderr_bytes": 0,
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "build": {
+        "deadline_killed": false,
+        "exit_code": 0,
+        "readbacks": [
+          {
+            "executable_bytes": 25357,
+            "executable_sha256": "972c55ad6dbcd9984b7f82af5c33958b9e195c247fbe387b8655aa6027b1d749",
+            "image_kind": "embedded_dispatcher",
+            "no_new_privs": true,
+            "seals": 63,
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 512
+            },
+            "unrelated_fd_closed": true
+          },
+          {
+            "executable_bytes": 65712,
+            "executable_sha256": "58534f587eb131246ea539b02891a5f2bd0ed8675e675fd48b08ae56959a310a",
+            "image_kind": "sealed_delegate",
+            "no_new_privs": true,
+            "seals": 63,
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 512
+            },
+            "unrelated_fd_closed": true
+          }
+        ],
+        "selector": "build-v2",
+        "stderr_bytes": 0,
+        "stdout_bytes": 1048576,
+        "stdout_sha256": "1413fe490ed48988f6eebd739e0cc66f673b6904bd3e14f66997739e2eec3a80"
+      },
+      "case": "recovery_external_deadline",
+      "inspect": {
+        "deadline_killed": false,
+        "exit_code": 0,
+        "readbacks": [
+          {
+            "executable_bytes": 25357,
+            "executable_sha256": "972c55ad6dbcd9984b7f82af5c33958b9e195c247fbe387b8655aa6027b1d749",
+            "image_kind": "embedded_dispatcher",
+            "no_new_privs": true,
+            "seals": 63,
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 512
+            },
+            "unrelated_fd_closed": true
+          },
+          {
+            "executable_bytes": 65712,
+            "executable_sha256": "58534f587eb131246ea539b02891a5f2bd0ed8675e675fd48b08ae56959a310a",
+            "image_kind": "sealed_delegate",
+            "no_new_privs": true,
+            "seals": 63,
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 512
+            },
+            "unrelated_fd_closed": true
+          }
+        ],
+        "selector": "inspect",
+        "stderr_bytes": 0,
+        "stdout_bytes": 80,
+        "stdout_sha256": "d2e8c3fb98a2fec0e4fec4a5910b4d4cd5fd1ed592f72e2786300aba27b081b1"
+      }
+    },
+    {
+      "case": "unknown_selector",
+      "failure": {
+        "deadline_killed": false,
+        "exit_code": 64,
+        "readbacks": [],
+        "selector": "unknown",
+        "stderr_bytes": 0,
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "case": "extra_argv",
+      "failure": {
+        "deadline_killed": false,
+        "exit_code": 64,
+        "readbacks": [],
+        "selector": "build-v2",
+        "stderr_bytes": 0,
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "case": "missing_authority_fd",
+      "failure": {
+        "deadline_killed": false,
+        "exit_code": 65,
+        "readbacks": [],
+        "selector": "build-v2",
+        "stderr_bytes": 0,
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "case": "inherited_hard_no_raise",
+      "failure": {
+        "deadline_killed": false,
+        "exit_code": 66,
+        "readbacks": [],
+        "selector": "build-v2",
+        "stderr_bytes": 0,
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "case": "inherited_soft_no_raise",
+      "failure": {
+        "deadline_killed": false,
+        "exit_code": 66,
+        "readbacks": [],
+        "selector": "build-v2",
+        "stderr_bytes": 0,
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    {
+      "build": {
+        "deadline_killed": false,
+        "exit_code": 0,
+        "readbacks": [
+          {
+            "executable_bytes": 25357,
+            "executable_sha256": "972c55ad6dbcd9984b7f82af5c33958b9e195c247fbe387b8655aa6027b1d749",
+            "image_kind": "embedded_dispatcher",
+            "no_new_privs": true,
+            "seals": 63,
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 512
+            },
+            "unrelated_fd_closed": true
+          },
+          {
+            "executable_bytes": 65712,
+            "executable_sha256": "58534f587eb131246ea539b02891a5f2bd0ed8675e675fd48b08ae56959a310a",
+            "image_kind": "sealed_delegate",
+            "no_new_privs": true,
+            "seals": 63,
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 512
+            },
+            "unrelated_fd_closed": true
+          }
+        ],
+        "selector": "build-v2",
+        "stderr_bytes": 0,
+        "stdout_bytes": 1048576,
+        "stdout_sha256": "1413fe490ed48988f6eebd739e0cc66f673b6904bd3e14f66997739e2eec3a80"
+      },
+      "case": "final_build",
+      "inspect": {
+        "deadline_killed": false,
+        "exit_code": 0,
+        "readbacks": [
+          {
+            "executable_bytes": 25357,
+            "executable_sha256": "972c55ad6dbcd9984b7f82af5c33958b9e195c247fbe387b8655aa6027b1d749",
+            "image_kind": "embedded_dispatcher",
+            "no_new_privs": true,
+            "seals": 63,
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 512
+            },
+            "unrelated_fd_closed": true
+          },
+          {
+            "executable_bytes": 65712,
+            "executable_sha256": "58534f587eb131246ea539b02891a5f2bd0ed8675e675fd48b08ae56959a310a",
+            "image_kind": "sealed_delegate",
+            "no_new_privs": true,
+            "seals": 63,
+            "soft_and_hard": {
+              "as": 67108864,
+              "core": 0,
+              "cpu": 2,
+              "fsize": 4194304,
+              "nofile": 512
+            },
+            "unrelated_fd_closed": true
+          }
+        ],
+        "selector": "inspect",
+        "stderr_bytes": 0,
+        "stdout_bytes": 80,
+        "stdout_sha256": "d2e8c3fb98a2fec0e4fec4a5910b4d4cd5fd1ed592f72e2786300aba27b081b1"
+      }
+    }
+  ],
+  "cpu_exhaustion_tested": false,
+  "embedded_dispatcher_sha256": "972c55ad6dbcd9984b7f82af5c33958b9e195c247fbe387b8655aa6027b1d749",
+  "gate_promoted": false,
+  "guard_bytes": 27980,
+  "guard_sha256": "eb1c379a4588de528942d87732fd8fc4f5ba30bacde0ea65f39f3d4f8375dc4d",
+  "managed_modified": false,
+  "native_wall_supervisor": false,
+  "production": "NOT_ACCEPTED",
+  "schema": "PZDBES-NATIVE-RESOURCE-GUARD-LAB-1"
+}
