@@ -1,0 +1,16 @@
+# Native marked release candidate bundle ABI
+
+dbes-marked-release-candidate is a static x86-64 ELF containing the four exact marked-family native binaries listed in MANIFEST.json. No external archive, unpacking dependency, shell, interpreter, compiler, linker or downloaded runtime needed. Trust the pinned manager SHA256 obtained through an authorized channel; the manifest and executable do not constitute production signature/authentication.
+
+FD3: dedicated private readable non-O_PATH owner mode0700 candidate parent; do not supply an authority tree or existing application installation. Manager takes independent exclusive nonblocking directory flock for every operation; no stdout/stderr. FD4 and higher closed at admission. All state paths are relative to FD3, fixed names, no arbitrary path arguments.
+
+Operations:
+- install: all three state names must be absent. mkdir .pz-candidate.stage (0700), write four exclusive nofollow files (0500) from embedded bytes, fsync each, validate all exact names/count, owner/mode/single-link/length/full bytes/EOF and stat identity, fsync directory, atomically rename no-replace to candidate.disabled; postrename recheck same inode/exact contents, fsync parent.
+- activate owner-verified-quiescent: require disabled only, exact tree and file sync, directory sync, atomic rename no-replace to candidate.active, exact destination readback and parent fsync.
+- rollback owner-verified-quiescent: active only; same verified transition to candidate.disabled (no deletion, identical directory and file inodes). Rollback disables the candidate's named active path, not an older generation or running processes; no mutable receipt/data rollback.
+- verify-disabled | verify-active: require matching sole state, verify exact four members without sync or mutation.
+- resync-disabled owner-verified-quiescent | resync-active owner-verified-quiescent: require matching sole state, exact tree, file/directory/parent sync; no rename. Use after uncertain parent sync only after independent quiescence; not physical persistence certification.
+
+Exit 0 success under scope, 1 usage/parent admission, 2 conflicting state(s) or destination, 3 missing/invalid source/tree/contents, 4 precommit I/O or resync I/O, 5 rename committed but subsequent verification or sync uncertain, 40 busy lease, 41 lease setup/identity error. A stale/partial stage blocks all state operations; preserved for owner inspection, no automatic deletion or promotion. Negative kernel signal statuses handled by caller as uncertainty, not rollback. Parent can contain unrelated names; exact inventory applies to candidate tree only.
+
+Candidate-state lock coordinates this manager, not direct launches of installed binaries. Active path is not a runtime authorization gate. Owner acknowledgement must reflect independently verified absence of running tools and users before activate/rollback/resync; manager does not infer quiescence or kill processes. Owner must not mix marked with unmarked components or directly execute disabled tree; dedicated runtime dispatch enforcement is separate work. Cooperative same-UID use only; no hostile same-UID race, malicious FS/kernel, authenticated production distribution, physical power loss, desktop or production acceptance claim.

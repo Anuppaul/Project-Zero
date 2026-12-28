@@ -1,0 +1,9 @@
+# R28-CL — Consolidated marked native release candidate
+
+Self-contained 62,400-byte literal static Linux x86-64 manager bundles 57,467 bytes of four frozen native marked-family binaries (guardian, quarantine, confirm, recovery-state; no lab-only orphan executable). Exact embedded bytes, owner-only 0500 members, private 0700 candidate directory; no external install dependencies. Native install is disabled-first, with exact tree/content verification, independent parent lease, no-replace state rename, postrename readback and directory fsync. Owner-acknowledged activate, rollback to disabled and explicit resync. Frozen predecessors unchanged. Python is external layout and qualification only.
+
+45 actual isolated case groups: complete lifecycle, actual installed four-tool build/inspect/confirm/state/quarantine and recovery, exact reactivation, unchanged authority, mixed/unmarked/same-size tamper and metadata refusal, name collision, actual partial write SIGXFSZ, precommit file/stage/rename faults, preserved source on failed activation/rollback, all three actual postcommit parent-sync failures (exit5) and exact owner resync. Independent source and fresh byte replay.
+
+The distribution is digest-pinned, not signed production authority. Rollback removes the active name while retaining identical candidate tree in disabled; it does not stop running programs or revert user data. Direct binary execution remains possible and is not mediated by this manager. Owner verified quiescence required; no automatic stage deletion, physical power-loss or production certification. See ABI.md and MANIFEST.json. Fresh qualification ./r28cl/verify.sh; strict external acceptance exits 3.
+
+[ABI](../r28cl/ABI.md) · [manifest](../r28cl/MANIFEST.json) · [actual observation](../r28cl/observation.json) · [fresh verification output](../r28cl/verify.txt) · [literal candidate manager](../r28cl/)

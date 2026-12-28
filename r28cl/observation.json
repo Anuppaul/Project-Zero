@@ -1,0 +1,251 @@
+{
+  "artifact": {
+    "bytes": 62400,
+    "sha256": "888c74e256451a6b1faa1f6e7e9522807ed1e8a0ff891ec87f6140e27fc510f4"
+  },
+  "cases": [
+    {
+      "case": "empty_verify",
+      "exit": 3
+    },
+    {
+      "case": "empty_activate",
+      "exit": 3
+    },
+    {
+      "case": "empty_rollback",
+      "exit": 3
+    },
+    {
+      "case": "unknown_selector",
+      "exit": 1
+    },
+    {
+      "case": "missing_ack",
+      "exit": 1
+    },
+    {
+      "case": "wrong_ack",
+      "exit": 1
+    },
+    {
+      "case": "extra_arg",
+      "exit": 1
+    },
+    {
+      "case": "opath",
+      "exit": 1
+    },
+    {
+      "case": "wrong_parent_mode",
+      "exit": 1
+    },
+    {
+      "case": "shared_ofd_busy",
+      "exit": 40
+    },
+    {
+      "case": "flock_fault",
+      "exit": 41
+    },
+    {
+      "case": "install",
+      "exit": 0
+    },
+    {
+      "case": "verify_disabled",
+      "exit": 0
+    },
+    {
+      "case": "duplicate_install",
+      "exit": 2
+    },
+    {
+      "case": "activate",
+      "exit": 0
+    },
+    {
+      "case": "verify_active",
+      "exit": 0
+    },
+    {
+      "case": "duplicate_activate",
+      "exit": 2
+    },
+    {
+      "case": "wrong_state_verify",
+      "exit": 2
+    },
+    {
+      "case": "installed_build_confirm_state",
+      "payload_sha256": "1413fe490ed48988f6eebd739e0cc66f673b6904bd3e14f66997739e2eec3a80",
+      "verified": true
+    },
+    {
+      "case": "installed_inspect",
+      "payload_sha256": "d2e8c3fb98a2fec0e4fec4a5910b4d4cd5fd1ed592f72e2786300aba27b081b1",
+      "verified": true
+    },
+    {
+      "case": "installed_quarantine_retry",
+      "marker_preserved": true,
+      "retry_exact": true,
+      "verified": true
+    },
+    {
+      "case": "rollback",
+      "exit": 0
+    },
+    {
+      "case": "verify_rollback",
+      "exit": 0
+    },
+    {
+      "case": "reactivate",
+      "exit": 0
+    },
+    {
+      "authority_unchanged": true,
+      "case": "reactivated_exact",
+      "verified": true
+    },
+    {
+      "activate_exit": 3,
+      "case": "mixed_unmarked",
+      "unchanged_state": true,
+      "verify_exit": 3
+    },
+    {
+      "activate_exit": 3,
+      "case": "same_size_tamper",
+      "unchanged_state": true,
+      "verify_exit": 3
+    },
+    {
+      "activate_exit": 3,
+      "case": "extra_file",
+      "unchanged_state": true,
+      "verify_exit": 3
+    },
+    {
+      "activate_exit": 3,
+      "case": "missing_file",
+      "unchanged_state": true,
+      "verify_exit": 3
+    },
+    {
+      "activate_exit": 3,
+      "case": "symlink_file",
+      "unchanged_state": true,
+      "verify_exit": 3
+    },
+    {
+      "activate_exit": 3,
+      "case": "hardlink_file",
+      "unchanged_state": true,
+      "verify_exit": 3
+    },
+    {
+      "activate_exit": 3,
+      "case": "wrong_file_mode",
+      "unchanged_state": true,
+      "verify_exit": 3
+    },
+    {
+      "case": "tampered_rollback",
+      "exit": 3
+    },
+    {
+      "case": "stage_existing",
+      "exit": 2
+    },
+    {
+      "case": "disabled_symlink",
+      "exit": 2
+    },
+    {
+      "case": "active_directory",
+      "exit": 2
+    },
+    {
+      "case": "file_sync_fault",
+      "exit": 4,
+      "stage_retained": true,
+      "subsequent_refusal": true
+    },
+    {
+      "case": "stage_sync_fault",
+      "exit": 4,
+      "stage_retained": true,
+      "subsequent_refusal": true
+    },
+    {
+      "case": "rename_install_fault",
+      "exit": 4,
+      "stage_retained": true,
+      "subsequent_refusal": true
+    },
+    {
+      "case": "partial_write_signal",
+      "exit": -25,
+      "stage_retained": true,
+      "subsequent_refusal": true
+    },
+    {
+      "case": "activation_rename_fault",
+      "exit": 4,
+      "source_preserved": true
+    },
+    {
+      "case": "rollback_rename_fault",
+      "exit": 4,
+      "source_preserved": true
+    },
+    {
+      "case": "install_parent_sync",
+      "destination_exact": true,
+      "exit": 5,
+      "resync_fault": 4,
+      "resync_success": 0
+    },
+    {
+      "case": "activate_parent_sync",
+      "destination_exact": true,
+      "exit": 5,
+      "resync_fault": 4,
+      "resync_success": 0
+    },
+    {
+      "case": "rollback_parent_sync",
+      "destination_exact": true,
+      "exit": 5,
+      "resync_fault": 4,
+      "resync_success": 0
+    }
+  ],
+  "gate_promoted": false,
+  "payload": [
+    {
+      "bytes": 44506,
+      "name": "dbes-marked-lifecycle-guardian",
+      "sha256": "f49d9346130b8988ddf9b28e4a53e346088bc95cddbba31c33e14c1394b8be49"
+    },
+    {
+      "bytes": 1849,
+      "name": "dbes-marked-receipt-quarantine",
+      "sha256": "d887edcad45fcaeb231b85ff2412f852ace1f65a3d922c7af0e691d4f9b65e8c"
+    },
+    {
+      "bytes": 4317,
+      "name": "dbes-marked-receipt-confirm",
+      "sha256": "da64c2fd5e337d3cd0dcd3ff892dfacaf7de1def7fb1ceac6d4c297064f3a62d"
+    },
+    {
+      "bytes": 6795,
+      "name": "dbes-recovery-state",
+      "sha256": "ea21a2cc41b363e88ae53500daa36af09e202aa29ecb6414afad3e313b667832"
+    }
+  ],
+  "production": "NOT_ACCEPTED",
+  "schema": "PZDBES-MARKED-RELEASE-LAB-1"
+}
