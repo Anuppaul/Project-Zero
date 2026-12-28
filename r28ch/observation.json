@@ -1,0 +1,128 @@
+{
+  "artifacts": {
+    "dbes-leased-receipt-confirm": {
+      "bytes": 4220,
+      "sha256": "162e5aabf7c417c31d4152f0cb89e6f1c50bec3ddc8cf38030f907cf019e4981"
+    },
+    "dbes-leased-receipt-quarantine": {
+      "bytes": 1508,
+      "sha256": "bfc3e32366973004d9f459df6edbec6e9ef55218e297183e0ec665a5b62d6f9a"
+    },
+    "dbes-leased-supervised-publish": {
+      "bytes": 40291,
+      "sha256": "5eb2fdd53b61bca34fa5548f5a94d8686cfe7799e48fd8a0c09c5d2c3670787c"
+    }
+  },
+  "authority_unchanged": true,
+  "cases": [
+    {
+      "case": "writer_baseline",
+      "exit": 0,
+      "verified": true
+    },
+    {
+      "case": "confirm_baseline",
+      "exit": 0,
+      "verified": true
+    },
+    {
+      "case": "confirm_unbound",
+      "exit": 8,
+      "verified": true
+    },
+    {
+      "case": "writer_shared_ofd",
+      "exit": 40,
+      "same_caller_ofd": true
+    },
+    {
+      "case": "quarantine_shared_ofd",
+      "exit": 40,
+      "same_caller_ofd": true
+    },
+    {
+      "case": "confirm_shared_ofd",
+      "exit": 40,
+      "same_caller_ofd": true
+    },
+    {
+      "case": "writer_alias_inode",
+      "exit": 40
+    },
+    {
+      "case": "independent_directory",
+      "exit": 0,
+      "verified": true
+    },
+    {
+      "archive_preserved": true,
+      "case": "quarantine_after_release",
+      "exit": 0
+    },
+    {
+      "case": "confirm_after_release",
+      "exit": 0
+    },
+    {
+      "actual_flock_readback": true,
+      "case": "live_writer_vs_writer",
+      "exit": 40
+    },
+    {
+      "actual_flock_readback": true,
+      "case": "live_writer_vs_quarantine",
+      "exit": 40
+    },
+    {
+      "actual_flock_readback": true,
+      "case": "live_writer_vs_confirm",
+      "exit": 40
+    },
+    {
+      "case": "live_writer_terminal_release",
+      "exit": 11,
+      "lease_released": true,
+      "verified": true
+    },
+    {
+      "case": "confirm_negative_after_release",
+      "exit": 0
+    },
+    {
+      "actual_flock_readback": true,
+      "case": "live_confirm_vs_writer_resume",
+      "exit": 40,
+      "lease_released": true,
+      "recovery_exit": 0,
+      "verified": true
+    },
+    {
+      "actual_flock_readback": true,
+      "case": "live_confirm_vs_writer_kill",
+      "exit": 40,
+      "lease_released": true,
+      "recovery_exit": -9,
+      "verified": true
+    },
+    {
+      "case": "writer_lease_fault",
+      "exit": 41
+    },
+    {
+      "case": "quarantine_lease_fault",
+      "exit": 41
+    },
+    {
+      "case": "confirm_lease_fault",
+      "exit": 41
+    },
+    {
+      "archive_preserved": true,
+      "case": "lease_fault_recovery",
+      "exit": 0
+    }
+  ],
+  "gate_promoted": false,
+  "production": "NOT_ACCEPTED",
+  "schema": "PZDBES-COOPERATIVE-DIRECTORY-LEASE-LAB-1"
+}
