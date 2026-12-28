@@ -1,0 +1,9 @@
+# R28-CB — Native bounded resource supervisor
+
+32,431-byte static literal x86-64 executable, containing the exact frozen 27,980-byte R28-CA guard. No compiler, assembler, scripting runtime or external prlimit in delivered execution. Python is external byte layout and qualification only.
+
+The supervisor seals and rereads its exact embedded guard, starts an owned child with a dedicated process group and parent-death signal, then checks wait4 and CLOCK_MONOTONIC directly. Default wall interval 2,000 ms; lab-timeout 250 ms. On timeout it signals the owned group (direct child fallback) then attempts up to 400 nonblocking reaps separated by 5 ms sleeps. Outputs are private noexec memfds, sealed before capture; successful payload is bounded to 1 MiB and negative outcomes carry no payload. Receipt hashes header and payload separately. The supervisor directly executes only the frozen resource guard. No arbitrary descendant containment, hard real-time enforcement, authenticity, durable publication, or hostile same-UID protection is claimed. Setup and delivery are outside the child deadline. Outcome 3 and late-reap race are implemented but not independently forced in this lab.
+
+Actual isolated cloud lab: 22 case groups, 8 malformed/semantically invalid receipt refusals, four 1 MiB exact rebuild and 80-byte inspect recoveries after AS, FSIZE, NOFILE, or native deadline refusal. Independent /proc observation of the blocked native delegate followed by disappearance plus actual SIGKILL wait receipt. Exact fixture and unchanged authority snapshot. No CPU exhaustion, physical desktop, managed deployment, production gate promotion or historical full suite rerun.
+
+Run `./r28cb/verify.sh` for fresh isolated replay; `--require-external` returns 3 because external acceptance remains unmet. See ABI.md and observation.json. Next: direct-machine-code independent outcome receipt verifier and qualification of remaining outcome branches.
