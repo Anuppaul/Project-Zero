@@ -1,0 +1,255 @@
+{
+  "artifact": {
+    "bytes": 6795,
+    "sha256": "ea21a2cc41b363e88ae53500daa36af09e202aa29ecb6414afad3e313b667832"
+  },
+  "cases": [
+    {
+      "action": 0,
+      "case": "empty",
+      "classification": 0,
+      "exit": 0,
+      "present": 0,
+      "suspect": 0
+    },
+    {
+      "action": 1,
+      "case": "empty_sync",
+      "classification": 0,
+      "exit": 0,
+      "present": 0,
+      "suspect": 0
+    },
+    {
+      "case": "wrong_ack",
+      "exit": 1,
+      "no_report": true
+    },
+    {
+      "case": "missing_ack",
+      "exit": 1,
+      "no_report": true
+    },
+    {
+      "case": "extra",
+      "exit": 1,
+      "no_report": true
+    },
+    {
+      "case": "wrong_selector",
+      "exit": 1,
+      "no_report": true
+    },
+    {
+      "case": "regular_stdout",
+      "exit": 1,
+      "no_report": true
+    },
+    {
+      "case": "opath",
+      "exit": 1,
+      "no_report": true
+    },
+    {
+      "case": "wrong_mode",
+      "exit": 1,
+      "no_report": true
+    },
+    {
+      "case": "shared_ofd_busy",
+      "exit": 40,
+      "no_report": true
+    },
+    {
+      "case": "flock_fault",
+      "exit": 41,
+      "no_report": true
+    },
+    {
+      "case": "lookup_fault",
+      "exit": 43,
+      "no_report": true
+    },
+    {
+      "case": "sync_fault",
+      "exit": 44,
+      "no_report": true
+    },
+    {
+      "action": 0,
+      "case": "intent",
+      "classification": 3,
+      "exit": 0,
+      "present": 1,
+      "suspect": 0
+    },
+    {
+      "action": 0,
+      "case": "partial_intent",
+      "classification": 4,
+      "exit": 0,
+      "present": 1,
+      "suspect": 1
+    },
+    {
+      "action": 0,
+      "case": "symlink",
+      "classification": 4,
+      "exit": 0,
+      "present": 1,
+      "suspect": 1
+    },
+    {
+      "action": 0,
+      "case": "directory",
+      "classification": 4,
+      "exit": 0,
+      "present": 4,
+      "suspect": 4
+    },
+    {
+      "action": 0,
+      "case": "hardlink",
+      "classification": 4,
+      "exit": 0,
+      "present": 2,
+      "suspect": 2
+    },
+    {
+      "action": 0,
+      "case": "wrong_file_mode",
+      "classification": 4,
+      "exit": 0,
+      "present": 2,
+      "suspect": 2
+    },
+    {
+      "action": 0,
+      "case": "oversize",
+      "classification": 4,
+      "exit": 0,
+      "present": 4,
+      "suspect": 4
+    },
+    {
+      "action": 0,
+      "case": "short_final",
+      "classification": 4,
+      "exit": 0,
+      "present": 8,
+      "suspect": 8
+    },
+    {
+      "action": 0,
+      "case": "capture_stage",
+      "classification": 2,
+      "exit": 0,
+      "present": 6,
+      "suspect": 0
+    },
+    {
+      "action": 0,
+      "case": "archives_only",
+      "classification": 0,
+      "exit": 0,
+      "present": 112,
+      "suspect": 0
+    },
+    {
+      "case": "second_sample_disagreement",
+      "exit": 45,
+      "no_report": true,
+      "site_injected": true
+    },
+    {
+      "action": 1,
+      "case": "actual_final",
+      "classification": 1,
+      "exit": 0,
+      "present": 8,
+      "suspect": 0
+    },
+    {
+      "action": 1,
+      "case": "mixed_final_capture",
+      "classification": 2,
+      "exit": 0,
+      "present": 10,
+      "suspect": 0
+    },
+    {
+      "action": 0,
+      "case": "final_with_archive",
+      "classification": 1,
+      "exit": 0,
+      "present": 40,
+      "suspect": 0
+    },
+    {
+      "case": "actual_live_lease",
+      "exit": 40,
+      "no_report": true
+    },
+    {
+      "action": 1,
+      "case": "actual_root_crash_inventory",
+      "classification": 2,
+      "exit": 0,
+      "present": 2,
+      "suspect": 0
+    },
+    {
+      "case": "actual_root_crash_retry",
+      "retry_exact": true,
+      "root_exit": 50
+    },
+    {
+      "action": 1,
+      "case": "postunlink_reconciled",
+      "classification": 1,
+      "exit": 0,
+      "present": 8,
+      "suspect": 0
+    },
+    {
+      "case": "actual_postunlink_fault",
+      "exit": 56,
+      "final_preserved": true,
+      "retry_collision": 24,
+      "site_injected": true,
+      "site_rip": 4197270,
+      "unknown_confirm": 8
+    },
+    {
+      "action": 1,
+      "case": "actual_stale_intent",
+      "classification": 3,
+      "exit": 0,
+      "present": 1,
+      "suspect": 0
+    },
+    {
+      "action": 1,
+      "case": "actual_intent_archive",
+      "classification": 0,
+      "exit": 0,
+      "present": 16,
+      "suspect": 0
+    },
+    {
+      "action": 0,
+      "case": "actual_recovered_final",
+      "classification": 1,
+      "exit": 0,
+      "present": 24,
+      "suspect": 0
+    },
+    {
+      "case": "authority_unchanged",
+      "verified": true
+    }
+  ],
+  "gate_promoted": false,
+  "production": "NOT_ACCEPTED",
+  "schema": "PZDBES-RECOVERY-STATE-LAB-1"
+}
