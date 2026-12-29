@@ -31,7 +31,7 @@ after its entire stated scope passes. The gates are not equal effort.
 | R30-N | Native multimedia surface/audio/video I/O and documented image/codec scope; test actual consuming apps and integrated expanded SDK release | Pending |
 
 Progress: **1/14 gates verified** (7.1% of identified gates, not effort
-or universal completion). **102-entry candidate catalog (20 frozen + 71 additional RX + 11 R data assets)**; original released bounded SDK remains 20 entries. Frozen selector limit remains 64 entries. [R30-C-I](R30-C-I.md) separately qualifies 1,024 entries and 8 MiB total catalog bytes, retaining original wire format and selected/ELF limits; no synthetic entries count as genuine components. The genuine 102-entry catalog now requires the expanded candidate; frozen release remains unchanged.
+or universal completion). **104-entry candidate catalog (20 frozen + 73 additional RX + 11 R data assets)**; original released bounded SDK remains 20 entries. Frozen selector limit remains 64 entries. [R30-C-I](R30-C-I.md) separately qualifies 1,024 entries and 8 MiB total catalog bytes, retaining original wire format and selected/ELF limits; no synthetic entries count as genuine components. The genuine 104-entry catalog now requires the expanded candidate; frozen release remains unchanged.
 The existing R29-Q lab evidence and production limitations remain unchanged.
 Expand the concrete contracts as needed before implementation, record any
 scope changes explicitly, and do not label arbitrary unsupported platform,
@@ -48,3 +48,5 @@ Evidence: [R30-A](R30-A.md) · [R30-B Xorg subgate](R30-B.md). The full R30-B ga
 [R30-C-T](R30-C-T.md) qualifies W1–W7 weak-type resolution; next native bracket pairing and N0 resolution. Full R30-C remains open.
 
 [R30-C-U](R30-C-U.md) qualifies BD16/N0 paired bracket identification and direction. All official final-level vectors match with external test-only later rules; native N1/N2 and I1/I2 are next. Full R30-C remains open.
+
+[R30-C-V](R30-C-V.md) qualifies native N1/N2, I1/I2 and single-line L1 final levels on all 861,948 official enabled-mode vectors. Arbitrary line-boundary L1 and L2 visual reordering are next. Full R30-C remains open.
