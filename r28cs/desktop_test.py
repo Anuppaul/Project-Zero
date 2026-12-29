@@ -80,30 +80,48 @@ class Display(G.Display):
     def pointer(self,w):
         root,child=U(),U();v=[I() for _ in range(4)];mask=C.c_uint()
         req(self.query(self.d,w,C.byref(root),C.byref(child),*[C.byref(x) for x in v],C.byref(mask)),'pointer query unavailable')
-        return child.value,mask.value
+        return child.value,mask.value,(v[0].value,v[1].value)
     def hit(self,w):
         node=self.root
         for _ in range(64):
-            child,_=self.pointer(node)
+            child,_,_=self.pointer(node)
             if node==w:return not child
             if not child:return False
             node=child
         return False
+    def click_target(self,w,x,y):
+        req(self.resolve()==w,'expected same unique native client window')
+        _,_,width,height=self.geom(w)
+        req(width>=540 and height>=360,'test window too small')
+        tx,ty=I(),I();child=U()
+        req(self.translate(self.d,w,self.root,x+(width-540)//2,y+(height-360)//2,C.byref(tx),C.byref(ty),C.byref(child)),'coordinate translation failed')
+        return tx.value,ty.value
+    def check_modifiers(self,mask):
+        # Ignore Lock and NumLock, but refuse other active modifier/button masks.
+        req(not(mask&0x1fed),'release mouse buttons and active modifiers')
     def guarded_click(self,w,x,y,bulk=False):
+        # XWayland can defer applying XTEST motion until after the server grab
+        # is released. Move first, then revalidate under a fresh grab.
+        self.grab(self.d);self.sync(self.d,0)
+        try:
+            target=self.click_target(w,x,y)
+            self.check_modifiers(self.pointer(self.root)[1])
+            req(self.motion(self.d,0,*target,0),'pointer motion unavailable')
+        finally:
+            self.ungrab(self.d);self.sync(self.d,0)
+        deadline=time.monotonic()+1
+        while self.pointer(self.root)[2]!=target:
+            req(time.monotonic()<deadline,'pointer did not reach the requested coordinates')
+            time.sleep(.02)
+
         self.grab(self.d);self.sync(self.d,0)
         shift=False;pressed=False
         try:
-            req(self.resolve()==w,'expected same unique native client window')
-            _,_,width,height=self.geom(w)
-            req(width>=540 and height>=360,'test window too small')
-            tx,ty=I(),I();child=U()
-            req(self.translate(self.d,w,self.root,x+(width-540)//2,y+(height-360)//2,C.byref(tx),C.byref(ty),C.byref(child)),'coordinate translation failed')
-            _,mask=self.pointer(self.root)
-            # Ignore Lock and NumLock, but refuse other active modifier/button masks.
-            req(not(mask&0x1fed),'release mouse buttons and active modifiers')
-            req(self.motion(self.d,0,tx.value,ty.value,0),'pointer motion unavailable')
-            self.sync(self.d,0)
-            req(self.hit(w),'test window obscured or pointer movement unsupported')
+            req(self.click_target(w,x,y)==target,'test window moved during pointer positioning')
+            _,mask,position=self.pointer(self.root)
+            self.check_modifiers(mask)
+            req(position==target,'pointer moved before the click')
+            req(self.hit(w),'test window obscured')
             if bulk:
                 k=self.keycode(self.d,0xffe1);req(k,'Shift key unavailable')
                 req(self.key(self.d,k,1,0),'Shift press failed');shift=True

@@ -20,14 +20,14 @@ test temporarily moves the pointer, presses/releases Shift and clicks
 the test window only. Each click checks the same selected native window. The selector requires
 the pinned native WM_PROTOCOLS and WM_NORMAL_HINTS, and permits duplicate
 titles only on the single ancestor chain of the deepest qualified client.
-Independent matches fail closed. Tree snapshots are grabbed against
-concurrent X client updates. It
-translates client coordinates to root coordinates (including WM reparenting),
-and checks that the actual pointer resolves to that window with the server
-grabbed. It stops if the window is obscured, pointer movement unsupported,
-unexpected modifier/button active or XTEST unavailable. The server grab
-is brief and released in a finally block. XWayland support depends on the
-compositor; physical input is not certified.
+Independent matches fail closed. The test translates client coordinates
+to root coordinates, including WM reparenting. After requesting pointer
+motion, it releases the X server grab and waits up to one second for the
+pointer to reach the requested coordinates. XWayland can defer applying
+the motion until the grab is released. The test grabs the server again
+and checks the same client, current geometry, exact pointer coordinates,
+pointer hit and modifier state before clicking. It stops if the target
+is obscured, moved or unavailable. Each grab is released in a finally block.
 
 The existing R28-CQ local X11 authorization selection is used without
 changing access policy or printing cookies. Evidence is private under
@@ -46,5 +46,6 @@ properties, missing fingerprint and independent duplicate refusal.
 Cloud replay: python3 -B r28cs/test.py on a host with private Xorg
 and XTEST support. The test creates a generated test-only authority
 file and private TCP Xorg display; the target command separately uses
-the owner's actual local filesystem display socket. No actual target
-automated result has been obtained yet.
+the owner's actual local filesystem display socket. The updated selector
+and click checks completed both native modes on the Ubuntu 26.04
+XWayland target. This is automated evidence only.

@@ -1,5 +1,6 @@
 """Actual authenticated Xorg, including duplicate-title reparented native windows."""
 import ctypes as C,os,pathlib,socket,subprocess as sp,tempfile
+from unittest.mock import Mock,call,patch
 import desktop_test as A
 Base=A.Display
 class Reparented(Base):
@@ -50,8 +51,31 @@ def unit():
         else:raise AssertionError('ambiguous window accepted')
     print('ancestry selection: normal, nested duplicate, copied properties; unrelated and parent-only refused')
 
+def pointer_regression():
+    target=(435,94)
+    previous=(400,94)
+    for confirmed in (target,previous):
+        display=Mock(d=1,root=2)
+        display.click_target.return_value=target
+        display.pointer.side_effect=[(0,0,p) for p in (previous,previous,target,confirmed)]
+        try:
+            with patch.object(A.time,'sleep'):
+                A.Display.guarded_click(display,3,*target)
+        except ValueError as e:
+            assert confirmed!=target and str(e)=='pointer moved before the click'
+            display.button.assert_not_called()
+        else:
+            assert confirmed==target
+            assert display.button.call_args_list==[call(1,1,1,0),call(1,1,0,0)]
+        assert display.grab.call_count==display.ungrab.call_count==2
+        calls=display.mock_calls
+        assert calls.index(call.motion(1,0,*target,0))<calls.index(call.ungrab(1))
+        assert calls.index(call.ungrab(1))<calls.index(call.pointer(2),calls.index(call.ungrab(1)))
+    print('deferred pointer motion settles after ungrab; coordinate drift refuses click')
+
 def main():
     unit()
+    pointer_regression()
     with tempfile.TemporaryDirectory() as tmp:
         t=pathlib.Path(tmp);cookie=os.urandom(16)
         n=next(i for i in range(97,200) if not pathlib.Path(f'/tmp/.X{i}-lock').exists());port=6000+n
