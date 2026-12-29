@@ -217,6 +217,8 @@ class Bridge:
         if node.counter is not None:
             return f'{node.name}: {self.state[1 + node.counter]}'
         if node is STATUS:
+            if self.state[10] == 0xffffffff:
+                return 'Export failed; close and restart.'
             return STATUS_TEXT[3 if self.state[10] else self.state[9]]
         return node.name
 
@@ -435,32 +437,44 @@ class Bridge:
             self.bus.close_sync(None)
 
 
-def launch():
-    native = owner.load_frozen()
-    native.cookie_from_output = owner.cookie_from_selected_output
+def run_native(native, image, arguments, bundle_directory=None):
     path, cookie = native.local_authority()
-    binary = ROOT / 'r28cu/inventory-tally.elf'
-    native.PINS['accessible'] = ('r28cu/inventory-tally.elf', binary.stat().st_size, IMAGE_SHA)
-    with native.pinned(('accessible',)) as images, socket.socket(socket.AF_UNIX, socket.SOCK_STREAM) as display:
+    with native.pinned((image,)) as images, socket.socket(socket.AF_UNIX, socket.SOCK_STREAM) as display:
         display.settimeout(5)
         display.connect(path)
         display.settimeout(None)
         host, app = socket.socketpair(socket.AF_UNIX, socket.SOCK_SEQPACKET)
         with host, app:
-            held = fcntl.fcntl(images['accessible'], fcntl.F_DUPFD_CLOEXEC, 40)
+            held = fcntl.fcntl(images[image], fcntl.F_DUPFD_CLOEXEC, 40)
             try:
-                with native.grants({3: display.fileno(), 4: app.fileno()}) as fds:
-                    child = subprocess.Popen([f'/proc/self/fd/{held}', 'fd'], stdin=subprocess.PIPE,
-                                             pass_fds=(*fds, held), env={})
+                targets = {3: display.fileno(), 4: app.fileno()}
+                if bundle_directory is not None:
+                    targets.update({4: bundle_directory, 5: app.fileno()})
+                with native.grants(targets) as fds:
+                    child = subprocess.Popen([f'/proc/self/fd/{held}', *arguments], stdin=subprocess.PIPE,
+                                             pass_fds=(*fds, held), env={},
+                                             stdout=None if bundle_directory is None else subprocess.DEVNULL)
             finally:
                 os.close(held)
             try:
                 app.close()
                 display.close()
-                child.stdin.write(cookie)
-                child.stdin.close()
+                try:
+                    child.stdin.write(cookie)
+                    child.stdin.close()
+                except BrokenPipeError:
+                    status = child.wait(timeout=5)
+                    if status:
+                        return status
+                    raise
                 host.settimeout(5)
-                initial = STATE.unpack(host.recv(STATE.size+1))
+                initial_data = host.recv(STATE.size+1)
+                if not initial_data:
+                    status = child.wait(timeout=5)
+                    if status:
+                        return status
+                    raise ValueError('native process exited before AT-SPI registration')
+                initial = STATE.unpack(initial_data)
                 host.setblocking(False)
                 geometry = X11Geometry()
                 try:
@@ -476,6 +490,14 @@ def launch():
                     except subprocess.TimeoutExpired:
                         child.kill()
                         child.wait()
+
+
+def launch():
+    native = owner.load_frozen()
+    native.cookie_from_output = owner.cookie_from_selected_output
+    binary = ROOT / 'r28cu/inventory-tally.elf'
+    native.PINS['accessible'] = ('r28cu/inventory-tally.elf', binary.stat().st_size, IMAGE_SHA)
+    return run_native(native, 'accessible', ('fd',))
 
 
 if __name__ == '__main__':

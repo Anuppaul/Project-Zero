@@ -6,7 +6,7 @@ The accessible launcher exposes the native Inventory Tally window as an AT-SPI a
 python3 -B r28cu/bridge.py | tee inventory-exports.csv
 ```
 
-Run from the Ubuntu desktop as its logged-in user. The launcher needs system Python with PyGObject, GLib, Gio and the Atspi introspection typelib, libX11, and `xauth`. Exported CSV goes to the explicitly supplied pipe. The native window keeps its keyboard and pointer controls. The frozen DBES publisher still selects its existing v7 producer; use the command above for the accessible v8 variant.
+Run from the Ubuntu desktop as its logged-in user. The launcher needs system Python with PyGObject, GLib, Gio and the Atspi introspection typelib, libX11, and `xauth`. Exported CSV goes to the explicitly supplied pipe. The native window keeps its keyboard and pointer controls. For native summary and profile bundles with the accessible desktop, use the [R28-CV DBES launcher](../r28cv/README.md).
 
 ## Native boundary
 
@@ -20,7 +20,7 @@ The native application and CSV logic are in the static ELF. The optional host ad
 python3 -B r28cu/test_target.py
 ```
 
-The automated test uses libatspi against the real session registry. It discovers the tree, verifies focus and live-value events, checks bounds and hit testing, invokes native button actions, checks all three exact CSV rows, and confirms that close unregisters the application. This verifies the AT-SPI interface on the target desktop. Independent Orca usability evaluation remains pending.
+The automated test uses libatspi against the real session registry. It discovers the tree, verifies focus and live-value events, checks bounds and hit testing, invokes native button actions, checks all three exact CSV rows, and confirms that close unregisters the application. The operator also exercised the keyboard workflow with Orca on this desktop. [Operator results](../r28cv/orca-observation.json)
 
 Rebuild with `python3 -B r28cu/layout.py /tmp/inventory-tally.elf`, compare against the published ELF, and verify `SHA256SUMS` from `r28cu/`.
 
