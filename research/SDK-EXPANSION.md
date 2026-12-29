@@ -31,7 +31,7 @@ after its entire stated scope passes. The gates are not equal effort.
 | R30-N | Native multimedia surface/audio/video I/O and documented image/codec scope; test actual consuming apps and integrated expanded SDK release | Pending |
 
 Progress: **1/14 gates verified** (7.1% of identified gates, not effort
-or universal completion). **109-entry candidate catalog (20 frozen + 78 additional RX + 11 R data assets)**; original released bounded SDK remains 20 entries. Frozen selector limit remains 64 entries. [R30-C-I](R30-C-I.md) separately qualifies 1,024 entries and 8 MiB total catalog bytes, retaining original wire format and selected/ELF limits; no synthetic entries count as genuine components. The genuine 109-entry catalog now requires the expanded candidate; frozen release remains unchanged.
+or universal completion). **114-entry candidate catalog (20 frozen + 83 additional RX + 11 R data assets)**; original released bounded SDK remains 20 entries. Frozen selector limit remains 64 entries. [R30-C-I](R30-C-I.md) separately qualifies 1,024 entries and 8 MiB total catalog bytes, retaining original wire format and selected/ELF limits; no synthetic entries count as genuine components. The genuine 114-entry catalog now requires the expanded candidate; frozen release remains unchanged.
 The existing R29-Q lab evidence and production limitations remain unchanged.
 Expand the concrete contracts as needed before implementation, record any
 scope changes explicitly, and do not label arbitrary unsupported platform,
@@ -54,3 +54,5 @@ Evidence: [R30-A](R30-A.md) · [R30-B Xorg subgate](R30-B.md). The full R30-B ga
 [R30-C-W](R30-C-W.md) qualifies native arbitrary-line L1 and L2 visual/logical maps; 861,948 official single-line cases and 91,128 independent multiline cases pass. L3/L4, full P1, directional shaping and RTL editing remain open. Full R30-C remains open.
 
 [R30-C-X](R30-C-X.md) qualifies bounded native base-first combining-mark order and L4 mirror candidate selection with explicit font-mirror-required flag. All valid scalar parity decisions and independent display oracle tests pass. Actual glyph mirroring/mark attachment, contextual RTL shaping/editing and full P1 remain open. Full R30-C remains open.
+
+[R30-C-Y](R30-C-Y.md) qualifies complete Unicode Joining_Type lookup and bounded explicit-run Arabic single-substitution glyph/advance and GPOS mark-base anchors against pinned font data and selected HarfBuzz sequences. Required ligatures, mark stacking, native bidi-to-shaping orchestration and RTL editing remain open. Full R30-C remains open.
