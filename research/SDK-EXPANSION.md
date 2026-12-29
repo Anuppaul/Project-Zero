@@ -31,7 +31,7 @@ after its entire stated scope passes. The gates are not equal effort.
 | R30-N | Native multimedia surface/audio/video I/O and documented image/codec scope; test actual consuming apps and integrated expanded SDK release | Pending |
 
 Progress: **1/14 gates verified** (7.1% of identified gates, not effort
-or universal completion). **96-entry candidate catalog (20 frozen + 65 additional RX + 11 R data assets)**; original released bounded SDK remains 20 entries. Frozen selector limit remains 64 entries. [R30-C-I](R30-C-I.md) separately qualifies 1,024 entries and 8 MiB total catalog bytes, retaining original wire format and selected/ELF limits; no synthetic entries count as genuine components. The genuine 96-entry catalog now requires the expanded candidate; frozen release remains unchanged.
+or universal completion). **98-entry candidate catalog (20 frozen + 67 additional RX + 11 R data assets)**; original released bounded SDK remains 20 entries. Frozen selector limit remains 64 entries. [R30-C-I](R30-C-I.md) separately qualifies 1,024 entries and 8 MiB total catalog bytes, retaining original wire format and selected/ELF limits; no synthetic entries count as genuine components. The genuine 98-entry catalog now requires the expanded candidate; frozen release remains unchanged.
 The existing R29-Q lab evidence and production limitations remain unchanged.
 Expand the concrete contracts as needed before implementation, record any
 scope changes explicitly, and do not label arbitrary unsupported platform,
@@ -42,3 +42,5 @@ Evidence: [R30-A](R30-A.md) · [R30-B Xorg subgate](R30-B.md). The full R30-B ga
 [R30-C-Q](R30-C-Q.md) qualifies all Unicode 15.1 scalar bidi properties and 91,707 official paragraph fields; full UAX #9 and R30-C remain open. Next: explicit embedding/isolate levels.
 
 [R30-C-R](R30-C-R.md) qualifies explicit bidi embedding/overrides and isolate overflow, plus X9 masks; X10 isolating run sequence construction is next. Full R30-C remains open.
+
+[R30-C-S](R30-C-S.md) qualifies X10 isolating run sequence graphs and sos/eos boundary context. W1–W7 weak-type resolution is next; full R30-C remains open.
