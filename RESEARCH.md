@@ -1,5 +1,7 @@
 # Research profile
 
+[R30-C-Q native Unicode bidi properties and paragraph level](research/R30-C-Q.md): 94 genuine catalog entries (20 frozen + 63 additional RX + 11 R); previous 91 unchanged. All 1,112,064 valid scalar property lookups, 91,707 official Unicode 15.1 BidiCharacterTest paragraph-level fields, 30,000 seeded direction checks and 110 actual native CLI cases passed. P2/P3 single-paragraph scope; general P1, X/W/N/I/L resolution, visual reordering and RTL editing remain open. Expanded SDK 1/14; no production or physical gate promotion.
+
 [R28-CS reparented desktop window selection](research/R28-CS.md): Owner R28-CR multiple-title failure. New external selector requires native window properties and one ancestor chain; unrelated matches refused. Real authenticated private Xorg normal and same-title reparented summary/profile both pass existing exact native origin verification. Actual Ubuntu rerun pending, no native change or owner/production promotion.
 
 [R28-CR automated target desktop qualification](research/R28-CR.md): External Xlib/XTEST automation of both unchanged native session modes, exact export rows and native origin recheck; actual private authenticated Xorg both modes passed. Guarded window-target input; actual owner-target automated result pending, no human witness or production promotion.

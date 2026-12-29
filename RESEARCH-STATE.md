@@ -1,5 +1,7 @@
 # Project Zero research checkpoint
 
+[R30-C-Q native Unicode bidi properties and paragraph level](research/R30-C-Q.md): 94 genuine catalog entries (20 frozen + 63 additional RX + 11 R); previous 91 unchanged. All 1,112,064 valid scalar property lookups, 91,707 official Unicode 15.1 BidiCharacterTest paragraph-level fields, 30,000 seeded direction checks and 110 actual native CLI cases passed. P2/P3 single-paragraph scope; general P1, X/W/N/I/L resolution, visual reordering and RTL editing remain open. Expanded SDK 1/14; no production or physical gate promotion.
+
 [R28-CT target acceptance evidence](r28ct/README.md) records both owner-run physical desktop workflows with a verified packet and native origin recheck, plus 32 passing Codex read-only thread checks with the corrected client. Independent review remains pending.
 
 [R28-U local display-path target evidence](r28u/evidence/2026-12-29-ubuntu-26.04/README.md) records 23 authenticated filesystem Xorg groups and nine Unix-path peer groups passing on Ubuntu 26.04. Candidate packet integrity verified. Independent review remains pending.
