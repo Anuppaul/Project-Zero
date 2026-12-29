@@ -1,0 +1,97 @@
+{
+  "schema": "PZDBES-CROSS-FILESYSTEM-1",
+  "status": "PASS",
+  "cases": [
+    {
+      "control": "ext4",
+      "runtime": "ext4",
+      "data": "ext4",
+      "lifecycle": "PASS",
+      "exact_handoff": true,
+      "disabled_dispatch_refused": true,
+      "image_sha256": "1413fe490ed48988f6eebd739e0cc66f673b6904bd3e14f66997739e2eec3a80",
+      "inspect_sha256": "d2e8c3fb98a2fec0e4fec4a5910b4d4cd5fd1ed592f72e2786300aba27b081b1",
+      "tree_identity_preserved": true
+    },
+    {
+      "control": "ext4",
+      "runtime": "ext4",
+      "data": "tmpfs",
+      "lifecycle": "PASS",
+      "exact_handoff": true,
+      "disabled_dispatch_refused": true,
+      "image_sha256": "1413fe490ed48988f6eebd739e0cc66f673b6904bd3e14f66997739e2eec3a80",
+      "inspect_sha256": "d2e8c3fb98a2fec0e4fec4a5910b4d4cd5fd1ed592f72e2786300aba27b081b1",
+      "tree_identity_preserved": true
+    },
+    {
+      "control": "ext4",
+      "runtime": "tmpfs",
+      "data": "ext4",
+      "lifecycle": "PASS",
+      "exact_handoff": true,
+      "disabled_dispatch_refused": true,
+      "image_sha256": "1413fe490ed48988f6eebd739e0cc66f673b6904bd3e14f66997739e2eec3a80",
+      "inspect_sha256": "d2e8c3fb98a2fec0e4fec4a5910b4d4cd5fd1ed592f72e2786300aba27b081b1",
+      "tree_identity_preserved": true
+    },
+    {
+      "control": "ext4",
+      "runtime": "tmpfs",
+      "data": "tmpfs",
+      "lifecycle": "PASS",
+      "exact_handoff": true,
+      "disabled_dispatch_refused": true,
+      "image_sha256": "1413fe490ed48988f6eebd739e0cc66f673b6904bd3e14f66997739e2eec3a80",
+      "inspect_sha256": "d2e8c3fb98a2fec0e4fec4a5910b4d4cd5fd1ed592f72e2786300aba27b081b1",
+      "tree_identity_preserved": true
+    },
+    {
+      "control": "tmpfs",
+      "runtime": "ext4",
+      "data": "ext4",
+      "lifecycle": "PASS",
+      "exact_handoff": true,
+      "disabled_dispatch_refused": true,
+      "image_sha256": "1413fe490ed48988f6eebd739e0cc66f673b6904bd3e14f66997739e2eec3a80",
+      "inspect_sha256": "d2e8c3fb98a2fec0e4fec4a5910b4d4cd5fd1ed592f72e2786300aba27b081b1",
+      "tree_identity_preserved": true
+    },
+    {
+      "control": "tmpfs",
+      "runtime": "ext4",
+      "data": "tmpfs",
+      "lifecycle": "PASS",
+      "exact_handoff": true,
+      "disabled_dispatch_refused": true,
+      "image_sha256": "1413fe490ed48988f6eebd739e0cc66f673b6904bd3e14f66997739e2eec3a80",
+      "inspect_sha256": "d2e8c3fb98a2fec0e4fec4a5910b4d4cd5fd1ed592f72e2786300aba27b081b1",
+      "tree_identity_preserved": true
+    },
+    {
+      "control": "tmpfs",
+      "runtime": "tmpfs",
+      "data": "ext4",
+      "lifecycle": "PASS",
+      "exact_handoff": true,
+      "disabled_dispatch_refused": true,
+      "image_sha256": "1413fe490ed48988f6eebd739e0cc66f673b6904bd3e14f66997739e2eec3a80",
+      "inspect_sha256": "d2e8c3fb98a2fec0e4fec4a5910b4d4cd5fd1ed592f72e2786300aba27b081b1",
+      "tree_identity_preserved": true
+    },
+    {
+      "control": "tmpfs",
+      "runtime": "tmpfs",
+      "data": "tmpfs",
+      "lifecycle": "PASS",
+      "exact_handoff": true,
+      "disabled_dispatch_refused": true,
+      "image_sha256": "1413fe490ed48988f6eebd739e0cc66f673b6904bd3e14f66997739e2eec3a80",
+      "inspect_sha256": "d2e8c3fb98a2fec0e4fec4a5910b4d4cd5fd1ed592f72e2786300aba27b081b1",
+      "tree_identity_preserved": true
+    }
+  ],
+  "physical_witness": false,
+  "production": "NOT_ACCEPTED",
+  "scope": "actual cloud Linux filesystem behavior; no power-loss or durability qualification"
+}
