@@ -1,0 +1,41 @@
+# Expanded SDK — native reusable component acceptance plan
+
+The existing R26-G seven-gate SDK remains 100% **bounded lab acceptance**,
+not universal library completeness. This separate expanded SDK workstream
+takes priority before the next trust/distribution research milestone.
+New delivered framework/runtime instructions must be literal native
+machine code, with external byte packing/layout/tests only. Any reused
+operating-system dependency or separately supplied library must be
+explicitly declared and qualified; no hiding compiled replacement runtime.
+
+Each gate requires a versioned ABI, reusable native artifacts, deterministic
+build, independent positive/negative oracle, an actual consuming application,
+legacy compatibility and reproducible evidence. A gate is counted only
+after its entire stated scope passes. The gates are not equal effort.
+
+| Gate | Acceptance scope | Status |
+|---|---|---|
+| R30-A | RGBX software primitives: 4-channel interpolation, monotone Q16 easing, exact scale, rounded rectangle with gradient/texture/opacity, DDA line, native frame and legacy catalog compatibility | PASS |
+| R30-B | Native window surface presentation, buffer upload, resize, redraw, disconnect and resource lifecycle in authorized X11/XWayland; planned Wayland qualification separate inside gate | Pending |
+| R30-C | Native text/font measurement, Unicode rendering, editable text, selection, clipboard, keyboard navigation | Pending |
+| R30-D | Reusable button, label, input, checkbox, radio, toggle, slider, progressbar, card, chart/graph widgets with state and event contracts | Pending |
+| R30-E | Reusable dropdown, menu, scroll view, list, table, modal/dialog, tabs with keyboard and pointer operation | Pending |
+| R30-F | Responsive layout, focus traversal, navigation, accessibility semantics and assistive technology integration | Pending |
+| R30-G | Time-based native event/animation scheduler, transitions, cancellation, interpolation, bounded repaint and live frame pacing | Pending |
+| R30-H | Anti-aliased shapes, strokes, alpha compositing, shadows, blur, texture/image sampling, transforms and image assets | Pending |
+| R30-I | Native general-purpose numerical, string, Unicode, serialization, memory and collection library | Pending |
+| R30-J | Native filesystem traversal, file management, safe paths, atomic writes and explicit recovery | Pending |
+| R30-K | Native network API, TCP/UDP, DNS, HTTP, HTTPS and WebSocket with explicit security/dependency boundaries | Pending |
+| R30-L | Native embedded persistent database: records, queries/indexes, transactions, integrity and recovery | Pending |
+| R30-M | Native bounded concurrency: synchronization, worker lifecycle, queues, parallel execution and cancellation | Pending |
+| R30-N | Native multimedia surface/audio/video I/O and documented image/codec scope; test actual consuming apps and integrated expanded SDK release | Pending |
+
+Progress: **1/14 gates verified** (7.1% of identified gates, not effort
+or universal completion). **25-entry candidate catalog (20 unchanged
++ 5 new)**; original released bounded SDK remains 20 entries.
+The existing R29-Q lab evidence and production limitations remain unchanged.
+Expand the concrete contracts as needed before implementation, record any
+scope changes explicitly, and do not label arbitrary unsupported platform,
+codec, protocol, visual effect or app capability as complete.
+
+Evidence: [R30-A](R30-A.md).
