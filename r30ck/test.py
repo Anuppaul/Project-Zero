@@ -1,0 +1,98 @@
+"""Native expanded line opportunities: official vectors, independent rules,
+guarded/atomic output, legacy equivalence and actual linked CLI."""
+import ctypes as C,mmap,random,struct,json,sys,subprocess,tarfile,tempfile,hashlib
+from pathlib import Path
+import oracle as o
+H=Path(__file__).resolve().parent;R=H.parent
+P=C.c_void_p;Q=C.c_uint64
+maps=[]
+def native(path):
+    b=path.read_bytes();m=mmap.mmap(-1,len(b),prot=3);m.write(b);p=C.addressof(C.c_char.from_buffer(m))
+    libc=C.CDLL(None);libc.mprotect.argtypes=[P,Q,C.c_int];assert libc.mprotect(p,len(b),5)==0
+    maps.append(m);return C.CFUNCTYPE(C.c_int64,P,Q,P,Q,P,Q)(p)
+def main():
+    f=native(H/'fixtures/159.bin');old=native(R/'r30ch/fixtures/156.bin')
+    asset=(R/'r30ch/fixtures/line-break.pzl').read_bytes();tab=C.create_string_buffer(asset)
+    counts={};rng=random.Random(30159)
+    def check(raw,want,err=None,compare=False):
+        t=C.create_string_buffer(raw);out=C.create_string_buffer(b'X'*(len(raw)+3),len(raw)+3)
+        args=(t,len(raw),tab,len(asset),C.byref(out,1),len(raw)+1)
+        ret=f(*args)
+        if want is None:
+            assert ret<0 and (err is None or ret==err) and out.raw==b'X'*len(out),(raw,ret,err)
+            return
+        assert ret==len(want) and out.raw==b'X'+want+b'X',(raw,ret,want,out.raw)
+        assert f(t,len(raw),tab,len(asset),None,0)==ret
+        if compare:
+            assert old(*args)==ret and out.raw==b'X'+want+b'X'
+    n=excluded=legacy=0
+    for s,want in o.vectors():
+        raw=s.encode('utf8','surrogatepass')
+        if want is None:
+            check(raw,None);excluded+=1;continue
+        assert o.flags(s)==want
+        prior=all(o.DATA[ord(c)]&63<=16 for c in s)
+        check(raw,want,compare=prior);n+=1;legacy+=prior
+    assert (n,excluded,legacy)==(4727,5547,1192)
+    counts.update(official_profile_vectors_passed=n,official_other_vectors_refused=excluded,official_prior_profile_exact=legacy)
+    # Select representative assigned/other raw-class members from pinned property
+    # data, excluding surrogate scalars.
+    reps={}
+    for cp,v in enumerate(o.DATA):
+        if 0xd800<=cp<=0xdfff:continue
+        c=v&63
+        if c in o.PROFILE and c not in reps:reps[c]=chr(cp)
+    assert set(reps)==o.PROFILE and len(reps)==34
+    n=0
+    for a in reps.values():
+        for b in reps.values():
+            for s in (a+b,a+' '+b,a+'\u0308'+b,a+'\u0308 '+b):
+                check(s.encode(),o.flags(s));n+=1
+    counts["class_pair_context_cases"]=n
+    pool=list(reps.values())+list("ক।বাংলা ১২-3")+["\u200d","\u0308","\u2014","\u200b","\u00a0","\u05d0","\u1100","\u1160","\u11a8","\U0001f1e6","\U0001f1e7"]
+    # Danda/emdash/Hangul/GL/RI/ZWJ/CM and mixed-context random strings.
+    assert all(o.DATA[ord(c)]&63 in o.PROFILE for c in pool)
+    samples=[]
+    for i in range(6000):
+        s=''.join(rng.choices(pool,k=rng.randrange(0,90)));raw=s.encode();want=o.flags(s);check(raw,want)
+        if i<150:samples.append((raw,want))
+    counts["seeded_mixed_context_cases"]=6000
+    legacy_pool=[reps[i] for i in range(17)]
+    for _ in range(2000):
+        s=''.join(rng.choices(legacy_pool,k=rng.randrange(0,80)));check(s.encode(),o.flags(s),compare=True)
+    counts["legacy_random_exact"]=2000
+    for raw in (b'',b'a'*1024,b' '*1024,b'\n'*1024,('ক।'*170).encode()+b'1234'):
+        check(raw,o.flags(raw.decode()))
+    counts["capacity_cases"]=5
+    # Explicit unsupported raw class values from every excluded non-surrogate class.
+    excluded_reps={}
+    for cp,v in enumerate(o.DATA):
+        if 0xd800<=cp<=0xdfff:continue
+        cl=v&63
+        if cl not in o.PROFILE and cl not in excluded_reps:excluded_reps[cl]=chr(cp)
+    for s in excluded_reps.values():check(s.encode(),None,-95)
+    counts["excluded_raw_class_refusals"]=len(excluded_reps)
+    for raw in (b'\xff',b'\xc0\x80',b'\xe0\x80\x80',b'\xed\xa0\x80',b'\xf4\x90\x80\x80',b'\xe0',b' '*1025):
+        check(raw,None)
+    counts["malformed_utf8_or_size_refusals"]=7
+    t=C.create_string_buffer(b'abc');out=C.create_string_buffer(b'Z'*8,8)
+    for args,err in [((t,3,tab,len(asset),out,3),-28),((t,3,tab,len(asset),t,4),-22),((t,3,tab,len(asset)-1,out,8),-22),((t,3,None,len(asset),out,8),-22),((t,3,tab,len(asset),None,8),-22),((t,3,tab,len(asset),out,0),-22),((t,3,tab,len(asset),tab,8),-22),((None,3,tab,len(asset),out,8),-22)]:
+        assert f(*args)==err and out.raw==b'Z'*8 and t.raw==b'abc\0' and tab.raw==asset+b'\0'
+    counts["pointer_extent_capacity_refusals"]=8
+    exe=H/'fixtures/line-map'
+    for raw,want in samples+[(b'',b'\2'),(b'a'*1024,o.flags('a'*1024)),('বাংলা।শিক্ষা'.encode(),o.flags('বাংলা।শিক্ষা'))]:
+        p=subprocess.run([exe],input=raw,capture_output=True,timeout=5);assert p.returncode==0 and p.stdout==want and not p.stderr
+    counts["actual_native_cli_success"]=len(samples)+3
+    for raw in [b'\xff',b'x'*1025]+[s.encode() for s in excluded_reps.values()]:
+        p=subprocess.run([exe],input=raw,capture_output=True,timeout=5);assert p.returncode==2 and not p.stdout and not p.stderr
+    counts["actual_native_cli_refusals"]=len(excluded_reps)+2
+    # Catalog now genuinely exceeds frozen capacity.
+    cat=(H/'fixtures/line-expanded.pzc').read_bytes();assert struct.unpack_from('<I',cat,12)[0]==66
+    wire=(H/'fixtures/line-map.pzs').read_bytes();pin=hashlib.sha256(cat).hexdigest()
+    with tempfile.TemporaryDirectory() as tmp,tarfile.open(R/'r26g/dist/project-zero-sdk-1.1.0-lab.1-linux-x86_64.tar.gz') as tf:
+        oldsdk=Path(tmp)/'sdk';oldsdk.write_bytes(tf.extractfile('bin/pz-sdk').read());oldsdk.chmod(0o700)
+        p=subprocess.run([oldsdk,pin],input=wire,capture_output=True);assert p.returncode==5 and not p.stdout
+    assert subprocess.run([R/'r30ci/fixtures/pz-sdk-expanded',pin],input=wire,capture_output=True,check=True).stdout==exe.read_bytes()
+    counts.update(genuine_catalog_entries=66,raw_admitted_classes=34,raw_property_classes=48,frozen_selector_refuses_new_catalog=True)
+    print(json.dumps(counts,indent=2),flush=True);return counts
+if __name__=='__main__':Path(sys.argv[1]).write_text(json.dumps(main(),indent=2)+'\n')
