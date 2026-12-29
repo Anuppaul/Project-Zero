@@ -1,5 +1,7 @@
 # Project Zero research checkpoint
 
+[R28-CT target acceptance evidence](r28ct/README.md) records both owner-run physical desktop workflows with a verified packet and native origin recheck, plus 32 passing Codex read-only thread checks with the corrected client. Independent review remains pending.
+
 [R28-U local display-path target evidence](r28u/evidence/2026-12-29-ubuntu-26.04/README.md) records 23 authenticated filesystem Xorg groups and nine Unix-path peer groups passing on Ubuntu 26.04. Candidate packet integrity verified. Independent review remains pending.
 
 [R28-CS reparented desktop window selection](research/R28-CS.md): Owner R28-CR multiple-title failure. New external selector requires native window properties and one ancestor chain; unrelated matches refused. Real authenticated private Xorg normal and same-title reparented summary/profile both pass existing exact native origin verification. Actual Ubuntu rerun pending, no native change or owner/production promotion.
