@@ -17,7 +17,7 @@ after its entire stated scope passes. The gates are not equal effort.
 |---|---|---|
 | R30-A | RGBX software primitives: 4-channel interpolation, monotone Q16 easing, exact scale, rounded rectangle with gradient/texture/opacity, DDA line, native frame and legacy catalog compatibility | PASS |
 | R30-B | Native window surface presentation, buffer upload, resize, redraw, disconnect and resource lifecycle in authorized X11/XWayland; planned Wayland qualification separate inside gate | Xorg lab PASS; actual XWayland/native Wayland OPEN |
-| R30-C | Native text/font measurement, Unicode rendering, editable text, selection, clipboard, keyboard navigation | Scalar text, fixed-cell font, basic GUI keyboard, bounded Xorg clipboard and Unicode 15.1 default grapheme lab PASS; bounded Bengali font shaping, variable-width raster and single-line LTR visual cluster/caret/selection and actual bounded Xorg Bengali editing lab PASS; general shaping/bidi, multiline/scrolling, IME and broader interoperability OPEN |
+| R30-C | Native text/font measurement, Unicode rendering, editable text, selection, clipboard, keyboard navigation | Scalar text, fixed-cell font, basic GUI keyboard, bounded Xorg clipboard and Unicode 15.1 default grapheme lab PASS; bounded Bengali font shaping, variable-width raster and single-line LTR visual cluster/caret/selection and actual bounded Xorg Bengali editing lab PASS; bounded native multiline wrap, viewport scroll/reveal and clipping lab PASS; live multiline editor, general shaping/bidi, IME and broader interoperability OPEN |
 | R30-D | Reusable button, label, input, checkbox, radio, toggle, slider, progressbar, card, chart/graph widgets with state and event contracts | Pending |
 | R30-E | Reusable dropdown, menu, scroll view, list, table, modal/dialog, tabs with keyboard and pointer operation | Pending |
 | R30-F | Responsive layout, focus traversal, navigation, accessibility semantics and assistive technology integration | Pending |
@@ -31,10 +31,10 @@ after its entire stated scope passes. The gates are not equal effort.
 | R30-N | Native multimedia surface/audio/video I/O and documented image/codec scope; test actual consuming apps and integrated expanded SDK release | Pending |
 
 Progress: **1/14 gates verified** (7.1% of identified gates, not effort
-or universal completion). **52-entry candidate catalog (20 frozen + 28 additional RX + 4 R data assets)**; original released bounded SDK remains 20 entries.
+or universal completion). **57-entry candidate catalog (20 frozen + 33 additional RX + 4 R data assets)**; original released bounded SDK remains 20 entries.
 The existing R29-Q lab evidence and production limitations remain unchanged.
 Expand the concrete contracts as needed before implementation, record any
 scope changes explicitly, and do not label arbitrary unsupported platform,
 codec, protocol, visual effect or app capability as complete.
 
-Evidence: [R30-A](R30-A.md) · [R30-B Xorg subgate](R30-B.md). The full R30-B gate is not counted until remaining display compatibility is qualified. [R30-C scalar text](R30-C.md), [R30-C-A keyboard/Xorg clipboard](R30-C-A.md) and [R30-C-B Unicode 15.1 grapheme](R30-C-B.md) and [R30-C-C bounded Bengali shaping](R30-C-C.md) and [R30-C-D visual geometry](R30-C-D.md) and [R30-C-E shaped Xorg editing](R30-C-E.md) subgates verified independently; full R30-C remains open.
+Evidence: [R30-A](R30-A.md) · [R30-B Xorg subgate](R30-B.md). The full R30-B gate is not counted until remaining display compatibility is qualified. [R30-C scalar text](R30-C.md), [R30-C-A keyboard/Xorg clipboard](R30-C-A.md) and [R30-C-B Unicode 15.1 grapheme](R30-C-B.md) and [R30-C-C bounded Bengali shaping](R30-C-C.md) and [R30-C-D visual geometry](R30-C-D.md) and [R30-C-E shaped Xorg editing](R30-C-E.md) and [R30-C-F multiline viewport](R30-C-F.md) subgates verified independently; full R30-C remains open.
