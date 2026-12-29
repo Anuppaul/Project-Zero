@@ -17,7 +17,7 @@ after its entire stated scope passes. The gates are not equal effort.
 |---|---|---|
 | R30-A | RGBX software primitives: 4-channel interpolation, monotone Q16 easing, exact scale, rounded rectangle with gradient/texture/opacity, DDA line, native frame and legacy catalog compatibility | PASS |
 | R30-B | Native window surface presentation, buffer upload, resize, redraw, disconnect and resource lifecycle in authorized X11/XWayland; planned Wayland qualification separate inside gate | Xorg lab PASS; actual XWayland/native Wayland OPEN |
-| R30-C | Native text/font measurement, Unicode rendering, editable text, selection, clipboard, keyboard navigation | Pending |
+| R30-C | Native text/font measurement, Unicode rendering, editable text, selection, clipboard, keyboard navigation | Scalar text and fixed-cell font lab PASS; GUI keyboard, system clipboard, shaping/graphemes OPEN |
 | R30-D | Reusable button, label, input, checkbox, radio, toggle, slider, progressbar, card, chart/graph widgets with state and event contracts | Pending |
 | R30-E | Reusable dropdown, menu, scroll view, list, table, modal/dialog, tabs with keyboard and pointer operation | Pending |
 | R30-F | Responsive layout, focus traversal, navigation, accessibility semantics and assistive technology integration | Pending |
@@ -31,10 +31,10 @@ after its entire stated scope passes. The gates are not equal effort.
 | R30-N | Native multimedia surface/audio/video I/O and documented image/codec scope; test actual consuming apps and integrated expanded SDK release | Pending |
 
 Progress: **1/14 gates verified** (7.1% of identified gates, not effort
-or universal completion). **28-entry candidate catalog (20 frozen + 8 new)**; original released bounded SDK remains 20 entries.
+or universal completion). **36-entry candidate catalog (20 frozen + 15 new RX + 1 R font asset)**; original released bounded SDK remains 20 entries.
 The existing R29-Q lab evidence and production limitations remain unchanged.
 Expand the concrete contracts as needed before implementation, record any
 scope changes explicitly, and do not label arbitrary unsupported platform,
 codec, protocol, visual effect or app capability as complete.
 
-Evidence: [R30-A](R30-A.md) · [R30-B Xorg subgate](R30-B.md). The full R30-B gate is not counted until remaining display compatibility is qualified. R30-C can proceed independently.
+Evidence: [R30-A](R30-A.md) · [R30-B Xorg subgate](R30-B.md). The full R30-B gate is not counted until remaining display compatibility is qualified. [R30-C scalar text subgate](R30-C.md) verified independently; full R30-C remains open.
