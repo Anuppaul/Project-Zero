@@ -1,0 +1,55 @@
+QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)
+budget EFI SHA256 999a1a91dc167f329e2fdc0753ab4b983b9d39eb1e0291eacf66a4b154455a56
+budget disk SHA256 5b44405b0ea8fcce5937244980d7d62584809fe0e35fa055bba2ea40a2e95192
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=52353, mapped=2, freed frame=0x102000
+PASS 256MiB: 1481 exact supervisor leaves, 9 kernel guards, no W+X
+  live sealed GDT/TSS/IDT: exact 256 gates, sole DPL3 INT80, user CS 0x33 SS 0x2b
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0xdb8fe4a old RSP=0xdcc5fe8 IST1 frame=0xdde2fc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0xdb8fe9a old RSP=0xdcc5fe8 IST1 frame=0xdde2fc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0xdb8fee7 old RSP=0xdcc5fe8 IST1 frame=0xdde2fc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0xdb8ff40 old RSP=0xdcc5fe8 IST1 frame=0xdde2fc8
+    actual exception 5: vector=14 err=0x0 CR2=0xdcb6000 saved RIP=0xdb8ff9a old RSP=0xdcc5fe8 IST1 frame=0xdde2fc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  exact 10 task roots and 40 private paging pages; 1481 supervisor leaves shared identically; each task has only 3 user leaves, 2 guard holes; exact 10 private data/stack pairs and 10 distinct immutable user code pages
+  PASS actual CPL3 I/O refusal at port 0x1ce, IOPL0; task2 display backbuffer read PF
+PASS F scheduler trace: 85 ordered dispatches, 24 preemptions (12/12 workers), 53 syscalls (50 IPC), 0 user NMI; 10 exact terminal frames and full GPRs
+PASS IPC: 50 native audit records match independent endpoint/epoch/FIFO model and actual CPL3 inputs; errors={-13: 11, -22: 5, -11: 11, -116: 2}
+  exact ep0 epoch=2 send=4 recv=2 purge=2; ep1 epoch=1 send=2 recv=2; trusted sender despite forged claim, revocation and survivor verified
+  PASS all policy rights, counters, queue heads, sequence numbers, slots, audit bytes, and three user validation receipts
+PASS actual isolated app schedule: mask=0x7, 42 ordered dispatches, 32 PIT preemptions, 10 syscalls (8 SDK), 2 completions, 1 failures (1 budget), 0 NMIs; all terminal frames and empty records exact
+budget boot 1: 3.674s to resident-ready marker; 32 actual app2 PIT deliveries, terminal RF=0x10202, software reason 0x100, two successful peers, all three root/data/code slots scrubbed, PZFS unchanged
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=52353, mapped=2, freed frame=0x102000
+PASS 256MiB: 1481 exact supervisor leaves, 9 kernel guards, no W+X
+  live sealed GDT/TSS/IDT: exact 256 gates, sole DPL3 INT80, user CS 0x33 SS 0x2b
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0xdb8fe4a old RSP=0xdcc5fe8 IST1 frame=0xdde2fc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0xdb8fe9a old RSP=0xdcc5fe8 IST1 frame=0xdde2fc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0xdb8fee7 old RSP=0xdcc5fe8 IST1 frame=0xdde2fc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0xdb8ff40 old RSP=0xdcc5fe8 IST1 frame=0xdde2fc8
+    actual exception 5: vector=14 err=0x0 CR2=0xdcb6000 saved RIP=0xdb8ff9a old RSP=0xdcc5fe8 IST1 frame=0xdde2fc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  exact 10 task roots and 40 private paging pages; 1481 supervisor leaves shared identically; each task has only 3 user leaves, 2 guard holes; exact 10 private data/stack pairs and 10 distinct immutable user code pages
+  PASS actual CPL3 I/O refusal at port 0x1ce, IOPL0; task2 display backbuffer read PF
+PASS F scheduler trace: 86 ordered dispatches, 25 preemptions (12/13 workers), 53 syscalls (50 IPC), 0 user NMI; 10 exact terminal frames and full GPRs
+PASS IPC: 50 native audit records match independent endpoint/epoch/FIFO model and actual CPL3 inputs; errors={-13: 11, -22: 5, -11: 11, -116: 2}
+  exact ep0 epoch=2 send=4 recv=2 purge=2; ep1 epoch=1 send=2 recv=2; trusted sender despite forged claim, revocation and survivor verified
+  PASS all policy rights, counters, queue heads, sequence numbers, slots, audit bytes, and three user validation receipts
+PASS actual isolated app schedule: mask=0x7, 42 ordered dispatches, 32 PIT preemptions, 10 syscalls (8 SDK), 2 completions, 1 failures (1 budget), 0 NMIs; all terminal frames and empty records exact
+budget boot 2: 3.138s to resident-ready marker; 32 actual app2 PIT deliveries, terminal RF=0x10202, software reason 0x100, two successful peers, all three root/data/code slots scrubbed, PZFS unchanged
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=52353, mapped=2, freed frame=0x102000
+PASS 256MiB: 1481 exact supervisor leaves, 9 kernel guards, no W+X
+  live sealed GDT/TSS/IDT: exact 256 gates, sole DPL3 INT80, user CS 0x33 SS 0x2b
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0xdb8fe4a old RSP=0xdcc5fe8 IST1 frame=0xdde2fc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0xdb8fe9a old RSP=0xdcc5fe8 IST1 frame=0xdde2fc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0xdb8fee7 old RSP=0xdcc5fe8 IST1 frame=0xdde2fc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0xdb8ff40 old RSP=0xdcc5fe8 IST1 frame=0xdde2fc8
+    actual exception 5: vector=14 err=0x0 CR2=0xdcb6000 saved RIP=0xdb8ff9a old RSP=0xdcc5fe8 IST1 frame=0xdde2fc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  exact 10 task roots and 40 private paging pages; 1481 supervisor leaves shared identically; each task has only 3 user leaves, 2 guard holes; exact 10 private data/stack pairs and 10 distinct immutable user code pages
+  PASS actual CPL3 I/O refusal at port 0x1ce, IOPL0; task2 display backbuffer read PF
+PASS F scheduler trace: 78 ordered dispatches, 19 preemptions (10/9 workers), 51 syscalls (48 IPC), 0 user NMI; 10 exact terminal frames and full GPRs
+PASS IPC: 48 native audit records match independent endpoint/epoch/FIFO model and actual CPL3 inputs; errors={-13: 11, -22: 5, -11: 9, -116: 2}
+  exact ep0 epoch=2 send=4 recv=2 purge=2; ep1 epoch=1 send=2 recv=2; trusted sender despite forged claim, revocation and survivor verified
+  PASS all policy rights, counters, queue heads, sequence numbers, slots, audit bytes, and three user validation receipts
+PASS actual isolated app schedule: mask=0x7, 42 ordered dispatches, 32 PIT preemptions, 10 syscalls (8 SDK), 2 completions, 1 failures (1 budget), 0 NMIs; all terminal frames and empty records exact
+budget boot 3: 3.324s to resident-ready marker; 32 actual app2 PIT deliveries, terminal RF=0x10202, software reason 0x100, two successful peers, all three root/data/code slots scrubbed, PZFS unchanged
+PASS all 3 budget VM runs; whole-boot wall times min/median/max 3.138/3.324/3.674s; timeout budget 32 PIT deliveries (nominal 320ms CPU service interval, not wall-clock SLA)

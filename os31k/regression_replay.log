@@ -1,0 +1,355 @@
+QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)
+OVMF_CODE SHA256 624e06de18b4fa535e90db7160d00d3d07d206422b89999bf1e27d920264e4e0
+OVMF_VARS SHA256 5d2ac383371b408398accee7ec27c8c09ea5b74a0de0ceea6513388b15be5d1e
+disk SHA256 6af1044d4641ccdf092d29eb1378bb6890a233d3eee0c70185d500fc88b9d124
+EFI SHA256 7ed7df086e0d4427ae786dafc847edccd7f720287c65cafc07252e1f3245b125
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=53125, mapped=2, freed frame=0x102000
+PASS 256MiB: 441 exact supervisor leaves, 7 kernel guards, no W+X
+  live sealed GDT/TSS/IDT: exact 256 gates, sole DPL3 INT80, user CS 0x33 SS 0x2b
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0x402e1f old RSP=0x439fe8 IST1 frame=0x556fc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0x402e6f old RSP=0x439fe8 IST1 frame=0x556fc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0x402ebc old RSP=0x439fe8 IST1 frame=0x556fc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0x402f15 old RSP=0x439fe8 IST1 frame=0x556fc8
+    actual exception 5: vector=14 err=0x0 CR2=0x42a000 saved RIP=0x402f6f old RSP=0x439fe8 IST1 frame=0x556fc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  exact 10 task roots and 40 private paging pages; 441 supervisor leaves shared identically; each task has only 3 user leaves, 2 guard holes; exact 10 private data/stack pairs and 10 distinct immutable user code pages
+  PASS actual CPL3 I/O refusal at port 0xc000, IOPL0; task2 network RX read PF
+PASS F scheduler trace: 80 ordered dispatches, 22 preemptions (12/10 workers), 50 syscalls (47 IPC), 0 user NMI; 10 exact terminal frames and full GPRs
+PASS IPC: 47 native audit records match independent endpoint/epoch/FIFO model and actual CPL3 inputs; errors={-13: 11, -22: 5, -11: 8, -116: 2}
+  exact ep0 epoch=2 send=4 recv=2 purge=2; ep1 epoch=1 send=2 recv=2; trusted sender despite forged claim, revocation and survivor verified
+  PASS all policy rights, counters, queue heads, sequence numbers, slots, audit bytes, and three user validation receipts
+PASS isolated NIC online BAR=0xc000 BDF-CF8=0x80001000 MAC=52:54:00:31:09:01
+  refusal denied -13 foreign Ethernet source
+  refusal denied -13 foreign IPv4 source
+  refusal denied -13 foreign IPv4 destination
+  refusal denied -13 broadcast UDP
+  refusal denied -13 ARP mismatched sender
+  refusal denied -13 ARP foreign target IP
+  refusal unsupported -95 ARP wrong opcode
+  refusal malformed -22 ARP wrong hardware length
+  refusal unsupported -95 unsupported EtherType
+  refusal unsupported -95 unsupported IPv4 protocol
+  refusal checksum -74 bad IPv4 checksum
+  refusal checksum -74 bad UDP checksum
+  refusal checksum -74 zero UDP checksum
+  refusal unsupported -95 IPv4 options
+  refusal unsupported -95 IPv4 MF
+  refusal unsupported -95 IPv4 fragment offset
+  refusal malformed -22 zero TTL
+  refusal denied -13 wrong destination port
+  refusal denied -13 zero source port
+  refusal length -90 IP total too short
+  refusal length -90 IP total beyond frame
+  refusal length -90 UDP length mismatch
+  refusal length -90 oversize UDP payload
+PASS actual isolated Ethernet 175 received / 152 exact replies; 23 malformed/policy refusals
+  RX 51575 B, TX 49700 B; remote DMA reads 353, writes 152, split ring reads 2
+  counters {'arp': 3, 'udp': 149, 'denied': 8, 'malformed': 2, 'unsupported': 6, 'checksum': 3, 'length': 4}; SHA256 wire transcript 02473512f88bef1342445ae0ecd03cd27c6c4343b2f85d883fe8940df0304048
+  QEMU/TCG host roundtrip samples 152: median 0.099 ms, p95 0.417 ms, max 3.845 ms
+  exact four serial challenge ACKs continued
+PASS network isolation from mounted volume; no unexpected frames
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=53125, mapped=2, freed frame=0x102000
+PASS 256MiB: 441 exact supervisor leaves, 7 kernel guards, no W+X
+  live sealed GDT/TSS/IDT: exact 256 gates, sole DPL3 INT80, user CS 0x33 SS 0x2b
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0x402e1f old RSP=0x439fe8 IST1 frame=0x556fc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0x402e6f old RSP=0x439fe8 IST1 frame=0x556fc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0x402ebc old RSP=0x439fe8 IST1 frame=0x556fc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0x402f15 old RSP=0x439fe8 IST1 frame=0x556fc8
+    actual exception 5: vector=14 err=0x0 CR2=0x42a000 saved RIP=0x402f6f old RSP=0x439fe8 IST1 frame=0x556fc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  exact 10 task roots and 40 private paging pages; 441 supervisor leaves shared identically; each task has only 3 user leaves, 2 guard holes; exact 10 private data/stack pairs and 10 distinct immutable user code pages
+  PASS actual CPL3 I/O refusal at port 0xcf8, IOPL0; task2 network RX read PF
+PASS F scheduler trace: 80 ordered dispatches, 22 preemptions (12/10 workers), 50 syscalls (47 IPC), 0 user NMI; 10 exact terminal frames and full GPRs
+PASS IPC: 47 native audit records match independent endpoint/epoch/FIFO model and actual CPL3 inputs; errors={-13: 11, -22: 5, -11: 8, -116: 2}
+  exact ep0 epoch=2 send=4 recv=2 purge=2; ep1 epoch=1 send=2 recv=2; trusted sender despite forged claim, revocation and survivor verified
+  PASS all policy rights, counters, queue heads, sequence numbers, slots, audit bytes, and three user validation receipts
+  exact four serial challenge ACKs continued
+PASS absent: NIC state 0, result -19, no Ethernet replies or mutation; serial and mounted disk unaffected
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=53124, mapped=2, freed frame=0x102000
+PASS 256MiB: 441 exact supervisor leaves, 7 kernel guards, no W+X
+  live sealed GDT/TSS/IDT: exact 256 gates, sole DPL3 INT80, user CS 0x33 SS 0x2b
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0x402e1f old RSP=0x439fe8 IST1 frame=0x556fc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0x402e6f old RSP=0x439fe8 IST1 frame=0x556fc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0x402ebc old RSP=0x439fe8 IST1 frame=0x556fc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0x402f15 old RSP=0x439fe8 IST1 frame=0x556fc8
+    actual exception 5: vector=14 err=0x0 CR2=0x42a000 saved RIP=0x402f6f old RSP=0x439fe8 IST1 frame=0x556fc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  exact 10 task roots and 40 private paging pages; 441 supervisor leaves shared identically; each task has only 3 user leaves, 2 guard holes; exact 10 private data/stack pairs and 10 distinct immutable user code pages
+  PASS actual CPL3 I/O refusal at port 0xcf8, IOPL0; task2 network RX read PF
+PASS F scheduler trace: 82 ordered dispatches, 24 preemptions (13/11 workers), 50 syscalls (47 IPC), 0 user NMI; 10 exact terminal frames and full GPRs
+PASS IPC: 47 native audit records match independent endpoint/epoch/FIFO model and actual CPL3 inputs; errors={-13: 11, -22: 5, -11: 8, -116: 2}
+  exact ep0 epoch=2 send=4 recv=2 purge=2; ep1 epoch=1 send=2 recv=2; trusted sender despite forged claim, revocation and survivor verified
+  PASS all policy rights, counters, queue heads, sequence numbers, slots, audit bytes, and three user validation receipts
+  exact four serial challenge ACKs continued
+PASS ambiguous: NIC state 0, result -17, no Ethernet replies or mutation; serial and mounted disk unaffected
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=53125, mapped=2, freed frame=0x102000
+PASS 256MiB: 441 exact supervisor leaves, 7 kernel guards, no W+X
+  live sealed GDT/TSS/IDT: exact 256 gates, sole DPL3 INT80, user CS 0x33 SS 0x2b
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0x402e1f old RSP=0x439fe8 IST1 frame=0x556fc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0x402e6f old RSP=0x439fe8 IST1 frame=0x556fc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0x402ebc old RSP=0x439fe8 IST1 frame=0x556fc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0x402f15 old RSP=0x439fe8 IST1 frame=0x556fc8
+    actual exception 5: vector=14 err=0x0 CR2=0x42a000 saved RIP=0x402f6f old RSP=0x439fe8 IST1 frame=0x556fc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  exact 10 task roots and 40 private paging pages; 441 supervisor leaves shared identically; each task has only 3 user leaves, 2 guard holes; exact 10 private data/stack pairs and 10 distinct immutable user code pages
+  PASS actual CPL3 I/O refusal at port 0xcf8, IOPL0; task2 network RX read PF
+PASS F scheduler trace: 84 ordered dispatches, 22 preemptions (10/12 workers), 54 syscalls (51 IPC), 0 user NMI; 10 exact terminal frames and full GPRs
+PASS IPC: 51 native audit records match independent endpoint/epoch/FIFO model and actual CPL3 inputs; errors={-13: 11, -22: 5, -11: 12, -116: 2}
+  exact ep0 epoch=2 send=4 recv=2 purge=2; ep1 epoch=1 send=2 recv=2; trusted sender despite forged claim, revocation and survivor verified
+  PASS all policy rights, counters, queue heads, sequence numbers, slots, audit bytes, and three user validation receipts
+  exact four serial challenge ACKs continued
+PASS unsupported: NIC state 0, result -19, no Ethernet replies or mutation; serial and mounted disk unaffected
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=53125, mapped=2, freed frame=0x102000
+PASS 256MiB: 441 exact supervisor leaves, 7 kernel guards, no W+X
+  live sealed GDT/TSS/IDT: exact 256 gates, sole DPL3 INT80, user CS 0x33 SS 0x2b
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0x402e1f old RSP=0x439fe8 IST1 frame=0x556fc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0x402e6f old RSP=0x439fe8 IST1 frame=0x556fc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0x402ebc old RSP=0x439fe8 IST1 frame=0x556fc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0x402f15 old RSP=0x439fe8 IST1 frame=0x556fc8
+    actual exception 5: vector=14 err=0x0 CR2=0x42a000 saved RIP=0x402f6f old RSP=0x439fe8 IST1 frame=0x556fc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  exact 10 task roots and 40 private paging pages; 441 supervisor leaves shared identically; each task has only 3 user leaves, 2 guard holes; exact 10 private data/stack pairs and 10 distinct immutable user code pages
+  PASS actual CPL3 I/O refusal at port 0xc000, IOPL0; task2 network RX read PF
+PASS F scheduler trace: 80 ordered dispatches, 19 preemptions (9/10 workers), 53 syscalls (50 IPC), 0 user NMI; 10 exact terminal frames and full GPRs
+PASS IPC: 50 native audit records match independent endpoint/epoch/FIFO model and actual CPL3 inputs; errors={-13: 11, -22: 5, -11: 11, -116: 2}
+  exact ep0 epoch=2 send=4 recv=2 purge=2; ep1 epoch=1 send=2 recv=2; trusted sender despite forged claim, revocation and survivor verified
+  PASS all policy rights, counters, queue heads, sequence numbers, slots, audit bytes, and three user validation receipts
+  exact four serial challenge ACKs continued
+PASS wrong_mac: NIC state 2, result -22, no Ethernet replies or mutation; serial and mounted disk unaffected
+PASS isolated Ethernet VM integration suite
+  text Project Zero 240 48 0 glyphs 12
+  text Desktop 160 48 0 glyphs 7
+  text System 184 48 0 glyphs 6
+  text Controls 184 48 0 glyphs 8
+  text x86-64 200 48 0 glyphs 6
+  text Record OS 200 48 0 glyphs 9
+  text Arrows move 200 48 0 glyphs 11
+  text +/- resize 200 48 0 glyphs 10
+  text 1 System 142 48 0 glyphs 8
+  text 2 Keys 142 48 0 glyphs 6
+  text Tab focus 160 48 0 glyphs 9
+  text Esc close 160 48 0 glyphs 9
+  text Local session 200 48 0 glyphs 13
+  text 1/2 reopen 200 48 0 glyphs 10
+  text বাংলা 320 48 0 glyphs 5
+  text কর্ম 320 48 0 glyphs 3
+  text দৌড় 320 48 0 glyphs 4
+  text সূর্য 320 48 -28 glyphs -
+  text বাড়ি 320 48 0 glyphs 4
+  text প্রিয় 320 48 0 glyphs 3
+  text কর্ম AV 320 48 0 glyphs 6
+  text A বাংলা B 320 48 0 glyphs 9
+  text Café 320 48 0 glyphs 4
+  text  320 48 0 glyphs 0
+  text A
+B 320 48 -95 glyphs -
+  text 😀 320 48 -95 glyphs -
+  text AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA 320 48 -28 glyphs -
+  text � 320 48 -84 glyphs -
+PASS exact native text wrapper 23 successful and 5 refused source cases; all full backbuffers and raster pixels compared
+PASS 13 invalid bounds/color/source cases; no partial backbuffer publication
+Host native wrapper median 0.026 ms; 28 timed cases
+PASS native WM initial + 883 typed events and 139 changed renders; duplicate/corrupt record refusal; full pixels and record oracle; sha256 6dce3142c3f100723af76f9fe137f64f58d93667e3c7a3a6f87cf72c868ec536
+PASS native clipped signed rectangle 106 edge, giant, randomized cases; both boundary canaries
+QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)
+OVMF_CODE SHA256 624e06de18b4fa535e90db7160d00d3d07d206422b89999bf1e27d920264e4e0
+OVMF_VARS SHA256 5d2ac383371b408398accee7ec27c8c09ea5b74a0de0ceea6513388b15be5d1e
+disk SHA256 d64673ec1dffe0e8da503a7da17c56fdce694c44d37386223e70e7cf704215ff
+EFI SHA256 354b20cc891701e7f28ba391c346aedf02fa3fc6cc197735e86bf15d65d25de6
+  std firmware actual image base 0xdbab000
+  actual IA32_PAT=0x0007040600070406, PTE PAT=0/PCD=PWT=1 selects UC entry3
+  VGA actual full scanout exact: BGRX f9845aa262c15d419e472c171463cf823401f46ef942959e054e0c3eb8256e88 RGB 887fb700fb345423ddb0f38693f6ce718bd825492022cf41e7267fbeea772531
+  VGA actual 640x480x32, PCI 0x80001800, LFB 0x80000000, exact 300 UC/NX supervisor pages, 1 presents / 1228800 bytes
+  VGA actual full scanout exact: BGRX 9fff7d8c0fb65829abc910086dedd9e90ced3b4f0902531dbb809cb2aacd573f RGB d9d536d08b66361dc843fc4e26035900382462db2b0433a58a542dcb113421b1
+  VGA actual 640x480x32, PCI 0x80001800, LFB 0x80000000, exact 300 UC/NX supervisor pages, 2 presents / 2457600 bytes
+  VGA actual full scanout exact: BGRX d14e6dbfc2142c21c92c82cd2431e5fead2ec880497944d03c0d511f08bc38d8 RGB 3397b71b486c50c0682dc71dbc7fddc49bdd3af9e2a4cca0f062cff5d75e39d2
+  VGA actual 640x480x32, PCI 0x80001800, LFB 0x80000000, exact 300 UC/NX supervisor pages, 3 presents / 3686400 bytes
+PASS std VGA: three full 1228800-byte patterns copied, all actual 307200 RGB pixels exact, 4 ABI calls, repeated init refused without resetting device; median debugger-assisted present 2.685 ms; disk unchanged
+  absent firmware actual image base 0xdbbe000
+  VGA offline/refused: {'state': 0, 'bdf': 0, 'lfb': 0, 'width': 0, 'height': 0, 'bpp': 0, 'stride': 0, 'length': 0, 'presents': 0, 'copied': 0, 'result': -22, 'id': 0, 'enable': 0, 'mapped': 0, 'denied': 2}
+PASS absent: exact native display denial/reentry, unchanged mappings and disk; resident ready; 2 ABI calls
+  unsupported firmware actual image base 0xdbb0000
+  VGA offline/refused: {'state': 0, 'bdf': 0, 'lfb': 0, 'width': 0, 'height': 0, 'bpp': 0, 'stride': 0, 'length': 0, 'presents': 0, 'copied': 0, 'result': -22, 'id': 0, 'enable': 0, 'mapped': 0, 'denied': 2}
+PASS unsupported: exact native display denial/reentry, unchanged mappings and disk; resident ready; 2 ABI calls
+  ambiguous firmware actual image base 0xdb9f000
+  VGA offline/refused: {'state': 0, 'bdf': 0, 'lfb': 0, 'width': 0, 'height': 0, 'bpp': 0, 'stride': 0, 'length': 0, 'presents': 0, 'copied': 0, 'result': -22, 'id': 0, 'enable': 0, 'mapped': 0, 'denied': 2}
+PASS ambiguous: exact native display denial/reentry, unchanged mappings and disk; resident ready; 2 ABI calls
+  pat-refused firmware actual image base 0xdbab000
+  actual IA32_PAT=0x0007040600070406, PTE PAT=0/PCD=PWT=1 selects UC entry3
+  test-only CPU IA32_PAT entry3=7, native admission must refuse
+  VGA offline/refused: {'state': 0, 'bdf': 2147489792, 'lfb': 2147483648, 'width': 0, 'height': 0, 'bpp': 0, 'stride': 0, 'length': 0, 'presents': 0, 'copied': 0, 'result': -22, 'id': 0, 'enable': 0, 'mapped': 0, 'denied': 2}
+PASS pat-refused: exact native display denial/reentry, unchanged mappings and disk; resident ready; 2 ABI calls
+QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)
+OVMF_CODE SHA256 624e06de18b4fa535e90db7160d00d3d07d206422b89999bf1e27d920264e4e0
+OVMF_VARS SHA256 5d2ac383371b408398accee7ec27c8c09ea5b74a0de0ceea6513388b15be5d1e
+disk SHA256 d64673ec1dffe0e8da503a7da17c56fdce694c44d37386223e70e7cf704215ff
+EFI SHA256 354b20cc891701e7f28ba391c346aedf02fa3fc6cc197735e86bf15d65d25de6
+Firmware-observed image base 0xdbab000
+PASS five exact pinned SDK component byte spans and native RX/RO-NX mappings; CR0/CR4 SSE, 128 dedicated stack RW-NX pages and two guard pages
+Native initial GUI text count 14
+PASS initial visible English/Bengali scanout rectangle Project Zero 175f7e3218f4dc5f78697b4163a426f25c57ec3e798f993c8e29432ee2b11b13
+PASS initial visible English/Bengali scanout rectangle বাংলা c1cbfcb8302a05d950fbb5147f1ca4830f5c028898c35fb1b3bb3c748fc4200c
+PASS exact actual SDK draw Project Zero 12 glyphs ea3bec226b9c2a6aabeb1d75ca2441ee893dc02b2b57799a5d7fd32524857b7d
+PASS exact actual SDK draw বাংলা 5 glyphs 58e37ff300fc8381dd3f5853f92126783092a29c38760261cca3ba961f4f8497
+PASS actual VM 2 exact multilingual draws, 12 atomic refusals; all non-return GPRs/IF restored; text control counts exact
+External GDB invocation median ms (includes debugger; not pure rendering time): 2.0502485
+  exact four serial challenge ACKs continued
+PASS continued actual resident UART; mounted disk unchanged
+QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)
+OVMF_CODE SHA256 624e06de18b4fa535e90db7160d00d3d07d206422b89999bf1e27d920264e4e0
+OVMF_VARS SHA256 5d2ac383371b408398accee7ec27c8c09ea5b74a0de0ceea6513388b15be5d1e
+disk SHA256 d64673ec1dffe0e8da503a7da17c56fdce694c44d37386223e70e7cf704215ff
+EFI SHA256 354b20cc891701e7f28ba391c346aedf02fa3fc6cc197735e86bf15d65d25de6
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=52381, mapped=2, freed frame=0x102000
+PASS 256MiB: 1453 exact supervisor leaves, 9 kernel guards, no W+X
+  live sealed GDT/TSS/IDT: exact 256 gates, sole DPL3 INT80, user CS 0x33 SS 0x2b
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0xdbade4a old RSP=0xdce1fe8 IST1 frame=0xddfefc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0xdbade9a old RSP=0xdce1fe8 IST1 frame=0xddfefc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0xdbadee7 old RSP=0xdce1fe8 IST1 frame=0xddfefc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0xdbadf40 old RSP=0xdce1fe8 IST1 frame=0xddfefc8
+    actual exception 5: vector=14 err=0x0 CR2=0xdcd2000 saved RIP=0xdbadf9a old RSP=0xdce1fe8 IST1 frame=0xddfefc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  exact 10 task roots and 40 private paging pages; 1453 supervisor leaves shared identically; each task has only 3 user leaves, 2 guard holes; exact 10 private data/stack pairs and 10 distinct immutable user code pages
+  PASS actual CPL3 I/O refusal at port 0x1ce, IOPL0; task2 display backbuffer read PF
+PASS F scheduler trace: 82 ordered dispatches, 20 preemptions (9/11 workers), 54 syscalls (51 IPC), 0 user NMI; 10 exact terminal frames and full GPRs
+PASS IPC: 51 native audit records match independent endpoint/epoch/FIFO model and actual CPL3 inputs; errors={-13: 11, -22: 5, -11: 12, -116: 2}
+  exact ep0 epoch=2 send=4 recv=2 purge=2; ep1 epoch=1 send=2 recv=2; trusted sender despite forged claim, revocation and survivor verified
+  PASS all policy rights, counters, queue heads, sequence numbers, slots, audit bytes, and three user validation receipts
+display: (b'PZDIS001', 1, 2147489792, 2147483648, 640, 480, 32, 2560, 1228800, 1, 1228800, 0, 45253, 65, 300, 0)
+initial window records (b'PZWND001', 2, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0) [(1, 1, 40, 64, 352, 240, 1, 0), (2, 1, 260, 156, 344, 240, 2, 0)]
+Initial scanout SHA256 bc94b1477e0fc8766a466c84067bb3d9e7397622424d413bf0aac399956d357d
+key tab present 2 (b'PZWND001', 1, 1, 2, 1, 1, 2, 0, 0, 0, 0, 1, 15, 2) [(1, 1, 40, 64, 352, 240, 1, 0), (2, 1, 260, 156, 344, 240, 2, 0)] 999637ced067c225
+key right present 3 (b'PZWND001', 1, 2, 3, 2, 2, 4, 1, 0, 0, 0, 1, 333, 6) [(1, 1, 56, 64, 352, 240, 1, 0), (2, 1, 260, 156, 344, 240, 2, 0)] 530bd23a05a320de
+key down present 4 (b'PZWND001', 1, 3, 4, 3, 3, 6, 2, 0, 0, 0, 1, 336, 6) [(1, 1, 56, 80, 352, 240, 1, 0), (2, 1, 260, 156, 344, 240, 2, 0)] 3b1c673be372cf24
+key equal present 5 (b'PZWND001', 1, 4, 5, 4, 4, 8, 2, 1, 0, 0, 1, 13, 2) [(1, 1, 56, 80, 368, 256, 1, 0), (2, 1, 260, 156, 344, 240, 2, 0)] e9639896fa37adcd
+key minus present 6 (b'PZWND001', 1, 5, 6, 5, 5, 10, 2, 2, 0, 0, 1, 12, 2) [(1, 1, 56, 80, 352, 240, 1, 0), (2, 1, 260, 156, 344, 240, 2, 0)] 3b1c673be372cf24
+key esc present 7 (b'PZWND001', 2, 6, 7, 6, 6, 12, 2, 2, 1, 0, 1, 1, 2) [(1, 0, 56, 80, 352, 240, 1, 0), (2, 1, 260, 156, 344, 240, 2, 0)] 90586613927084a3
+key 2 present 7 (b'PZWND001', 2, 6, 7, 6, 8, 14, 2, 2, 1, 0, 1, 3, 2) [(1, 0, 56, 80, 352, 240, 1, 0), (2, 1, 260, 156, 344, 240, 2, 0)] 90586613927084a3
+key tab present 7 (b'PZWND001', 2, 6, 7, 6, 10, 16, 2, 2, 1, 0, 1, 15, 2) [(1, 0, 56, 80, 352, 240, 1, 0), (2, 1, 260, 156, 344, 240, 2, 0)] 90586613927084a3
+key left present 8 (b'PZWND001', 2, 7, 8, 7, 11, 18, 3, 2, 1, 0, 1, 331, 6) [(1, 0, 56, 80, 352, 240, 1, 0), (2, 1, 244, 156, 344, 240, 2, 0)] ecf0c9eee65ea9d7
+key up present 9 (b'PZWND001', 2, 8, 9, 8, 12, 20, 4, 2, 1, 0, 1, 328, 6) [(1, 0, 56, 80, 352, 240, 1, 0), (2, 1, 244, 140, 344, 240, 2, 0)] 8bfc5d5a555dd3a9
+key esc present 10 (b'PZWND001', 0, 9, 10, 9, 13, 22, 4, 2, 2, 0, 1, 1, 2) [(1, 0, 56, 80, 352, 240, 1, 0), (2, 0, 244, 140, 344, 240, 2, 0)] 86e686bc17fbcde6
+key esc present 10 (b'PZWND001', 0, 9, 10, 9, 15, 24, 4, 2, 2, 0, 1, 1, 2) [(1, 0, 56, 80, 352, 240, 1, 0), (2, 0, 244, 140, 344, 240, 2, 0)] 86e686bc17fbcde6
+key 1 present 11 (b'PZWND001', 1, 10, 11, 10, 16, 26, 4, 2, 2, 1, 1, 2, 2) [(1, 1, 56, 80, 352, 240, 1, 0), (2, 0, 244, 140, 344, 240, 2, 0)] 03da4686a4a5a406
+PASS independent expected window records and exact composited pixels on all 14 actual frames
+External input-to-confirmed-frame ms incl QMP and 40ms key dwell: 10 106.86206949999999 178.633011
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=85149, mapped=2, freed frame=0x102000
+PASS 384MiB: 1453 exact supervisor leaves, 9 kernel guards, no W+X
+  live sealed GDT/TSS/IDT: exact 256 gates, sole DPL3 INT80, user CS 0x33 SS 0x2b
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0x15bade4a old RSP=0x15ce1fe8 IST1 frame=0x15dfefc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0x15bade9a old RSP=0x15ce1fe8 IST1 frame=0x15dfefc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0x15badee7 old RSP=0x15ce1fe8 IST1 frame=0x15dfefc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0x15badf40 old RSP=0x15ce1fe8 IST1 frame=0x15dfefc8
+    actual exception 5: vector=14 err=0x0 CR2=0x15cd2000 saved RIP=0x15badf9a old RSP=0x15ce1fe8 IST1 frame=0x15dfefc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  exact 10 task roots and 40 private paging pages; 1453 supervisor leaves shared identically; each task has only 3 user leaves, 2 guard holes; exact 10 private data/stack pairs and 10 distinct immutable user code pages
+  PASS actual CPL3 I/O refusal at port 0x1ce, IOPL0; task2 display backbuffer read PF
+PASS F scheduler trace: 84 ordered dispatches, 24 preemptions (12/12 workers), 52 syscalls (49 IPC), 0 user NMI; 10 exact terminal frames and full GPRs
+PASS IPC: 49 native audit records match independent endpoint/epoch/FIFO model and actual CPL3 inputs; errors={-13: 11, -22: 5, -11: 10, -116: 2}
+  exact ep0 epoch=2 send=4 recv=2 purge=2; ep1 epoch=1 send=2 recv=2; trusted sender despite forged claim, revocation and survivor verified
+  PASS all policy rights, counters, queue heads, sequence numbers, slots, audit bytes, and three user validation receipts
+display: (b'PZDIS001', 1, 2147489792, 2147483648, 640, 480, 32, 2560, 1228800, 1, 1228800, 0, 45253, 65, 300, 0)
+initial window records (b'PZWND001', 2, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0) [(1, 1, 40, 64, 352, 240, 1, 0), (2, 1, 260, 156, 344, 240, 2, 0)]
+Initial scanout SHA256 bc94b1477e0fc8766a466c84067bb3d9e7397622424d413bf0aac399956d357d
+key tab present 2 (b'PZWND001', 1, 1, 2, 1, 1, 2, 0, 0, 0, 0, 1, 15, 2) [(1, 1, 40, 64, 352, 240, 1, 0), (2, 1, 260, 156, 344, 240, 2, 0)] 999637ced067c225
+key right present 3 (b'PZWND001', 1, 2, 3, 2, 2, 4, 1, 0, 0, 0, 1, 333, 6) [(1, 1, 56, 64, 352, 240, 1, 0), (2, 1, 260, 156, 344, 240, 2, 0)] 530bd23a05a320de
+key down present 4 (b'PZWND001', 1, 3, 4, 3, 3, 6, 2, 0, 0, 0, 1, 336, 6) [(1, 1, 56, 80, 352, 240, 1, 0), (2, 1, 260, 156, 344, 240, 2, 0)] 3b1c673be372cf24
+key equal present 5 (b'PZWND001', 1, 4, 5, 4, 4, 8, 2, 1, 0, 0, 1, 13, 2) [(1, 1, 56, 80, 368, 256, 1, 0), (2, 1, 260, 156, 344, 240, 2, 0)] e9639896fa37adcd
+key minus present 6 (b'PZWND001', 1, 5, 6, 5, 5, 10, 2, 2, 0, 0, 1, 12, 2) [(1, 1, 56, 80, 352, 240, 1, 0), (2, 1, 260, 156, 344, 240, 2, 0)] 3b1c673be372cf24
+key esc present 7 (b'PZWND001', 2, 6, 7, 6, 6, 12, 2, 2, 1, 0, 1, 1, 2) [(1, 0, 56, 80, 352, 240, 1, 0), (2, 1, 260, 156, 344, 240, 2, 0)] 90586613927084a3
+key 2 present 7 (b'PZWND001', 2, 6, 7, 6, 8, 14, 2, 2, 1, 0, 1, 3, 2) [(1, 0, 56, 80, 352, 240, 1, 0), (2, 1, 260, 156, 344, 240, 2, 0)] 90586613927084a3
+key tab present 7 (b'PZWND001', 2, 6, 7, 6, 10, 16, 2, 2, 1, 0, 1, 15, 2) [(1, 0, 56, 80, 352, 240, 1, 0), (2, 1, 260, 156, 344, 240, 2, 0)] 90586613927084a3
+key left present 8 (b'PZWND001', 2, 7, 8, 7, 11, 18, 3, 2, 1, 0, 1, 331, 6) [(1, 0, 56, 80, 352, 240, 1, 0), (2, 1, 244, 156, 344, 240, 2, 0)] ecf0c9eee65ea9d7
+key up present 9 (b'PZWND001', 2, 8, 9, 8, 12, 20, 4, 2, 1, 0, 1, 328, 6) [(1, 0, 56, 80, 352, 240, 1, 0), (2, 1, 244, 140, 344, 240, 2, 0)] 8bfc5d5a555dd3a9
+key esc present 10 (b'PZWND001', 0, 9, 10, 9, 13, 22, 4, 2, 2, 0, 1, 1, 2) [(1, 0, 56, 80, 352, 240, 1, 0), (2, 0, 244, 140, 344, 240, 2, 0)] 86e686bc17fbcde6
+key esc present 10 (b'PZWND001', 0, 9, 10, 9, 15, 24, 4, 2, 2, 0, 1, 1, 2) [(1, 0, 56, 80, 352, 240, 1, 0), (2, 0, 244, 140, 344, 240, 2, 0)] 86e686bc17fbcde6
+key 1 present 11 (b'PZWND001', 1, 10, 11, 10, 16, 26, 4, 2, 2, 1, 1, 2, 2) [(1, 1, 56, 80, 352, 240, 1, 0), (2, 0, 244, 140, 344, 240, 2, 0)] 03da4686a4a5a406
+PASS independent expected window records and exact composited pixels on all 14 actual frames
+External input-to-confirmed-frame ms incl QMP and 40ms key dwell: 10 58.3139695 97.390926
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=52411, mapped=2, freed frame=0x102000
+PASS 256MiB: 1153 exact supervisor leaves, 9 kernel guards, no W+X
+  live sealed GDT/TSS/IDT: exact 256 gates, sole DPL3 INT80, user CS 0x33 SS 0x2b
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0xdbc0e4a old RSP=0xdcf4fe8 IST1 frame=0xde11fc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0xdbc0e9a old RSP=0xdcf4fe8 IST1 frame=0xde11fc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0xdbc0ee7 old RSP=0xdcf4fe8 IST1 frame=0xde11fc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0xdbc0f40 old RSP=0xdcf4fe8 IST1 frame=0xde11fc8
+    actual exception 5: vector=14 err=0x0 CR2=0xdce5000 saved RIP=0xdbc0f9a old RSP=0xdcf4fe8 IST1 frame=0xde11fc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  exact 10 task roots and 40 private paging pages; 1153 supervisor leaves shared identically; each task has only 3 user leaves, 2 guard holes; exact 10 private data/stack pairs and 10 distinct immutable user code pages
+  PASS actual CPL3 I/O refusal at port 0x1ce, IOPL0; task2 display backbuffer read PF
+PASS F scheduler trace: 84 ordered dispatches, 24 preemptions (12/12 workers), 52 syscalls (49 IPC), 0 user NMI; 10 exact terminal frames and full GPRs
+PASS IPC: 49 native audit records match independent endpoint/epoch/FIFO model and actual CPL3 inputs; errors={-13: 11, -22: 5, -11: 10, -116: 2}
+  exact ep0 epoch=2 send=4 recv=2 purge=2; ep1 epoch=1 send=2 recv=2; trusted sender despite forged claim, revocation and survivor verified
+  PASS all policy rights, counters, queue heads, sequence numbers, slots, audit bytes, and three user validation receipts
+display: (b'PZDIS001', 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 18446744073709551597, 0, 0, 0, 0)
+PASS 256MiB absent: no graphics publication; resident COM1 and networking admission remain live
+QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)
+OVMF_CODE SHA256 624e06de18b4fa535e90db7160d00d3d07d206422b89999bf1e27d920264e4e0
+OVMF_VARS SHA256 5d2ac383371b408398accee7ec27c8c09ea5b74a0de0ceea6513388b15be5d1e
+disk SHA256 d64673ec1dffe0e8da503a7da17c56fdce694c44d37386223e70e7cf704215ff
+EFI SHA256 354b20cc891701e7f28ba391c346aedf02fa3fc6cc197735e86bf15d65d25de6
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=52381, mapped=2, freed frame=0x102000
+PASS 256MiB: 1453 exact supervisor leaves, 9 kernel guards, no W+X
+  live sealed GDT/TSS/IDT: exact 256 gates, sole DPL3 INT80, user CS 0x33 SS 0x2b
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0xdbade4a old RSP=0xdce1fe8 IST1 frame=0xddfefc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0xdbade9a old RSP=0xdce1fe8 IST1 frame=0xddfefc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0xdbadee7 old RSP=0xdce1fe8 IST1 frame=0xddfefc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0xdbadf40 old RSP=0xdce1fe8 IST1 frame=0xddfefc8
+    actual exception 5: vector=14 err=0x0 CR2=0xdcd2000 saved RIP=0xdbadf9a old RSP=0xdce1fe8 IST1 frame=0xddfefc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  exact 10 task roots and 40 private paging pages; 1453 supervisor leaves shared identically; each task has only 3 user leaves, 2 guard holes; exact 10 private data/stack pairs and 10 distinct immutable user code pages
+  PASS actual CPL3 I/O refusal at port 0x1ce, IOPL0; task2 display backbuffer read PF
+PASS F scheduler trace: 76 ordered dispatches, 18 preemptions (10/8 workers), 50 syscalls (47 IPC), 0 user NMI; 10 exact terminal frames and full GPRs
+PASS IPC: 47 native audit records match independent endpoint/epoch/FIFO model and actual CPL3 inputs; errors={-13: 11, -22: 5, -11: 8, -116: 2}
+  exact ep0 epoch=2 send=4 recv=2 purge=2; ep1 epoch=1 send=2 recv=2; trusted sender despite forged claim, revocation and survivor verified
+  PASS all policy rights, counters, queue heads, sequence numbers, slots, audit bytes, and three user validation receipts
+PASS isolated NIC online BAR=0xc000 BDF-CF8=0x80001000 MAC=52:54:00:31:09:01
+  refusal denied -13 foreign Ethernet source
+  refusal denied -13 foreign IPv4 source
+  refusal denied -13 foreign IPv4 destination
+  refusal denied -13 broadcast UDP
+  refusal denied -13 ARP mismatched sender
+  refusal denied -13 ARP foreign target IP
+  refusal unsupported -95 ARP wrong opcode
+  refusal malformed -22 ARP wrong hardware length
+  refusal unsupported -95 unsupported EtherType
+  refusal unsupported -95 unsupported IPv4 protocol
+  refusal checksum -74 bad IPv4 checksum
+  refusal checksum -74 bad UDP checksum
+  refusal checksum -74 zero UDP checksum
+  refusal unsupported -95 IPv4 options
+  refusal unsupported -95 IPv4 MF
+  refusal unsupported -95 IPv4 fragment offset
+  refusal malformed -22 zero TTL
+  refusal denied -13 wrong destination port
+  refusal denied -13 zero source port
+  refusal length -90 IP total too short
+  refusal length -90 IP total beyond frame
+  refusal length -90 UDP length mismatch
+  refusal length -90 oversize UDP payload
+PASS actual isolated Ethernet 175 received / 152 exact replies; 23 malformed/policy refusals
+  RX 51575 B, TX 49700 B; remote DMA reads 353, writes 152, split ring reads 2
+  counters {'arp': 3, 'udp': 149, 'denied': 8, 'malformed': 2, 'unsupported': 6, 'checksum': 3, 'length': 4}; SHA256 wire transcript 02473512f88bef1342445ae0ecd03cd27c6c4343b2f85d883fe8940df0304048
+  QEMU/TCG host roundtrip samples 152: median 0.098 ms, p95 0.159 ms, max 0.769 ms
+  exact four serial challenge ACKs continued
+PASS network isolation from mounted volume; no unexpected frames
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=52381, mapped=2, freed frame=0x102000
+PASS 256MiB: 1453 exact supervisor leaves, 9 kernel guards, no W+X
+  live sealed GDT/TSS/IDT: exact 256 gates, sole DPL3 INT80, user CS 0x33 SS 0x2b
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0xdbade4a old RSP=0xdce1fe8 IST1 frame=0xddfefc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0xdbade9a old RSP=0xdce1fe8 IST1 frame=0xddfefc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0xdbadee7 old RSP=0xdce1fe8 IST1 frame=0xddfefc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0xdbadf40 old RSP=0xdce1fe8 IST1 frame=0xddfefc8
+    actual exception 5: vector=14 err=0x0 CR2=0xdcd2000 saved RIP=0xdbadf9a old RSP=0xdce1fe8 IST1 frame=0xddfefc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  exact 10 task roots and 40 private paging pages; 1453 supervisor leaves shared identically; each task has only 3 user leaves, 2 guard holes; exact 10 private data/stack pairs and 10 distinct immutable user code pages
+  PASS actual CPL3 I/O refusal at port 0x1ce, IOPL0; task2 display backbuffer read PF
+PASS F scheduler trace: 101 ordered dispatches, 45 preemptions (24/20 workers), 48 syscalls (45 IPC), 0 user NMI; 10 exact terminal frames and full GPRs
+PASS IPC: 45 native audit records match independent endpoint/epoch/FIFO model and actual CPL3 inputs; errors={-13: 11, -22: 5, -11: 6, -116: 2}
+  exact ep0 epoch=2 send=4 recv=2 purge=2; ep1 epoch=1 send=2 recv=2; trusted sender despite forged claim, revocation and survivor verified
+  PASS all policy rights, counters, queue heads, sequence numbers, slots, audit bytes, and three user validation receipts
+  VGA actual full scanout exact: BGRX bc94b1477e0fc8766a466c84067bb3d9e7397622424d413bf0aac399956d357d RGB 115f995e2ed3145f28fa97fdde37b5e2d0a8da600e243b329feae526eb0f5712
+  VGA actual 640x480x32, PCI 0x80001800, LFB 0x80000000, exact 300 UC/NX supervisor pages, 1 presents / 1228800 bytes
+  exact four serial challenge ACKs continued
+PASS integrated R31-J graphics + PZFS generation 7 + serial; disk byte-exact
+replay_exit=0

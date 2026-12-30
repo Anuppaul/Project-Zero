@@ -1,0 +1,9 @@
+QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)
+OVMF_CODE SHA256 624e06de18b4fa535e90db7160d00d3d07d206422b89999bf1e27d920264e4e0
+OVMF_VARS SHA256 5d2ac383371b408398accee7ec27c8c09ea5b74a0de0ceea6513388b15be5d1e
+disk SHA256 cebafd78e79ba03b17705834f6f9a573aab751cde3ad9814ca9af36cc5710dcf
+EFI SHA256 ded1401f68dbaf161e8f5fe3a33236dcef82d3ae5ffc41a6142dcee6acdc4c14
+PASS all: admission mask 0x7, receipts (1, 1, 1), every hierarchy/guard/code byte exact, W^X transitions and scrub verified, immutable allowlist, all slots RW/NX after cleanup, FS scratch/disk unchanged SHA256=74a4fcf24ce8325743c5fa05872fc6d371ec7ca90eb12022a13df1123b620212, debugger-assisted lifecycle 3.135s
+PASS mixed: admission mask 0x4, receipts (2, 3, 1), every hierarchy/guard/code byte exact, W^X transitions and scrub verified, immutable allowlist, all slots RW/NX after cleanup, FS scratch/disk unchanged SHA256=4ef502ec50844ac412115e8f7a299f8adaa9452dc7c72d26fcc9c695359eafda, debugger-assisted lifecycle 3.078s
+PASS corrupt: admission mask 0x0, receipts (3, 3, 3), all private slots remained unmapped and zero, immutable allowlist, all slots RW/NX after cleanup, FS scratch/disk unchanged SHA256=55c2a9f50d0d8952d02cb06523cbdb7c228461c508cf52ce7c9a6588d85eb04b, debugger-assisted lifecycle 2.768s
+PASS empty: admission mask 0x0, receipts (2, 2, 2), all private slots remained unmapped and zero, immutable allowlist, all slots RW/NX after cleanup, FS scratch/disk unchanged SHA256=85380b2a6b6c0ccb99c3d087687e54aa7e066f467de066d4ed3abd738a852ecd, debugger-assisted lifecycle 3.180s

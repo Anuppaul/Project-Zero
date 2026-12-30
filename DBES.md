@@ -1,5 +1,7 @@
 # Project Zero — Direct Binary Engineering System (DBES)
 
+[R31-K](research/R31-K.md) passes bounded OS-11: exact immutable PZFS application admission, separate authenticated Ring 3 execution domain, native SDK UTF-8 and numeric services, bounded PIT/syscall scheduling, fault containment and complete mapping revocation/scrub. Actual QEMU acceptance and independent CPU/VM oracles; [image and replay](os31k/) · [actual scanout](os31k/apps-screen.png).
+
 [R31-J](research/R31-J.md) passes bounded OS-10: native VGA admission and 300 UC/NX supervisor framebuffer pages, keyboard-controlled overlapping window composition, exact pinned English/Bengali SDK rendering, actual QEMU scanout and isolation. 256/384 MiB GUI, independent full-frame model, five driver profiles and prior regression verified. [Image and replay](os31j/) · [Actual screenshot](os31j/screen-initial.png). Existing Linux SDK unchanged.
 [R31-I](research/R31-I.md) adds native Ethernet records and isolated ARP/IPv4/UDP service, bounded hardware lifecycle and peer/packet validation. OS-09 passes bounded VM profile (9/12 gates). Linux SDK unchanged.
 
