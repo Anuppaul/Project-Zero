@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- [R31-G](research/R31-G.md) implements protected read-only PCI discovery, admitted native ATA PIO block read/write/flush/close, checked COM1 serial and translated PS/2 input with bounded recycled FIFO and typed mailbox. Actual VM positive, negative, repeated media and independent device/CPU/RAM evidence. [VM evidence](os31g/verification.log), bounded OS-07 acceptance.
+
 - [R31-F](research/R31-F.md) implements kernel-published endpoint rights, hardware-context-authenticated caller identity, bounded generation-checked native FIFO IPC, denial and revocation/purge. [Actual VM evidence](os31f/verification.log), bounded OS-06 acceptance.
 
 - [R31-E](research/R31-E.md) adds ten private task roots, Ring 3, complete integer contexts, hardware-timer round-robin scheduling, explicit yield/finish/unsupported syscall handling, and fault containment. [Actual VM evidence](os31e/verification.log), bounded OS-05 acceptance.

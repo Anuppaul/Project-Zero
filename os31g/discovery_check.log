@@ -1,0 +1,17 @@
+EFI SHA256 c3686c2493c6a8cb481c321b914e94c2b84a029b33f734dfdfcba94d9c2ee1a1
+--- actual legacy discovery topology ---
+  PASS independent live qtest configuration reads: all 256 BDFs and all native raw dwords exact; CF8 latch restored
+PASS PCI bus0 inventory 4/256, QMP exact BDFs/IDs/classes/regions; unique legacy secondary IDE 00:01.1 ID=70108086, command/status=02800007, class/rev=01018000, IDETIM=80008000
+PASS native discovery entry/return ABI and 4 full 256-byte PCI config snapshots unchanged; entry CF8 0x80000008; host wall 1.103 ms incl debugger transport
+PASS accepted guest continued to resident ready
+--- actual absent discovery topology ---
+  PASS independent live qtest configuration reads: all 256 BDFs and all native raw dwords exact; CF8 latch restored
+PASS PCI clean refusal -19: 5/256 exact QMP inventory, 0 compatible candidates; accepted metadata zero
+PASS native discovery entry/return ABI and 5 full 256-byte PCI config snapshots unchanged; entry CF8 0x80000008; host wall 1.684 ms incl debugger transport
+PASS absent q35 halted before ATA/console records initialized; clean PCI refusal retained
+--- actual ambiguous discovery topology ---
+  test fixture: externally enabled secondary decode on two real QEMU IDE controllers before native discovery
+  PASS independent live qtest configuration reads: all 256 BDFs and all native raw dwords exact; CF8 latch restored
+PASS PCI clean refusal -17: 7/256 exact QMP inventory, 2 compatible candidates; accepted metadata zero
+PASS native discovery entry/return ABI and 7 full 256-byte PCI config snapshots unchanged; entry CF8 0x80000008; host wall 0.925 ms incl debugger transport
+PASS ambiguous q35 halted before ATA/console records initialized; clean PCI refusal retained

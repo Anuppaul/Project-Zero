@@ -1,6 +1,6 @@
 # Project Zero research checkpoint
 
-**Current OS checkpoint — [R31-F](research/R31-F.md), OS-06 passed (6/12).** [VM image](os31f/project-zero-r31f.img.gz): two native endpoints with generation-tagged rights, authenticated caller from protected task context, bounded nonblocking IPC, denial and revocation with purge. Fixed single-CPU integer-task profile, protected policy/queue/audit memory; [OS-07 device discovery, block and console/input](os31/ARCHITECTURE.md) is next.
+**Current OS checkpoint — [R31-G](research/R31-G.md), OS-07 passed (7/12).** [VM image](os31g/project-zero-r31g.img.gz): protected PCI inventory, uniquely admitted legacy secondary ATA controller, disposable block volume with native transfer/flush/close and exact refusal witnesses, live COM1 serial and PS/2 typed record delivery. Fixed single-CPU i440FX QEMU/OVMF profile; [OS-08 transactional native filesystem](os31/ARCHITECTURE.md) is next.
 
 
 

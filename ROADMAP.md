@@ -1,6 +1,6 @@
 # Roadmap
 
-**Next OS gate — OS-07 (R31-G).** Implement device discovery, bounded native block and console/input driver lifecycle with hardware integration and refusal tests. [R31-F](research/R31-F.md) passed OS-06 in the fixed single-CPU QEMU/OVMF profile with authenticated native IPC and revocation. [Current ledger](os31/ARCHITECTURE.md) · 6/12 OS gates accepted.
+**Next OS gate — OS-08 (R31-H).** Implement persistent native filesystem records, verified transactional updates and crash recovery using the admitted block-service contract. R31-G passed bounded OS-07 device discovery, ATA PIO, COM1 and PS/2 record delivery. [Current ledger](os31/ARCHITECTURE.md) · 7/12 OS gates accepted.
 
 
 

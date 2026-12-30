@@ -1,0 +1,9 @@
+PASS native host 400 typed event commits, 256 exact audit rows/144 audit drops, one ring-full drop, 399 deliveries and repeated wrap, seven atomic corrupt-state refusals
+  synthetic native enqueue/take median 0.811 us including ctypes calls; no privileged I/O exercised
+QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)
+EFI SHA256 c3686c2493c6a8cb481c321b914e94c2b84a029b33f734dfdfcba94d9c2ee1a1
+uncompressed boot disk SHA256 936d01d451146252ef9e414986eca48ad556a77ee978dbf293c7307518563375
+PASS actual COM1 discovery/configuration, UART LSR=0x60, initial TX=55, i8042 config=0x64, keyboard ACKs=4
+PASS actual 20 raw keyboard bytes -> 11 native typed events: ordinary, Shift, E0 right Ctrl/Up, complete E1 Pause; exact records [(1, 30, 30, 1), (2, 158, 30, 2), (3, 42, 42, 1), (4, 48, 48, 1), (5, 176, 48, 2), (6, 170, 42, 2), (7, 29, 285, 5), (8, 157, 285, 6), (9, 72, 328, 5), (10, 200, 328, 6), (11, 197, 581, 9)]
+PASS actual 311 delivered typed events, exact first256 audit, 55 explicit audit overflow drops, zero ring drops, live ring drained; QMP paced 300-event phase 0.155s
+PASS five exact serial challenge ACKs after keyboard overflow; actual native RX/TX counters, last byte and zero UART errors

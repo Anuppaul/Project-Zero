@@ -1,5 +1,7 @@
 # Research profile
 
+[R31-G native device fabric](research/R31-G.md) establishes OS-07 with read-only PCI inventory, actual ATA PIO read/write/flush, separated boot and disposable data volumes, native COM1, and translated PS/2 events delivered to a reusable ring and typed mailbox. Independent raw live configurations, complete disk bytes and QMP I/O counters, actual keyboard input/overflow, absence/ambiguity and backend write-error refusal. [Evidence](os31g/verification.log) · [Native ABI](os31g/).
+
 [R31-F native trusted IPC](research/R31-F.md) establishes OS-06 with live Ring 3 send/receive, kernel-owned authority publication, authenticated caller context, bounded permission checks and revocation. Every native transaction in the accepted VM workload is reconciled against an independent CPU-trace model and exact protected RAM. [Evidence](os31f/verification.log) · [Native ABI](os31f/).
 
 [R31-E isolated task execution](research/R31-E.md) establishes OS-05 with live Ring 3 and Ring 0/RSP0/IST CPU frames, complete per-task page-table and integer-context oracles, exact CPU-trace round-robin reconstruction and task fault/refusal witnesses. [Evidence](os31e/verification.log) · [Native ABI](os31e/).

@@ -1,0 +1,38 @@
+QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)
+OVMF_CODE SHA256 624e06de18b4fa535e90db7160d00d3d07d206422b89999bf1e27d920264e4e0
+OVMF_VARS SHA256 5d2ac383371b408398accee7ec27c8c09ea5b74a0de0ceea6513388b15be5d1e
+disk SHA256 936d01d451146252ef9e414986eca48ad556a77ee978dbf293c7307518563375
+EFI SHA256 c3686c2493c6a8cb481c321b914e94c2b84a029b33f734dfdfcba94d9c2ee1a1
+-- normal --
+  independent QMP disk statistics: secondary 1024 bytes / 2 writes / 1 flush, primary zero writes
+PASS actual ATA IDENTIFY 'QEMU HARDDISK'/'QM00003', LBA28 4096 x 512, raw identify SHA256 9b5b51d978536fc4c02bea7d0f774075b91139583b03a64a3bc10a732b5385cd
+  exact native lifecycle closed; 7 reads, 2 writes, 1 flush, 8 denied without extra commands, 11 commands, 20837 status reads; exact 7 evidence sectors and all page padding
+  whole 2MiB separate data disk compared before guest exit; changed sectors [8, 9], before SHA256 8d08f9aa088ace23413d28d29ac9a8d95e93df5081f762ab7085ad66ec510dab, after SHA256 ca8bb8a3222277a6d51ea55eb79e877d549e36d73e7b51b49df5850484fe27b0
+  QMP ide0-hd0 {'rd_bytes': 321536, 'rd_operations': 29, 'wr_bytes': 0, 'wr_operations': 0, 'flush_operations': 0, 'failed_wr_operations': 0}
+  QMP ide1-hd0 {'rd_bytes': 11776, 'rd_operations': 17, 'wr_bytes': 1024, 'wr_operations': 2, 'flush_operations': 1, 'failed_wr_operations': 0}
+-- repeat --
+  independent QMP disk statistics: secondary 1024 bytes / 2 writes / 1 flush, primary zero writes
+PASS actual ATA IDENTIFY 'QEMU HARDDISK'/'QM00003', LBA28 4096 x 512, raw identify SHA256 9b5b51d978536fc4c02bea7d0f774075b91139583b03a64a3bc10a732b5385cd
+  exact native lifecycle closed; 7 reads, 2 writes, 1 flush, 8 denied without extra commands, 11 commands, 8178 status reads; exact 7 evidence sectors and all page padding
+  whole 2MiB separate data disk compared before guest exit; changed sectors [], before SHA256 ca8bb8a3222277a6d51ea55eb79e877d549e36d73e7b51b49df5850484fe27b0, after SHA256 ca8bb8a3222277a6d51ea55eb79e877d549e36d73e7b51b49df5850484fe27b0
+  QMP ide0-hd0 {'rd_bytes': 321536, 'rd_operations': 29, 'wr_bytes': 0, 'wr_operations': 0, 'flush_operations': 0, 'failed_wr_operations': 0}
+  QMP ide1-hd0 {'rd_bytes': 11776, 'rd_operations': 17, 'wr_bytes': 1024, 'wr_operations': 2, 'flush_operations': 1, 'failed_wr_operations': 0}
+-- absent --
+PASS absent secondary: PCI secondary decode was not admitted, block region entirely untouched (no ATA I/O)
+  QMP ide0-hd0 {'rd_bytes': 321536, 'rd_operations': 29, 'wr_bytes': 0, 'wr_operations': 0, 'flush_operations': 0, 'failed_wr_operations': 0}
+-- wrong_capacity --
+PASS actual wrong_capacity refusal: native FAULT status=0x50 result=-22, issued 1 commands, successful writes=0; evidence exact, no disk mutation
+  QMP ide0-hd0 {'rd_bytes': 321536, 'rd_operations': 29, 'wr_bytes': 0, 'wr_operations': 0, 'flush_operations': 0, 'failed_wr_operations': 0}
+  QMP ide1-hd0 {'rd_bytes': 8192, 'rd_operations': 10, 'wr_bytes': 0, 'wr_operations': 0, 'flush_operations': 0, 'failed_wr_operations': 0}
+-- wrong_header --
+PASS actual wrong_header refusal: native FAULT status=0x50 result=-22, issued 2 commands, successful writes=0; evidence exact, no disk mutation
+  QMP ide0-hd0 {'rd_bytes': 321536, 'rd_operations': 29, 'wr_bytes': 0, 'wr_operations': 0, 'flush_operations': 0, 'failed_wr_operations': 0}
+  QMP ide1-hd0 {'rd_bytes': 8704, 'rd_operations': 11, 'wr_bytes': 0, 'wr_operations': 0, 'flush_operations': 0, 'failed_wr_operations': 0}
+-- write_error --
+PASS actual write_error refusal: native FAULT status=0x41 result=-5, issued 7 commands, successful writes=0; evidence exact, no disk mutation
+  QMP ide0-hd0 {'rd_bytes': 321536, 'rd_operations': 29, 'wr_bytes': 0, 'wr_operations': 0, 'flush_operations': 0, 'failed_wr_operations': 0}
+  QMP ide1-hd0 {'rd_bytes': 10752, 'rd_operations': 15, 'wr_bytes': 0, 'wr_operations': 0, 'flush_operations': 0, 'failed_wr_operations': 1}
+-- unsupported --
+PASS unsupported PCI topology left all block RAM untouched
+  QMP esp {'rd_bytes': 271360, 'rd_operations': 24, 'wr_bytes': 0, 'wr_operations': 0, 'flush_operations': 6, 'failed_wr_operations': 0}
+PASS all seven separate block replays
