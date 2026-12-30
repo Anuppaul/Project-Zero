@@ -1,0 +1,22 @@
+{
+  "status": "BLOCKED",
+  "profile": "Owned external IBus, GTK3 X11, private rootful Xwayland",
+  "checks": {
+    "Xwayland": false,
+    "ibus-daemon": false,
+    "setxkbmap": true,
+    "native_editor": true,
+    "named_wayland": false,
+    "unix_socket": false,
+    "gi_ibus_gtk": false
+  },
+  "completed_steps": [],
+  "issues": [
+    "Xwayland unavailable",
+    "ibus-daemon unavailable",
+    "authorized named Wayland session unavailable",
+    "Unix stream socket creation unavailable (errno=1)",
+    "IBus and GTK3 introspection required (/usr/bin/python3)"
+  ],
+  "editor_sha256": "5ea74cd54b3512eabef82772e512b6a9ab3bef391081a3d7eb262a5818935a6d"
+}

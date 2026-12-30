@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- [R30-U native composition renderer](research/R30-U.md) adds ID 294 and a live native composition pane. The [candidate kit](r30u/) contains **175 records and 19 applications**. Independent verification matched 323,878,912 pixel bytes across 415 rendered views and 61 atomic refusal checks. Fifteen actual Xorg native presentation groups and 15 desktop regression groups passed. All 175 catalog selections and corrupted-digest refusals passed. **12/14 acceptance gates remain verified (85.7%)**. Actual XWayland and external IBus are blocked in the cloud; the upper editing surface retains Pango visual geometry. OS implementation remains deferred.
+
 - [R30-T native composition display](research/R30-T.md) adds ID 293 and the static ime-display client. The [candidate kit](r30t/) now has **174 records and 18 applications**. Native state-to-glyph projection passed 5,009 positive calls, 5,036 refusal checks and 455 end-to-end streams. All 174 catalog selections and digest refusals passed. A separate 18-check Xorg lifecycle regression passed; the actual XWayland owner runner is blocked in the cloud. **12/14 acceptance gates (85.7%)** remain verified; external desktop IME and native window integration remain open. No OS implementation has begun.
 
 - [R30-S](research/R30-S.md) adds native records 290–292, the static text-shape and text-ink applications, a [17-application kit](r30s/), historical ABI replays and a correction to the documented ID 210 return value. The two desktop gates remain open.
