@@ -1,0 +1,20 @@
+QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)
+OVMF_CODE SHA256 624e06de18b4fa535e90db7160d00d3d07d206422b89999bf1e27d920264e4e0
+OVMF_VARS SHA256 5d2ac383371b408398accee7ec27c8c09ea5b74a0de0ceea6513388b15be5d1e
+disk SHA256 50e329e67b0b3c71c65d6d087e16b7bcf2e89187ef15bce64efa16bef2de71ea
+EFI SHA256 89b971ccef816a0e55e574663c43f24b4e7cb349b0672b83bb2b0d204c098017
+  actual QEMU disk SHA256=25186827961654d3c5c7e96d36906c9eb1dbcf5a2e24ded9361152ff1bf9b6fd, writes=21, flushes=9, ATA commands=44, elapsed=2.882s
+PASS blank volume -> exact independent 2MiB generation 2/3 snapshots
+  actual QEMU disk SHA256=25186827961654d3c5c7e96d36906c9eb1dbcf5a2e24ded9361152ff1bf9b6fd, writes=0, flushes=0, ATA commands=14, elapsed=2.713s
+PASS cold reboot: no writes/flush, disk byte-for-byte unchanged
+  actual QEMU disk SHA256=25186827961654d3c5c7e96d36906c9eb1dbcf5a2e24ded9361152ff1bf9b6fd, writes=7, flushes=3, ATA commands=24, elapsed=2.486s
+PASS torn newest commit: older generation 2 selected, exact generation 3 restored
+  actual QEMU disk SHA256=25186827961654d3c5c7e96d36906c9eb1dbcf5a2e24ded9361152ff1bf9b6fd, writes=7, flushes=3, ATA commands=24, elapsed=2.806s
+PASS resealed semantic corruption: older generation 2 selected, exact repair
+  actual QEMU disk SHA256=4589147a5dc5a054b17f531f7980225ecf05ae5ff8181f33695fe2efb64f0662, writes=0, flushes=0, ATA commands=14, elapsed=3.152s
+PASS dirty invalid no-valid volume refused without mutation
+  actual QEMU disk SHA256=e0630b61c0531d6ba5e083dfc60834e4e42fd62a8b466e294742e0e789076873, writes=0, flushes=0, ATA commands=14, elapsed=3.268s
+PASS two dirty uncommitted bodies refused without mutation
+PASS actual native ATA pre-I/O allowlist: 11 invalid/reentry refusals, command/poll/data buffer/disk/QMP counts unchanged
+PASS 47 actual native ATA calls: arbitrary reads, all 12 write LBAs, explicit flush, dirty auto-flush/close, four post-close refusals; exact disk unchanged, QMP 12 writes/2 flushes
+PASS independent R31-H fixture/repair and actual ATA allowlist/lifecycle replay

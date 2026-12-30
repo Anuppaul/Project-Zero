@@ -1,0 +1,3 @@
+PASS native hash independent random vectors, blank format, mount both committed slots, invalid commit no I/O, abort, repeated mount refusal
+PASS native dirty-volume refusal, fallback, malformed checksummed namespace, max-gen refusal; all 12 mount read and 10 commit write/flush fault points exact under mock block transport
+Native FNV1a64 over 2560 bytes median 3357 ns (7x1000 ctypes; mock transport benchmark only)

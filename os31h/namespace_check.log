@@ -1,0 +1,3 @@
+PASS 5560 independently parsed single/multi-byte corruption cases; native validator never writes body
+PASS 12000 randomized + explicit namespace operations, exact body/output/transaction selection, all errors [-39, -28, -22, -21, -20, -17, -13, -2]; native ABI nonvolatiles verified on 18589 calls
+Host native lookup median 1713 ns (includes ctypes adapter + validation; not VM/disk latency)

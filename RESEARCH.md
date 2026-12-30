@@ -1,5 +1,7 @@
 # Research profile
 
+[R31-H native record filesystem](research/R31-H.md) establishes bounded OS-08: canonical namespace, two generation-sealed snapshots, native begin/commit/abort, three ordered ATA flushes and cold recovery. Actual QEMU process-loss at five commit phases, independent exact disk and malformed snapshot tests, plus mount-only image. [Evidence](os31h/verification.log) · [Native ABI](os31h/).
+
 [R31-G native device fabric](research/R31-G.md) establishes OS-07 with read-only PCI inventory, actual ATA PIO read/write/flush, separated boot and disposable data volumes, native COM1, and translated PS/2 events delivered to a reusable ring and typed mailbox. Independent raw live configurations, complete disk bytes and QMP I/O counters, actual keyboard input/overflow, absence/ambiguity and backend write-error refusal. [Evidence](os31g/verification.log) · [Native ABI](os31g/).
 
 [R31-F native trusted IPC](research/R31-F.md) establishes OS-06 with live Ring 3 send/receive, kernel-owned authority publication, authenticated caller context, bounded permission checks and revocation. Every native transaction in the accepted VM workload is reconciled against an independent CPU-trace model and exact protected RAM. [Evidence](os31f/verification.log) · [Native ABI](os31f/).

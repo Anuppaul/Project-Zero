@@ -1,6 +1,6 @@
 # Roadmap
 
-**Next OS gate — OS-08 (R31-H).** Implement persistent native filesystem records, verified transactional updates and crash recovery using the admitted block-service contract. R31-G passed bounded OS-07 device discovery, ATA PIO, COM1 and PS/2 record delivery. [Current ledger](os31/ARCHITECTURE.md) · 7/12 OS gates accepted.
+**Next OS gate — OS-09 (R31-I).** Implement native network device discovery and networking service with isolation and error paths. R31-H passed bounded OS-08 persistent native filesystem, transactional storage and VM crash recovery. [Current ledger](os31/ARCHITECTURE.md) · 8/12 OS gates accepted.
 
 
 

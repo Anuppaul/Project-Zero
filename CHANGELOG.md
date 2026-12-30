@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- [R31-H](research/R31-H.md) implements PZFS canonical namespace, begin/commit/abort and two-slot recovery over admitted ATA. Actual VM crash-phase replay, independent disk bytes, malformed snapshot refusal and mount-only image. [VM evidence](os31h/verification.log), bounded OS-08 acceptance.
+
 - [R31-G](research/R31-G.md) implements protected read-only PCI discovery, admitted native ATA PIO block read/write/flush/close, checked COM1 serial and translated PS/2 input with bounded recycled FIFO and typed mailbox. Actual VM positive, negative, repeated media and independent device/CPU/RAM evidence. [VM evidence](os31g/verification.log), bounded OS-07 acceptance.
 
 - [R31-F](research/R31-F.md) implements kernel-published endpoint rights, hardware-context-authenticated caller identity, bounded generation-checked native FIFO IPC, denial and revocation/purge. [Actual VM evidence](os31f/verification.log), bounded OS-06 acceptance.

@@ -1,0 +1,42 @@
+QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)
+OVMF_CODE SHA256 624e06de18b4fa535e90db7160d00d3d07d206422b89999bf1e27d920264e4e0
+OVMF_VARS SHA256 5d2ac383371b408398accee7ec27c8c09ea5b74a0de0ceea6513388b15be5d1e
+disk SHA256 50e329e67b0b3c71c65d6d087e16b7bcf2e89187ef15bce64efa16bef2de71ea
+EFI SHA256 89b971ccef816a0e55e574663c43f24b4e7cb349b0672b83bb2b0d204c098017
+SERVICE EFI SHA256 41017b64dfb12b04e27897563b9a32783c93b73159772f21f63decef13de7006
+SERVICE raw boot disk SHA256 9b4040f6188c30b3b67af853fd8366b5ef12654fc02c1771f7797d47ebf44510
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=53131, mapped=2, freed frame=0x102000
+PASS 256MiB: 435 exact supervisor leaves, 7 kernel guards, no W+X
+  live sealed GDT/TSS/IDT: exact 256 gates, sole DPL3 INT80, user CS 0x33 SS 0x2b
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0x402e11 old RSP=0x438fe8 IST1 frame=0x555fc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0x402e61 old RSP=0x438fe8 IST1 frame=0x555fc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0x402eae old RSP=0x438fe8 IST1 frame=0x555fc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0x402f07 old RSP=0x438fe8 IST1 frame=0x555fc8
+    actual exception 5: vector=14 err=0x0 CR2=0x429000 saved RIP=0x402f61 old RSP=0x438fe8 IST1 frame=0x555fc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  exact 10 task roots and 40 private paging pages; 435 supervisor leaves shared identically; each task has only 3 user leaves, 2 guard holes; exact 10 private data/stack pairs and 10 distinct immutable user code pages
+PASS F scheduler trace: 82 ordered dispatches, 22 preemptions (11/11 workers), 52 syscalls (49 IPC), 0 user NMI; 10 exact terminal frames and full GPRs
+PASS IPC: 49 native audit records match independent endpoint/epoch/FIFO model and actual CPL3 inputs; errors={-13: 11, -22: 5, -11: 10, -116: 2}
+  exact ep0 epoch=2 send=4 recv=2 purge=2; ep1 epoch=1 send=2 recv=2; trusted sender despite forged claim, revocation and survivor verified
+  PASS all policy rights, counters, queue heads, sequence numbers, slots, audit bytes, and three user validation receipts
+  PASS independent live qtest configuration reads: all 256 BDFs and all native raw dwords exact; CF8 latch restored
+PASS PCI bus0 inventory 4/256, QMP exact BDFs/IDs/classes/regions; unique legacy secondary IDE 00:01.1 ID=70108086, command/status=02800007, class/rev=01018000, IDETIM=80008000
+PASS service mount-only 256MiB: gen 1, 1 entries, full volume exact; QMP write bytes/ops/flush/fail (3584, 7, 3, 0); FCTL/ACTIVE/WORK/SCAN/REQ supervisor RW/NX, boot 2496.9 ms, actual UART ACK 0.459 ms
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=85899, mapped=2, freed frame=0x102000
+PASS 384MiB: 435 exact supervisor leaves, 7 kernel guards, no W+X
+  live sealed GDT/TSS/IDT: exact 256 gates, sole DPL3 INT80, user CS 0x33 SS 0x2b
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0x402e11 old RSP=0x438fe8 IST1 frame=0x555fc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0x402e61 old RSP=0x438fe8 IST1 frame=0x555fc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0x402eae old RSP=0x438fe8 IST1 frame=0x555fc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0x402f07 old RSP=0x438fe8 IST1 frame=0x555fc8
+    actual exception 5: vector=14 err=0x0 CR2=0x429000 saved RIP=0x402f61 old RSP=0x438fe8 IST1 frame=0x555fc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  exact 10 task roots and 40 private paging pages; 435 supervisor leaves shared identically; each task has only 3 user leaves, 2 guard holes; exact 10 private data/stack pairs and 10 distinct immutable user code pages
+PASS F scheduler trace: 82 ordered dispatches, 21 preemptions (10/11 workers), 53 syscalls (50 IPC), 0 user NMI; 10 exact terminal frames and full GPRs
+PASS IPC: 50 native audit records match independent endpoint/epoch/FIFO model and actual CPL3 inputs; errors={-13: 11, -22: 5, -11: 11, -116: 2}
+  exact ep0 epoch=2 send=4 recv=2 purge=2; ep1 epoch=1 send=2 recv=2; trusted sender despite forged claim, revocation and survivor verified
+  PASS all policy rights, counters, queue heads, sequence numbers, slots, audit bytes, and three user validation receipts
+  PASS independent live qtest configuration reads: all 256 BDFs and all native raw dwords exact; CF8 latch restored
+PASS PCI bus0 inventory 4/256, QMP exact BDFs/IDs/classes/regions; unique legacy secondary IDE 00:01.1 ID=70108086, command/status=02800007, class/rev=01018000, IDETIM=80008000
+PASS service mount-only 384MiB: gen 7, 4 entries, full volume exact; QMP write bytes/ops/flush/fail (0, 0, 0, 0); FCTL/ACTIVE/WORK/SCAN/REQ supervisor RW/NX, boot 2535.1 ms, actual UART ACK 0.482 ms
+PASS service profile actual fresh format and arbitrary recovered generation; no lab namespace execution

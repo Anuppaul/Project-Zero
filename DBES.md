@@ -1,5 +1,7 @@
 # Project Zero — Direct Binary Engineering System (DBES)
 
+[R31-H](research/R31-H.md) adds PZFS v1, native canonical file/directory records and serialized transaction/recovery service on admitted ATA. OS-08 passes bounded VM profile (8/12 gates). Linux SDK unchanged.
+
 [R31-G](research/R31-G.md) adds protected PCI device records, native ATA block admission/read/write/flush/close, checked COM1 and translated PS/2 event delivery through a reusable native FIFO and mailbox. OS-07 passes the bounded QEMU/i440FX device profile (7/12 OS gates). Linux SDK unchanged.
 
 [R31-F](research/R31-F.md) adds native resource authority, authenticated task identity, generation-bound IPC handles, FIFO delivery, enforced rights and administrative revocation. OS-06 passes the bounded QEMU/OVMF profile (6/12 OS gates). Linux SDK unchanged.

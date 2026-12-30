@@ -1,6 +1,6 @@
 # Project Zero research checkpoint
 
-**Current OS checkpoint — [R31-G](research/R31-G.md), OS-07 passed (7/12).** [VM image](os31g/project-zero-r31g.img.gz): protected PCI inventory, uniquely admitted legacy secondary ATA controller, disposable block volume with native transfer/flush/close and exact refusal witnesses, live COM1 serial and PS/2 typed record delivery. Fixed single-CPU i440FX QEMU/OVMF profile; [OS-08 transactional native filesystem](os31/ARCHITECTURE.md) is next.
+**Current OS checkpoint — [R31-H](research/R31-H.md), OS-08 passed (8/12).** [Lab image](os31h/project-zero-r31h.img.gz) and [mount-only image](os31h/project-zero-r31h-service.img.gz): native PZFS file/directory records, transactional commits and verified VM crash recovery. Fixed single-CPU i440FX/OVMF profile. [OS-09 native networking](os31/ARCHITECTURE.md) is next.
 
 
 

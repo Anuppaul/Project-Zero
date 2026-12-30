@@ -1,0 +1,53 @@
+QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)
+OVMF_CODE SHA256 624e06de18b4fa535e90db7160d00d3d07d206422b89999bf1e27d920264e4e0
+OVMF_VARS SHA256 5d2ac383371b408398accee7ec27c8c09ea5b74a0de0ceea6513388b15be5d1e
+disk SHA256 50e329e67b0b3c71c65d6d087e16b7bcf2e89187ef15bce64efa16bef2de71ea
+EFI SHA256 89b971ccef816a0e55e574663c43f24b4e7cb349b0672b83bb2b0d204c098017
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=53131, mapped=2, freed frame=0x102000
+PASS 256MiB: 435 exact supervisor leaves, 7 kernel guards, no W+X
+  live sealed GDT/TSS/IDT: exact 256 gates, sole DPL3 INT80, user CS 0x33 SS 0x2b
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0x402e11 old RSP=0x438fe8 IST1 frame=0x555fc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0x402e61 old RSP=0x438fe8 IST1 frame=0x555fc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0x402eae old RSP=0x438fe8 IST1 frame=0x555fc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0x402f07 old RSP=0x438fe8 IST1 frame=0x555fc8
+    actual exception 5: vector=14 err=0x0 CR2=0x429000 saved RIP=0x402f61 old RSP=0x438fe8 IST1 frame=0x555fc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  exact 10 task roots and 40 private paging pages; 435 supervisor leaves shared identically; each task has only 3 user leaves, 2 guard holes; exact 10 private data/stack pairs and 10 distinct immutable user code pages
+PASS F scheduler trace: 86 ordered dispatches, 23 preemptions (10/13 workers), 55 syscalls (52 IPC), 0 user NMI; 10 exact terminal frames and full GPRs
+PASS IPC: 52 native audit records match independent endpoint/epoch/FIFO model and actual CPL3 inputs; errors={-13: 11, -22: 5, -11: 13, -116: 2}
+  exact ep0 epoch=2 send=4 recv=2 purge=2; ep1 epoch=1 send=2 recv=2; trusted sender despite forged claim, revocation and survivor verified
+  PASS all policy rights, counters, queue heads, sequence numbers, slots, audit bytes, and three user validation receipts
+  PASS independent live qtest configuration reads: all 256 BDFs and all native raw dwords exact; CF8 latch restored
+PASS PCI bus0 inventory 4/256, QMP exact BDFs/IDs/classes/regions; unique legacy secondary IDE 00:01.1 ID=70108086, command/status=02800007, class/rev=01018000, IDETIM=80008000
+PASS integration 256MiB: 77 native API receipts, gen3, exact 2MiB disk, QMP write bytes/ops/flush/fails=(10752, 21, 9, 0), boot 2890.44 ms, continued UART ACK 3.982 ms
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=85899, mapped=2, freed frame=0x102000
+PASS 384MiB: 435 exact supervisor leaves, 7 kernel guards, no W+X
+  live sealed GDT/TSS/IDT: exact 256 gates, sole DPL3 INT80, user CS 0x33 SS 0x2b
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0x402e11 old RSP=0x438fe8 IST1 frame=0x555fc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0x402e61 old RSP=0x438fe8 IST1 frame=0x555fc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0x402eae old RSP=0x438fe8 IST1 frame=0x555fc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0x402f07 old RSP=0x438fe8 IST1 frame=0x555fc8
+    actual exception 5: vector=14 err=0x0 CR2=0x429000 saved RIP=0x402f61 old RSP=0x438fe8 IST1 frame=0x555fc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  exact 10 task roots and 40 private paging pages; 435 supervisor leaves shared identically; each task has only 3 user leaves, 2 guard holes; exact 10 private data/stack pairs and 10 distinct immutable user code pages
+PASS F scheduler trace: 84 ordered dispatches, 23 preemptions (11/12 workers), 53 syscalls (50 IPC), 0 user NMI; 10 exact terminal frames and full GPRs
+PASS IPC: 50 native audit records match independent endpoint/epoch/FIFO model and actual CPL3 inputs; errors={-13: 11, -22: 5, -11: 11, -116: 2}
+  exact ep0 epoch=2 send=4 recv=2 purge=2; ep1 epoch=1 send=2 recv=2; trusted sender despite forged claim, revocation and survivor verified
+  PASS all policy rights, counters, queue heads, sequence numbers, slots, audit bytes, and three user validation receipts
+  PASS independent live qtest configuration reads: all 256 BDFs and all native raw dwords exact; CF8 latch restored
+PASS PCI bus0 inventory 4/256, QMP exact BDFs/IDs/classes/regions; unique legacy secondary IDE 00:01.1 ID=70108086, command/status=02800007, class/rev=01018000, IDETIM=80008000
+PASS integration 384MiB: 24 native API receipts, gen3, exact 2MiB disk, QMP write bytes/ops/flush/fails=(0, 0, 0, 0), boot 3282.97 ms, continued UART ACK 10.025 ms
+PASS native format + gen2 commit, SIGKILL after final flush; SHA256 948e8fdf9aac2460d466f9e229531b41c0f2f0e932aea4b3ee458a747e9a2c77
+PASS SIGKILL fs_tx_invalidated: writes=1, flushes=1, recovered gen=2, masks=(2, 1), kill/reboot/check 3202.2 ms, SHA256=bb527e138ab0e6c997910bfb08ae4fd5a6351330028df6d201cf5f5e616e6dda
+PASS SIGKILL fs_tx_body_first: writes=2, flushes=1, recovered gen=2, masks=(2, 1), kill/reboot/check 2749.2 ms, SHA256=d3d58be452ceada7b2c44c205038b6e539999bdbc0a945236ab2f9aa99cf7930
+PASS SIGKILL fs_tx_body_flushed: writes=6, flushes=2, recovered gen=2, masks=(2, 1), kill/reboot/check 2821.5 ms, SHA256=1a22ae18bcc3bed477f18294657b8761589f933ebbcd5639a98886c75eda0a85
+PASS SIGKILL fs_tx_commit_written: writes=7, flushes=2, recovered gen=3, masks=(3, 0), kill/reboot/check 2630.6 ms, SHA256=25186827961654d3c5c7e96d36906c9eb1dbcf5a2e24ded9361152ff1bf9b6fd
+PASS SIGKILL fs_tx_committed: writes=7, flushes=3, recovered gen=3, masks=(3, 0), kill/reboot/check 3189.5 ms, SHA256=25186827961654d3c5c7e96d36906c9eb1dbcf5a2e24ded9361152ff1bf9b6fd
+PASS resealed malformed snapshot rejected, prior recovered: reserved_header
+PASS resealed malformed snapshot rejected, prior recovered: bad_parent
+PASS resealed malformed snapshot rejected, prior recovered: duplicate
+PASS resealed malformed snapshot rejected, prior recovered: padding
+PASS resealed malformed snapshot rejected, prior recovered: count
+PASS fail-closed no automatic reformat: dirty-no-valid (2, 0, 0, 0, 1, 0, 0, 0, 0, 18446744073709551594, 0)
+PASS fail-closed no automatic reformat: both-commit-corrupt (2, 0, 0, 0, 3, 0, 0, 0, 0, 18446744073709551594, 0)
+PASS R31-H actual VM filesystem integration, crash replay and fail-closed matrix
