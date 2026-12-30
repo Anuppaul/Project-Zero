@@ -1,5 +1,7 @@
 # Project Zero — Direct Binary Engineering System (DBES)
 
+[R30-Q native English and Bengali input](research/R30-Q.md) adds catalog ID 288, a scalar-index CLI and a [GTK desktop client](r30q/preview.png). The [lab kit](r30q/) contains 169 records and 15 applications. All 13 earlier programs rebuilt byte-for-byte. The private Xorg tests passed with US English and Bangla (India) keyboard layouts. Expanded SDK acceptance remains **12/14**. XWayland and broader text interoperability remain open.
+
 [R30-L through N](research/R30-L-N.md) passed the database, worker pool and multimedia lab gates. The [integrated lab kit](r30next/) contains 168 records and 13 tested applications. Native Wayland surfaces and English/Bengali composition passed their checks. XWayland and broader text interoperability remain open.
 
 [R30-G through K](research/R30-G-K.md) passed five bounded profiles covering animation, raster effects, core utilities, private file snapshots and IPv4 client protocols. [Five native applications](r30gk/) exercise the extended SDK. The catalog reached 152 records.

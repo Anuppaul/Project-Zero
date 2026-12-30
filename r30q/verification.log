@@ -1,0 +1,98 @@
+r30next/dist/project-zero-expanded-r30n-lab-linux-x86_64.tar.gz: OK
+expanded.pzc 2867133 471e1115500bac5c47ee34be2c2c901d7f7552cd131f078519a809cf6e610358
+ime-scalar 19233 47d07c7414704a0fab041e284f0ce6ab9706295f53f3717c64e1a9199d28c9f3
+PASS 168 preserved records, legacy ime-edit, native Core and 4 invalid requests
+75 members 1543655 bytes 7b64365391f6c32f51650d918b79ec00d54198d5b10abb55962d27202d8f4cbe
+PASS pz-db 3795 bytes sha256=0ab89e3ac53876fbacf41e56ec1be782d1385e4482eb72d23b235820e9573873
+PASS square-pool 2010 bytes sha256=a4cb170c88ec93b4c95430f9036ef5db5b54d7495eadeef26d20d776595caaec
+PASS media-io 2920 bytes sha256=7f37927cec18601630cfecef2574de1adb3ecb76ed2b33207b30d74c31348a80
+PASS wayland-surface 3827 bytes sha256=0df4ae745d430e5197b8f2dab4ccb6bdd006cd5a1910267145ca66ce1f5d7369
+PASS ime-edit 19133 bytes sha256=26ec0c40c4501110441c011b853db90ae353a5ea30004df1a79a733cf4d8ed5b
+PASS ime-card 858828 bytes sha256=b6ca638c36b7f2386118a4f55ae7b1da15308309024fcc980a60a54f177d6aa3
+PASS motion-window 846540 bytes sha256=cba725ce7a83b369eff65586063d239b5de4606b396f09bdeafcd9243be6abd7
+PASS paint 4352 bytes sha256=c509a9d70780c7c8c3215207454e7778f60fde5e3b17260f1ecc9b87e17ee99d
+PASS text-index 1740 bytes sha256=3d30fb48bb01b0916b12b1c6bf3be3d165f58f69e2c51152eb1033f1a867ad95
+PASS snapshot 1749 bytes sha256=6803c5702f74891edde3c74744d3b8f255ca21dedc8000c8b44228bf74f7b01e
+PASS net-query 1311 bytes sha256=615b88f8d9603284552ec5d48c1e0a56e548448f73a0e4d9a5f0e5d9ce88f27d
+PASS navigation-window 867020 bytes sha256=9c7b575a985b2def656fb62b146989910394cf71536882416109228e489bd31f
+PASS preferences-window 862924 bytes sha256=dda8687e53e5bfb7c731fa10ab481fcffda927fad6c1bdd694785c6c2c6092d5
+PASS 13 baseline and 13 additive native links and inspections; all 13 ELFs byte-identical
+PASS host ELF layout, 6 explicit library imports, 54 relocations, no-display refusal
+hand/limits: 107 exact valid stream pairs, 169 refusal streams
+random: 10000 ICU/Python model transitions, 480 exact native stream pairs including prefixes
+rendering: 5 byte-identical baseline/new BMPs; mixed English/Bengali visible state and cancellation
+timing mixed-stage-accept/old-byte: median=0.236ms p95=0.438ms n=30
+timing mixed-stage-accept/new-scalar: median=0.227ms p95=0.540ms n=30
+timing scalar-max-1024/old-byte: median=0.339ms p95=0.576ms n=30
+timing scalar-max-1024/new-scalar: median=0.331ms p95=0.532ms n=30
+timing repeated-preedit-1000/old-byte: median=1.024ms p95=2.920ms n=30
+timing repeated-preedit-1000/new-scalar: median=1.043ms p95=1.647ms n=30
+PASS consumer semantic/render replay and paired wall benchmark; ICU 76 counts ((107, 169), (10000, 480), 5, 180)
+PASS 7728 surrounding checks, including 96 GTK signal calls, 7 accepted, 5 corrupt states and null refused
+GTK scalar adapter: 8 IMContextSimple scenario groups, 94 actual signals; 4 synthetic explicit-preedit source groups, 48 actual GTK signals; 144 byte-exact candidate/reference stream comparisons, 20 preedit scalar/byte position differences; 10 actual GTK signal interior-cluster refusal pairs; ICU 76.
+Scalar position refusals: 4 interior cluster reference/candidate pairs, 4 out-of-range candidates.
+PASS private Xorg window mapped and focused
+PASS visible hexadecimal preedit and Escape preserve committed text
+PASS real XTEST English and Bengali commits via GTK simple context
+PASS forward and reverse selection of a whole Bengali cluster, copy and cut
+PASS cross-client paste and whole-cluster Backspace and Delete
+PASS forward and reverse mixed-script selection and replacement
+PASS 1,026-byte paste refused, previous committed content preserved
+PASS markup characters preserved as clipboard text
+PASS obsolete clipboard response discarded after caret movement
+PASS mixed English and Bengali round-trip
+PASS English combining cluster selection and replacement
+PASS full-capacity viewport remains on screen and responds to Home and End
+PASS 1,024-byte text accepted and 1,025-byte replacement refused
+PASS US and India Bangla XKB groups, native Bengali typing and clipboard shortcuts
+PASS Ctrl+Q closed cleanly
+Desktop integration passed 15 groups
+Desktop capture identical to reference
+L: 320 single-bit corruptions refused, 1538 indexed lookups passed
+L: 800 model-based transactions and stale, duplicate, overflow, alias and capacity refusals passed
+L: native restarts, abort, lock contention, real SIGXFSZ, fallback, corruption refusal and full 1024-record database passed
+M: 20000 FIFO transitions, 8192 contended jobs, lifecycle and futex handoff, 64 two-worker runs, 7 invalid streams passed
+N: RGB and BMP, 8 PCM WAV profiles, 25-frame AVI, 422 header mutations, 100 chunk mutations, four maximum-size round trips and FFmpeg pixel/sample agreement passed
+B: real Wayland server, SCM_RIGHTS, 54 registry announcements, 1024 batches, 22272 pixels, resize, redraw, teardown and six disconnect/protocol refusals passed
+C: ICU 76 agreed on 4,000 composition transitions and 40 stream replays. Bengali cluster boundaries, cursor snapping, capacity, aliasing and invalid input checks passed.
+C: GTK 3 IMContextSimple preedit, English and Bengali commits, Escape, whole-cluster delete passed 17 signals
+C-live: 8 real GTK IMContextSimple scenario groups; 94 signals {'commit': 19, 'preedit-changed': 75}; 101 synchronous native transitions; 2 byte-exact CLI replays; ICU 76.
+Native callable invocation elapsed ns, including Python ctypes/timer overhead: median=1743, p95=2654, max=8623; noncomparative sample.
+Integration: IME state, shaping, raster and BMP consumer passed
+G: 2000 timeline traces, all 65537 interpolation phases and refusals passed
+H: 49152 native pixels, 2048 masks and blur kernels, 512 transformed samples and refusals passed
+I: 1112064 scalars, 5006 varints, 1500 moves and searches, sorted set and 12 application cases passed
+J: directory traversal, symlink refusals, snapshots, real SIGXFSZ interruption, recovery, max payload and listing passed
+K: UDP/DNS query, verified answer and eight malformed cases passed
+K: TCP/HTTP, exact response and framing refusals passed
+K: HTTPS trusted local CA, hostname and trust failures, truncation and bad framing passed
+K: WebSocket upgrade, masked binary frames, close and challenge/frame refusals passed
+PASS actual private Xorg authenticated display
+PASS three invalid cookie lengths refused
+PASS wrong cookie refused
+PASS native window mapped
+PASS live paced frames 54, 0.903 seconds
+PASS mid-flight keyboard cancellation, expose, pointer retarget and reverse
+PASS actual private Xorg authenticated display
+PASS three invalid cookie lengths refused
+PASS wrong cookie refused
+PASS native window mapped
+PASS table cell selection and keyboard paging
+PASS wheel and pointer scroll track in both directions
+PASS tabs, one-column list and keyboard
+PASS dropdown pointer, keyboard commit, Escape and outside dismissal
+PASS menu actions and modal background isolation
+PASS keyboard modal reset, focus restoration and reverse traversal
+PASS pointer modal cancel and reset, scaled click, redraw
+PASS WM close
+PASS server disconnect bounded exit
+SpiRegistry daemon is running with well-known name - org.a11y.atspi.Registry
+PASS actual private Xorg authenticated display
+PASS three invalid cookie lengths refused
+PASS wrong cookie refused
+PASS native window mapped
+PASS libatspi tree, names, roles, flags, toggle and notifications [b'object:state-changed:focused', b'object:state-changed:focused', b'object:state-changed:checked']
+PASS native keyboard and assistive state agree
+PASS seven live reflows, pointer targeting, keyboard wrap and focus retention
+PASS out-of-range restore and invalid action refusal
+PASS R30-Q integrated kit, 169 records and 15 consumers. No XWayland promotion.
