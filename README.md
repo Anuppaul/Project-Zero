@@ -209,6 +209,8 @@ Two calculators, a three-tab editor and a task board run on Linux x86-64. The ap
   <img src="brand/development-progress.svg" width="760" alt="Core and SDK 1.1 each passed seven bounded lab gates. Expanded SDK passed 12 of 14 bounded gates (85.7%). Candidate catalog contains 168 records. Other percentages are historical estimates." />
 </p>
 
+[R30-P native preedit cursor adapter](r30p/) converts GTK character positions to validated UTF-8 byte offsets. The standalone callable passed 8,326 differential comparisons and 94 live GTK signals. Expanded SDK remains at 12/14 bounded gates.
+
 [R30-O independent acceptance replay](research/R30-O.md): all 168 catalog payloads individually selected and natively inspected, 168 corrupt selection digests refused, all 13 packaged native applications exercised across 12 fresh suites, six exact PNGs and live GTK-to-native composition regression. **Expanded SDK remains 12/14 (85.7%); XWayland and broader English/Bengali desktop interoperability remain open.** No new runtime or production/OS promotion.
 
 [R30-L through N](research/R30-L-N.md) passed the database, worker pool and multimedia lab gates. The [integrated lab kit](r30next/) contains 168 records and 13 tested applications. Native Wayland surfaces and English/Bengali composition passed their checks. XWayland and broader text interoperability remain open.
