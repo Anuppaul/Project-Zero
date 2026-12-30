@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- [R30-T native composition display](research/R30-T.md) adds ID 293 and the static ime-display client. The [candidate kit](r30t/) now has **174 records and 18 applications**. Native state-to-glyph projection passed 5,009 positive calls, 5,036 refusal checks and 455 end-to-end streams. All 174 catalog selections and digest refusals passed. A separate 18-check Xorg lifecycle regression passed; the actual XWayland owner runner is blocked in the cloud. **12/14 acceptance gates (85.7%)** remain verified; external desktop IME and native window integration remain open. No OS implementation has begun.
+
 - [R30-S](research/R30-S.md) adds native records 290–292, the static text-shape and text-ink applications, a [17-application kit](r30s/), historical ABI replays and a correction to the documented ID 210 return value. The two desktop gates remain open.
 
 - [R30-R](research/R30-R.md) upgrades `examples/ime-window` in place. Added visual arrows, pointer selection, multiline hit testing and record 289. Fixed XIM shutdown and removed the caret character from shaped text. [The audit](r30r/audit/AUDIT.md) covers all 170 records and the kit retains 15 applications.

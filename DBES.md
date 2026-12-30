@@ -1,5 +1,7 @@
 # Project Zero — Direct Binary Engineering System (DBES)
 
+[R30-T native composition display](research/R30-T.md) adds ID 293 and the static ime-display client. The [candidate kit](r30t/) now has **174 records and 18 applications**. Native state-to-glyph projection passed 5,009 positive calls, 5,036 refusal checks and 455 end-to-end streams. All 174 catalog selections and digest refusals passed. A separate 18-check Xorg lifecycle regression passed; the actual XWayland owner runner is blocked in the cloud. **12/14 acceptance gates (85.7%)** remain verified; external desktop IME and native window integration remain open. No OS implementation has begun.
+
 [R30-S](research/R30-S.md) adds a native English and Bengali document shaper, an extended glyph atlas and a compatible rasterizer. The [three new ABI records](r30s/text.md) preserve the preceding 170 records. Two standalone ELF programs use the new path. The GTK editor continues to use Pango. See the [173-record audit](r30s/audit/AUDIT.md) and [acceptance ledger](research/SDK-EXPANSION.md).
 
 [R30-R](research/R30-R.md) adds [ID 289](r30r/input.md), a 465-byte visual caret transaction. The GTK client supplies a layout callback and ID 288 validates grapheme boundaries. [The catalog](r30r/audit/components.tsv) contains 156 RX and 14 read-only records. The 14 static applications relinked byte-for-byte. Desktop shaping remains host-provided.

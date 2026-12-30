@@ -1,0 +1,23 @@
+{
+  "status": "BLOCKED",
+  "profile": "private rootful Xwayland on named Wayland compositor",
+  "checks": {
+    "xwayland_executable": false,
+    "linux_x86_64": true,
+    "native_artifacts": true,
+    "external_xlib_xtst": true,
+    "named_wayland_display": false,
+    "inherited_wayland_socket": false,
+    "unix_socket_creation": "errno=1"
+  },
+  "completed_steps": [],
+  "issues": [
+    "Xwayland executable unavailable",
+    "No authorized named WAYLAND_DISPLAY",
+    "Ordinary Unix socket creation unavailable"
+  ],
+  "artifact_sha256": {
+    "r30b/fixtures/surface-demo": "26c9ba3e1a8a31bd6d67ff26a699ea0e5d625e670e9887b9440daf8c9d49df95",
+    "r30a/fixtures/graphics-demo": "be26beaa77ed67909720af60135e079a54f85c0fd6ab50fc747506fa2ac68793"
+  }
+}

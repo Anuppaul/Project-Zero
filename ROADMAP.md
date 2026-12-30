@@ -1,5 +1,7 @@
 # Roadmap
 
+[R30-T native composition display](research/R30-T.md) adds ID 293 and the static ime-display client. The [candidate kit](r30t/) now has **174 records and 18 applications**. Native state-to-glyph projection passed 5,009 positive calls, 5,036 refusal checks and 455 end-to-end streams. All 174 catalog selections and digest refusals passed. A separate 18-check Xorg lifecycle regression passed; the actual XWayland owner runner is blocked in the cloud. **12/14 acceptance gates (85.7%)** remain verified; external desktop IME and native window integration remain open. No OS implementation has begun.
+
 [R30-S](research/R30-S.md) verified a wider native English and Bengali font profile and replayed the [173-record candidate](r30s/audit/AUDIT.md). The open R30-B task needs the native surface on real XWayland under an authorized compositor, including resize, redraw, disconnect and cleanup. R30-C still needs broader native shaping and editing, desktop IME services and cross-compositor evidence. Keep the OS deferred until the SDK passes its acceptance gates.
 
 [R30-R](research/R30-R.md) verified visual keyboard and pointer editing, GTK/Tk clipboard exchange and Xlib local XIM. Next, run the native surface lifecycle on actual XWayland and qualify independent native shaping and desktop IME service integration for English and Bengali. The [170-component audit](r30r/audit/AUDIT.md) records the remaining coverage gaps. SDK acceptance stays at 12/14. OS work remains deferred.
