@@ -12,7 +12,7 @@ DATA=0x14a000
 GUARDS=(0x135000,0x13a000,0x13f000,0x144000,0x149000)
 READY=b'Project Zero R31-D | resident ready | COM1 115200 8N1\r\n'
 
-def init(a):
+def init(a,post_hook=None):
     h,L,j=a.h,a.l,a.r
     def d(x):return struct.pack('<I',x).hex()
     def call(x):j('e8',x)
@@ -26,6 +26,8 @@ def init(a):
     call('exception_probe');check()
     call('timer_init');check()
     call('timer_probe');check()
+    if post_hook:
+        call(post_hook);check()
     h('31c0 4883c408 c3')
     # Resolve identity page via private PD pool; confirm supervisor RW/NX,
     # ignoring accessed/dirty bits. Clear writable and flush leaf.

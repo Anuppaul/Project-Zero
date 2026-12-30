@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- [R31-E](research/R31-E.md) adds ten private task roots, Ring 3, complete integer contexts, hardware-timer round-robin scheduling, explicit yield/finish/unsupported syscall handling, and fault containment. [Actual VM evidence](os31e/verification.log), bounded OS-05 acceptance.
+
 - [R31-D](research/R31-D.md) implements native GDT, TSS, 256 IDT gates, guarded IST stacks, controlled exception recovery, fail-stop fault handling, legacy PIC/PIT and monotonic tick clock. [Actual VM evidence](os31d/verification.log), bounded OS-04 acceptance.
 
 - [R31-C](research/R31-C.md) adds direct x86-64 frame allocation, map/protect/unmap, targeted TLB invalidation, two nonpresent stack guards and private paging with NX/W^X. [Actual VM evidence](os31c/verification.log) covers full arena occupancy, permissions, content, fault recovery and safe terminal refusal.

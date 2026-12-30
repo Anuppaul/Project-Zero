@@ -28,7 +28,7 @@ PROBE_START=0x70
 PROBE_FINAL=0x78
 UNEXPECTED_MASK=0x80
 
-def emit(a):
+def emit(a,irq0_hook=None):
     h,L,j=a.h,a.l,a.r
     def d(x):return struct.pack('<I',x).hex()
     def bad(label='timer_init_bad',cc='85'):j('0f'+cc,label)
@@ -174,10 +174,13 @@ def emit(a):
     add_checked(NANOSECONDS,NS_QUOTIENT)
     add_checked(REMAINDER,NS_REMAINDER)
     h('4881bf'+d(REMAINDER)+d(PIT_HZ))
-    j('0f82','irq_master_eoi')
+    j('0f82','irq_timer_eoi' if irq0_hook else 'irq_master_eoi')
     h('4881af'+d(REMAINDER)+d(PIT_HZ))
     inc_checked(NANOSECONDS)
-    j('e9','irq_master_eoi')
+    j('e9','irq_timer_eoi' if irq0_hook else 'irq_master_eoi')
+    if irq0_hook:
+        L('irq_timer_eoi');h('b020 e620');inc_checked(MASTER_EOI)
+        h('5f 5a 59 58');j('e9',irq0_hook)
 
     # Spurious IRQ7: absent ISR bit 7 => no EOI. Spurious IRQ15:
     # absent slave ISR bit 7 => EOI master only for cascade.

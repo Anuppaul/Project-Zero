@@ -1,6 +1,7 @@
 # Project Zero research checkpoint
 
-**Current OS checkpoint — [R31-D](research/R31-D.md), OS-04 passed (4/12).** [VM image](os31d/project-zero-r31d.img.gz): private protected paging, GDT/IDT/TSS/IST, controlled exception recovery and legacy PIC/PIT hardware timer. Single-core supervisor execution only; [OS-05 task contexts and isolation](os31/ARCHITECTURE.md) is next.
+**Current OS checkpoint — [R31-E](research/R31-E.md), OS-05 passed (5/12).** [VM image](os31e/project-zero-r31e.img.gz): ten fixed isolated tasks with separate CR3, protected memory, guarded stacks, Ring 3, PIT scheduling, private integer contexts, syscall gate and per-task faults. Single CPU, fixed integer-only task cohort; [OS-06 trusted authority and IPC](os31/ARCHITECTURE.md) is next.
+
 
 
 [R31-B](research/R31-B.md) verified UEFI exit, private-stack resident entry and the serial event loop in QEMU/OVMF (OS-02).

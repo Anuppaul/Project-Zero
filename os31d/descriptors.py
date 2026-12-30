@@ -19,7 +19,7 @@ GDT_LIMIT=0x27
 IDT_LIMIT=0xfff
 TSS_LIMIT=0x67
 
-def emit(a):
+def emit(a,user=False):
     h,L,j=a.h,a.l,a.r
     def d(x):return struct.pack('<I',x).hex()
     def q(x):return struct.pack('<Q',x).hex()
@@ -59,13 +59,16 @@ def emit(a):
     h('48ba'+q(0x0000890000000067)+' 4809d0')
     h('4c89ca 81e2000000ff 48c1e220 4809d0 49894018')
     h('4c89c8 48c1e820 49894020')
+    if user:
+        h('48b8'+q(0x00cff3000000ffff)+' 49894028')
+        h('48b8'+q(0x00affb000000ffff)+' 49894030')
     # TSS RSP0/IST1/IST2/IST3. Other RSP/IST/reserved fields remain zero.
     for field,target in ((4,RSP0_TOP),(36,IST1_TOP),(44,IST2_TOP),(52,IST3_TOP)):
         h('498d87'+d(target)+' 498941'+f'{field:02x}')
     # I/O bitmap starts one byte beyond TSS descriptor limit (no I/O bitmap).
     h('6641c741666800')
     # 10-byte GDTR and IDTR pseudodescriptors.
-    h('6641c740402700 4d894042')
+    h(('6641c740403700' if user else '6641c740402700')+' 4d894042')
     h('6641c74050ff0f 4d895052')
     # Write all 256 16-byte gates. RDI is contiguous gate pointer; helper
     # receives RAX absolute RIP-relative target, EDX precise 3-bit IST index.
@@ -81,12 +84,18 @@ def emit(a):
         h('ba'+d(ist))
         j('e8','descriptor_gate')
         h('4883c710')
-    h('b9'+d(208)+' ba01000000')
+    h('b9'+d(80 if user else 208)+' ba01000000')
     L('descriptor_unexpected_loop')
     j('488d05','unexpected_vector')
     j('e8','descriptor_gate')
     h('4883c710 ffc9')
     j('0f85','descriptor_unexpected_loop')
+    if user:
+        # Only INT 0x80 admits CPL3; all other gates remain DPL0.
+        j('488d05','task_syscall');h('31d2');j('e8','descriptor_gate')
+        h('c64705ee 4883c710 b97f000000 ba01000000')
+        L('descriptor_unexpected_tail');j('488d05','unexpected_vector')
+        j('e8','descriptor_gate');h('4883c710 ffc9');j('0f85','descriptor_unexpected_tail')
     h('31c0 4883c408 c3')
 
     # Gate encoding: offset[15:0], selector 8, IST, P=1/DPL=0/type=interrupt,

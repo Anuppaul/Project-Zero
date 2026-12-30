@@ -1,6 +1,7 @@
 # Roadmap
 
-**Next OS gate — OS-05.** Implement independent task contexts, guarded stacks, privilege isolation, scheduling and fault containment. [R31-D](research/R31-D.md) passed OS-04 on a single-core legacy PIC/PIT QEMU/OVMF profile with actual exception/IRQ and NMI/DF witnesses. [Current ledger](os31/ARCHITECTURE.md) · 4/12 OS gates accepted.
+**Next OS gate — OS-06.** Implement trusted authority publication, authenticated subject identity from the current task context, revocation, IPC and compartment gates. [R31-E](research/R31-E.md) passed OS-05 on a single-core integer-task QEMU/OVMF profile with actual Ring 3 preemption and task fault containment. [Current ledger](os31/ARCHITECTURE.md) · 5/12 OS gates accepted.
+
 
 
 [R31-B](research/R31-B.md) verified UEFI exit, private-stack resident entry and the serial event loop in QEMU/OVMF (OS-02).

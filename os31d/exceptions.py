@@ -8,7 +8,7 @@ IST3_TOP = 0x149000
 ERROR_CODE = (8, 10, 11, 12, 13, 14, 17, 21, 29, 30)
 
 
-def emit(a):
+def emit(a,user=False):
     h, L, j = a.h, a.l, a.r
     def d(n): return struct.pack('<I', n).hex()
     def bad(cc='85'): j('0f'+cc,'exception_terminal')
@@ -33,6 +33,12 @@ def emit(a):
     j('e9','exception_common')
 
     L('exception_common')
+    if user:
+        # NMI/DF retain the kernel path. Other CPL3 exceptions go to task_fault.
+        h('48833c2402');j('0f84','exception_kernel')
+        h('48833c2408');j('0f84','exception_kernel')
+        h('f644241803');j('0f85','task_fault')
+        L('exception_kernel')
     # Save every GPR touched by the normal and NMI paths.
     h('50 51 52 57 4157 488d7c2428')
     # Derive R15 without relying on the interrupted code's register state.
@@ -79,6 +85,10 @@ def emit(a):
     # recovery or overwrite its last-event record. Dedicated IST3.
     h('48837f0800'); bad()
     h('498d87'+d(IST3_TOP-56)+' 4839c7'); bad()
+    if user:
+        h('48837f1833');j('0f85','exception_nmi_kernel')
+        h('48837f302b');bad();j('e9','exception_nmi_ss_ok')
+        L('exception_nmi_kernel')
     h('48837f1808'); bad()
     h('48837f3000'); j('0f84','exception_nmi_ss_ok')
     h('48837f3010'); bad()

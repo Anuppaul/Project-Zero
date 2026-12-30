@@ -1,5 +1,7 @@
 # Project Zero — Direct Binary Engineering System (DBES)
 
+[R31-E](research/R31-E.md) adds private Ring 3 task address spaces, native integer context switching, device-timer preemption, guarded stacks and independent task fault containment. OS-05 passes the bounded QEMU/OVMF profile (5/12 OS gates). Linux SDK unchanged.
+
 [R31-D](research/R31-D.md) adds native descriptor tables, guarded IST stacks, exception handlers and PIC/PIT hardware interrupts with an independently verified monotonic tick clock. OS-04 passes the bounded QEMU/OVMF profile (4/12 OS gates). Linux SDK unchanged.
 
 [R31-C](research/R31-C.md) introduces the physical frame allocator and virtual arena, with private x86-64 page tables and NX/W^X tested in QEMU/OVMF. OS-03 passes the bounded memory profile (3/12 OS gates). The Linux SDK remains unchanged.
