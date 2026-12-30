@@ -1,0 +1,16 @@
+PASS private Xorg window mapped and focused
+PASS visible hexadecimal preedit and Escape preserve committed text
+PASS real XTEST English and Bengali commits via GTK simple context
+PASS forward and reverse selection of a whole Bengali cluster, copy and cut
+PASS cross-client paste and whole-cluster Backspace and Delete
+PASS forward and reverse mixed-script selection and replacement
+PASS 1,026-byte paste refused, previous committed content preserved
+PASS markup characters preserved as clipboard text
+PASS obsolete clipboard response discarded after caret movement
+PASS mixed English and Bengali round-trip
+PASS English combining cluster selection and replacement
+PASS full-capacity viewport remains on screen and responds to Home and End
+PASS 1,024-byte text accepted and 1,025-byte replacement refused
+PASS US and India Bangla XKB groups, native Bengali typing and clipboard shortcuts
+PASS Ctrl+Q closed cleanly
+Desktop integration passed 15 groups

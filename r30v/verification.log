@@ -1,0 +1,1357 @@
+Catalog 4132860 9b65b672373b3ee3477a7eb70b4304ec5ce3a92365ea546200024eed9a6a4744
+R30-V archive 102 files 3730387 bytes c43736920b9cfc1f00572f1403b2fd558a4dfa5dea8f71d80906462ef825dfa5
+PASS deterministic archive, all prior examples and tools preserved
+PASS host ELF layout, 6 explicit library imports, 44 relocations, no-display refusal
+PASS 573 positive layouts, 1719 query/write/short-capacity checks, 851,040 exact output bytes, 3372 soft and 2628 hard line breaks; 23 narrow-view refusals
+PASS 31 malformed transactional refusals and exact guard-page / read-only input
+BENCH 9 x 1000 calls median 2521 ns/call, min 2414, max 2640, 4864 output bytes
+PASS 13,656 native geometry decisions over 195 independent shaped layouts; 25 pending/interior boundary transactional refusals
+PASS 48 malformed extent, structure, pointer and overlap refusals; exact guard/read-only spans
+BENCH 9000 calls median 8903 ns/call, min 8439 max 9832
+PASS 119 native viewport/oracle pixel groups; 0 atomic clipping refusals; 29933568 compared pixel bytes
+PASS malformed/stale layout, affinity, oversized and alias refusals remain atomic
+PASS guarded exact canvas and read-only guarded view/layout/descriptor
+Benchmark 120 calls: 45.01 us median; 58.64 us p95
+PASS FreeType (2, 13, 3) 842 direct glyph masks and bearings including zero-ink entries
+PASS all 955 original atlas entries/payload unchanged (842 original glyphs verified by FreeType); new slot955 exact Unicode-cmap Pillow coverage and bearings
+PASS 1647 mixed/pair/adjacent exact HarfBuzz cases, 507 old/new byte-identical cases, six invalid/short-capacity atomic refusals
+PASS direct raster exact pixel blends for all 89 bullet-bearing test strings
+PASS 146 projected layout/viewport cases incl both exact atlas profiles, mixed-size rejection and independent pixel oracle
+PASS actual native editor: empty caret
+PASS actual native editor: English commit
+PASS actual native editor: actual GTK preedit underline
+PASS actual native editor: actual GTK preedit cancellation
+PASS actual native editor: actual GTK Bengali commit
+PASS actual native editor: native editor after Bengali deletion
+PASS actual native editor: English pair
+PASS actual native editor: backward selection
+PASS actual native editor: Bengali replacement
+PASS actual native editor: caret at beginning
+PASS actual native editor: caret at end
+PASS actual native editor: all selected
+PASS actual native editor: English Bengali multiline
+PASS actual native editor: vertical desired column
+PASS actual native editor: second desired column
+PASS actual native editor: before pointer hit
+PASS actual native editor: pointer caret hit
+PASS actual native editor: pointer insertion
+PASS actual native editor: native pointer drag selection
+PASS actual native editor: unsupported paste preserves selection
+PASS actual native editor: automatic wrap and caret reveal
+PASS actual native editor: wheel scroll up
+PASS actual native editor: wheel scroll down
+PASS actual native editor: Home reveals beginning
+PASS actual native editor: upstream soft-wrap caret
+PASS actual native editor: downstream soft-wrap caret
+PASS actual native editor: resize reflow
+PASS actual native editor: End reveals final wrapped line
+PASS actual native editor: full capacity wrapped at beginning
+PASS actual native editor: full capacity wrapped at end
+PASS 30 actual native editor pixel/transaction groups
+PASS private Xorg window mapped and focused
+PASS visible hexadecimal preedit and Escape preserve committed text
+PASS real XTEST English and Bengali commits via GTK simple context
+PASS forward and reverse selection of a whole Bengali cluster, copy and cut
+PASS cross-client paste and whole-cluster Backspace and Delete
+PASS forward and reverse mixed-script selection and replacement
+PASS 1,026-byte paste refused, previous committed content preserved
+PASS markup characters preserved as clipboard text
+PASS obsolete clipboard response discarded after caret movement
+PASS mixed English and Bengali round-trip
+PASS English combining cluster selection and replacement
+PASS full-capacity viewport remains on screen and responds to Home and End
+PASS 1,024-byte text accepted and 1,025-byte replacement refused
+PASS US and India Bangla XKB groups, native Bengali typing and clipboard shortcuts
+PASS Ctrl+Q closed cleanly
+Desktop integration passed 15 groups
+native process maps executable im-xim.so
+exact clipboard 'aProject Zero বাংলা'
+exact clipboard 'ক্ষি'
+exact clipboard 'ক্ষি'
+exact clipboard 'x'
+exact clipboard 'বাংলা input'
+native process maps executable im-xim.so
+exact clipboard 'aEnglish সকাল'
+exact clipboard 'ক্ষি'
+exact clipboard 'ক্ষি'
+exact clipboard 'x'
+exact clipboard 'বাংলা input'
+PASS two isolated Xlib Compose tables and GTK peer clipboard
+{
+  "components": 181,
+  "wrong_digest_refusals": 181,
+  "RX": 165,
+  "R": 16,
+  "wall_seconds": 21.474,
+  "catalog_sha256": "9b65b672373b3ee3477a7eb70b4304ec5ce3a92365ea546200024eed9a6a4744",
+  "max_elf_bytes": 451249,
+  "results": [
+    {
+      "id": 1,
+      "mode": "RX",
+      "bytes": 965,
+      "elf_bytes": 1285,
+      "ms": 103.568
+    },
+    {
+      "id": 2,
+      "mode": "RX",
+      "bytes": 48,
+      "elf_bytes": 352,
+      "ms": 116.421
+    },
+    {
+      "id": 3,
+      "mode": "RX",
+      "bytes": 591,
+      "elf_bytes": 895,
+      "ms": 109.442
+    },
+    {
+      "id": 4,
+      "mode": "R",
+      "bytes": 6335,
+      "elf_bytes": 10431,
+      "ms": 119.374
+    },
+    {
+      "id": 5,
+      "mode": "R",
+      "bytes": 6335,
+      "elf_bytes": 10431,
+      "ms": 116.338
+    },
+    {
+      "id": 100,
+      "mode": "RX",
+      "bytes": 79,
+      "elf_bytes": 383,
+      "ms": 112.457
+    },
+    {
+      "id": 101,
+      "mode": "RX",
+      "bytes": 125,
+      "elf_bytes": 429,
+      "ms": 112.33
+    },
+    {
+      "id": 102,
+      "mode": "RX",
+      "bytes": 103,
+      "elf_bytes": 407,
+      "ms": 106.762
+    },
+    {
+      "id": 103,
+      "mode": "RX",
+      "bytes": 159,
+      "elf_bytes": 463,
+      "ms": 107.939
+    },
+    {
+      "id": 104,
+      "mode": "RX",
+      "bytes": 108,
+      "elf_bytes": 412,
+      "ms": 111.392
+    },
+    {
+      "id": 105,
+      "mode": "RX",
+      "bytes": 395,
+      "elf_bytes": 699,
+      "ms": 111.35
+    },
+    {
+      "id": 106,
+      "mode": "RX",
+      "bytes": 331,
+      "elf_bytes": 635,
+      "ms": 113.933
+    },
+    {
+      "id": 107,
+      "mode": "RX",
+      "bytes": 69,
+      "elf_bytes": 373,
+      "ms": 123.309
+    },
+    {
+      "id": 108,
+      "mode": "RX",
+      "bytes": 37,
+      "elf_bytes": 341,
+      "ms": 128.656
+    },
+    {
+      "id": 109,
+      "mode": "RX",
+      "bytes": 38,
+      "elf_bytes": 342,
+      "ms": 118.505
+    },
+    {
+      "id": 110,
+      "mode": "RX",
+      "bytes": 125,
+      "elf_bytes": 429,
+      "ms": 118.774
+    },
+    {
+      "id": 111,
+      "mode": "RX",
+      "bytes": 128,
+      "elf_bytes": 432,
+      "ms": 106.953
+    },
+    {
+      "id": 112,
+      "mode": "RX",
+      "bytes": 87,
+      "elf_bytes": 391,
+      "ms": 105.149
+    },
+    {
+      "id": 113,
+      "mode": "RX",
+      "bytes": 56,
+      "elf_bytes": 360,
+      "ms": 129.295
+    },
+    {
+      "id": 114,
+      "mode": "RX",
+      "bytes": 116,
+      "elf_bytes": 420,
+      "ms": 122.183
+    },
+    {
+      "id": 115,
+      "mode": "RX",
+      "bytes": 93,
+      "elf_bytes": 397,
+      "ms": 130.103
+    },
+    {
+      "id": 116,
+      "mode": "RX",
+      "bytes": 45,
+      "elf_bytes": 349,
+      "ms": 122.467
+    },
+    {
+      "id": 117,
+      "mode": "RX",
+      "bytes": 40,
+      "elf_bytes": 344,
+      "ms": 179.014
+    },
+    {
+      "id": 118,
+      "mode": "RX",
+      "bytes": 774,
+      "elf_bytes": 1078,
+      "ms": 128.426
+    },
+    {
+      "id": 119,
+      "mode": "RX",
+      "bytes": 386,
+      "elf_bytes": 690,
+      "ms": 118.198
+    },
+    {
+      "id": 120,
+      "mode": "RX",
+      "bytes": 395,
+      "elf_bytes": 699,
+      "ms": 120.982
+    },
+    {
+      "id": 121,
+      "mode": "RX",
+      "bytes": 113,
+      "elf_bytes": 417,
+      "ms": 111.91
+    },
+    {
+      "id": 122,
+      "mode": "RX",
+      "bytes": 460,
+      "elf_bytes": 764,
+      "ms": 105.338
+    },
+    {
+      "id": 123,
+      "mode": "RX",
+      "bytes": 297,
+      "elf_bytes": 601,
+      "ms": 114.384
+    },
+    {
+      "id": 124,
+      "mode": "RX",
+      "bytes": 505,
+      "elf_bytes": 809,
+      "ms": 109.324
+    },
+    {
+      "id": 125,
+      "mode": "RX",
+      "bytes": 947,
+      "elf_bytes": 1251,
+      "ms": 104.005
+    },
+    {
+      "id": 126,
+      "mode": "RX",
+      "bytes": 761,
+      "elf_bytes": 1065,
+      "ms": 107.161
+    },
+    {
+      "id": 127,
+      "mode": "RX",
+      "bytes": 578,
+      "elf_bytes": 882,
+      "ms": 110.613
+    },
+    {
+      "id": 128,
+      "mode": "RX",
+      "bytes": 152,
+      "elf_bytes": 456,
+      "ms": 127.57
+    },
+    {
+      "id": 129,
+      "mode": "RX",
+      "bytes": 443,
+      "elf_bytes": 747,
+      "ms": 109.176
+    },
+    {
+      "id": 130,
+      "mode": "R",
+      "bytes": 77128,
+      "elf_bytes": 81224,
+      "ms": 119.926
+    },
+    {
+      "id": 131,
+      "mode": "RX",
+      "bytes": 3189,
+      "elf_bytes": 3493,
+      "ms": 112.562
+    },
+    {
+      "id": 132,
+      "mode": "RX",
+      "bytes": 258,
+      "elf_bytes": 562,
+      "ms": 108.726
+    },
+    {
+      "id": 133,
+      "mode": "R",
+      "bytes": 15656,
+      "elf_bytes": 19752,
+      "ms": 102.162
+    },
+    {
+      "id": 134,
+      "mode": "RX",
+      "bytes": 224,
+      "elf_bytes": 528,
+      "ms": 355.946
+    },
+    {
+      "id": 135,
+      "mode": "RX",
+      "bytes": 1540,
+      "elf_bytes": 1844,
+      "ms": 113.271
+    },
+    {
+      "id": 136,
+      "mode": "RX",
+      "bytes": 6266,
+      "elf_bytes": 6570,
+      "ms": 157.776
+    },
+    {
+      "id": 137,
+      "mode": "R",
+      "bytes": 348008,
+      "elf_bytes": 352104,
+      "ms": 113.907
+    },
+    {
+      "id": 138,
+      "mode": "RX",
+      "bytes": 1222,
+      "elf_bytes": 1526,
+      "ms": 101.255
+    },
+    {
+      "id": 139,
+      "mode": "RX",
+      "bytes": 3650,
+      "elf_bytes": 3954,
+      "ms": 106.28
+    },
+    {
+      "id": 140,
+      "mode": "R",
+      "bytes": 292257,
+      "elf_bytes": 296353,
+      "ms": 120.014
+    },
+    {
+      "id": 141,
+      "mode": "RX",
+      "bytes": 1657,
+      "elf_bytes": 1961,
+      "ms": 104.9
+    },
+    {
+      "id": 142,
+      "mode": "RX",
+      "bytes": 543,
+      "elf_bytes": 847,
+      "ms": 113.433
+    },
+    {
+      "id": 143,
+      "mode": "RX",
+      "bytes": 267,
+      "elf_bytes": 571,
+      "ms": 128.018
+    },
+    {
+      "id": 144,
+      "mode": "RX",
+      "bytes": 318,
+      "elf_bytes": 622,
+      "ms": 108.846
+    },
+    {
+      "id": 145,
+      "mode": "RX",
+      "bytes": 11066,
+      "elf_bytes": 11370,
+      "ms": 105.68
+    },
+    {
+      "id": 146,
+      "mode": "RX",
+      "bytes": 350,
+      "elf_bytes": 654,
+      "ms": 109.818
+    },
+    {
+      "id": 147,
+      "mode": "RX",
+      "bytes": 4415,
+      "elf_bytes": 4719,
+      "ms": 135.539
+    },
+    {
+      "id": 148,
+      "mode": "RX",
+      "bytes": 915,
+      "elf_bytes": 1219,
+      "ms": 119.742
+    },
+    {
+      "id": 149,
+      "mode": "RX",
+      "bytes": 618,
+      "elf_bytes": 922,
+      "ms": 150.334
+    },
+    {
+      "id": 150,
+      "mode": "RX",
+      "bytes": 647,
+      "elf_bytes": 951,
+      "ms": 112.5
+    },
+    {
+      "id": 151,
+      "mode": "RX",
+      "bytes": 586,
+      "elf_bytes": 890,
+      "ms": 108.214
+    },
+    {
+      "id": 152,
+      "mode": "RX",
+      "bytes": 12177,
+      "elf_bytes": 12481,
+      "ms": 105.375
+    },
+    {
+      "id": 153,
+      "mode": "RX",
+      "bytes": 477,
+      "elf_bytes": 781,
+      "ms": 112.663
+    },
+    {
+      "id": 154,
+      "mode": "R",
+      "bytes": 28472,
+      "elf_bytes": 32568,
+      "ms": 134.275
+    },
+    {
+      "id": 155,
+      "mode": "RX",
+      "bytes": 224,
+      "elf_bytes": 528,
+      "ms": 125.255
+    },
+    {
+      "id": 156,
+      "mode": "RX",
+      "bytes": 1508,
+      "elf_bytes": 1812,
+      "ms": 117.623
+    },
+    {
+      "id": 157,
+      "mode": "RX",
+      "bytes": 1243,
+      "elf_bytes": 1547,
+      "ms": 112.144
+    },
+    {
+      "id": 158,
+      "mode": "RX",
+      "bytes": 14168,
+      "elf_bytes": 14472,
+      "ms": 124.666
+    },
+    {
+      "id": 159,
+      "mode": "RX",
+      "bytes": 1907,
+      "elf_bytes": 2211,
+      "ms": 104.272
+    },
+    {
+      "id": 160,
+      "mode": "RX",
+      "bytes": 14567,
+      "elf_bytes": 14871,
+      "ms": 148.616
+    },
+    {
+      "id": 161,
+      "mode": "R",
+      "bytes": 29656,
+      "elf_bytes": 33752,
+      "ms": 103.783
+    },
+    {
+      "id": 162,
+      "mode": "RX",
+      "bytes": 226,
+      "elf_bytes": 530,
+      "ms": 109.649
+    },
+    {
+      "id": 163,
+      "mode": "RX",
+      "bytes": 4056,
+      "elf_bytes": 4360,
+      "ms": 106.168
+    },
+    {
+      "id": 164,
+      "mode": "RX",
+      "bytes": 16716,
+      "elf_bytes": 17020,
+      "ms": 104.029
+    },
+    {
+      "id": 165,
+      "mode": "RX",
+      "bytes": 4366,
+      "elf_bytes": 4670,
+      "ms": 99.096
+    },
+    {
+      "id": 166,
+      "mode": "RX",
+      "bytes": 17026,
+      "elf_bytes": 17330,
+      "ms": 104.509
+    },
+    {
+      "id": 167,
+      "mode": "RX",
+      "bytes": 4296,
+      "elf_bytes": 4600,
+      "ms": 119.03
+    },
+    {
+      "id": 168,
+      "mode": "RX",
+      "bytes": 16956,
+      "elf_bytes": 17260,
+      "ms": 105.966
+    },
+    {
+      "id": 169,
+      "mode": "R",
+      "bytes": 352544,
+      "elf_bytes": 356640,
+      "ms": 124.433
+    },
+    {
+      "id": 170,
+      "mode": "R",
+      "bytes": 305689,
+      "elf_bytes": 309785,
+      "ms": 114.395
+    },
+    {
+      "id": 171,
+      "mode": "RX",
+      "bytes": 1252,
+      "elf_bytes": 1556,
+      "ms": 105.515
+    },
+    {
+      "id": 172,
+      "mode": "RX",
+      "bytes": 4003,
+      "elf_bytes": 4307,
+      "ms": 121.544
+    },
+    {
+      "id": 173,
+      "mode": "RX",
+      "bytes": 4768,
+      "elf_bytes": 5072,
+      "ms": 117.881
+    },
+    {
+      "id": 174,
+      "mode": "RX",
+      "bytes": 1657,
+      "elf_bytes": 1961,
+      "ms": 119.225
+    },
+    {
+      "id": 175,
+      "mode": "RX",
+      "bytes": 17309,
+      "elf_bytes": 17613,
+      "ms": 121.445
+    },
+    {
+      "id": 176,
+      "mode": "RX",
+      "bytes": 852,
+      "elf_bytes": 1156,
+      "ms": 103.834
+    },
+    {
+      "id": 177,
+      "mode": "R",
+      "bytes": 387272,
+      "elf_bytes": 391368,
+      "ms": 113.012
+    },
+    {
+      "id": 178,
+      "mode": "R",
+      "bytes": 427212,
+      "elf_bytes": 431308,
+      "ms": 134.318
+    },
+    {
+      "id": 179,
+      "mode": "RX",
+      "bytes": 1326,
+      "elf_bytes": 1630,
+      "ms": 116.822
+    },
+    {
+      "id": 180,
+      "mode": "RX",
+      "bytes": 4269,
+      "elf_bytes": 4573,
+      "ms": 115.82
+    },
+    {
+      "id": 181,
+      "mode": "RX",
+      "bytes": 5034,
+      "elf_bytes": 5338,
+      "ms": 141.476
+    },
+    {
+      "id": 182,
+      "mode": "RX",
+      "bytes": 1657,
+      "elf_bytes": 1961,
+      "ms": 115.062
+    },
+    {
+      "id": 183,
+      "mode": "RX",
+      "bytes": 1243,
+      "elf_bytes": 1547,
+      "ms": 117.538
+    },
+    {
+      "id": 184,
+      "mode": "RX",
+      "bytes": 17575,
+      "elf_bytes": 17879,
+      "ms": 114.918
+    },
+    {
+      "id": 185,
+      "mode": "RX",
+      "bytes": 7332,
+      "elf_bytes": 7636,
+      "ms": 106.304
+    },
+    {
+      "id": 186,
+      "mode": "R",
+      "bytes": 28384,
+      "elf_bytes": 32480,
+      "ms": 119.561
+    },
+    {
+      "id": 187,
+      "mode": "RX",
+      "bytes": 251,
+      "elf_bytes": 555,
+      "ms": 113.115
+    },
+    {
+      "id": 188,
+      "mode": "RX",
+      "bytes": 955,
+      "elf_bytes": 1259,
+      "ms": 107.934
+    },
+    {
+      "id": 189,
+      "mode": "RX",
+      "bytes": 1103,
+      "elf_bytes": 1407,
+      "ms": 109.349
+    },
+    {
+      "id": 190,
+      "mode": "RX",
+      "bytes": 2815,
+      "elf_bytes": 3119,
+      "ms": 111.997
+    },
+    {
+      "id": 191,
+      "mode": "RX",
+      "bytes": 2267,
+      "elf_bytes": 2571,
+      "ms": 103.897
+    },
+    {
+      "id": 192,
+      "mode": "RX",
+      "bytes": 6199,
+      "elf_bytes": 6503,
+      "ms": 107.901
+    },
+    {
+      "id": 193,
+      "mode": "RX",
+      "bytes": 3237,
+      "elf_bytes": 3541,
+      "ms": 102.986
+    },
+    {
+      "id": 194,
+      "mode": "RX",
+      "bytes": 7169,
+      "elf_bytes": 7473,
+      "ms": 100.781
+    },
+    {
+      "id": 195,
+      "mode": "RX",
+      "bytes": 6075,
+      "elf_bytes": 6379,
+      "ms": 107.073
+    },
+    {
+      "id": 196,
+      "mode": "RX",
+      "bytes": 7509,
+      "elf_bytes": 7813,
+      "ms": 112.246
+    },
+    {
+      "id": 197,
+      "mode": "RX",
+      "bytes": 7133,
+      "elf_bytes": 7437,
+      "ms": 106.061
+    },
+    {
+      "id": 198,
+      "mode": "RX",
+      "bytes": 8567,
+      "elf_bytes": 8871,
+      "ms": 113.738
+    },
+    {
+      "id": 199,
+      "mode": "RX",
+      "bytes": 8088,
+      "elf_bytes": 8392,
+      "ms": 109.087
+    },
+    {
+      "id": 200,
+      "mode": "RX",
+      "bytes": 9548,
+      "elf_bytes": 9852,
+      "ms": 111.04
+    },
+    {
+      "id": 201,
+      "mode": "RX",
+      "bytes": 14778,
+      "elf_bytes": 15082,
+      "ms": 102.979
+    },
+    {
+      "id": 202,
+      "mode": "RX",
+      "bytes": 23522,
+      "elf_bytes": 23826,
+      "ms": 101.826
+    },
+    {
+      "id": 203,
+      "mode": "RX",
+      "bytes": 24982,
+      "elf_bytes": 25286,
+      "ms": 113.15
+    },
+    {
+      "id": 204,
+      "mode": "RX",
+      "bytes": 7209,
+      "elf_bytes": 7513,
+      "ms": 110.45
+    },
+    {
+      "id": 205,
+      "mode": "RX",
+      "bytes": 16824,
+      "elf_bytes": 17128,
+      "ms": 102.928
+    },
+    {
+      "id": 206,
+      "mode": "RX",
+      "bytes": 24835,
+      "elf_bytes": 25139,
+      "ms": 100.193
+    },
+    {
+      "id": 207,
+      "mode": "RX",
+      "bytes": 45027,
+      "elf_bytes": 45331,
+      "ms": 139.887
+    },
+    {
+      "id": 208,
+      "mode": "RX",
+      "bytes": 25312,
+      "elf_bytes": 25616,
+      "ms": 110.505
+    },
+    {
+      "id": 209,
+      "mode": "RX",
+      "bytes": 1913,
+      "elf_bytes": 2217,
+      "ms": 112.917
+    },
+    {
+      "id": 210,
+      "mode": "RX",
+      "bytes": 3625,
+      "elf_bytes": 3929,
+      "ms": 110.966
+    },
+    {
+      "id": 211,
+      "mode": "RX",
+      "bytes": 164,
+      "elf_bytes": 468,
+      "ms": 113.548
+    },
+    {
+      "id": 212,
+      "mode": "RX",
+      "bytes": 942,
+      "elf_bytes": 1246,
+      "ms": 108.266
+    },
+    {
+      "id": 213,
+      "mode": "RX",
+      "bytes": 67,
+      "elf_bytes": 371,
+      "ms": 106.131
+    },
+    {
+      "id": 214,
+      "mode": "RX",
+      "bytes": 127,
+      "elf_bytes": 431,
+      "ms": 104.208
+    },
+    {
+      "id": 215,
+      "mode": "RX",
+      "bytes": 6882,
+      "elf_bytes": 7186,
+      "ms": 114.245
+    },
+    {
+      "id": 216,
+      "mode": "RX",
+      "bytes": 7454,
+      "elf_bytes": 7758,
+      "ms": 109.716
+    },
+    {
+      "id": 217,
+      "mode": "RX",
+      "bytes": 64,
+      "elf_bytes": 368,
+      "ms": 104.741
+    },
+    {
+      "id": 218,
+      "mode": "RX",
+      "bytes": 408,
+      "elf_bytes": 712,
+      "ms": 111.28
+    },
+    {
+      "id": 219,
+      "mode": "RX",
+      "bytes": 508,
+      "elf_bytes": 812,
+      "ms": 103.709
+    },
+    {
+      "id": 220,
+      "mode": "RX",
+      "bytes": 256,
+      "elf_bytes": 560,
+      "ms": 102.265
+    },
+    {
+      "id": 221,
+      "mode": "RX",
+      "bytes": 124,
+      "elf_bytes": 428,
+      "ms": 111.973
+    },
+    {
+      "id": 222,
+      "mode": "RX",
+      "bytes": 190,
+      "elf_bytes": 494,
+      "ms": 111.994
+    },
+    {
+      "id": 223,
+      "mode": "RX",
+      "bytes": 126,
+      "elf_bytes": 430,
+      "ms": 101.197
+    },
+    {
+      "id": 224,
+      "mode": "RX",
+      "bytes": 73,
+      "elf_bytes": 377,
+      "ms": 94.909
+    },
+    {
+      "id": 225,
+      "mode": "RX",
+      "bytes": 298,
+      "elf_bytes": 602,
+      "ms": 103.88
+    },
+    {
+      "id": 226,
+      "mode": "RX",
+      "bytes": 50,
+      "elf_bytes": 354,
+      "ms": 100.37
+    },
+    {
+      "id": 227,
+      "mode": "RX",
+      "bytes": 150,
+      "elf_bytes": 454,
+      "ms": 105.72
+    },
+    {
+      "id": 228,
+      "mode": "RX",
+      "bytes": 131,
+      "elf_bytes": 435,
+      "ms": 108.427
+    },
+    {
+      "id": 229,
+      "mode": "RX",
+      "bytes": 118,
+      "elf_bytes": 422,
+      "ms": 117.689
+    },
+    {
+      "id": 230,
+      "mode": "R",
+      "bytes": 256,
+      "elf_bytes": 4352,
+      "ms": 105.408
+    },
+    {
+      "id": 231,
+      "mode": "RX",
+      "bytes": 242,
+      "elf_bytes": 546,
+      "ms": 115.062
+    },
+    {
+      "id": 232,
+      "mode": "RX",
+      "bytes": 73,
+      "elf_bytes": 377,
+      "ms": 101.259
+    },
+    {
+      "id": 233,
+      "mode": "RX",
+      "bytes": 142,
+      "elf_bytes": 446,
+      "ms": 108.472
+    },
+    {
+      "id": 234,
+      "mode": "RX",
+      "bytes": 98,
+      "elf_bytes": 402,
+      "ms": 117.537
+    },
+    {
+      "id": 235,
+      "mode": "RX",
+      "bytes": 185,
+      "elf_bytes": 489,
+      "ms": 107.891
+    },
+    {
+      "id": 236,
+      "mode": "RX",
+      "bytes": 76,
+      "elf_bytes": 380,
+      "ms": 112.68
+    },
+    {
+      "id": 237,
+      "mode": "RX",
+      "bytes": 136,
+      "elf_bytes": 440,
+      "ms": 113.627
+    },
+    {
+      "id": 238,
+      "mode": "RX",
+      "bytes": 426,
+      "elf_bytes": 730,
+      "ms": 128.143
+    },
+    {
+      "id": 239,
+      "mode": "RX",
+      "bytes": 461,
+      "elf_bytes": 765,
+      "ms": 110.643
+    },
+    {
+      "id": 240,
+      "mode": "RX",
+      "bytes": 69,
+      "elf_bytes": 373,
+      "ms": 101.471
+    },
+    {
+      "id": 241,
+      "mode": "RX",
+      "bytes": 240,
+      "elf_bytes": 544,
+      "ms": 107.69
+    },
+    {
+      "id": 242,
+      "mode": "RX",
+      "bytes": 383,
+      "elf_bytes": 687,
+      "ms": 108.47
+    },
+    {
+      "id": 243,
+      "mode": "RX",
+      "bytes": 198,
+      "elf_bytes": 502,
+      "ms": 115.106
+    },
+    {
+      "id": 244,
+      "mode": "RX",
+      "bytes": 193,
+      "elf_bytes": 497,
+      "ms": 104.557
+    },
+    {
+      "id": 245,
+      "mode": "RX",
+      "bytes": 875,
+      "elf_bytes": 1179,
+      "ms": 114.564
+    },
+    {
+      "id": 246,
+      "mode": "RX",
+      "bytes": 1382,
+      "elf_bytes": 1686,
+      "ms": 106.227
+    },
+    {
+      "id": 247,
+      "mode": "RX",
+      "bytes": 218,
+      "elf_bytes": 522,
+      "ms": 108.637
+    },
+    {
+      "id": 248,
+      "mode": "RX",
+      "bytes": 92,
+      "elf_bytes": 396,
+      "ms": 111.013
+    },
+    {
+      "id": 249,
+      "mode": "RX",
+      "bytes": 940,
+      "elf_bytes": 1244,
+      "ms": 100.007
+    },
+    {
+      "id": 250,
+      "mode": "RX",
+      "bytes": 3139,
+      "elf_bytes": 3443,
+      "ms": 106.345
+    },
+    {
+      "id": 257,
+      "mode": "RX",
+      "bytes": 318,
+      "elf_bytes": 622,
+      "ms": 105.219
+    },
+    {
+      "id": 258,
+      "mode": "RX",
+      "bytes": 77,
+      "elf_bytes": 381,
+      "ms": 118.777
+    },
+    {
+      "id": 259,
+      "mode": "RX",
+      "bytes": 89,
+      "elf_bytes": 393,
+      "ms": 116.726
+    },
+    {
+      "id": 260,
+      "mode": "RX",
+      "bytes": 106,
+      "elf_bytes": 410,
+      "ms": 108.708
+    },
+    {
+      "id": 267,
+      "mode": "RX",
+      "bytes": 337,
+      "elf_bytes": 641,
+      "ms": 119.769
+    },
+    {
+      "id": 268,
+      "mode": "RX",
+      "bytes": 408,
+      "elf_bytes": 712,
+      "ms": 109.003
+    },
+    {
+      "id": 269,
+      "mode": "RX",
+      "bytes": 448,
+      "elf_bytes": 752,
+      "ms": 125.771
+    },
+    {
+      "id": 270,
+      "mode": "RX",
+      "bytes": 872,
+      "elf_bytes": 1176,
+      "ms": 111.956
+    },
+    {
+      "id": 277,
+      "mode": "RX",
+      "bytes": 252,
+      "elf_bytes": 556,
+      "ms": 98.528
+    },
+    {
+      "id": 278,
+      "mode": "RX",
+      "bytes": 252,
+      "elf_bytes": 556,
+      "ms": 106.79
+    },
+    {
+      "id": 279,
+      "mode": "RX",
+      "bytes": 275,
+      "elf_bytes": 579,
+      "ms": 101.756
+    },
+    {
+      "id": 287,
+      "mode": "RX",
+      "bytes": 18397,
+      "elf_bytes": 18701,
+      "ms": 103.129
+    },
+    {
+      "id": 288,
+      "mode": "RX",
+      "bytes": 18497,
+      "elf_bytes": 18801,
+      "ms": 105.817
+    },
+    {
+      "id": 289,
+      "mode": "RX",
+      "bytes": 465,
+      "elf_bytes": 769,
+      "ms": 112.253
+    },
+    {
+      "id": 290,
+      "mode": "RX",
+      "bytes": 178875,
+      "elf_bytes": 179179,
+      "ms": 120.798
+    },
+    {
+      "id": 291,
+      "mode": "R",
+      "bytes": 447073,
+      "elf_bytes": 451169,
+      "ms": 111.693
+    },
+    {
+      "id": 292,
+      "mode": "RX",
+      "bytes": 1657,
+      "elf_bytes": 1961,
+      "ms": 112.332
+    },
+    {
+      "id": 293,
+      "mode": "RX",
+      "bytes": 1065,
+      "elf_bytes": 1369,
+      "ms": 108.335
+    },
+    {
+      "id": 294,
+      "mode": "RX",
+      "bytes": 1996,
+      "elf_bytes": 2300,
+      "ms": 110.731
+    },
+    {
+      "id": 295,
+      "mode": "RX",
+      "bytes": 1918,
+      "elf_bytes": 2222,
+      "ms": 121.814
+    },
+    {
+      "id": 296,
+      "mode": "RX",
+      "bytes": 2607,
+      "elf_bytes": 2911,
+      "ms": 118.253
+    },
+    {
+      "id": 297,
+      "mode": "RX",
+      "bytes": 1639,
+      "elf_bytes": 1943,
+      "ms": 119.236
+    },
+    {
+      "id": 298,
+      "mode": "RX",
+      "bytes": 178950,
+      "elf_bytes": 179254,
+      "ms": 124.08
+    },
+    {
+      "id": 299,
+      "mode": "R",
+      "bytes": 447153,
+      "elf_bytes": 451249,
+      "ms": 194.388
+    },
+    {
+      "id": 300,
+      "mode": "RX",
+      "bytes": 1657,
+      "elf_bytes": 1961,
+      "ms": 129.809
+    }
+  ]
+}
