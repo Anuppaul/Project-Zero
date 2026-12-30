@@ -24,7 +24,7 @@ GDT=0x130000
 DIAG=0x130100
 VA=0x100000000
 
-def memory_code(a):
+def memory_code(a, data_size=DATA_SIZE, extra_guards=()):
     h,L,j=a.h,a.l,a.r
     def d(x):return struct.pack('<I',x).hex()
     def q(x):return struct.pack('<Q',x).hex()
@@ -85,13 +85,13 @@ def memory_code(a):
     h('4d89fd')
     L('data_loop')
     h('4c89e8 4c29f8')
-    for off in (0x12000,0x22000):
+    for off in (0x12000,0x22000,*extra_guards):
         h('483d'+d(off));j('0f84','data_next')
     h('4c89ef 48be0300000000000080 483d'+d(IDT));j('0f85','data_page')
     h('48ffce 48ffce')
     L('data_page');call('identity')
     L('data_next');h('4981c500100000')
-    h('498d87'+d(DATA_SIZE)+' 4939c5');j('0f82','data_loop')
+    h('498d87'+d(data_size)+' 4939c5');j('0f82','data_loop')
     # Private GDT and IDT. All vectors other than controlled #PF fail stop.
     h('498d9f'+d(GDT))
     h('48b8ffff0000009baf00 48894308 48b8ffff00000093cf00 48894310')

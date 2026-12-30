@@ -1,6 +1,7 @@
 # Project Zero research checkpoint
 
-**Current OS checkpoint — [R31-C](research/R31-C.md), OS-03 passed (3/12).** The [VM image](os31c/project-zero-r31c.img.gz) uses private CR3 and an independently verified physical allocator and protected mapping arena. Single-core polling and a limited controlled page-fault handler remain the runtime scope. [OS-04 interrupt architecture](os31/ARCHITECTURE.md) is next.
+**Current OS checkpoint — [R31-D](research/R31-D.md), OS-04 passed (4/12).** [VM image](os31d/project-zero-r31d.img.gz): private protected paging, GDT/IDT/TSS/IST, controlled exception recovery and legacy PIC/PIT hardware timer. Single-core supervisor execution only; [OS-05 task contexts and isolation](os31/ARCHITECTURE.md) is next.
+
 
 [R31-B](research/R31-B.md) verified UEFI exit, private-stack resident entry and the serial event loop in QEMU/OVMF (OS-02).
 

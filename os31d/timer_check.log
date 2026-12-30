@@ -1,0 +1,26 @@
+PASS 256MiB live PIC bases 20/28 masks FE/FF ISR clear; LAPIC disabled; PIT status=0x34 count=11528
+PASS device-driven IRQ7, real ISR; masked line and exactly one master EOI
+PASS device-driven cascaded IRQ15, real ISR; masked line, one slave and one master EOI
+PASS hardware spurious IRQ15 by withdrawn slave eligibility; master EOI only; interrupt trace confirms hardware vectors
+PASS SOFTWARE INT 27h only, absent ISR7; no EOI, all GPRs restored; true master spurious edge race not claimed
+PASS final 29 IRQ0, ns=290004374, 2 real unexpected IRQ, 1 hardware spurious15, 1 software spur7 path
+PASS 512MiB live PIC bases 20/28 masks FE/FF ISR clear; LAPIC disabled; PIT status=0x34 count=1476
+PASS device-driven IRQ7, real ISR; masked line and exactly one master EOI
+PASS device-driven cascaded IRQ15, real ISR; masked line, one slave and one master EOI
+PASS hardware spurious IRQ15 by withdrawn slave eligibility; master EOI only; interrupt trace confirms hardware vectors
+PASS SOFTWARE INT 27h only, absent ISR7; no EOI, all GPRs restored; true master spurious edge race not claimed
+PASS final 29 IRQ0, ns=290004374, 2 real unexpected IRQ, 1 hardware spurious15, 1 software spur7 path
+PASS native timer_read_ns/ticks exact and RFLAGS/GPR preservation; native terminal disable masks PIC, clears IF and stops tick delivery (100ms resumed guest); no code edits
+PASS 256MiB live PIC bases 20/28 masks FE/FF ISR clear; LAPIC disabled; PIT status=0x34 count=5516
+PASS device-driven IRQ7, real ISR; masked line and exactly one master EOI
+PASS device-driven cascaded IRQ15, real ISR; masked line, one slave and one master EOI
+PASS hardware spurious IRQ15 by withdrawn slave eligibility; master EOI only; interrupt trace confirms hardware vectors
+PASS SOFTWARE INT 27h only, absent ISR7; no EOI, all GPRs restored; true master spurious edge race not claimed
+PASS final 28 IRQ0, ns=280004223, 2 real unexpected IRQ, 1 hardware spurious15, 1 software spur7 path
+PASS 512MiB live PIC bases 20/28 masks FE/FF ISR clear; LAPIC disabled; PIT status=0x34 count=5366
+PASS device-driven IRQ7, real ISR; masked line and exactly one master EOI
+PASS device-driven cascaded IRQ15, real ISR; masked line, one slave and one master EOI
+PASS hardware spurious IRQ15 by withdrawn slave eligibility; master EOI only; interrupt trace confirms hardware vectors
+PASS SOFTWARE INT 27h only, absent ISR7; no EOI, all GPRs restored; true master spurious edge race not claimed
+PASS final 28 IRQ0, ns=280004223, 2 real unexpected IRQ, 1 hardware spurious15, 1 software spur7 path
+PASS native timer_read_ns/ticks exact and RFLAGS/GPR preservation; native terminal disable masks PIC, clears IF and stops tick delivery (100ms resumed guest); no code edits

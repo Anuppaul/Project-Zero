@@ -1,6 +1,7 @@
 # Roadmap
 
-**Next OS gate — OS-04.** Implement the complete descriptor and interrupt architecture (GDT, IDT, TSS/IST, guarded exception paths, interrupt controller and monotonic timer). [R31-C](research/R31-C.md) passed OS-03 with private CR3, low-4-GiB allocation, 512-slot virtual arena, hardware NX/W^X and fault witnesses. [Current ledger](os31/ARCHITECTURE.md) · 3/12 OS gates accepted.
+**Next OS gate — OS-05.** Implement independent task contexts, guarded stacks, privilege isolation, scheduling and fault containment. [R31-D](research/R31-D.md) passed OS-04 on a single-core legacy PIC/PIT QEMU/OVMF profile with actual exception/IRQ and NMI/DF witnesses. [Current ledger](os31/ARCHITECTURE.md) · 4/12 OS gates accepted.
+
 
 [R31-B](research/R31-B.md) verified UEFI exit, private-stack resident entry and the serial event loop in QEMU/OVMF (OS-02).
 

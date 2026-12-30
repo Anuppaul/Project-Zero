@@ -1,5 +1,7 @@
 # Research profile
 
+[R31-D native interrupts](research/R31-D.md) establishes OS-04 with live GDTR/IDTR/TR, exact descriptor and PTE oracles, actual hardware IRQ/NMI and exception traces, double-fault containment and timer arithmetic. [Evidence](os31d/verification.log) · [Native ABI](os31d/).
+
 [R31-C protected memory](research/R31-C.md) establishes OS-03 with independent state and mapping oracles, peak arena contents, actual page faults and two hardware permission controls (NXE and supervisor WP). [Complete evidence](os31c/verification.log) · [Native ABI](os31c/).
 
 [R31-B](research/R31-B.md) verified UEFI exit, private-stack resident entry and the serial event loop in QEMU/OVMF (OS-02).

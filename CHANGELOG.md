@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- [R31-D](research/R31-D.md) implements native GDT, TSS, 256 IDT gates, guarded IST stacks, controlled exception recovery, fail-stop fault handling, legacy PIC/PIT and monotonic tick clock. [Actual VM evidence](os31d/verification.log), bounded OS-04 acceptance.
+
 - [R31-C](research/R31-C.md) adds direct x86-64 frame allocation, map/protect/unmap, targeted TLB invalidation, two nonpresent stack guards and private paging with NX/W^X. [Actual VM evidence](os31c/verification.log) covers full arena occupancy, permissions, content, fault recovery and safe terminal refusal.
 
 - [R31-B](research/R31-B.md) verified UEFI exit, private-stack resident entry and the serial event loop in QEMU/OVMF (OS-02).
