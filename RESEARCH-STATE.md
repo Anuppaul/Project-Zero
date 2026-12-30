@@ -1,6 +1,8 @@
 # Project Zero research checkpoint
 
-**Current OS checkpoint — [R31-I](research/R31-I.md), OS-09 passed (9/12).** [Boot image](os31i/project-zero-r31i.img.gz): native PCI NE2000 PIO ring driver and isolated fixed-peer ARP/IPv4/UDP service, real CPU isolation and clean device failure. Fixed single-CPU i440FX/OVMF and private socketpair VM profile. [OS-10 display/window/text/input](os31/ARCHITECTURE.md) is next.
+**Current OS checkpoint — [R31-J](research/R31-J.md), OS-10 passed (10/12).** Native VGA, protected framebuffer, window records, keyboard lifecycle and exact SDK text integration. [VM image](os31j/project-zero-r31j.img.gz) · [Actual scanout](os31j/screen-initial.png) · [Independent tests](os31j/gui_check.log). Bounded VM-only, not physical hardware or general dynamic app desktop. Next OS-11.
+
+**Previous OS checkpoint — [R31-I](research/R31-I.md), OS-09 passed (9/12).** [Boot image](os31i/project-zero-r31i.img.gz): native PCI NE2000 PIO ring driver and isolated fixed-peer ARP/IPv4/UDP service, real CPU isolation and clean device failure. Fixed single-CPU i440FX/OVMF and private socketpair VM profile. OS-10 was next at that checkpoint.
 
 
 

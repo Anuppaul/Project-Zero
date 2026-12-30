@@ -1,5 +1,7 @@
 # Research profile
 
+[R31-J](research/R31-J.md) passes bounded OS-10: native VGA admission and 300 UC/NX supervisor framebuffer pages, keyboard-controlled overlapping window composition, exact pinned English/Bengali SDK rendering, actual QEMU scanout and isolation. 256/384 MiB GUI, independent full-frame model, five driver profiles and prior regression verified. [Image and replay](os31j/) · [Actual screenshot](os31j/screen-initial.png).
+
 [R31-I native isolated networking](research/R31-I.md) establishes bounded OS-09 with unique PCI Ethernet admission, actual on-card PIO ring transfers, fixed-peer ARP/IPv4/UDP and error refusal. Independent actual VM wire replay, Ring 3 memory/port faults, driver closure and device fault containment. [Evidence](os31i/network_check.log) · [Native ABI](os31i/).
 
 [R31-H native record filesystem](research/R31-H.md) establishes bounded OS-08: canonical namespace, two generation-sealed snapshots, native begin/commit/abort, three ordered ATA flushes and cold recovery. Actual QEMU process-loss at five commit phases, independent exact disk and malformed snapshot tests, plus mount-only image. [Evidence](os31h/verification.log) · [Native ABI](os31h/).

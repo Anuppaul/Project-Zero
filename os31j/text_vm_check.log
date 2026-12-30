@@ -1,0 +1,16 @@
+QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)
+OVMF_CODE SHA256 624e06de18b4fa535e90db7160d00d3d07d206422b89999bf1e27d920264e4e0
+OVMF_VARS SHA256 5d2ac383371b408398accee7ec27c8c09ea5b74a0de0ceea6513388b15be5d1e
+disk SHA256 d64673ec1dffe0e8da503a7da17c56fdce694c44d37386223e70e7cf704215ff
+EFI SHA256 354b20cc891701e7f28ba391c346aedf02fa3fc6cc197735e86bf15d65d25de6
+Firmware-observed image base 0xdbab000
+PASS five exact pinned SDK component byte spans and native RX/RO-NX mappings; CR0/CR4 SSE, 128 dedicated stack RW-NX pages and two guard pages
+Native initial GUI text count 14
+PASS initial visible English/Bengali scanout rectangle Project Zero 175f7e3218f4dc5f78697b4163a426f25c57ec3e798f993c8e29432ee2b11b13
+PASS initial visible English/Bengali scanout rectangle বাংলা c1cbfcb8302a05d950fbb5147f1ca4830f5c028898c35fb1b3bb3c748fc4200c
+PASS exact actual SDK draw Project Zero 12 glyphs ea3bec226b9c2a6aabeb1d75ca2441ee893dc02b2b57799a5d7fd32524857b7d
+PASS exact actual SDK draw বাংলা 5 glyphs 58e37ff300fc8381dd3f5853f92126783092a29c38760261cca3ba961f4f8497
+PASS actual VM 2 exact multilingual draws, 12 atomic refusals; all non-return GPRs/IF restored; text control counts exact
+External GDB invocation median ms (includes debugger; not pure rendering time): 1.5410365000000001
+  exact four serial challenge ACKs continued
+PASS continued actual resident UART; mounted disk unchanged

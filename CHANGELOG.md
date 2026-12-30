@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- [R31-J](research/R31-J.md) passes bounded OS-10: native VGA admission and 300 UC/NX supervisor framebuffer pages, keyboard-controlled overlapping window composition, exact pinned English/Bengali SDK rendering, actual QEMU scanout and isolation. 256/384 MiB GUI, independent full-frame model, five driver profiles and prior regression verified. [Image and replay](os31j/) · [Actual screenshot](os31j/screen-initial.png).
+
 - [R31-I](research/R31-I.md) implements isolated NE2000 PCI network driver, bounded native Ethernet/ARP/IPv4/UDP record service, packet validation, actual CPL3 memory/port refusal, NIC close/fault and degraded boot. [VM evidence](os31i/network_check.log), bounded OS-09 acceptance.
 
 - [R31-H](research/R31-H.md) implements PZFS canonical namespace, begin/commit/abort and two-slot recovery over admitted ATA. Actual VM crash-phase replay, independent disk bytes, malformed snapshot refusal and mount-only image. [VM evidence](os31h/verification.log), bounded OS-08 acceptance.

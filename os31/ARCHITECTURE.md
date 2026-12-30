@@ -1,4 +1,4 @@
-# Project Zero OS — record-native architecture through R31-I
+# Project Zero OS — record-native architecture through R31-J
 
 ## Goal and selection
 
@@ -19,11 +19,13 @@ Use existing hardware interfaces, not the structure of a proprietary or existing
 9. **Network record fabric**: R31-I admits one compatible PCI Ethernet controller from the protected device inventory, transfers packet data through bounded on-card PIO, validates fixed-peer native ARP/IPv4/UDP and negative results, and publishes counters in private supervisor RW/NX records. The resident polls one frame per turn; absent or faulted NIC leaves storage and console active. Actual Ring 3 NIC port and RX memory refusals are verified. No general user socket ABI, routing or crypto identity; only isolated QEMU hardware profile accepted.
 10. **SDK bridge**: Port reusable DBES routines whose contracts are genuinely freestanding, one by one. Linux/Xlib/GLib/syscall-based SDK apps are not OS-native merely because their instruction bytes are native. New display, block, filesystem, input, network and user runtime services must implement their own hardware and record contracts.
 
+10. **Display record fabric**: R31-J admits unique PCI standard VGA, validates PAT and reserved physical frames, and owns a dedicated 300-leaf supervisor RW/NX UC MMIO mapping. Resident PZDIS001, PZWND001 and PZTXT001 records separate display, bounded keyboard-driven compositor and exact native SDK text rendering. Two trusted overlapping windows, clipping, focus, movement, resizing, close/reopen and English/Bengali glyph rendering are VM-qualified. No dynamic app surface API, general GPU/input stack or physical qualification; OS-11 must grant explicit task authority over application surfaces.
+
 ## OS acceptance ledger
 
 The twelve original gates track verified functionality. R31-A covers the host preboot foundation. [R31-B](../research/R31-B.md) adds an actual UEFI VM transition and ongoing serial work. [R31-C](../research/R31-C.md) adds private paging, frame allocation and a protected virtual arena. [R31-D](../research/R31-D.md) installs sealed descriptor tables, TSS/IST stacks, exception recovery and native legacy PIC/PIT interrupt delivery with a monotonic tick clock. [R31-E](../research/R31-E.md) adds isolated Ring 3 task roots, privilege frames, hardware-preempted scheduling and task fault containment. [R31-F](../research/R31-F.md) adds trusted authority, permission-gated native IPC, authenticated subject identity and revocation. [R31-G](../research/R31-G.md) adds native PCI discovery, bounded ATA block lifecycle, COM1 and translated PS/2 typed event delivery.
 
-| Gate | Required acceptance | R31-I status |
+| Gate | Required acceptance | R31-J status |
 |---|---|---|
 | OS-01 | Native preboot record foundation; repeatable EFI/GPT media, actual host CPU execution and refusal oracles | PASS (bounded host lab) |
 | OS-02 | Actual UEFI VM boot, live map and firmware handoff, ExitBootServices transition, resident entry | [PASS in QEMU/OVMF](../os31b/verification.log) |
@@ -34,11 +36,11 @@ The twelve original gates track verified functionality. R31-A covers the host pr
 | OS-07 | Device discovery, bounded block and console/input driver lifecycle | [PASS in bounded i440FX / ATA PIO / COM1 / PS2 VM profile](../os31g/verification.log) |
 | OS-08 | Persistent native filesystem, transactional crash recovery | [PASS in bounded PZFS QEMU/ATA profile](../os31h/verification.log) |
 | OS-09 | Network device and native networking service, isolation and error paths | [PASS in bounded isolated NE2000 QEMU profile](../os31i/network_check.log) |
-| OS-10 | Native display, window, text and input stack using compatible SDK pieces | OPEN |
+| OS-10 | Native display, window, text and input stack using compatible SDK pieces | [PASS in bounded standard VGA / keyboard two-window pinned-font VM profile](../os31j/gui_check.log) |
 | OS-11 | Native application ABI, executable admission, SDK tools/services and consuming apps | OPEN |
 | OS-12 | Reproducible full OS release, boot/install/update/rollback, VM and hardware regression/security qualification | OPEN |
 
-**9/12 OS gates passed.** Gate count (75%) does not measure engineering effort. Historical OS 5% was a research estimate and is superseded by the explicit gate ledger.
+**10/12 OS gates passed.** Gate count (83.3%) does not measure engineering effort. Historical OS 5% was a research estimate and is superseded by the explicit gate ledger.
 
 ## Technical reference boundaries
 

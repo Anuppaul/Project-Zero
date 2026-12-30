@@ -1,6 +1,6 @@
 # Roadmap
 
-**Next OS gate — OS-10 (R31-J).** Implement native display, window, text and input stack with compatible reusable SDK pieces. R31-I passed bounded OS-09 native network driver, isolated peer service and error handling. [Current ledger](os31/ARCHITECTURE.md) · 9/12 OS gates accepted.
+**Next OS gate — OS-11 (R31-K).** Native application ABI, executable admission, SDK tools/services and consuming apps. R31-J passed OS-10 in the bounded QEMU standard VGA, keyboard-only two-window English/Bengali profile. [Current ledger](os31/ARCHITECTURE.md) · 10/12 OS gates accepted.
 
 
 

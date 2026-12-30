@@ -1,0 +1,28 @@
+QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)
+OVMF_CODE SHA256 624e06de18b4fa535e90db7160d00d3d07d206422b89999bf1e27d920264e4e0
+OVMF_VARS SHA256 5d2ac383371b408398accee7ec27c8c09ea5b74a0de0ceea6513388b15be5d1e
+disk SHA256 d64673ec1dffe0e8da503a7da17c56fdce694c44d37386223e70e7cf704215ff
+EFI SHA256 354b20cc891701e7f28ba391c346aedf02fa3fc6cc197735e86bf15d65d25de6
+  std firmware actual image base 0xdbab000
+  actual IA32_PAT=0x0007040600070406, PTE PAT=0/PCD=PWT=1 selects UC entry3
+  VGA actual full scanout exact: BGRX f9845aa262c15d419e472c171463cf823401f46ef942959e054e0c3eb8256e88 RGB 887fb700fb345423ddb0f38693f6ce718bd825492022cf41e7267fbeea772531
+  VGA actual 640x480x32, PCI 0x80001800, LFB 0x80000000, exact 300 UC/NX supervisor pages, 1 presents / 1228800 bytes
+  VGA actual full scanout exact: BGRX 9fff7d8c0fb65829abc910086dedd9e90ced3b4f0902531dbb809cb2aacd573f RGB d9d536d08b66361dc843fc4e26035900382462db2b0433a58a542dcb113421b1
+  VGA actual 640x480x32, PCI 0x80001800, LFB 0x80000000, exact 300 UC/NX supervisor pages, 2 presents / 2457600 bytes
+  VGA actual full scanout exact: BGRX d14e6dbfc2142c21c92c82cd2431e5fead2ec880497944d03c0d511f08bc38d8 RGB 3397b71b486c50c0682dc71dbc7fddc49bdd3af9e2a4cca0f062cff5d75e39d2
+  VGA actual 640x480x32, PCI 0x80001800, LFB 0x80000000, exact 300 UC/NX supervisor pages, 3 presents / 3686400 bytes
+PASS std VGA: three full 1228800-byte patterns copied, all actual 307200 RGB pixels exact, 4 ABI calls, repeated init refused without resetting device; median debugger-assisted present 1.960 ms; disk unchanged
+  absent firmware actual image base 0xdbbe000
+  VGA offline/refused: {'state': 0, 'bdf': 0, 'lfb': 0, 'width': 0, 'height': 0, 'bpp': 0, 'stride': 0, 'length': 0, 'presents': 0, 'copied': 0, 'result': -22, 'id': 0, 'enable': 0, 'mapped': 0, 'denied': 2}
+PASS absent: exact native display denial/reentry, unchanged mappings and disk; resident ready; 2 ABI calls
+  unsupported firmware actual image base 0xdbb0000
+  VGA offline/refused: {'state': 0, 'bdf': 0, 'lfb': 0, 'width': 0, 'height': 0, 'bpp': 0, 'stride': 0, 'length': 0, 'presents': 0, 'copied': 0, 'result': -22, 'id': 0, 'enable': 0, 'mapped': 0, 'denied': 2}
+PASS unsupported: exact native display denial/reentry, unchanged mappings and disk; resident ready; 2 ABI calls
+  ambiguous firmware actual image base 0xdb9f000
+  VGA offline/refused: {'state': 0, 'bdf': 0, 'lfb': 0, 'width': 0, 'height': 0, 'bpp': 0, 'stride': 0, 'length': 0, 'presents': 0, 'copied': 0, 'result': -22, 'id': 0, 'enable': 0, 'mapped': 0, 'denied': 2}
+PASS ambiguous: exact native display denial/reentry, unchanged mappings and disk; resident ready; 2 ABI calls
+  pat-refused firmware actual image base 0xdbab000
+  actual IA32_PAT=0x0007040600070406, PTE PAT=0/PCD=PWT=1 selects UC entry3
+  test-only CPU IA32_PAT entry3=7, native admission must refuse
+  VGA offline/refused: {'state': 0, 'bdf': 2147489792, 'lfb': 2147483648, 'width': 0, 'height': 0, 'bpp': 0, 'stride': 0, 'length': 0, 'presents': 0, 'copied': 0, 'result': -22, 'id': 0, 'enable': 0, 'mapped': 0, 'denied': 2}
+PASS pat-refused: exact native display denial/reentry, unchanged mappings and disk; resident ready; 2 ABI calls
