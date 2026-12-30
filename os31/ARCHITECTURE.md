@@ -1,5 +1,7 @@
 # Project Zero OS — record-native architecture through R31-N
 
+**R31-O-A checkpoint:** [bounded authenticated boot and TPM groundwork](../research/R31-O-A.md). The final gate remains open; no change to the full ledger.
+
 ## Goal and selection
 
 An independent operating system whose resident code, ABI adapters, drivers and applications are authored as literal x86-64 instruction bytes. External tooling may lay out binary records/sections, apply explicit relocations and verify/test artifacts. No compiler, assembler, language VM or Linux kernel is part of the delivered OS design. UEFI firmware is an initial platform service, not an OS runtime.

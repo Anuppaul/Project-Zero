@@ -1,0 +1,13 @@
+Prepared six disposable signed release media; starting actual VM
+Traceback (most recent call last):
+  File "/workspace/scratch/0564c007a9ed/os31o/secure_release_vm.py", line 104, in <module>
+    if __name__=='__main__':run()
+                            ^^^^^
+  File "/workspace/scratch/0564c007a9ed/os31o/secure_release_vm.py", line 90, in run
+    op(blank,1,1,0,0,False)
+  File "/workspace/scratch/0564c007a9ed/os31o/secure_release_vm.py", line 68, in op
+    serial=g.until(okay,b'PZREL:FAIL\r\n',timeout=25)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/0564c007a9ed/os31l/vm_release.py", line 48, in until
+    raise TimeoutError((markers,self.serial[-2048:],self.log.read_bytes(),self.proc.poll()))
+TimeoutError: ((b'PZREL:FAIL\r\n', b'PZREL:FAIL\r\n'), bytearray(b''), b'', None)

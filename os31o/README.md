@@ -1,0 +1,38 @@
+# R31-O-A — bounded authenticated boot and TPM groundwork
+
+Verified parent R31-N: `1e3de42c1dcf03e980d31b2f93cc5addde40dbc2`. R31-O remains open. All guest runtime logic is literal x86-64; Python performs external layout, signing/verification adapters, test orchestration and independent oracles.
+
+## Implemented / observed
+
+- `secure_chain.py`: direct-byte loader checks UEFI SecureBoot=1 and SetupMode=0 via GetVariable, verifies an exact child image using the R31-N native RSA-2048/SHA-256 verifier, then invokes firmware LoadImage and StartImage. Custom-key OVMF secure boot is enabled in a disposable VM; the firmware trust keys are not a production trust root.
+- `secure_vm_check.py`: five actual Q35/SMM VM cases: valid signed loader/child; invalid native child signature denied; unsigned child refused by firmware despite a valid native signature; disabled Secure Boot refused by loader; unsigned outer image never observed executing in the enrolled VM. The host uses external sbsign and virt-fw-vars to prepare standard PE signatures/variable images; exact child signatures are produced by native R31-N signing and independently checked.
+- `manager_o.py`: R31-N release manager copied with a native SecureBoot/SetupMode check before block I/O, no edit to R31-N binaries. `secure_release_vm.py`: Q35/SMM VM release transactions with two exact, newly firmware-signed R31-K/L resident images, fresh root and A/B test keys, independent full-disk byte oracle; six accepted and three refusal transactions. The older pc/PIIX profile yielded no terminal serial receipt with secure firmware. Separate real resident probes for both versions observed the authenticated manager version receipt but not certified native SDK readiness on q35. Do not infer resident SDK readiness from a manager version receipt.
+- `tpm_probe.py`: native EFI TCG2 LocateProtocol/SubmitCommand and fixed disposable NV counter commands; 133 actual CPU parser cases. `epoch_gate.py`: 144 actual CPU epoch predicate cases; requires independently authenticated counter. Not connected to the manager.
+- `tpm_model_check.py`: actual external libtpms engine counter 1 -> 2, permanent state reload -> 2; not a positive guest VM. Missing TPM negative actual guest refused.
+- `tpm_vm_check.py`: positive test harness requires ordinary swtpm Unix socket. Current sandbox denies AF_UNIX socket creation; QEMU TPM-positive test remains blocked.
+
+## Reproduce
+
+Configure QEMU/OVMF as for R31-N. Example from the lab checkout root (external tools only):
+```sh
+cd vm-lab
+python fetch.py swtpm swtpm-libs libtpms0 python3-virt-firmware python3-pefile python3-importlib-resources sbsigntool
+cd ..
+. vm-lab/env
+python os31o/tpm_cpu_check.py
+python os31o/epoch_cpu_check.py
+python os31o/tpm_model_check.py
+python os31o/secure_vm_check.py
+python os31o/secure_release_vm.py
+export LD_LIBRARY_PATH="$LD_LIBRARY_PATH:$PWD/vm-lab/root/usr/lib/x86_64-linux-gnu/swtpm"
+export SWTPM="$PWD/vm-lab/root/usr/bin/swtpm"
+python os31o/tpm_vm_check.py
+```
+
+The package setup above is lab-local; an equivalent authorized host installation may be used. TPM tests must use disposable emulator state only. Empty owner authorization and fixed test index are lab-only, not production provisioning. Temporary signing keys are not committed.
+
+See [VM boot evidence](secure_vm_check.log), [release transactions](secure_release_vm.log), [CPU regression](cpu_regression.log), [TPM blocker](tpm_vm_check.log), [socket preflight](socket_preflight.log), [legacy profile blocker](secure_release_pc_blocked.log), [research](../research/R31-O-A.md).
+
+## Still open
+
+Positive guest TPM transport; authenticated TPM provisioning, counter-to-signed-policy binding, increment/commit crash recovery and state-rollback resistance; real resident secure boot compatibility on original hardware profile; production trust enrollment, key custody, physical qualification. Authenticated firmware boot does not by itself prevent replay of earlier authentic signed trust sectors. Do not claim full R31-O or promote the OS gate count. No existing R31-N released media are modified.

@@ -1,0 +1,14 @@
+PASS literal native TPM response parser: 133 cases (exact framing, counter endian, malformed lengths, status, session fields, mode)
+PASS native bounded monotonic epoch admission predicate: 144 cases; raw older epochs refused when compared to trusted counter
+libtpms counter 1
+libtpms counter 2
+libtpms counter 2
+PASS actual libtpms TPM2 command wire define/increment/read, permanent-state reload; external model not VM
+SHA-256: 15 lengths PASS
+Modular multiplication: 69 edge/randomized PASS
+RSA-2048 positive/negative size 0 PASS 0.133
+RSA-2048 positive/negative size 128 PASS 0.15
+RSA-2048 positive/negative size 1140224 PASS 0.209
+LIMIT demonstrated: same-copy replay of authentic epoch1 after epoch3 restores epoch2 authorization; hardware monotonic anchor not supplied
+BENCH host native epoch3 load, two RSA-2048 verifications, 100 samples after 10 warmups: median 2.970 ms; p95 4.109 ms; max 4.621 ms
+PASS actual x86-64 signed trust authority: 178 cases; epoch/mode pairing, malformed records, signer policy, every IO failure

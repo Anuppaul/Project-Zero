@@ -1,5 +1,7 @@
 # Project Zero research checkpoint
 
+**R31-O-A checkpoint (open R31-O)** — [R31-O-A](research/R31-O-A.md) establishes bounded custom-key UEFI Secure Boot loader-chain and signed release-manager transaction VM evidence; native TPM command/epoch CPU groundwork also passes. Positive TPM guest transport, authenticated counter binding, actual resident secure boot on the qualified profile and production security remain open. [Code and tests](os31o/).
+
 **Current OS checkpoint — [R31-N](research/R31-N.md): bounded native authenticated release/key lifecycle verified.** Two exact release payloads, three RSA-signed trust epochs, native signature verification and offline native signing. [Media and actual VM tests](os31n/). Historical signed-sector replay remains possible absent a monotonic anchor. Full original ledger 11/12; no production-complete claim.
 
 **Previous OS checkpoint — [R31-M](research/R31-M.md), native claimed-disk provisioning VM portion passed.** Direct-byte UEFI preflight of all 131072 sectors, exact deterministic GPT/FAT provisioning, ordered flush, marker publication, recovery and subsequent R31-L lifecycle. [Images and tests](os31m/). Full original ledger 11/12 until physical/security qualification; all 12 have bounded VM evidence.

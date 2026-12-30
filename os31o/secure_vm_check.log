@@ -1,0 +1,6 @@
+PASS custom-key Secure Boot: firmware-authenticated native loader, native RSA child verification, firmware-authenticated child execution
+PASS signed loader rejects invalid child RSA signature
+PASS firmware refuses unsigned child even after native signature accepted
+PASS native loader refuses setup mode / disabled Secure Boot
+PASS unsigned outer loader not executed under custom-key Secure Boot
+PASS bounded authenticated boot chain; not TPM-backed release lifecycle

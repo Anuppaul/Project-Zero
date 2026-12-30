@@ -1,0 +1,13 @@
+Prepared six disposable signed release media; starting actual VM
+PASS actual Secure Boot release mode 1 accept False epoch 0 -> 0 full disk exact
+PASS actual Secure Boot release mode 1 accept True epoch 0 -> 1 full disk exact
+PASS actual Secure Boot release mode 2 accept False epoch 1 -> 1 full disk exact
+PASS actual Secure Boot release mode 4 accept True epoch 1 -> 2 full disk exact
+PASS actual Secure Boot release mode 2 accept True epoch 2 -> 2 full disk exact
+PASS actual Secure Boot release mode 3 accept True epoch 2 -> 2 full disk exact
+PASS actual Secure Boot release mode 2 accept True epoch 2 -> 2 full disk exact
+PASS actual Secure Boot release mode 5 accept True epoch 2 -> 3 full disk exact
+PASS actual Secure Boot release mode 3 accept False epoch 3 -> 3 full disk exact
+OPEN actual signed manager selected version 1 but original resident SDK readiness not certified on q35
+OPEN actual signed manager selected version 2 but original resident SDK readiness not certified on q35
+PASS bounded Secure Boot release-manager transactions with exact signed resident payloads; resident execution on q35 and TPM anti-replay remain OPEN

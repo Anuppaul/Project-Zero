@@ -1,5 +1,7 @@
 # Research profile
 
+[R31-O-A](research/R31-O-A.md) establishes bounded custom-key UEFI Secure Boot loader-chain and signed release-manager transaction VM evidence; native TPM command/epoch CPU groundwork also passes. Positive TPM guest transport, authenticated counter binding, actual resident secure boot on the qualified profile and production security remain open. [Code and tests](os31o/).
+
 [R31-N](research/R31-N.md) adds native direct-byte SHA-256/RSA-2048 signed release admission, offline lab signing, root-signed persistent A/B policy, rotation to B, controlled rollback and A revocation across the two exact resident releases. The bounded VM lifecycle is verified; authentic historical trust-sector replay without a hardware monotonic anchor remains a demonstrated open security requirement. [Media and tests](os31n/).
 
 [R31-M](research/R31-M.md) adds direct-byte native UEFI provisioning of an explicitly claimed, otherwise-empty 64 MiB disk: full preimage admission, deterministic GPT/FAT32 ESP and release partition, ordered data/header flush, exact full readback, last-sector identity publication and interrupted-write resume. Actual VM provisioning and subsequent R31-L installation/update/rollback are qualified. [Provisioning images and tests](os31m/).

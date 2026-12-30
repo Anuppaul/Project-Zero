@@ -1,5 +1,7 @@
 # Roadmap
 
+[R31-O-A](research/R31-O-A.md) establishes bounded custom-key UEFI Secure Boot loader-chain and signed release-manager transaction VM evidence; native TPM command/epoch CPU groundwork also passes. Positive TPM guest transport, authenticated counter binding, actual resident secure boot on the qualified profile and production security remain open. [Code and tests](os31o/).
+
 **Remaining OS-12 qualification.** [R31-L](research/R31-L.md) verifies bounded VM install/update/rollback; [R31-M](research/R31-M.md) adds native deterministic disk provisioning from an explicit claim and otherwise empty disk. [R31-N](research/R31-N.md) verifies signing and two-key lifecycle for the two exact resident releases, including authorized rollback and revocation. General geometry, arbitrary future releases/key enrollment, authenticated manager boot chain, hardware monotonic anti-replay, broader security and physical hardware qualification remain open; no physical test inferred from QEMU. [Full ledger](os31/ARCHITECTURE.md) · 11/12 full gates; all 12 have VM evidence.
 
 
