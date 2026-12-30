@@ -1,4 +1,4 @@
-# Project Zero OS — record-native architecture through R31-L
+# Project Zero OS — record-native architecture through R31-M
 
 ## Goal and selection
 
@@ -22,6 +22,8 @@ Use existing hardware interfaces, not the structure of a proprietary or existing
 10. **Display record fabric**: R31-J admits unique PCI standard VGA, validates PAT and reserved physical frames, and owns a dedicated 300-leaf supervisor RW/NX UC MMIO mapping. Resident PZDIS001, PZWND001 and PZTXT001 records separate display, bounded keyboard-driven compositor and exact native SDK text rendering. Two trusted overlapping windows, clipping, focus, movement, resizing, close/reopen and English/Bengali glyph rendering are VM-qualified. No dynamic app surface API, general GPU/input stack or physical qualification; OS-11 must grant explicit task authority over application surfaces.
 11. **Application record fabric**: R31-K admits exact 192-byte immutable PZAPP001 packages from PZFS into three isolated user slots. PZLOAD01 records admission and full reclamation; PZAPSC01 provides separate authenticated scheduling and bounded execution; PZASVC01 gates pinned SDK operations against app identity and private memory. Code is sealed before publication, revoked before unsealing and wiped with all private pages. Default apps publish text and numeric results, with an intentional diagnostic fault isolated. This is a bounded boot-time application batch, not a general dynamic executable loader.
 12. **Release record fabric**: R31-L native UEFI release manager explicitly selects one firmware-visible 64 MiB whole BlockIO disk with exact identity. Separate provisioned GPT/FAT ESP and raw release partition own immutable exact release versions, mirrored generation records and verified ordered payload/metadata write/flush/readback. Actual installed payload executes via UEFI LoadImage/StartImage then owns its OS runtime after ExitBootServices. Process-loss replay and fail-closed corruption/ambiguous-target checks are lab-verified; physical hardware/security qualification remains open.
+    R31-M extends the release fabric with native, claim-authorized deterministic provisioning. The fixed 64 MiB target may initially contain only PZPROV01 and zero sectors, or exact canonical-sector partial progress. Full native preflight precedes writes, dirty non-header chunks flush before header, full exact readback precedes final PZRELID1 publication. The resulting deployment is byte-identical to the R31-L canonical seed and supports its actual installer. General geometry, signed updates and physical/security qualification remain open.
+
 
 
 
@@ -29,7 +31,7 @@ Use existing hardware interfaces, not the structure of a proprietary or existing
 
 The twelve original gates track verified functionality. R31-A covers the host preboot foundation. [R31-B](../research/R31-B.md) adds an actual UEFI VM transition and ongoing serial work. [R31-C](../research/R31-C.md) adds private paging, frame allocation and a protected virtual arena. [R31-D](../research/R31-D.md) installs sealed descriptor tables, TSS/IST stacks, exception recovery and native legacy PIC/PIT interrupt delivery with a monotonic tick clock. [R31-E](../research/R31-E.md) adds isolated Ring 3 task roots, privilege frames, hardware-preempted scheduling and task fault containment. [R31-F](../research/R31-F.md) adds trusted authority, permission-gated native IPC, authenticated subject identity and revocation. [R31-G](../research/R31-G.md) adds native PCI discovery, bounded ATA block lifecycle, COM1 and translated PS/2 typed event delivery.
 
-| Gate | Required acceptance | R31-L status |
+| Gate | Required acceptance | R31-M status |
 |---|---|---|
 | OS-01 | Native preboot record foundation; repeatable EFI/GPT media, actual host CPU execution and refusal oracles | PASS (bounded host lab) |
 | OS-02 | Actual UEFI VM boot, live map and firmware handoff, ExitBootServices transition, resident entry | [PASS in QEMU/OVMF](../os31b/verification.log) |
@@ -42,7 +44,7 @@ The twelve original gates track verified functionality. R31-A covers the host pr
 | OS-09 | Network device and native networking service, isolation and error paths | [PASS in bounded isolated NE2000 QEMU profile](../os31i/network_check.log) |
 | OS-10 | Native display, window, text and input stack using compatible SDK pieces | [PASS in bounded standard VGA / keyboard two-window pinned-font VM profile](../os31j/gui_check.log) |
 | OS-11 | Native application ABI, executable admission, SDK tools/services and consuming apps | [PASS in bounded three-package single-CPU QEMU profile](../os31k/app_check.log) |
-| OS-12 | Reproducible full OS release, boot/install/update/rollback, VM and hardware regression/security qualification | [VM release portion PASS](../os31l/qualification.log); full gate OPEN (physical/security qualification) |
+| OS-12 | Reproducible full OS release, boot/install/update/rollback, VM and hardware regression/security qualification | [VM release portion PASS](../os31l/qualification.log), [native provisioning PASS](../os31m/qualification.log); full gate OPEN (physical/security qualification) |
 
 **11/12 full OS gates passed; bounded VM evidence for all 12.** OS-12 VM release portion is verified, but physical/security qualification is not waived. Full gate count (91.7%) does not measure engineering effort. Historical OS 5% was a research estimate and is superseded by the explicit gate ledger.
 

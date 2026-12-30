@@ -1,6 +1,6 @@
 # Roadmap
 
-**Remaining OS-12 qualification.** [R31-L](research/R31-L.md) verifies native bounded VM install/update/rollback, exact immutable release admission and crash-phase recovery. Physical hardware, generalized disk provisioning, release-signing/key lifecycle and broader security qualification remain open; no physical test is inferred from QEMU. [Full ledger](os31/ARCHITECTURE.md) · 11/12 full gates; all 12 have VM evidence.
+**Remaining OS-12 qualification.** [R31-L](research/R31-L.md) verifies bounded VM install/update/rollback; [R31-M](research/R31-M.md) adds native deterministic disk provisioning from an explicit claim and otherwise empty disk. Generic geometry, signed future release/key lifecycle, broader security and physical hardware qualification remain open; no physical test inferred from QEMU. [Full ledger](os31/ARCHITECTURE.md) · 11/12 full gates; all 12 have VM evidence.
 
 
 

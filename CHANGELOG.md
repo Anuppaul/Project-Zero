@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- [R31-M](research/R31-M.md) adds direct-byte native UEFI provisioning of an explicitly claimed, otherwise-empty 64 MiB disk: full preimage admission, deterministic GPT/FAT32 ESP and release partition, ordered data/header flush, exact full readback, last-sector identity publication and interrupted-write resume. Actual VM provisioning and subsequent R31-L installation/update/rollback are qualified. [Provisioning images and tests](os31m/).
+
 - [R31-L](research/R31-L.md) implements native UEFI installation onto a provisioned deployment disk, A/B release selection, exact immutable payload admission, ordered flush/readback, update and rollback, and process-loss recovery. The VM release qualification is verified; physical hardware/security qualification remains open. [Release images and tests](os31l/).
 
 - [R31-K](research/R31-K.md) passes bounded OS-11: exact immutable PZFS application admission, separate authenticated Ring 3 execution domain, native SDK UTF-8 and numeric services, bounded PIT/syscall scheduling, fault containment and complete mapping revocation/scrub. Actual QEMU acceptance and independent CPU/VM oracles; [image and replay](os31k/) · [actual scanout](os31k/apps-screen.png).

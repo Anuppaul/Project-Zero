@@ -1,0 +1,17 @@
+PASS independently validated prior GPT/FAT canonical layout and virgin release: 54bb50ec67d9abee8c9c29bff141f338c76a34ad44af611a4a2e5301433aba90
+PASS full-sector preflight and independently determined dirty chunks: Pending(required=4607, present=0, missing=4607, complete=False) (2, 3, 4, 5, 7, 8, 9, 11, 127, 0)
+PASS all 10 exact write prefixes, dirty-write retry order, complete claim and publication
+PASS exact out-of-order canonical subset admitted; regressed or incomplete layout rejected
+PASS exact no-change refusal no marker : exact provisional identity required
+PASS exact no-change refusal malformed marker : exact provisional identity required
+PASS exact no-change refusal marker trailing data : exact provisional identity required
+PASS exact no-change refusal MBR foreign byte : noncanonical nonzero sector 0
+PASS exact no-change refusal late foreign byte : noncanonical nonzero sector 131071
+PASS exact no-change refusal already published : exact provisional identity required
+PASS exact no-change refusal early final marker : exact provisional identity required
+PASS exact no-change refusal too short : wrong disk geometry: 67108352 bytes
+PASS nonzero formerly empty sector detected, no-write oracle catches mutation
+PASS host oracle exact canonical identity SHA256 adce2ba914929f0668ef72e77be4c1da0e09dd931d82843fb24fe645e4c52c25
+PASS PE permissions/relocation, 11 unique embedded 512KiB chunks reconstruct exact 64MiB provisional template, full GPT/FAT boot path; EFI SHA256=86036a12f82d8974d2360b95ba6be72c1a3aacefb658f32309252710b05ac14e
+PASS exact 64MiB disposable claim and operation media hashes: a44473dcba76bd5f204d7ebc6cb2277b1ccaba460fb6207c908df3a91001dd6d 3b4b18bfbd28327f5e75e02de0c860c05b470ba6499b300537059252bc22c596
+PASS independent PE oracle rejects embedded canonical template alteration

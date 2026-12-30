@@ -1,6 +1,8 @@
 # Project Zero research checkpoint
 
-**Current OS checkpoint — [R31-L](research/R31-L.md), OS-12 VM release portion passed.** Native UEFI release manager, provisioned disk installation, dual immutable slots, update/rollback and actual process-loss recovery. [Images](os31l/) · [Lifecycle evidence](os31l/qualification.log) · [Crash evidence](os31l/crash_check.log). Full original ledger 11/12 until physical hardware/security qualification; all 12 have bounded VM evidence.
+**Current OS checkpoint — [R31-M](research/R31-M.md), native claimed-disk provisioning VM portion passed.** Direct-byte UEFI preflight of all 131072 sectors, exact deterministic GPT/FAT provisioning, ordered flush, marker publication, recovery and subsequent R31-L lifecycle. [Images and tests](os31m/). Full original ledger 11/12 until physical/security qualification; all 12 have bounded VM evidence.
+
+**Previous OS checkpoint — [R31-L](research/R31-L.md), OS-12 VM release portion passed.** Native UEFI release manager, provisioned disk installation, dual immutable slots, update/rollback and actual process-loss recovery. [Images](os31l/) · [Lifecycle evidence](os31l/qualification.log) · [Crash evidence](os31l/crash_check.log). Full original ledger 11/12 until physical hardware/security qualification; all 12 have bounded VM evidence.
 
 **Previous OS checkpoint — [R31-K](research/R31-K.md), OS-11 passed (11/12).** Exact authorized boot-time application records, separate native scheduler and SDK service ABI, full W^X lifecycle, isolated fault and timeout. [VM image](os31k/project-zero-r31k.img.gz) · [Application volume](os31k/pzapps.img.gz) · [Actual scanout](os31k/apps-screen.png). Bounded VM-only; OS-12 release and hardware qualification next.
 
