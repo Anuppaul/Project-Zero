@@ -1,5 +1,7 @@
 # Project Zero — Direct Binary Engineering System (DBES)
 
+[R31-F](research/R31-F.md) adds native resource authority, authenticated task identity, generation-bound IPC handles, FIFO delivery, enforced rights and administrative revocation. OS-06 passes the bounded QEMU/OVMF profile (6/12 OS gates). Linux SDK unchanged.
+
 [R31-E](research/R31-E.md) adds private Ring 3 task address spaces, native integer context switching, device-timer preemption, guarded stacks and independent task fault containment. OS-05 passes the bounded QEMU/OVMF profile (5/12 OS gates). Linux SDK unchanged.
 
 [R31-D](research/R31-D.md) adds native descriptor tables, guarded IST stacks, exception handlers and PIC/PIT hardware interrupts with an independently verified monotonic tick clock. OS-04 passes the bounded QEMU/OVMF profile (4/12 OS gates). Linux SDK unchanged.

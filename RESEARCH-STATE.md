@@ -1,6 +1,6 @@
 # Project Zero research checkpoint
 
-**Current OS checkpoint — [R31-E](research/R31-E.md), OS-05 passed (5/12).** [VM image](os31e/project-zero-r31e.img.gz): ten fixed isolated tasks with separate CR3, protected memory, guarded stacks, Ring 3, PIT scheduling, private integer contexts, syscall gate and per-task faults. Single CPU, fixed integer-only task cohort; [OS-06 trusted authority and IPC](os31/ARCHITECTURE.md) is next.
+**Current OS checkpoint — [R31-F](research/R31-F.md), OS-06 passed (6/12).** [VM image](os31f/project-zero-r31f.img.gz): two native endpoints with generation-tagged rights, authenticated caller from protected task context, bounded nonblocking IPC, denial and revocation with purge. Fixed single-CPU integer-task profile, protected policy/queue/audit memory; [OS-07 device discovery, block and console/input](os31/ARCHITECTURE.md) is next.
 
 
 

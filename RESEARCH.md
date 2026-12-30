@@ -1,5 +1,7 @@
 # Research profile
 
+[R31-F native trusted IPC](research/R31-F.md) establishes OS-06 with live Ring 3 send/receive, kernel-owned authority publication, authenticated caller context, bounded permission checks and revocation. Every native transaction in the accepted VM workload is reconciled against an independent CPU-trace model and exact protected RAM. [Evidence](os31f/verification.log) · [Native ABI](os31f/).
+
 [R31-E isolated task execution](research/R31-E.md) establishes OS-05 with live Ring 3 and Ring 0/RSP0/IST CPU frames, complete per-task page-table and integer-context oracles, exact CPU-trace round-robin reconstruction and task fault/refusal witnesses. [Evidence](os31e/verification.log) · [Native ABI](os31e/).
 
 [R31-D native interrupts](research/R31-D.md) establishes OS-04 with live GDTR/IDTR/TR, exact descriptor and PTE oracles, actual hardware IRQ/NMI and exception traces, double-fault containment and timer arithmetic. [Evidence](os31d/verification.log) · [Native ABI](os31d/).

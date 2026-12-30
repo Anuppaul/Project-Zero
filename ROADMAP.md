@@ -1,6 +1,6 @@
 # Roadmap
 
-**Next OS gate — OS-06.** Implement trusted authority publication, authenticated subject identity from the current task context, revocation, IPC and compartment gates. [R31-E](research/R31-E.md) passed OS-05 on a single-core integer-task QEMU/OVMF profile with actual Ring 3 preemption and task fault containment. [Current ledger](os31/ARCHITECTURE.md) · 5/12 OS gates accepted.
+**Next OS gate — OS-07 (R31-G).** Implement device discovery, bounded native block and console/input driver lifecycle with hardware integration and refusal tests. [R31-F](research/R31-F.md) passed OS-06 in the fixed single-CPU QEMU/OVMF profile with authenticated native IPC and revocation. [Current ledger](os31/ARCHITECTURE.md) · 6/12 OS gates accepted.
 
 
 

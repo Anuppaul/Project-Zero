@@ -1,0 +1,495 @@
+QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)
+OVMF_CODE SHA256 624e06de18b4fa535e90db7160d00d3d07d206422b89999bf1e27d920264e4e0
+OVMF_VARS SHA256 5d2ac383371b408398accee7ec27c8c09ea5b74a0de0ceea6513388b15be5d1e
+disk SHA256 aec0290db62f383d83b51edc7addc4dc4335e35d701c95de0aae48b66e9e654e
+EFI SHA256 39b89872762d4b5f0555e7eb8b0d008862c18f530c1174711b0cf58bb8285b1f
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=53160, mapped=2, freed frame=0x102000
+PASS 256MiB: 415 exact supervisor leaves, 7 kernel guards, no W+X
+  live sealed GDT/TSS/IDT: exact 256 gates, sole DPL3 INT80, user CS 0x33 SS 0x2b
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0x402e37 old RSP=0x433fe8 IST1 frame=0x550fc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0x402e87 old RSP=0x433fe8 IST1 frame=0x550fc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0x402ed4 old RSP=0x433fe8 IST1 frame=0x550fc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0x402f2d old RSP=0x433fe8 IST1 frame=0x550fc8
+    actual exception 5: vector=14 err=0x0 CR2=0x424000 saved RIP=0x402f87 old RSP=0x433fe8 IST1 frame=0x550fc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  exact 10 task roots and 40 private paging pages; 415 supervisor leaves shared identically; each task has only 3 user leaves, 2 guard holes; exact 10 private data/stack pairs and 10 distinct immutable user code pages
+PASS F scheduler trace: 82 ordered dispatches, 22 preemptions (11/11 workers), 52 syscalls (49 IPC), 0 user NMI; 10 exact terminal frames and full GPRs
+PASS IPC: 49 native audit records match independent endpoint/epoch/FIFO model and actual CPL3 inputs; errors={-13: 11, -22: 5, -11: 10, -116: 2}
+  exact ep0 epoch=2 send=4 recv=2 purge=2; ep1 epoch=1 send=2 recv=2; trusted sender despite forged claim, revocation and survivor verified
+  PASS all policy rights, counters, queue heads, sequence numbers, slots, audit bytes, and three user validation receipts
+PASS continued kernel service after 8 task faults, 54 actual IRQ0, tick 31->54, exact scheduler and IPC records retained; 512 ACKs median 0.113 ms p95 0.397 ms; SHA256 232fca3f546d7fc7da2d47ec716045660cdef6266912908b7a6763aee339f260
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=118696, mapped=2, freed frame=0x102000
+PASS 512MiB: 415 exact supervisor leaves, 7 kernel guards, no W+X
+  live sealed GDT/TSS/IDT: exact 256 gates, sole DPL3 INT80, user CS 0x33 SS 0x2b
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0x402e37 old RSP=0x433fe8 IST1 frame=0x550fc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0x402e87 old RSP=0x433fe8 IST1 frame=0x550fc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0x402ed4 old RSP=0x433fe8 IST1 frame=0x550fc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0x402f2d old RSP=0x433fe8 IST1 frame=0x550fc8
+    actual exception 5: vector=14 err=0x0 CR2=0x424000 saved RIP=0x402f87 old RSP=0x433fe8 IST1 frame=0x550fc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  exact 10 task roots and 40 private paging pages; 415 supervisor leaves shared identically; each task has only 3 user leaves, 2 guard holes; exact 10 private data/stack pairs and 10 distinct immutable user code pages
+PASS F scheduler trace: 82 ordered dispatches, 24 preemptions (13/11 workers), 50 syscalls (47 IPC), 0 user NMI; 10 exact terminal frames and full GPRs
+PASS IPC: 47 native audit records match independent endpoint/epoch/FIFO model and actual CPL3 inputs; errors={-13: 11, -22: 5, -11: 8, -116: 2}
+  exact ep0 epoch=2 send=4 recv=2 purge=2; ep1 epoch=1 send=2 recv=2; trusted sender despite forged claim, revocation and survivor verified
+  PASS all policy rights, counters, queue heads, sequence numbers, slots, audit bytes, and three user validation receipts
+PASS continued kernel service after 8 task faults, 55 actual IRQ0, tick 33->55, exact scheduler and IPC records retained; 512 ACKs median 0.130 ms p95 0.466 ms; SHA256 232fca3f546d7fc7da2d47ec716045660cdef6266912908b7a6763aee339f260
+PASS active Ring3 hardware checkpoint CR3=0x562000, RIP=0x8000000000, RSP=0x8000004000, CS=0x33 SS=0x2b IOPL0 and CR0.TS
+PASS actual INT80 privilege entry on TSS.RSP0=0x54c000: hardware frame RIP=0x800000003e CS=0x33 RSP=0x8000004000 SS=0x2b
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=53160, mapped=2, freed frame=0x102000
+PASS 256MiB: 415 exact supervisor leaves, 7 kernel guards, no W+X
+  live sealed GDT/TSS/IDT: exact 256 gates, sole DPL3 INT80, user CS 0x33 SS 0x2b
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0x402e37 old RSP=0x433fe8 IST1 frame=0x550fc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0x402e87 old RSP=0x433fe8 IST1 frame=0x550fc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0x402ed4 old RSP=0x433fe8 IST1 frame=0x550fc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0x402f2d old RSP=0x433fe8 IST1 frame=0x550fc8
+    actual exception 5: vector=14 err=0x0 CR2=0x424000 saved RIP=0x402f87 old RSP=0x433fe8 IST1 frame=0x550fc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  exact 10 task roots and 40 private paging pages; 415 supervisor leaves shared identically; each task has only 3 user leaves, 2 guard holes; exact 10 private data/stack pairs and 10 distinct immutable user code pages
+PASS F scheduler trace: 86 ordered dispatches, 24 preemptions (11/13 workers), 54 syscalls (51 IPC), 1 user NMI; 10 exact terminal frames and full GPRs
+PASS IPC: 51 native audit records match independent endpoint/epoch/FIFO model and actual CPL3 inputs; errors={-13: 11, -22: 5, -11: 12, -116: 2}
+  exact ep0 epoch=2 send=4 recv=2 purge=2; ep1 epoch=1 send=2 recv=2; trusted sender despite forged claim, revocation and survivor verified
+  PASS all policy rights, counters, queue heads, sequence numbers, slots, audit bytes, and three user validation receipts
+PASS actual injected Ring3 NMI switched to IST3=0x55afc8, returned to user task and all tasks retired
+PASS independent i440FX/IDE 384MiB serial-only 1024 replies 1021 accepted 3 denied
+  input SHA256 71fddb189d9c3d6c368a1141b9f9c9a77aef7e28a77f62c4f2ec8fbd4c3f3348 response SHA256 f6edd244f9ad9cc5548d0f3fbd5d3dce420090bac97b0f434bc78254a40754fd
+qemu-system-x86_64: terminating on signal 15 from pid 6 (python3)
+  exact 10 task roots and 40 private paging pages; 415 supervisor leaves shared identically; each task has only 3 user leaves, 2 guard holes; exact 10 private data/stack pairs and 10 distinct immutable user code pages
+PASS altered cross-task access denied with hardware #PF5; all tasks retired; native readiness refused modified witness
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0x402e37 old RSP=0x433fe8 IST1 frame=0x550fc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0x402e87 old RSP=0x433fe8 IST1 frame=0x550fc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0x402ed4 old RSP=0x433fe8 IST1 frame=0x550fc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0x402f2d old RSP=0x433fe8 IST1 frame=0x550fc8
+    actual exception 5: vector=14 err=0x0 CR2=0x424000 saved RIP=0x402f87 old RSP=0x433fe8 IST1 frame=0x550fc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  PASS unarmed actual page fault vector14 error16 CR2/RIP=0x424000 IST1 frame=0x550fc8; CPU fail-stop
+PASS R31-F still fail-stops an unarmed CPL0 fault, rather than misclassifying it as a user task fault
+
+=== Complete R31-A through R31-F clean replay (verify.sh exit 0) ===
+dispatch 1627 {'aq_ok': 152, 'qr_ok': 170, 'ar_ok': 188, 'bad': 271, 'done': 278, 'auth': 288, 'scheduler': 704}
+PASS byte-exact rebuild of components, EFI and GPT/FAT32 image
+PASS exhaustive masks, same/different subjects/resources, stale requests and unsigned extremes 5313
+PASS mutations, truncated/oversized extents, unsorted/duplicate records and wrap/null refusals 3398
+PASS deterministic seeded snapshots, exact matching, stale/current publication semantics 23847
+PASS read-only exact spans and adjacent unmapped guards 54
+PASS total native oracle/refusal decisions 32612 by status {0: 7318, -13: 14620, -22: 3493, -116: 7181}
+BENCH native batch authority full-scan  1 records: 5.03 ns/query median, min 4.63 ns/query, 9x100000 calls
+BENCH native batch authority full-scan 16 records: 30.88 ns/query median, min 29.39 ns/query, 9x100000 calls
+BENCH native batch authority full-scan 64 records: 124.95 ns/query median, min 113.82 ns/query, 9x100000 calls
+SHA256 167e93a678f2b498d7c5e0c6bbe582b5df8d109173acc26e9f9551c3822b9cbe bytes 407
+SHA256 74107fb20fa612c19ea860f56ce1e51e4df4918064566ae39473a76ddb8ac766 923 bytes
+PASS 25,000 seeded operations + capacity, sequence, explicit ordering; counts {'enqueue': 7253, 'take': 3976, 'cancel': 3274, 'validate': 1465, 'errors': 9110, 'changed': 14503, 'full': 1, 'duplicate': 6063, 'missing': 3045, 'overflow': 1}
+PASS 3924 malformed/overlap/bounds refusals, exact guard-page spans
+BENCH validate full 9x10000, median 1109.1 ns/call, min 1006.8 max 1343.8
+BENCH enqueue/take cycle 9x10000, median 1906.2 ns/cycle, min 1687.8 max 2167.1
+PASS 603 independent exact memory summaries, 21 atomic refusal cases, exact guard-page and read-only source
+BENCH 64 descriptors, 18000 native calls via ctypes; median 2915 ns/call; sha256 44f0c9dd5f8daf2e00631386254467ce90aa3599be54a2eb661f9b6bf4703451
+PASS 5000 mediated native operations; allowed 479 denied 1412 stale 856 malformed 1152 duplicate/full 386 ready takes 448 plus six alias/extent refusals
+PASS 200 native MS ABI payload runs, 15 handoff/overlap refusals; no firmware or Linux syscalls in payload
+PASS 7 successful native handoffs (one payload-return status probe); 27 refusal/status cases; PE relocation, guard pages, ABI, 64KiB map and exact console tested
+PASS external PE image: guarded, relocated, native Win64 EFI ABI and map/handoff
+PASS integrated payload no-console handoff and overlapping descriptor refusal
+PASS primary/backup GPT CRCs, partition, mirrored FAT32, FSInfo, directory chain, byte-exact EFI recovery, 3 corruption refusals
+raw disk bytes 67108864 sha256 d92008c71d2493c5f9b34b9466c34c0042e4473120bd953003477c371c377edb EFI bytes 7168 sha256 51c139a63077586f0261ec3c137aee6d44aa4afe0da6f415d9ff3b22d8621ef5
+PASS independent GPT primary+backup CRC and partition, FAT32 mirrored FAT+FSInfo, allocation chain, exact EFI/BOOT/BOOTX64.EFI payload
+Sectors=131072 ESP=2048..131038 clusters=126973 allocated=17
+Image SHA256 d92008c71d2493c5f9b34b9466c34c0042e4473120bd953003477c371c377edb
+EFI SHA256 51c139a63077586f0261ec3c137aee6d44aa4afe0da6f415d9ff3b22d8621ef5
+EFI bytes 8192 report RVA 0x4000 resident RVA 0x128a
+PASS byte-exact R31-B rebuild
+PASS independent GPT primary+backup CRC and partition, FAT32 mirrored FAT+FSInfo, allocation chain, exact EFI/BOOT/BOOTX64.EFI payload
+Sectors=131072 ESP=2048..131038 clusters=126973 allocated=19
+Image SHA256 37037653d8365cab7d0fbb975b2db44965675d8ede63d2e6cb5bd2d322c31efa
+EFI SHA256 55c800d2b50216786991141a6fd4a45b57b5dbf89014d76bf4f344995f4cf734
+PASS R31-B native relocated PE refusal tests: 33 including 64 KiB late overlap, no exit attempts or resident writes
+QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)
+OVMF_CODE SHA256 624e06de18b4fa535e90db7160d00d3d07d206422b89999bf1e27d920264e4e0
+OVMF_VARS SHA256 5d2ac383371b408398accee7ec27c8c09ea5b74a0de0ceea6513388b15be5d1e
+disk SHA256 37037653d8365cab7d0fbb975b2db44965675d8ede63d2e6cb5bd2d322c31efa
+EFI SHA256 55c800d2b50216786991141a6fd4a45b57b5dbf89014d76bf4f344995f4cf734
+RAM MiB 256 invalid keys injected none (no debugger)
+  RIP=0x4013f5 RSP=0x426000 CPL=0 IF=0 boot_services=NULL crc=OK map=113x48 key=0x414 conventional_pages=53702
+  map SHA256 999932bce42dec63414ba90c1d1bf25a417092cac2d48578110dab0bc681383b
+  ACKs=324 accepted=321 denied=3 heartbeat=252684->662109 queue=empty
+  serial host roundtrip ms median=0.135 p95=0.375
+  challenge suffix 3811d80c84c184ee301ec71fb632151c8fcd2108e6c2cb4338d5b48b22019acbbbe3e1da460de059c10565c29ca656914d673aa8e1dbd6366f420c2419ef5574 last ack 505a41434b30303274000000000000004101000000000000e55e19c0f18f3a53
+  process launch to resident marker 1855.0 ms
+  PASS boot, handoff and continued execution
+RAM MiB 512 invalid keys injected none (no debugger)
+  RIP=0x4013f5 RSP=0x426000 CPL=0 IF=0 boot_services=NULL crc=OK map=113x48 key=0x414 conventional_pages=119238
+  map SHA256 6b47c7ca26450add9a0483de5c05f194d0060e25a119b6e2ac04e8d1fa6b5df3
+  ACKs=324 accepted=321 denied=3 heartbeat=259090->578452 queue=empty
+  serial host roundtrip ms median=0.138 p95=0.411
+  challenge suffix f21faf8b94a96ce74c1794d304aa4a5921c4cd6dc0b5677ae118d0bfd868d146f46dcf9b0b0f5a1e0bc29dc4de0177eef5f6de7171ac08559ed9f85e262bdaab last ack 505a41434b303032ab00000000000000410100000000000018e1d18df9c04e56
+  process launch to resident marker 1849.5 ms
+  PASS boot, handoff and continued execution
+RAM MiB 256 invalid keys injected 0
+  attempt=1 GetMemoryMap_PC=0xfe91751 map_key=0x414 sent=0x414 exit_PC=0xfe9f1f0 ExitBootServices=0x0000000000000000
+  RIP=0x4013fa RSP=0x426000 CPL=0 IF=0 boot_services=NULL crc=OK map=113x48 key=0x414 conventional_pages=53702
+  map SHA256 999932bce42dec63414ba90c1d1bf25a417092cac2d48578110dab0bc681383b
+  ACKs=324 accepted=321 denied=3 heartbeat=243039->559022 queue=empty
+  serial host roundtrip ms median=0.186 p95=0.424
+  challenge suffix 6cbbf5c5f1c53c4c7d15d698634612e51e05392f1f1b6b5238c7cf18357177d480e4e0aa2f363bd4548ae984144c8d3e9392a59b5937387dc4b2cf7483bc7dce last ack 505a41434b303032ce000000000000004101000000000000dbcfddb56ebb053b
+  PASS boot, handoff and continued execution
+RAM MiB 256 invalid keys injected 1
+  attempt=1 GetMemoryMap_PC=0xfe91751 map_key=0x414 sent=0x415 exit_PC=0xfe9f1f0 ExitBootServices=0x8000000000000002
+  attempt=2 GetMemoryMap_PC=0xfe91751 map_key=0x414 sent=0x414 exit_PC=0xfe9f1f0 ExitBootServices=0x0000000000000000
+  RIP=0x4013f5 RSP=0x426000 CPL=0 IF=0 boot_services=NULL crc=OK map=113x48 key=0x414 conventional_pages=53702
+  map SHA256 999932bce42dec63414ba90c1d1bf25a417092cac2d48578110dab0bc681383b
+  ACKs=324 accepted=321 denied=3 heartbeat=249787->572297 queue=empty
+  serial host roundtrip ms median=0.199 p95=0.455
+  challenge suffix eaeacc1b9772dad6c702d84575f86d371afc701f8083cb255a32904983a6793c4afb40084b100be47dedeea7b004b78ebdfb6c7987140ea8309ccd611f088fef last ack 505a41434b303032ef000000000000004101000000000000665497ec76f42c23
+  PASS boot, handoff and continued execution
+RAM MiB 256 invalid keys injected 4
+  attempt=1 GetMemoryMap_PC=0xfe91751 map_key=0x414 sent=0x415 exit_PC=0xfe9f1f0 ExitBootServices=0x8000000000000002
+  attempt=2 GetMemoryMap_PC=0xfe91751 map_key=0x414 sent=0x415 exit_PC=0xfe9f1f0 ExitBootServices=0x8000000000000002
+  attempt=3 GetMemoryMap_PC=0xfe91751 map_key=0x414 sent=0x415 exit_PC=0xfe9f1f0 ExitBootServices=0x8000000000000002
+  attempt=4 GetMemoryMap_PC=0xfe91751 map_key=0x414 sent=0x415 exit_PC=0xfe9f1f0 ExitBootServices=0x8000000000000002
+  PASS terminal refusal after four firmware rejections, CPU halted, zero resident work
+qemu-system-x86_64: terminating on signal 15 from pid 92 (python3)
+PASS i440FX/IDE 384 MiB serial-only replay 1024 verified responses, 1021 accepted, 3 denied
+  input SHA256 c63fbf7c261e6494069fc864940bee5d0c83ec87cb2124d3e37d6c5b1723e52e response SHA256 e92c59f1cb3b82b4725cb0f4caca65aa4d9f52411851afbe99f0381ebd0cc0fa
+bytes 1101 entries {'init': 0, 'alloc': 389, 'free': 458, 'memory_validate': 556}
+499 bytes {'map': 0, 'protect': 11, 'unmap': 22}
+EFI bytes 12800 report RVA 0x5000 root 0x1604
+PASS exact physical allocator, arena, EFI, GPT/FAT32 rebuild
+PASS independent GPT primary+backup CRC and partition, FAT32 mirrored FAT+FSInfo, allocation chain, exact EFI/BOOT/BOOTX64.EFI payload
+Sectors=131072 ESP=2048..131038 clusters=126973 allocated=28
+Image SHA256 b6e6846a9b0f2b9186f4ec01c578a369798599538b281cf3fe46ca8f7e87318a
+EFI SHA256 7cde21fc9fc55735c036ba9d7639876328981361bbceb9b784e0c1859d4ac3af
+PASS 280 native exact frame-state initializations, 31 atomic refusals incl alias/overflow and malformed map, 8 guard-page state/init/alloc/free cases
+PASS 710 native independent allocator state transitions including exhaustion, runtime/reserved/mapped/unknown and boundary refusal
+BENCH 1 descriptors, native init via ctypes median 15207 ns/call
+BENCH 16 descriptors, native init via ctypes median 15292 ns/call
+BENCH 64 descriptors, native init via ctypes median 21041 ns/call
+SHA256 110697f70fbfa1c9e2287022e8da25cbf25777907a7dd55a9e588a2ca39bcce7 bytes 1101 offsets {'init': 0, 'alloc': 389, 'free': 458}
+SHA256 b6f81d9bd6403000c48b5fbcc44e558f1a33c2344c147308fbec95f54febe036 499 bytes {'map': 0, 'protect': 11, 'unmap': 22}
+PASS independent exact 12,000 seeded mutation states; [success,refusal] {'map': [2206, 3815], 'protect': [2487, 1033], 'unmap': [1978, 481]}
+PASS explicit edge cases + read/write/execute permission combinations + malformed PTE and alias/pointer refusals; total {'map': [2213, 3840], 'protect': [2631, 1092], 'unmap': [1985, 543]} extra malformed pointer calls 33
+BENCH map/protect/unmap triple 7x10000 median 2767.1 ns/cycle (includes host ctypes, excludes guest INVLPG)
+PASS R31-C native relocated PE refusal tests: 33 including 64 KiB late overlap, no exit attempts or resident writes
+QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)
+OVMF_CODE SHA256 624e06de18b4fa535e90db7160d00d3d07d206422b89999bf1e27d920264e4e0
+OVMF_VARS SHA256 5d2ac383371b408398accee7ec27c8c09ea5b74a0de0ceea6513388b15be5d1e
+disk SHA256 b6e6846a9b0f2b9186f4ec01c578a369798599538b281cf3fe46ca8f7e87318a
+EFI SHA256 7cde21fc9fc55735c036ba9d7639876328981361bbceb9b784e0c1859d4ac3af
+RAM MiB 256 unmodified boot
+  actual CR3=0x528000 (old 0xf801000) CR0=0x80010033 EFER=0xd00
+  exact code/constants and UEFI exit; map 113x48, key=0x414, SHA256=4bfb912ea284bffc255842ff853ae8b6212c40b9a08e87c41d3c5629b90691fa
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=53270, mapped=2, freed frame=0x102000
+  all page tables: 9 table pages, 310 4KiB leaves exact, no extra aliases/W+X/user mappings, arena only slots 0 + 511
+  actual IDTR=0x534000 GDTR=0x535000 PF gate target=0x402206; all 255 others target one fail-stop handler
+    actual #PF 01: error=0x11 CR2=0x100000000 RIP=0x100000000
+    actual #PF 02: error=0x03 CR2=0x100000000 RIP=0x00401b44
+    actual #PF 03: error=0x03 CR2=0x100000000 RIP=0x00401bc5
+    actual #PF 04: error=0x11 CR2=0x100000000 RIP=0x100000000
+    actual #PF 05: error=0x00 CR2=0x1001ff000 RIP=0x00401d25
+    actual #PF 06: error=0x00 CR2=0x00417000 RIP=0x00401e30
+    actual #PF 07: error=0x00 CR2=0x00427000 RIP=0x00401e7e
+    actual #PF 08: error=0x00 CR2=0x00000000 RIP=0x00401ecf
+    actual #PF 09: error=0x03 CR2=0x00401000 RIP=0x00401f1d
+    actual #PF 10: error=0x03 CR2=0x00404000 RIP=0x00401f6b
+    actual #PF 11: error=0x03 CR2=0x00534000 RIP=0x00401fb9
+    actual #PF 12: error=0x00 CR2=0x00100000 RIP=0x00402004
+  exactly 12 hardware #PF events under new CR3; all match expected address/error/RIP and guest records; final frame bytes exact
+  checked arena API calls=13, extension filled=510, drained=510
+  continued serial ACKs=324 accepted=321 denied=3 heartbeat=294947->634935 queue=empty
+  serial host roundtrip ms median=0.087 p95=0.202
+  input SHA256 6460b940e2bea992813d780c873ff50c33c26ef422920d21bfb8ab066ee6c1bf response SHA256 150e3da989ab61d25e0c926299bb1a2fb18d3f9905708b3af9c22c776109d4c8
+  all page tables: 9 table pages, 310 4KiB leaves exact, no extra aliases/W+X/user mappings, arena only slots 0 + 511
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=53270, mapped=2, freed frame=0x102000
+  process launch to protected resident marker 1639.4 ms
+  PASS protected resident boot, mapping/allocations, actual page-fault recovery and continued serial execution
+RAM MiB 512 unmodified boot
+  actual CR3=0x528000 (old 0x1f801000) CR0=0x80010033 EFER=0xd00
+  exact code/constants and UEFI exit; map 113x48, key=0x414, SHA256=af2282cc500fb071bee3511b02afe60f685ba210b668bb389290e8b5c1052835
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=118806, mapped=2, freed frame=0x102000
+  all page tables: 9 table pages, 310 4KiB leaves exact, no extra aliases/W+X/user mappings, arena only slots 0 + 511
+  actual IDTR=0x534000 GDTR=0x535000 PF gate target=0x402206; all 255 others target one fail-stop handler
+    actual #PF 01: error=0x11 CR2=0x100000000 RIP=0x100000000
+    actual #PF 02: error=0x03 CR2=0x100000000 RIP=0x00401b44
+    actual #PF 03: error=0x03 CR2=0x100000000 RIP=0x00401bc5
+    actual #PF 04: error=0x11 CR2=0x100000000 RIP=0x100000000
+    actual #PF 05: error=0x00 CR2=0x1001ff000 RIP=0x00401d25
+    actual #PF 06: error=0x00 CR2=0x00417000 RIP=0x00401e30
+    actual #PF 07: error=0x00 CR2=0x00427000 RIP=0x00401e7e
+    actual #PF 08: error=0x00 CR2=0x00000000 RIP=0x00401ecf
+    actual #PF 09: error=0x03 CR2=0x00401000 RIP=0x00401f1d
+    actual #PF 10: error=0x03 CR2=0x00404000 RIP=0x00401f6b
+    actual #PF 11: error=0x03 CR2=0x00534000 RIP=0x00401fb9
+    actual #PF 12: error=0x00 CR2=0x00100000 RIP=0x00402004
+  exactly 12 hardware #PF events under new CR3; all match expected address/error/RIP and guest records; final frame bytes exact
+  checked arena API calls=13, extension filled=510, drained=510
+  continued serial ACKs=324 accepted=321 denied=3 heartbeat=266966->539842 queue=empty
+  serial host roundtrip ms median=0.110 p95=0.377
+  input SHA256 37173751c2863af0571093618e828e5e9121a0c52af3d0bbd417f7d5ab9d8bb3 response SHA256 4486d5cfb2d723c66f87c6b7731a0d1525708f4b8bbb9e9cd011628178bd6bde
+  all page tables: 9 table pages, 310 4KiB leaves exact, no extra aliases/W+X/user mappings, arena only slots 0 + 511
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=118806, mapped=2, freed frame=0x102000
+  process launch to protected resident marker 1746.5 ms
+  PASS protected resident boot, mapping/allocations, actual page-fault recovery and continued serial execution
+RAM MiB 256 peak debugger checkpoint
+  independent peak checkpoint at 0x4020c9: 820 exact 4KiB leaves, all 512 mapped frame states, 510 RO/NX interior slots, slot0 RX and slot511 RW/NX, complete 2MiB contents exact
+  actual CR3=0x528000 (old 0xf801000) CR0=0x80010033 EFER=0xd00
+  exact code/constants and UEFI exit; map 113x48, key=0x414, SHA256=4bfb912ea284bffc255842ff853ae8b6212c40b9a08e87c41d3c5629b90691fa
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=53270, mapped=2, freed frame=0x102000
+  all page tables: 9 table pages, 310 4KiB leaves exact, no extra aliases/W+X/user mappings, arena only slots 0 + 511
+  actual IDTR=0x534000 GDTR=0x535000 PF gate target=0x402206; all 255 others target one fail-stop handler
+    actual #PF 01: error=0x11 CR2=0x100000000 RIP=0x100000000
+    actual #PF 02: error=0x03 CR2=0x100000000 RIP=0x00401b44
+    actual #PF 03: error=0x03 CR2=0x100000000 RIP=0x00401bc5
+    actual #PF 04: error=0x11 CR2=0x100000000 RIP=0x100000000
+    actual #PF 05: error=0x00 CR2=0x1001ff000 RIP=0x00401d25
+    actual #PF 06: error=0x00 CR2=0x00417000 RIP=0x00401e30
+    actual #PF 07: error=0x00 CR2=0x00427000 RIP=0x00401e7e
+    actual #PF 08: error=0x00 CR2=0x00000000 RIP=0x00401ecf
+    actual #PF 09: error=0x03 CR2=0x00401000 RIP=0x00401f1d
+    actual #PF 10: error=0x03 CR2=0x00404000 RIP=0x00401f6b
+    actual #PF 11: error=0x03 CR2=0x00534000 RIP=0x00401fb9
+    actual #PF 12: error=0x00 CR2=0x00100000 RIP=0x00402004
+  exactly 12 hardware #PF events under new CR3; all match expected address/error/RIP and guest records; final frame bytes exact
+  checked arena API calls=13, extension filled=510, drained=510
+  continued serial ACKs=324 accepted=321 denied=3 heartbeat=210284->532077 queue=empty
+  serial host roundtrip ms median=0.207 p95=0.484
+  input SHA256 396f55d845289a8cf6f2853f2b6ecb6d567cb540400c347357cd403964a66de6 response SHA256 d09f25673f9dee23091850b3b9656f5c71be10772cbcd15bca156c93aa7795a5
+  all page tables: 9 table pages, 310 4KiB leaves exact, no extra aliases/W+X/user mappings, arena only slots 0 + 511
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=53270, mapped=2, freed frame=0x102000
+  PASS protected resident boot, mapping/allocations, actual page-fault recovery and continued serial execution
+PASS independent i440FX/IDE 384MiB serial-only 1024 replies 1021 accepted 3 denied
+  input SHA256 cca955a8187d21294541047bce7c7048ce79344f595d5dd9234c725e7bd2f761 response SHA256 163e5dfff38c0086393fbf387fdca609470ec1f54c6af96f313060c22923c9b1
+qemu-system-x86_64: terminating on signal 15 from pid 110 (python3)
+PASS no-NX CPU q35/256MiB: actual fail-stop before tables activated, CPU halted, no resident serial work
+PASS reattempt of identical hardware page fault after disarm: refused and halted, controlled count unchanged
+EFI bytes 17408 report RVA 0x6000
+PASS exact R31-D EFI and GPT/FAT32 rebuild
+PASS independent GPT primary+backup CRC and partition, FAT32 mirrored FAT+FSInfo, allocation chain, exact EFI/BOOT/BOOTX64.EFI payload
+Sectors=131072 ESP=2048..131038 clusters=126973 allocated=37
+Image SHA256 bd3b5bf8b7a6aadbfc04d1afecfb7adc2d61ea2a1c56fd4f7636232c0876560e
+EFI SHA256 0a5b8dbb5d5eb3c6cd4fa52b6a8ec4cd7e07931386e6d77bf41f8e33ab91b0a8
+PASS 3 exact guard-bounded native GDT/TSS/IDT constructions with distinct bases; 768 independent exact gate encodings; all reserved bytes and limits compared
+BENCH 70,000 native descriptor builder calls via ctypes median 758 ns/call
+Privileged descriptor_init is intentionally not invoked by this userspace test.
+PASS R31-D native relocated PE refusal tests: 33 including 64 KiB late overlap, no exit attempts or resident writes
+QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)
+OVMF_CODE SHA256 624e06de18b4fa535e90db7160d00d3d07d206422b89999bf1e27d920264e4e0
+OVMF_VARS SHA256 5d2ac383371b408398accee7ec27c8c09ea5b74a0de0ceea6513388b15be5d1e
+disk SHA256 bd3b5bf8b7a6aadbfc04d1afecfb7adc2d61ea2a1c56fd4f7636232c0876560e
+EFI SHA256 0a5b8dbb5d5eb3c6cd4fa52b6a8ec4cd7e07931386e6d77bf41f8e33ab91b0a8
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=53244, mapped=2, freed frame=0x102000
+PASS 256MiB q35: 331 exact non-WX leaves, 7 guard pages; sealed GDT/IDT, TSS RW/NX
+  live GDTR=0x537000/39 IDTR=0x538000/4095 TR=0x18:0x539000/103 busy; exact GDT/TSS pages and all 256 gates (49 distinct verified handler stubs)
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0x402d99 old RSP=0x427fe8 IST1 frame=0x544fc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0x402de9 old RSP=0x427fe8 IST1 frame=0x544fc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0x402e36 old RSP=0x427fe8 IST1 frame=0x544fc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0x402e8f old RSP=0x427fe8 IST1 frame=0x544fc8
+    actual exception 5: vector=14 err=0x0 CR2=0x418000 saved RIP=0x402ee9 old RSP=0x427fe8 IST1 frame=0x544fc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  PASS injected hardware NMI vector 2, actual TCG RIP=0x401408, IST3 frame=0x54efc8, old RSP=0x428000; controlled state preserved
+PASS actual PIC/PIT IRQ0 count=50 (TCG trace agrees); ticks 8->50, ns 80001206->500007542, APIC_BASE 0xfee00900->0xfee00100
+PASS 512 serial responses during IRQ delivery; median 0.108 ms p95 0.417 ms; response SHA256 232fca3f546d7fc7da2d47ec716045660cdef6266912908b7a6763aee339f260
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=118780, mapped=2, freed frame=0x102000
+PASS 512MiB q35: 331 exact non-WX leaves, 7 guard pages; sealed GDT/IDT, TSS RW/NX
+  live GDTR=0x537000/39 IDTR=0x538000/4095 TR=0x18:0x539000/103 busy; exact GDT/TSS pages and all 256 gates (49 distinct verified handler stubs)
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0x402d99 old RSP=0x427fe8 IST1 frame=0x544fc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0x402de9 old RSP=0x427fe8 IST1 frame=0x544fc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0x402e36 old RSP=0x427fe8 IST1 frame=0x544fc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0x402e8f old RSP=0x427fe8 IST1 frame=0x544fc8
+    actual exception 5: vector=14 err=0x0 CR2=0x418000 saved RIP=0x402ee9 old RSP=0x427fe8 IST1 frame=0x544fc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  PASS injected hardware NMI vector 2, actual TCG RIP=0x401408, IST3 frame=0x54efc8, old RSP=0x428000; controlled state preserved
+PASS actual PIC/PIT IRQ0 count=48 (TCG trace agrees); ticks 8->48, ns 80001206->480007241, APIC_BASE 0xfee00900->0xfee00100
+PASS 512 serial responses during IRQ delivery; median 0.145 ms p95 0.405 ms; response SHA256 232fca3f546d7fc7da2d47ec716045660cdef6266912908b7a6763aee339f260
+PASS independent i440FX/IDE 384MiB serial-only 1024 replies 1021 accepted 3 denied
+  input SHA256 df5711ca95ab17d9acedd95d704f01dbe3a5895bc36a09632b0302bdcaf3d00f response SHA256 a8429321b0cf66490a35dc31d2ce191c5bfb42414bf06bffd295cc5823bbdf27
+qemu-system-x86_64: terminating on signal 15 from pid 155 (python3)
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0x402d99 old RSP=0x427fe8 IST1 frame=0x544fc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0x402de9 old RSP=0x427fe8 IST1 frame=0x544fc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0x402e36 old RSP=0x427fe8 IST1 frame=0x544fc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0x402e8f old RSP=0x427fe8 IST1 frame=0x544fc8
+    actual exception 5: vector=14 err=0x0 CR2=0x418000 saved RIP=0x402ee9 old RSP=0x427fe8 IST1 frame=0x544fc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  PASS unarmed actual page fault vector14 error16 CR2/RIP=0x418000 IST1 frame=0x544fc8; CPU fail-stop
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0x402d99 old RSP=0x427fe8 IST1 frame=0x544fc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0x402de9 old RSP=0x427fe8 IST1 frame=0x544fc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0x402e36 old RSP=0x427fe8 IST1 frame=0x544fc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0x402e8f old RSP=0x427fe8 IST1 frame=0x544fc8
+    actual exception 5: vector=14 err=0x0 CR2=0x418000 saved RIP=0x402ee9 old RSP=0x427fe8 IST1 frame=0x544fc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  external DF fault injection: IST1 leaf 0x52fa20 cleared, INVLPG(0x544000) executed; no guest code changed
+  PASS real double fault vector8 error0 IST2 frame=0x549fc8, CR2=0x544ff8, trace=[(14, 16, 4292608, 4292608, 0), (8, 0, 5525496, 4292608, 0)]; CPU fail-stop
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0x402d99 old RSP=0x427fe8 IST1 frame=0x544fc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0x402de9 old RSP=0x427fe8 IST1 frame=0x544fc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0x402e36 old RSP=0x427fe8 IST1 frame=0x544fc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0x402e8f old RSP=0x427fe8 IST1 frame=0x544fc8
+    actual exception 5: vector=14 err=0x0 CR2=0x418000 saved RIP=0x402ee9 old RSP=0x427fe8 IST1 frame=0x544fc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  PASS actual write to sealed GDT: #PF error3 CR2=0x537000, RIP=0x401c73, IST1 frame=0x544fc8; entire 4KiB unchanged, CPU fail-stop
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0x402d99 old RSP=0x427fe8 IST1 frame=0x544fc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0x402de9 old RSP=0x427fe8 IST1 frame=0x544fc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0x402e36 old RSP=0x427fe8 IST1 frame=0x544fc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0x402e8f old RSP=0x427fe8 IST1 frame=0x544fc8
+    actual exception 5: vector=14 err=0x0 CR2=0x418000 saved RIP=0x402ee9 old RSP=0x427fe8 IST1 frame=0x544fc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  PASS actual write to sealed IDT: #PF error3 CR2=0x538000, RIP=0x401c73, IST1 frame=0x544fc8; entire 4KiB unchanged, CPU fail-stop
+PASS 256MiB live PIC bases 20/28 masks FE/FF ISR clear; LAPIC disabled; PIT status=0x34 count=4289
+PASS device-driven IRQ7, real ISR; masked line and exactly one master EOI
+PASS device-driven cascaded IRQ15, real ISR; masked line, one slave and one master EOI
+PASS hardware spurious IRQ15 by withdrawn slave eligibility; master EOI only; interrupt trace confirms hardware vectors
+PASS SOFTWARE INT 27h only, absent ISR7; no EOI, all GPRs restored; true master spurious edge race not claimed
+PASS final 28 IRQ0, ns=280004223, 2 real unexpected IRQ, 1 hardware spurious15, 1 software spur7 path
+PASS 512MiB live PIC bases 20/28 masks FE/FF ISR clear; LAPIC disabled; PIT status=0x34 count=6100
+PASS device-driven IRQ7, real ISR; masked line and exactly one master EOI
+PASS device-driven cascaded IRQ15, real ISR; masked line, one slave and one master EOI
+PASS hardware spurious IRQ15 by withdrawn slave eligibility; master EOI only; interrupt trace confirms hardware vectors
+PASS SOFTWARE INT 27h only, absent ISR7; no EOI, all GPRs restored; true master spurious edge race not claimed
+PASS final 29 IRQ0, ns=290004374, 2 real unexpected IRQ, 1 hardware spurious15, 1 software spur7 path
+PASS native timer_read_ns/ticks exact and RFLAGS/GPR preservation; native terminal disable masks PIC, clears IF and stops tick delivery (100ms resumed guest); no code edits
+EFI bytes 64000 report RVA 0x11000
+PASS exact R31-E EFI and GPT/FAT32 rebuild
+PASS independent GPT primary+backup CRC and partition, FAT32 mirrored FAT+FSInfo, allocation chain, exact EFI/BOOT/BOOTX64.EFI payload
+Sectors=131072 ESP=2048..131038 clusters=126973 allocated=128
+Image SHA256 2adea73043ebb73d37374c2cf3f9ff67108592dc7e68b4e6dfca87f214c58863
+EFI SHA256 866a0a0e256ced281c215c59ae296a8ce6bfbe2b7b113548345ed9bad5dcb15a
+PASS 40 exact native comparisons of all 245760 bytes; 20 atomic invalid root/base/code refusals; guards and kernel entry unchanged
+Native 1443 bytes, all 10 roots: median 3527 ns/call over 7x1000 host ctypes calls
+PASS R31-E native relocated PE refusal tests: 33 including 64 KiB late overlap, no exit attempts or resident writes
+QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)
+OVMF_CODE SHA256 624e06de18b4fa535e90db7160d00d3d07d206422b89999bf1e27d920264e4e0
+OVMF_VARS SHA256 5d2ac383371b408398accee7ec27c8c09ea5b74a0de0ceea6513388b15be5d1e
+disk SHA256 2adea73043ebb73d37374c2cf3f9ff67108592dc7e68b4e6dfca87f214c58863
+EFI SHA256 866a0a0e256ced281c215c59ae296a8ce6bfbe2b7b113548345ed9bad5dcb15a
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=53167, mapped=2, freed frame=0x102000
+PASS 256MiB: 408 exact supervisor leaves, 7 kernel guards, no W+X
+  live sealed GDT/TSS/IDT: exact 256 gates, sole DPL3 INT80, user CS 0x33 SS 0x2b
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0x402e37 old RSP=0x432fe8 IST1 frame=0x54ffc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0x402e87 old RSP=0x432fe8 IST1 frame=0x54ffc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0x402ed4 old RSP=0x432fe8 IST1 frame=0x54ffc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0x402f2d old RSP=0x432fe8 IST1 frame=0x54ffc8
+    actual exception 5: vector=14 err=0x0 CR2=0x423000 saved RIP=0x402f87 old RSP=0x432fe8 IST1 frame=0x54ffc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  exact 10 task roots and 40 private paging pages; 408 supervisor leaves shared identically; each task has only 3 user leaves, 2 guard holes; exact 10 private data/stack pairs and 10 distinct immutable user code pages
+PASS scheduler: 19 exact trace-derived round-robin dispatches, 5 hardware preemptions, 6 syscalls, 2 completions, 8 isolated faults, 0 user NMI
+  worker preemptions=2/3, independently exact interrupted-loop affine states=2/3; round-robin order=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 0, 1, 0, 1, 0, 1, 0, 1, 1]
+  PASS all ten terminal 15-GPR records and 5-qword frames match CPU trace, exact faults and restored kernel CR0/CR3/IF; two work/yield/-ENOSYS receipts exact
+PASS continued kernel service after 8 task faults, 35 actual IRQ0, tick 14->35, exact scheduler records retained; 512 ACKs median 0.140 ms p95 0.396 ms; SHA256 232fca3f546d7fc7da2d47ec716045660cdef6266912908b7a6763aee339f260
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=118703, mapped=2, freed frame=0x102000
+PASS 512MiB: 408 exact supervisor leaves, 7 kernel guards, no W+X
+  live sealed GDT/TSS/IDT: exact 256 gates, sole DPL3 INT80, user CS 0x33 SS 0x2b
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0x402e37 old RSP=0x432fe8 IST1 frame=0x54ffc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0x402e87 old RSP=0x432fe8 IST1 frame=0x54ffc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0x402ed4 old RSP=0x432fe8 IST1 frame=0x54ffc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0x402f2d old RSP=0x432fe8 IST1 frame=0x54ffc8
+    actual exception 5: vector=14 err=0x0 CR2=0x423000 saved RIP=0x402f87 old RSP=0x432fe8 IST1 frame=0x54ffc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  exact 10 task roots and 40 private paging pages; 408 supervisor leaves shared identically; each task has only 3 user leaves, 2 guard holes; exact 10 private data/stack pairs and 10 distinct immutable user code pages
+PASS scheduler: 18 exact trace-derived round-robin dispatches, 4 hardware preemptions, 6 syscalls, 2 completions, 8 isolated faults, 0 user NMI
+  worker preemptions=2/2, independently exact interrupted-loop affine states=2/2; round-robin order=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 0, 1, 0, 1, 0, 1, 0, 1]
+  PASS all ten terminal 15-GPR records and 5-qword frames match CPU trace, exact faults and restored kernel CR0/CR3/IF; two work/yield/-ENOSYS receipts exact
+PASS continued kernel service after 8 task faults, 37 actual IRQ0, tick 13->37, exact scheduler records retained; 512 ACKs median 0.150 ms p95 0.667 ms; SHA256 232fca3f546d7fc7da2d47ec716045660cdef6266912908b7a6763aee339f260
+PASS active Ring3 hardware checkpoint CR3=0x561000, RIP=0x8000000000, RSP=0x8000004000, CS=0x33 SS=0x2b IOPL0 and CR0.TS
+PASS actual IRQ0 privilege entry on TSS.RSP0=0x54b000: hardware frame RIP=0x80000000e5 CS=0x33 RSP=0x8000003fd0 SS=0x2b
+PASS actual INT80 privilege entry on TSS.RSP0=0x54b000: hardware frame RIP=0x800000028f CS=0x33 RSP=0x8000004000 SS=0x2b
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=53167, mapped=2, freed frame=0x102000
+PASS 256MiB: 408 exact supervisor leaves, 7 kernel guards, no W+X
+  live sealed GDT/TSS/IDT: exact 256 gates, sole DPL3 INT80, user CS 0x33 SS 0x2b
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0x402e37 old RSP=0x432fe8 IST1 frame=0x54ffc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0x402e87 old RSP=0x432fe8 IST1 frame=0x54ffc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0x402ed4 old RSP=0x432fe8 IST1 frame=0x54ffc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0x402f2d old RSP=0x432fe8 IST1 frame=0x54ffc8
+    actual exception 5: vector=14 err=0x0 CR2=0x423000 saved RIP=0x402f87 old RSP=0x432fe8 IST1 frame=0x54ffc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  exact 10 task roots and 40 private paging pages; 408 supervisor leaves shared identically; each task has only 3 user leaves, 2 guard holes; exact 10 private data/stack pairs and 10 distinct immutable user code pages
+PASS scheduler: 20 exact trace-derived round-robin dispatches, 6 hardware preemptions, 6 syscalls, 2 completions, 8 isolated faults, 1 user NMI
+  worker preemptions=4/2, independently exact interrupted-loop affine states=4/2; round-robin order=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 0, 1, 0, 1, 0, 1, 0, 1, 0, 0]
+  PASS all ten terminal 15-GPR records and 5-qword frames match CPU trace, exact faults and restored kernel CR0/CR3/IF; two work/yield/-ENOSYS receipts exact
+PASS actual injected Ring3 NMI switched to IST3=0x559fc8, returned to user task and all tasks retired
+PASS independent i440FX/IDE 384MiB serial-only 1024 replies 1020 accepted 4 denied
+  input SHA256 92b3bbf69d792d831719c1686a25c66cc284322fcd079aec347102dac28d9aea response SHA256 7aca1ae8ca185bfaf552a1d00031acd2471c73cf466a1b1d5d6e3ab77ebca53c
+qemu-system-x86_64: terminating on signal 15 from pid 223 (python3)
+  exact 10 task roots and 40 private paging pages; 408 supervisor leaves shared identically; each task has only 3 user leaves, 2 guard holes; exact 10 private data/stack pairs and 10 distinct immutable user code pages
+PASS actual cross-task private page access refused: task2 -> task1 physical identity 0x56b000, #PF5; all 10 tasks retired, target data exact; changed test witness refused by native readiness gate
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0x402e37 old RSP=0x432fe8 IST1 frame=0x54ffc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0x402e87 old RSP=0x432fe8 IST1 frame=0x54ffc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0x402ed4 old RSP=0x432fe8 IST1 frame=0x54ffc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0x402f2d old RSP=0x432fe8 IST1 frame=0x54ffc8
+    actual exception 5: vector=14 err=0x0 CR2=0x423000 saved RIP=0x402f87 old RSP=0x432fe8 IST1 frame=0x54ffc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  PASS unarmed actual page fault vector14 error16 CR2/RIP=0x423000 IST1 frame=0x54ffc8; CPU fail-stop
+PASS R31-E still fail-stops an unarmed CPL0 fault, rather than misclassifying it as a user task fault
+EFI bytes 68096 report RVA 0x12000
+PASS exact R31-F EFI and GPT/FAT32 rebuild
+PASS independent GPT primary+backup CRC and partition, FAT32 mirrored FAT+FSInfo, allocation chain, exact EFI/BOOT/BOOTX64.EFI payload
+Sectors=131072 ESP=2048..131038 clusters=126973 allocated=136
+Image SHA256 aec0290db62f383d83b51edc7addc4dc4335e35d701c95de0aae48b66e9e654e
+EFI SHA256 39b89872762d4b5f0555e7eb8b0d008862c18f530c1174711b0cf58bb8285b1f
+PASS native init exact 24576 bytes; synthetic ready-gate accepted and 25 corruption refusals, neighbors unchanged
+Native runtime 2673 bytes; synthetic verify median 2575 ns over 7x1000 ctypes calls
+QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)
+OVMF_CODE SHA256 624e06de18b4fa535e90db7160d00d3d07d206422b89999bf1e27d920264e4e0
+OVMF_VARS SHA256 5d2ac383371b408398accee7ec27c8c09ea5b74a0de0ceea6513388b15be5d1e
+disk SHA256 aec0290db62f383d83b51edc7addc4dc4335e35d701c95de0aae48b66e9e654e
+EFI SHA256 39b89872762d4b5f0555e7eb8b0d008862c18f530c1174711b0cf58bb8285b1f
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=53160, mapped=2, freed frame=0x102000
+PASS 256MiB: 415 exact supervisor leaves, 7 kernel guards, no W+X
+  live sealed GDT/TSS/IDT: exact 256 gates, sole DPL3 INT80, user CS 0x33 SS 0x2b
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0x402e37 old RSP=0x433fe8 IST1 frame=0x550fc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0x402e87 old RSP=0x433fe8 IST1 frame=0x550fc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0x402ed4 old RSP=0x433fe8 IST1 frame=0x550fc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0x402f2d old RSP=0x433fe8 IST1 frame=0x550fc8
+    actual exception 5: vector=14 err=0x0 CR2=0x424000 saved RIP=0x402f87 old RSP=0x433fe8 IST1 frame=0x550fc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  exact 10 task roots and 40 private paging pages; 415 supervisor leaves shared identically; each task has only 3 user leaves, 2 guard holes; exact 10 private data/stack pairs and 10 distinct immutable user code pages
+PASS F scheduler trace: 82 ordered dispatches, 21 preemptions (10/11 workers), 53 syscalls (50 IPC), 0 user NMI; 10 exact terminal frames and full GPRs
+PASS IPC: 50 native audit records match independent endpoint/epoch/FIFO model and actual CPL3 inputs; errors={-13: 11, -22: 5, -11: 11, -116: 2}
+  exact ep0 epoch=2 send=4 recv=2 purge=2; ep1 epoch=1 send=2 recv=2; trusted sender despite forged claim, revocation and survivor verified
+  PASS all policy rights, counters, queue heads, sequence numbers, slots, audit bytes, and three user validation receipts
+PASS continued kernel service after 8 task faults, 50 actual IRQ0, tick 29->50, exact scheduler and IPC records retained; 512 ACKs median 0.134 ms p95 0.342 ms; SHA256 232fca3f546d7fc7da2d47ec716045660cdef6266912908b7a6763aee339f260
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=118696, mapped=2, freed frame=0x102000
+PASS 512MiB: 415 exact supervisor leaves, 7 kernel guards, no W+X
+  live sealed GDT/TSS/IDT: exact 256 gates, sole DPL3 INT80, user CS 0x33 SS 0x2b
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0x402e37 old RSP=0x433fe8 IST1 frame=0x550fc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0x402e87 old RSP=0x433fe8 IST1 frame=0x550fc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0x402ed4 old RSP=0x433fe8 IST1 frame=0x550fc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0x402f2d old RSP=0x433fe8 IST1 frame=0x550fc8
+    actual exception 5: vector=14 err=0x0 CR2=0x424000 saved RIP=0x402f87 old RSP=0x433fe8 IST1 frame=0x550fc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  exact 10 task roots and 40 private paging pages; 415 supervisor leaves shared identically; each task has only 3 user leaves, 2 guard holes; exact 10 private data/stack pairs and 10 distinct immutable user code pages
+PASS F scheduler trace: 82 ordered dispatches, 21 preemptions (10/11 workers), 53 syscalls (50 IPC), 0 user NMI; 10 exact terminal frames and full GPRs
+PASS IPC: 50 native audit records match independent endpoint/epoch/FIFO model and actual CPL3 inputs; errors={-13: 11, -22: 5, -11: 11, -116: 2}
+  exact ep0 epoch=2 send=4 recv=2 purge=2; ep1 epoch=1 send=2 recv=2; trusted sender despite forged claim, revocation and survivor verified
+  PASS all policy rights, counters, queue heads, sequence numbers, slots, audit bytes, and three user validation receipts
+PASS continued kernel service after 8 task faults, 48 actual IRQ0, tick 29->48, exact scheduler and IPC records retained; 512 ACKs median 0.092 ms p95 0.293 ms; SHA256 232fca3f546d7fc7da2d47ec716045660cdef6266912908b7a6763aee339f260
+PASS active Ring3 hardware checkpoint CR3=0x562000, RIP=0x8000000000, RSP=0x8000004000, CS=0x33 SS=0x2b IOPL0 and CR0.TS
+PASS actual INT80 privilege entry on TSS.RSP0=0x54c000: hardware frame RIP=0x800000003e CS=0x33 RSP=0x8000004000 SS=0x2b
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=53160, mapped=2, freed frame=0x102000
+PASS 256MiB: 415 exact supervisor leaves, 7 kernel guards, no W+X
+  live sealed GDT/TSS/IDT: exact 256 gates, sole DPL3 INT80, user CS 0x33 SS 0x2b
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0x402e37 old RSP=0x433fe8 IST1 frame=0x550fc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0x402e87 old RSP=0x433fe8 IST1 frame=0x550fc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0x402ed4 old RSP=0x433fe8 IST1 frame=0x550fc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0x402f2d old RSP=0x433fe8 IST1 frame=0x550fc8
+    actual exception 5: vector=14 err=0x0 CR2=0x424000 saved RIP=0x402f87 old RSP=0x433fe8 IST1 frame=0x550fc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  exact 10 task roots and 40 private paging pages; 415 supervisor leaves shared identically; each task has only 3 user leaves, 2 guard holes; exact 10 private data/stack pairs and 10 distinct immutable user code pages
+PASS F scheduler trace: 84 ordered dispatches, 25 preemptions (13/12 workers), 51 syscalls (48 IPC), 1 user NMI; 10 exact terminal frames and full GPRs
+PASS IPC: 48 native audit records match independent endpoint/epoch/FIFO model and actual CPL3 inputs; errors={-13: 11, -22: 5, -11: 9, -116: 2}
+  exact ep0 epoch=2 send=4 recv=2 purge=2; ep1 epoch=1 send=2 recv=2; trusted sender despite forged claim, revocation and survivor verified
+  PASS all policy rights, counters, queue heads, sequence numbers, slots, audit bytes, and three user validation receipts
+PASS actual injected Ring3 NMI switched to IST3=0x55afc8, returned to user task and all tasks retired
+PASS independent i440FX/IDE 384MiB serial-only 1024 replies 1022 accepted 2 denied
+  input SHA256 460a44a74c71638b4086ed52339317f4fa8e458aa624182124e30e412f52ebb4 response SHA256 acacd8ae7524cf6f7372860c86ccc25c20a8453ba6790e40a8e677f763f64d2f
+qemu-system-x86_64: terminating on signal 15 from pid 266 (python3)
+  exact 10 task roots and 40 private paging pages; 415 supervisor leaves shared identically; each task has only 3 user leaves, 2 guard holes; exact 10 private data/stack pairs and 10 distinct immutable user code pages
+PASS altered cross-task access denied with hardware #PF5; all tasks retired; native readiness refused modified witness
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0x402e37 old RSP=0x433fe8 IST1 frame=0x550fc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0x402e87 old RSP=0x433fe8 IST1 frame=0x550fc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0x402ed4 old RSP=0x433fe8 IST1 frame=0x550fc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0x402f2d old RSP=0x433fe8 IST1 frame=0x550fc8
+    actual exception 5: vector=14 err=0x0 CR2=0x424000 saved RIP=0x402f87 old RSP=0x433fe8 IST1 frame=0x550fc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  PASS unarmed actual page fault vector14 error16 CR2/RIP=0x424000 IST1 frame=0x550fc8; CPU fail-stop
+PASS R31-F still fail-stops an unarmed CPL0 fault, rather than misclassifying it as a user task fault
+QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)
+OVMF_CODE SHA256 624e06de18b4fa535e90db7160d00d3d07d206422b89999bf1e27d920264e4e0
+OVMF_VARS SHA256 5d2ac383371b408398accee7ec27c8c09ea5b74a0de0ceea6513388b15be5d1e
+disk SHA256 aec0290db62f383d83b51edc7addc4dc4335e35d701c95de0aae48b66e9e654e
+EFI SHA256 39b89872762d4b5f0555e7eb8b0d008862c18f530c1174711b0cf58bb8285b1f
+PASS actual QEMU audit capacity: 128 records independently replayed from CPU trace; 129 actual IPC INT80 entries; 85 debugger-driven Ring3 OPEN calls in 0.245 s; authorized revoke at exhaustion -> -28, only overflow flag changed; native ready refused, CPU halted

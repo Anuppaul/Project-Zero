@@ -1,0 +1,8 @@
+EFI SHA256 39b89872762d4b5f0555e7eb8b0d008862c18f530c1174711b0cf58bb8285b1f
+3 fresh QEMU TCG q35 256 MiB guests; task_run entry to return; hardware breakpoints only.
+entry=0x403d99, return=0x403548
+run 1: host wall=222.140 ms, delivered ticks=22 (nominal 220.003 ms), dispatches=80, preemptions=22, syscalls=50, audited IPC=47
+run 2: host wall=222.951 ms, delivered ticks=22 (nominal 220.003 ms), dispatches=80, preemptions=22, syscalls=50, audited IPC=47
+run 3: host wall=249.027 ms, delivered ticks=25 (nominal 250.004 ms), dispatches=83, preemptions=25, syscalls=50, audited IPC=47
+Host wall median 222.951 ms; range 222.140–249.027 ms.
+Not per-call IPC latency; includes worker delay, initialization, scheduling, IRQs, faults and debugger transport.
