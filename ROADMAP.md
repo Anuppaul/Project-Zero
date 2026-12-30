@@ -1,8 +1,10 @@
 # Roadmap
 
-[R30-D-C native forms](research/R30-D-C.md) adds English/Bengali labels, keyboard routing, focus traversal and shared palettes. A native Xorg form exercises mixed text entry and two actions. The candidate holds 122 records. Expanded SDK acceptance remains 1/14 gates.
+[R30-D-D integrated native controls](research/R30-D-D.md) passed the R30-D widget gate in the Xorg lab. The [captured application](r30dd/preview.png) combines bilingual editing, live controls and charts. Expanded SDK progress is 2/14 gates (14.3% by count), with 124 candidate records.
 
-[R30-D-B interactive bar and line charts](research/R30-D-B.md) adds native selection and painting, with keyboard and pointer tests on Xorg. The candidate has 118 records. Expanded SDK acceptance remains 1/14 gates. R30-D is open.
+[R30-D-C native forms](research/R30-D-C.md) adds English/Bengali labels, keyboard routing, focus traversal and shared palettes. A native Xorg form exercises mixed text entry and two actions. The D-C checkpoint held 122 records.
+
+[R30-D-B interactive bar and line charts](research/R30-D-B.md) adds native selection and painting, with keyboard and pointer tests on Xorg. The D-B checkpoint held 118 records.
 
 [R30-D-A native reusable control state and rounded painting](research/R30-D-A.md): 116 genuine catalog entries (20 frozen + 85 additional RX + 11 R), prior 114 unchanged. Native reusable event/state engine and rounded painter, 6,745-byte SDK-linked offscreen application. 24 hand events, 60,000 randomized events, 250 independent frames / 768,000 pixels, 31 invalid cases, 2 maximum/alias cases, 1 query, 7 native CLI frames and 3 refusals pass. Button, checkbox, radio, toggle, slider, progress and card bounded subgate verified. English/Bengali text evidence retained; further language-specific expansion deferred. Full widget and text gates open; expanded SDK 1/14; no physical/production promotion.
 
