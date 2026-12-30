@@ -1,0 +1,26 @@
+{
+  "scope": "wall clock including launch and pipe I/O; one warmup discarded",
+  "machine": "x86_64",
+  "results": {
+    "square-pool": {
+      "sha256": "a4cb170c88ec93b4c95430f9036ef5db5b54d7495eadeef26d20d776595caaec",
+      "bytes": 2010,
+      "runs": 30,
+      "median_ms": 0.699,
+      "p95_ms": 0.907,
+      "min_ms": 0.306,
+      "max_ms": 0.951,
+      "empty_input_refused": true
+    },
+    "media-io": {
+      "sha256": "7f37927cec18601630cfecef2574de1adb3ecb76ed2b33207b30d74c31348a80",
+      "bytes": 2920,
+      "runs": 30,
+      "median_ms": 1.078,
+      "p95_ms": 1.446,
+      "min_ms": 0.74,
+      "max_ms": 1.532,
+      "empty_input_refused": true
+    }
+  }
+}
