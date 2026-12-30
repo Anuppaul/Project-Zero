@@ -1,0 +1,4 @@
+PASS 11047 actual native Ethernet/ARP/IPv4/UDP calls incl all payload sizes0..512, odd/even checksums, generated-zero checksum FFFF and 10,000 randomized malformed inputs
+  exact reply bytes, unchanged RX, full zero TX on refusal, exact saturated-capable counters: {8: 11047, 16: 13, 24: 1029, 32: 5017, 40: 447, 48: 1571, 56: 1945, 64: 1025, 72: 0, 80: 0, 88: 0, 96: 18446744073709551542, 104: 0}
+PASS native svc_step offline/idle/RX error/refusal/Tx success/Tx error and saturation using direct-byte driver fixture; nonvolatile ABI checked on 11057 native calls
+Host native UDP frame median 1352 ns incl ctypes, parsing, checksum, full TX clear; not VM/network latency

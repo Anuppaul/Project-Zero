@@ -1,6 +1,6 @@
 # Project Zero research checkpoint
 
-**Current OS checkpoint — [R31-H](research/R31-H.md), OS-08 passed (8/12).** [Lab image](os31h/project-zero-r31h.img.gz) and [mount-only image](os31h/project-zero-r31h-service.img.gz): native PZFS file/directory records, transactional commits and verified VM crash recovery. Fixed single-CPU i440FX/OVMF profile. [OS-09 native networking](os31/ARCHITECTURE.md) is next.
+**Current OS checkpoint — [R31-I](research/R31-I.md), OS-09 passed (9/12).** [Boot image](os31i/project-zero-r31i.img.gz): native PCI NE2000 PIO ring driver and isolated fixed-peer ARP/IPv4/UDP service, real CPU isolation and clean device failure. Fixed single-CPU i440FX/OVMF and private socketpair VM profile. [OS-10 display/window/text/input](os31/ARCHITECTURE.md) is next.
 
 
 

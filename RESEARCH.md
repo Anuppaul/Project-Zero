@@ -1,5 +1,7 @@
 # Research profile
 
+[R31-I native isolated networking](research/R31-I.md) establishes bounded OS-09 with unique PCI Ethernet admission, actual on-card PIO ring transfers, fixed-peer ARP/IPv4/UDP and error refusal. Independent actual VM wire replay, Ring 3 memory/port faults, driver closure and device fault containment. [Evidence](os31i/network_check.log) · [Native ABI](os31i/).
+
 [R31-H native record filesystem](research/R31-H.md) establishes bounded OS-08: canonical namespace, two generation-sealed snapshots, native begin/commit/abort, three ordered ATA flushes and cold recovery. Actual QEMU process-loss at five commit phases, independent exact disk and malformed snapshot tests, plus mount-only image. [Evidence](os31h/verification.log) · [Native ABI](os31h/).
 
 [R31-G native device fabric](research/R31-G.md) establishes OS-07 with read-only PCI inventory, actual ATA PIO read/write/flush, separated boot and disposable data volumes, native COM1, and translated PS/2 events delivered to a reusable ring and typed mailbox. Independent raw live configurations, complete disk bytes and QMP I/O counters, actual keyboard input/overflow, absence/ambiguity and backend write-error refusal. [Evidence](os31g/verification.log) · [Native ABI](os31g/).

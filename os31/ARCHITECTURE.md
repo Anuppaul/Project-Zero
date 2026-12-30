@@ -1,4 +1,4 @@
-# Project Zero OS — record-native architecture through R31-H
+# Project Zero OS — record-native architecture through R31-I
 
 ## Goal and selection
 
@@ -16,13 +16,14 @@ Use existing hardware interfaces, not the structure of a proprietary or existing
 6. **Boundary and compartments**: R31-E owns page tables, interrupt vectors and task state in the privileged control plane. Ten fixed integer-only tasks execute at CPL3 on distinct CR3 roots; complete integer context save/restore and PIT-driven round robin, a DPL3 INT80 scalar gate, NX/guard/privilege faults and task-only termination are actual VM-qualified. The kernel restores its context after all tasks retire. User x87/SIMD is blocked via CR0.TS; dynamic task loading, reclamation, persistent service scheduling, FPU contexts and SMP are future work. R31-F introduces authenticated scalar IPC records with explicit generation-tagged handles, not arbitrary user pointers. An authorized admin revokes a subject grant, advances the endpoint epoch and purges pending messages; unrelated endpoints are unchanged. All state and audit storage are supervisor RW/NX and inaccessible to CPL3. Fixed endpoints and fixed non-recycled identities are the accepted bounded profile; dynamic resource/task creation and persistent audit draining remain later work.
 7. **Device fabric**: R31-G publishes a kernel-owned bounded PZDEV001 PCI bus-0 inventory. The trusted read-only discovery step accepts exactly one compatible legacy secondary IDE controller with enabled decode; ambiguous/absent topology is refused. PZATA001 admits a separate known disposable 2 MiB block volume, offers bounded scalar sector reads, restricted writes, flush and close, and refuses invalid/detached operations. PZCON001 owns COM1 and translated PS/2 input for the resident lifetime. Keyboard make/break events are typed records delivered through a recycled 16-slot ring to a trusted mailbox, with independent bounded audit overflow. No user port authority or arbitrary user pointers. These are original record-service contracts over standard hardware interfaces, not a Linux device ABI. Dynamic device binding, bridges/bus traversal, DMA, USB, NVMe/AHCI, console rebind and physical hardware remain later work.
 8. **Persistent record fabric**: R31-H PZFS v1 owns a bounded directory/file namespace with canonical parent and type records, generation-tagged copy-on-write snapshots, ordered native ATA flush, fail-closed mount and abort. Two slots alternate; the previous valid generation is retained during commit. Actual QEMU process-crash recovery and exact disk verification passed. Mount-only image separates ordinary mount from scripted acceptance workload. Capacity, user ABI, concurrent writers and hardware durability remain bounded.
-9. **SDK bridge**: Port reusable DBES routines whose contracts are genuinely freestanding, one by one. Linux/Xlib/GLib/syscall-based SDK apps are not OS-native merely because their instruction bytes are native. New display, block, filesystem, input, network and user runtime services must implement their own hardware and record contracts.
+9. **Network record fabric**: R31-I admits one compatible PCI Ethernet controller from the protected device inventory, transfers packet data through bounded on-card PIO, validates fixed-peer native ARP/IPv4/UDP and negative results, and publishes counters in private supervisor RW/NX records. The resident polls one frame per turn; absent or faulted NIC leaves storage and console active. Actual Ring 3 NIC port and RX memory refusals are verified. No general user socket ABI, routing or crypto identity; only isolated QEMU hardware profile accepted.
+10. **SDK bridge**: Port reusable DBES routines whose contracts are genuinely freestanding, one by one. Linux/Xlib/GLib/syscall-based SDK apps are not OS-native merely because their instruction bytes are native. New display, block, filesystem, input, network and user runtime services must implement their own hardware and record contracts.
 
 ## OS acceptance ledger
 
 The twelve original gates track verified functionality. R31-A covers the host preboot foundation. [R31-B](../research/R31-B.md) adds an actual UEFI VM transition and ongoing serial work. [R31-C](../research/R31-C.md) adds private paging, frame allocation and a protected virtual arena. [R31-D](../research/R31-D.md) installs sealed descriptor tables, TSS/IST stacks, exception recovery and native legacy PIC/PIT interrupt delivery with a monotonic tick clock. [R31-E](../research/R31-E.md) adds isolated Ring 3 task roots, privilege frames, hardware-preempted scheduling and task fault containment. [R31-F](../research/R31-F.md) adds trusted authority, permission-gated native IPC, authenticated subject identity and revocation. [R31-G](../research/R31-G.md) adds native PCI discovery, bounded ATA block lifecycle, COM1 and translated PS/2 typed event delivery.
 
-| Gate | Required acceptance | R31-H status |
+| Gate | Required acceptance | R31-I status |
 |---|---|---|
 | OS-01 | Native preboot record foundation; repeatable EFI/GPT media, actual host CPU execution and refusal oracles | PASS (bounded host lab) |
 | OS-02 | Actual UEFI VM boot, live map and firmware handoff, ExitBootServices transition, resident entry | [PASS in QEMU/OVMF](../os31b/verification.log) |
@@ -32,12 +33,12 @@ The twelve original gates track verified functionality. R31-A covers the host pr
 | OS-06 | Trusted authority publication, revocation, IPC and authenticated compartment gates | [PASS in bounded single-CPU two-endpoint QEMU profile](../os31f/verification.log) |
 | OS-07 | Device discovery, bounded block and console/input driver lifecycle | [PASS in bounded i440FX / ATA PIO / COM1 / PS2 VM profile](../os31g/verification.log) |
 | OS-08 | Persistent native filesystem, transactional crash recovery | [PASS in bounded PZFS QEMU/ATA profile](../os31h/verification.log) |
-| OS-09 | Network device and native networking service, isolation and error paths | OPEN |
+| OS-09 | Network device and native networking service, isolation and error paths | [PASS in bounded isolated NE2000 QEMU profile](../os31i/network_check.log) |
 | OS-10 | Native display, window, text and input stack using compatible SDK pieces | OPEN |
 | OS-11 | Native application ABI, executable admission, SDK tools/services and consuming apps | OPEN |
 | OS-12 | Reproducible full OS release, boot/install/update/rollback, VM and hardware regression/security qualification | OPEN |
 
-**8/12 OS gates passed.** Gate count (66.7%) does not measure engineering effort. Historical OS 5% was a research estimate and is superseded by the explicit gate ledger.
+**9/12 OS gates passed.** Gate count (75%) does not measure engineering effort. Historical OS 5% was a research estimate and is superseded by the explicit gate ledger.
 
 ## Technical reference boundaries
 

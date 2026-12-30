@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- [R31-I](research/R31-I.md) implements isolated NE2000 PCI network driver, bounded native Ethernet/ARP/IPv4/UDP record service, packet validation, actual CPL3 memory/port refusal, NIC close/fault and degraded boot. [VM evidence](os31i/network_check.log), bounded OS-09 acceptance.
+
 - [R31-H](research/R31-H.md) implements PZFS canonical namespace, begin/commit/abort and two-slot recovery over admitted ATA. Actual VM crash-phase replay, independent disk bytes, malformed snapshot refusal and mount-only image. [VM evidence](os31h/verification.log), bounded OS-08 acceptance.
 
 - [R31-G](research/R31-G.md) implements protected read-only PCI discovery, admitted native ATA PIO block read/write/flush/close, checked COM1 serial and translated PS/2 input with bounded recycled FIFO and typed mailbox. Actual VM positive, negative, repeated media and independent device/CPU/RAM evidence. [VM evidence](os31g/verification.log), bounded OS-07 acceptance.

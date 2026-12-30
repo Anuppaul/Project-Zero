@@ -1,6 +1,6 @@
 # Roadmap
 
-**Next OS gate — OS-09 (R31-I).** Implement native network device discovery and networking service with isolation and error paths. R31-H passed bounded OS-08 persistent native filesystem, transactional storage and VM crash recovery. [Current ledger](os31/ARCHITECTURE.md) · 8/12 OS gates accepted.
+**Next OS gate — OS-10 (R31-J).** Implement native display, window, text and input stack with compatible reusable SDK pieces. R31-I passed bounded OS-09 native network driver, isolated peer service and error handling. [Current ledger](os31/ARCHITECTURE.md) · 9/12 OS gates accepted.
 
 
 
