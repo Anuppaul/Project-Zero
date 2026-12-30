@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- [R30-R](research/R30-R.md) upgrades `examples/ime-window` in place. Added visual arrows, pointer selection, multiline hit testing and record 289. Fixed XIM shutdown and removed the caret character from shaped text. [The audit](r30r/audit/AUDIT.md) covers all 170 records and the kit retains 15 applications.
+
 - [R30-Q native English and Bengali input](research/R30-Q.md) adds catalog ID 288, a scalar-index CLI and a [GTK desktop client](r30q/preview.png). The [lab kit](r30q/) contains 169 records and 15 applications. All 13 earlier programs rebuilt byte-for-byte. The private Xorg tests passed with US English and Bangla (India) keyboard layouts. Expanded SDK acceptance remains **12/14**. XWayland and broader text interoperability remain open.
 
 - [R30-O independent acceptance replay](research/R30-O.md): all 168 catalog payloads individually selected and natively inspected, 168 corrupt selection digests refused, all 13 packaged native applications exercised across 12 fresh suites, six exact PNGs and live GTK-to-native composition regression. **Expanded SDK remains 12/14 (85.7%); XWayland and broader English/Bengali desktop interoperability remain open.** No new runtime or production/OS promotion.

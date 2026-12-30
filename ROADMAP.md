@@ -1,5 +1,7 @@
 # Roadmap
 
+[R30-R](research/R30-R.md) verified visual keyboard and pointer editing, GTK/Tk clipboard exchange and Xlib local XIM. Next, run the native surface lifecycle on actual XWayland and qualify independent native shaping and desktop IME service integration for English and Bengali. The [170-component audit](r30r/audit/AUDIT.md) records the remaining coverage gaps. SDK acceptance stays at 12/14. OS work remains deferred.
+
 [R30-Q native English and Bengali input](research/R30-Q.md) adds catalog ID 288, a scalar-index CLI and a [GTK desktop client](r30q/preview.png). The [lab kit](r30q/) contains 169 records and 15 applications. All 13 earlier programs rebuilt byte-for-byte. The private Xorg tests passed with US English and Bangla (India) keyboard layouts. Expanded SDK acceptance remains **12/14**. XWayland and broader text interoperability remain open.
 
 [R30-L through N](research/R30-L-N.md) passed the database, worker pool and multimedia lab gates. The [integrated lab kit](r30next/) contains 168 records and 13 tested applications. Native Wayland surfaces and English/Bengali composition passed their checks. XWayland and broader text interoperability remain open.

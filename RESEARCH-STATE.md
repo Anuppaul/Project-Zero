@@ -1,5 +1,7 @@
 # Project Zero research checkpoint
 
+[R30-R English and Bengali visual editing](research/R30-R.md) adds native record 289 and upgrades the [input window](r30r/preview.png). The [lab kit](r30r/) contains 170 records and 15 applications. [The audit](r30r/audit/AUDIT.md) covers all 170 records and identifies 55 selected or embedded directly by packaged applications. Verified on private Xorg with GTK simple input, Xlib local XIM, pointer selection, visual arrows and Tk clipboard exchange. **12/14 bounded gates remain accepted.** Real XWayland, broader native shaping and desktop input services remain open.
+
 [R30-Q native English and Bengali input](research/R30-Q.md) adds catalog ID 288, a scalar-index CLI and a [GTK desktop client](r30q/preview.png). The [lab kit](r30q/) contains 169 records and 15 applications. All 13 earlier programs rebuilt byte-for-byte. The private Xorg tests passed with US English and Bangla (India) keyboard layouts. Expanded SDK acceptance remains **12/14**. XWayland and broader text interoperability remain open.
 
 [R30-O independent acceptance replay](research/R30-O.md): all 168 catalog payloads individually selected and natively inspected, 168 corrupt selection digests refused, all 13 packaged native applications exercised across 12 fresh suites, six exact PNGs and live GTK-to-native composition regression. **Expanded SDK remains 12/14 (85.7%); XWayland and broader English/Bengali desktop interoperability remain open.** No new runtime or production/OS promotion.

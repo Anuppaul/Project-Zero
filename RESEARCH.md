@@ -1,5 +1,7 @@
 # Research profile
 
+[R30-R English and Bengali visual editing](research/R30-R.md) adds native record 289 and upgrades the [input window](r30r/preview.png). The [lab kit](r30r/) contains 170 records and 15 applications. [The audit](r30r/audit/AUDIT.md) covers all 170 records and identifies 55 selected or embedded directly by packaged applications. Verified on private Xorg with GTK simple input, Xlib local XIM, pointer selection, visual arrows and Tk clipboard exchange. **12/14 bounded gates remain accepted.** Real XWayland, broader native shaping and desktop input services remain open.
+
 [R30-Q native English and Bengali input](research/R30-Q.md) adds catalog ID 288, a scalar-index CLI and a [GTK desktop client](r30q/preview.png). The [lab kit](r30q/) contains 169 records and 15 applications. All 13 earlier programs rebuilt byte-for-byte. The private Xorg tests passed with US English and Bangla (India) keyboard layouts. Expanded SDK acceptance remains **12/14**. XWayland and broader text interoperability remain open.
 
 [R30-L through N](research/R30-L-N.md) passed the database, worker pool and multimedia lab gates. The [integrated lab kit](r30next/) contains 168 records and 13 tested applications. Native Wayland surfaces and English/Bengali composition passed their checks. XWayland and broader text interoperability remain open.

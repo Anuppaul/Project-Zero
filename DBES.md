@@ -1,5 +1,7 @@
 # Project Zero — Direct Binary Engineering System (DBES)
 
+[R30-R](research/R30-R.md) adds [ID 289](r30r/input.md), a 465-byte visual caret transaction. The GTK client supplies a layout callback and ID 288 validates grapheme boundaries. [The catalog](r30r/audit/components.tsv) contains 156 RX and 14 read-only records. The 14 static applications relinked byte-for-byte. Desktop shaping remains host-provided.
+
 [R30-Q native English and Bengali input](research/R30-Q.md) adds catalog ID 288, a scalar-index CLI and a [GTK desktop client](r30q/preview.png). The [lab kit](r30q/) contains 169 records and 15 applications. All 13 earlier programs rebuilt byte-for-byte. The private Xorg tests passed with US English and Bangla (India) keyboard layouts. Expanded SDK acceptance remains **12/14**. XWayland and broader text interoperability remain open.
 
 [R30-L through N](research/R30-L-N.md) passed the database, worker pool and multimedia lab gates. The [integrated lab kit](r30next/) contains 168 records and 13 tested applications. Native Wayland surfaces and English/Bengali composition passed their checks. XWayland and broader text interoperability remain open.
