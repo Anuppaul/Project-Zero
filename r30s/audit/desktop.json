@@ -1,0 +1,26 @@
+{
+  "os": "Debian GNU/Linux 13 (trixie)",
+  "arch": "x86_64",
+  "commands": {
+    "Xorg": true,
+    "Xwayland": false,
+    "weston": false,
+    "sway": false,
+    "cage": false,
+    "gnome-shell": false,
+    "kwin_wayland": false,
+    "ibus-daemon": false,
+    "fcitx5": false
+  },
+  "environment_present": {
+    "DISPLAY": false,
+    "WAYLAND_DISPLAY": false,
+    "XDG_RUNTIME_DIR": true,
+    "DBUS_SESSION_BUS_ADDRESS": false
+  },
+  "unix_stream_socket": {
+    "errno": 1,
+    "error": "Operation not permitted"
+  },
+  "socketpair": true
+}

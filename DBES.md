@@ -1,5 +1,7 @@
 # Project Zero — Direct Binary Engineering System (DBES)
 
+[R30-S](research/R30-S.md) adds a native English and Bengali document shaper, an extended glyph atlas and a compatible rasterizer. The [three new ABI records](r30s/text.md) preserve the preceding 170 records. Two standalone ELF programs use the new path. The GTK editor continues to use Pango. See the [173-record audit](r30s/audit/AUDIT.md) and [acceptance ledger](research/SDK-EXPANSION.md).
+
 [R30-R](research/R30-R.md) adds [ID 289](r30r/input.md), a 465-byte visual caret transaction. The GTK client supplies a layout callback and ID 288 validates grapheme boundaries. [The catalog](r30r/audit/components.tsv) contains 156 RX and 14 read-only records. The 14 static applications relinked byte-for-byte. Desktop shaping remains host-provided.
 
 [R30-Q native English and Bengali input](research/R30-Q.md) adds catalog ID 288, a scalar-index CLI and a [GTK desktop client](r30q/preview.png). The [lab kit](r30q/) contains 169 records and 15 applications. All 13 earlier programs rebuilt byte-for-byte. The private Xorg tests passed with US English and Bangla (India) keyboard layouts. Expanded SDK acceptance remains **12/14**. XWayland and broader text interoperability remain open.
