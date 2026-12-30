@@ -1,4 +1,4 @@
-# R31-O-A — bounded authenticated boot and TPM groundwork
+# R31-O — bounded authenticated boot, resident SDK and TPM groundwork
 
 Verified parent R31-N: `1e3de42c1dcf03e980d31b2f93cc5addde40dbc2`. R31-O remains open. All guest runtime logic is literal x86-64; Python performs external layout, signing/verification adapters, test orchestration and independent oracles.
 
@@ -33,6 +33,28 @@ The package setup above is lab-local; an equivalent authorized host installation
 
 See [VM boot evidence](secure_vm_check.log), [release transactions](secure_release_vm.log), [CPU regression](cpu_regression.log), [TPM blocker](tpm_vm_check.log), [socket preflight](socket_preflight.log), [legacy profile blocker](secure_release_pc_blocked.log), [research](../research/R31-O-A.md).
 
+## R31-O-B verified Q35 compatibility
+
+The original PCI inventory rejected the attached PIIX3 because the secondary
+IDETIM enable bit was clear. `pci_q35.py` adds bounded literal-byte initialization:
+unique eligible PIIX3 only, exact Q35/ICH9 identifiers, already enabled PCI I/O,
+all 256 functions scanned; set just the secondary timing word enable bit and
+verify the full register, restore original CF8. No historical release binaries
+are modified. `resident_q35.py` lays out the two native resident binaries.
+`pci_q35_vm.py` signs and actually boots both through the existing authenticated
+release manager: full SDK oracle, independent live PCI timing check, nine full
+disk exact transactions, absent/ambiguous failure before ATA.
+`pci_legacy_vm.py` runs the unchanged legacy PC profile with the new emitter
+and full SDK oracle; existing timing is preserved.
+See [R31-O-B](../research/R31-O-B.md), [VM evidence](pci_q35_vm.log), [legacy evidence](pci_legacy_vm.log), [unsigned build hashes](pci_q35_build.log).
+
+```sh
+. vm-lab/env
+python os31o/resident_q35.py /tmp/pz-q35
+python os31o/pci_q35_vm.py
+python os31o/pci_legacy_vm.py
+```
+
 ## Still open
 
-Positive guest TPM transport; authenticated TPM provisioning, counter-to-signed-policy binding, increment/commit crash recovery and state-rollback resistance; real resident secure boot compatibility on original hardware profile; production trust enrollment, key custody, physical qualification. Authenticated firmware boot does not by itself prevent replay of earlier authentic signed trust sectors. Do not claim full R31-O or promote the OS gate count. No existing R31-N released media are modified.
+Positive guest TPM transport; authenticated TPM provisioning, counter-to-signed-policy binding, increment/commit crash recovery and state-rollback resistance; production trust enrollment, key custody, physical qualification. Authenticated firmware boot does not by itself prevent replay of earlier authentic signed trust sectors. Do not claim full R31-O or promote the OS gate count. No existing R31-N released media are modified.

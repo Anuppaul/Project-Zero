@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- [R31-O-B](research/R31-O-B.md) resolves the Q35 native PCI secondary IDE timing admission failure: both newly built and custom-key Secure Boot signed resident versions pass the full live SDK oracle; nine signed release transactions, absent/ambiguous negative topologies and legacy PC regression pass. Positive guest TPM transport, authenticated counter binding and crash-safe anti-replay remain open. No change to the full OS gate count. [Code and tests](os31o/).
+
 - [R31-O-A](research/R31-O-A.md) establishes bounded custom-key UEFI Secure Boot loader-chain and signed release-manager transaction VM evidence; native TPM command/epoch CPU groundwork also passes. Positive TPM guest transport, authenticated counter binding, actual resident secure boot on the qualified profile and production security remain open. [Code and tests](os31o/).
 
 - [R31-N](research/R31-N.md) adds native direct-byte SHA-256/RSA-2048 signed release admission, offline lab signing, root-signed persistent A/B policy, rotation to B, controlled rollback and A revocation across the two exact resident releases. The bounded VM lifecycle is verified; authentic historical trust-sector replay without a hardware monotonic anchor remains a demonstrated open security requirement. [Media and tests](os31n/).

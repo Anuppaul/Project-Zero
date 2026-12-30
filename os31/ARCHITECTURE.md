@@ -1,6 +1,6 @@
 # Project Zero OS — record-native architecture through R31-N
 
-**R31-O-A checkpoint:** [bounded authenticated boot and TPM groundwork](../research/R31-O-A.md). The final gate remains open; no change to the full ledger.
+**R31-O-B checkpoint:** [bounded Q35 authenticated resident SDK compatibility](../research/R31-O-B.md). The TPM binding and crash-safe anti-replay gate remains open; no change to the full ledger.
 
 ## Goal and selection
 

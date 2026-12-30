@@ -1,0 +1,26 @@
+Unsigned native resident SHA256 c33c8d7da83ae16401ec69be371c325f02839c9604c96e1c7e7e9e45d4d3277a
+Unsigned native resident SHA256 ba7457a4c40266ed5ef2c77aec4200627d282fba3208e3a58cd3eef461b7bd14
+Prepared six disposable signed release media; starting actual VM
+PASS actual Secure Boot release mode 1 accept False epoch 0 -> 0 full disk exact
+PASS actual Secure Boot release mode 1 accept True epoch 0 -> 1 full disk exact
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=45521, mapped=2, freed frame=0x102000
+PASS 256MiB: 1481 exact supervisor leaves, 9 kernel guards, no W+X
+  live sealed GDT/TSS/IDT: exact 256 gates, sole DPL3 INT80, user CS 0x33 SS 0x2b
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0xbfffe4a old RSP=0xc135fe8 IST1 frame=0xc252fc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0xbfffe9a old RSP=0xc135fe8 IST1 frame=0xc252fc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0xbfffee7 old RSP=0xc135fe8 IST1 frame=0xc252fc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0xbffff40 old RSP=0xc135fe8 IST1 frame=0xc252fc8
+    actual exception 5: vector=14 err=0x0 CR2=0xc126000 saved RIP=0xbffff9a old RSP=0xc135fe8 IST1 frame=0xc252fc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  exact 10 task roots and 40 private paging pages; 1481 supervisor leaves shared identically; each task has only 3 user leaves, 2 guard holes; exact 10 private data/stack pairs and 10 distinct immutable user code pages
+  PASS actual CPL3 I/O refusal at port 0x1ce, IOPL0; task2 display backbuffer read PF
+PASS F scheduler trace: 78 ordered dispatches, 20 preemptions (11/9 workers), 50 syscalls (47 IPC), 0 user NMI; 10 exact terminal frames and full GPRs
+PASS IPC: 47 native audit records match independent endpoint/epoch/FIFO model and actual CPL3 inputs; errors={-13: 11, -22: 5, -11: 8, -116: 2}
+  exact ep0 epoch=2 send=4 recv=2 purge=2; ep1 epoch=1 send=2 recv=2; trusted sender despite forged claim, revocation and survivor verified
+  PASS all policy rights, counters, queue heads, sequence numbers, slots, audit bytes, and three user validation receipts
+PASS actual isolated app schedule: mask=0x7, 15 ordered dispatches, 0 PIT preemptions, 14 syscalls (11 SDK), 2 completions, 1 failures (0 budget), 0 NMIs; all terminal frames and empty records exact
+  PASS exact per-app SDK authority and result receipts [(4, 1, 0, 1, 0, 2, 0, 10), (4, 0, 1, 1, 0, 2, 0, 8589934593), (3, 0, 0, 0, 3, 0, -13, 0)]
+  PASS actual VGA application summary and all 307200 pixels against independent desktop oracle
+PASS selected resident version 1 actual SDK apps and live COM1; full oracle True
+PASS native PCI timing readback and independent guest config 0x0 -> 0x80000000 exact secondary enable only
+PASS exact signed resident SDK live COM1 1

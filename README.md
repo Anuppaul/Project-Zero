@@ -10,7 +10,7 @@
 
 **Latest completed bounded OS milestone** · [R31-N native release signing and key lifecycle](research/R31-N.md) · [Signed release media and tests](os31n/) · [11/12 full OS gates; final VM release verified](os31/ARCHITECTURE.md)
 
-**R31-O-A verification checkpoint** · [R31-O-A](research/R31-O-A.md) establishes bounded custom-key UEFI Secure Boot loader-chain and signed release-manager transaction VM evidence; native TPM command/epoch CPU groundwork also passes. Positive TPM guest transport, authenticated counter binding, actual resident secure boot on the qualified profile and production security remain open. [Code and tests](os31o/).
+**R31-O-B verification checkpoint** · [R31-O-B](research/R31-O-B.md) resolves the Q35 native PCI secondary IDE timing admission failure: both newly built and custom-key Secure Boot signed resident versions pass the full live SDK oracle; nine signed release transactions, absent/ambiguous negative topologies and legacy PC regression pass. Positive guest TPM transport, authenticated counter binding and crash-safe anti-replay remain open. No change to the full OS gate count. [Code and tests](os31o/).
 
 [R28-CS reparented desktop window selection](research/R28-CS.md): Owner R28-CR multiple-title failure. New external selector requires native window properties and one ancestor chain; unrelated matches refused. Real authenticated private Xorg normal and same-title reparented summary/profile both pass existing exact native origin verification. Actual Ubuntu rerun pending, no native change or owner/production promotion.
 
