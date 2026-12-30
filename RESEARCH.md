@@ -1,6 +1,8 @@
 # Research profile
 
-[R31-B UEFI exit and resident execution](research/R31-B.md) establishes OS-02 on QEMU/OVMF with a live firmware map, observation of both firmware calls, invalid-key recovery and a second serial-only harness. [Six VM runs and host regressions](os31b/verification.log) · [Runtime contract](os31b/).
+[R31-C protected memory](research/R31-C.md) establishes OS-03 with independent state and mapping oracles, peak arena contents, actual page faults and two hardware permission controls (NXE and supervisor WP). [Complete evidence](os31c/verification.log) · [Native ABI](os31c/).
+
+[R31-B](research/R31-B.md) verified UEFI exit, private-stack resident entry and the serial event loop in QEMU/OVMF (OS-02).
 
 [R31-A](research/R31-A.md) established the native record queue, resource checks, memory summary and preboot image. The [original EFI file](os31/BOOTX64.EFI) returns to firmware.
 

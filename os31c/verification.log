@@ -1,0 +1,193 @@
+dispatch 1627 {'aq_ok': 152, 'qr_ok': 170, 'ar_ok': 188, 'bad': 271, 'done': 278, 'auth': 288, 'scheduler': 704}
+PASS byte-exact rebuild of components, EFI and GPT/FAT32 image
+PASS exhaustive masks, same/different subjects/resources, stale requests and unsigned extremes 5313
+PASS mutations, truncated/oversized extents, unsorted/duplicate records and wrap/null refusals 3398
+PASS deterministic seeded snapshots, exact matching, stale/current publication semantics 23847
+PASS read-only exact spans and adjacent unmapped guards 54
+PASS total native oracle/refusal decisions 32612 by status {0: 7318, -13: 14620, -22: 3493, -116: 7181}
+BENCH native batch authority full-scan  1 records: 4.73 ns/query median, min 4.62 ns/query, 9x100000 calls
+BENCH native batch authority full-scan 16 records: 30.88 ns/query median, min 29.75 ns/query, 9x100000 calls
+BENCH native batch authority full-scan 64 records: 121.65 ns/query median, min 113.72 ns/query, 9x100000 calls
+SHA256 167e93a678f2b498d7c5e0c6bbe582b5df8d109173acc26e9f9551c3822b9cbe bytes 407
+SHA256 74107fb20fa612c19ea860f56ce1e51e4df4918064566ae39473a76ddb8ac766 923 bytes
+PASS 25,000 seeded operations + capacity, sequence, explicit ordering; counts {'enqueue': 7253, 'take': 3976, 'cancel': 3274, 'validate': 1465, 'errors': 9110, 'changed': 14503, 'full': 1, 'duplicate': 6063, 'missing': 3045, 'overflow': 1}
+PASS 3924 malformed/overlap/bounds refusals, exact guard-page spans
+BENCH validate full 9x10000, median 992.5 ns/call, min 927.7 max 1098.6
+BENCH enqueue/take cycle 9x10000, median 1906.0 ns/cycle, min 1554.9 max 2397.5
+PASS 603 independent exact memory summaries, 21 atomic refusal cases, exact guard-page and read-only source
+BENCH 64 descriptors, 18000 native calls via ctypes; median 2682 ns/call; sha256 44f0c9dd5f8daf2e00631386254467ce90aa3599be54a2eb661f9b6bf4703451
+PASS 5000 mediated native operations; allowed 479 denied 1412 stale 856 malformed 1152 duplicate/full 386 ready takes 448 plus six alias/extent refusals
+PASS 200 native MS ABI payload runs, 15 handoff/overlap refusals; no firmware or Linux syscalls in payload
+PASS 7 successful native handoffs (one payload-return status probe); 27 refusal/status cases; PE relocation, guard pages, ABI, 64KiB map and exact console tested
+PASS external PE image: guarded, relocated, native Win64 EFI ABI and map/handoff
+PASS integrated payload no-console handoff and overlapping descriptor refusal
+PASS primary/backup GPT CRCs, partition, mirrored FAT32, FSInfo, directory chain, byte-exact EFI recovery, 3 corruption refusals
+raw disk bytes 67108864 sha256 d92008c71d2493c5f9b34b9466c34c0042e4473120bd953003477c371c377edb EFI bytes 7168 sha256 51c139a63077586f0261ec3c137aee6d44aa4afe0da6f415d9ff3b22d8621ef5
+PASS independent GPT primary+backup CRC and partition, FAT32 mirrored FAT+FSInfo, allocation chain, exact EFI/BOOT/BOOTX64.EFI payload
+Sectors=131072 ESP=2048..131038 clusters=126973 allocated=17
+Image SHA256 d92008c71d2493c5f9b34b9466c34c0042e4473120bd953003477c371c377edb
+EFI SHA256 51c139a63077586f0261ec3c137aee6d44aa4afe0da6f415d9ff3b22d8621ef5
+EFI bytes 8192 report RVA 0x4000 resident RVA 0x128a
+PASS byte-exact R31-B rebuild
+PASS independent GPT primary+backup CRC and partition, FAT32 mirrored FAT+FSInfo, allocation chain, exact EFI/BOOT/BOOTX64.EFI payload
+Sectors=131072 ESP=2048..131038 clusters=126973 allocated=19
+Image SHA256 37037653d8365cab7d0fbb975b2db44965675d8ede63d2e6cb5bd2d322c31efa
+EFI SHA256 55c800d2b50216786991141a6fd4a45b57b5dbf89014d76bf4f344995f4cf734
+PASS R31-B native relocated PE refusal tests: 33 including 64 KiB late overlap, no exit attempts or resident writes
+QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)
+OVMF_CODE SHA256 624e06de18b4fa535e90db7160d00d3d07d206422b89999bf1e27d920264e4e0
+OVMF_VARS SHA256 5d2ac383371b408398accee7ec27c8c09ea5b74a0de0ceea6513388b15be5d1e
+disk SHA256 37037653d8365cab7d0fbb975b2db44965675d8ede63d2e6cb5bd2d322c31efa
+EFI SHA256 55c800d2b50216786991141a6fd4a45b57b5dbf89014d76bf4f344995f4cf734
+RAM MiB 256 invalid keys injected none (no debugger)
+  RIP=0x4013f5 RSP=0x426000 CPL=0 IF=0 boot_services=NULL crc=OK map=113x48 key=0x414 conventional_pages=53702
+  map SHA256 999932bce42dec63414ba90c1d1bf25a417092cac2d48578110dab0bc681383b
+  ACKs=324 accepted=321 denied=3 heartbeat=275829->591033 queue=empty
+  serial host roundtrip ms median=0.087 p95=0.163
+  challenge suffix 0a474c23ae1a78ae41245a8ee5fbe4ec2637fbcf40fca06aa197cf02e1a925ce3265b7d2554fb451b66c1e956227218211ce3916c37bec0fb7a0484f5aaadeed last ack 505a41434b303032ed000000000000004101000000000000224579e44cb82a1b
+  process launch to resident marker 1842.0 ms
+  PASS boot, handoff and continued execution
+RAM MiB 512 invalid keys injected none (no debugger)
+  RIP=0x4013f5 RSP=0x426000 CPL=0 IF=0 boot_services=NULL crc=OK map=113x48 key=0x414 conventional_pages=119238
+  map SHA256 6b47c7ca26450add9a0483de5c05f194d0060e25a119b6e2ac04e8d1fa6b5df3
+  ACKs=324 accepted=321 denied=3 heartbeat=275927->589732 queue=empty
+  serial host roundtrip ms median=0.090 p95=0.160
+  challenge suffix c031d8aaa904a5a758227a01a64f3fd5e044cd922ef2f8836463c38da082320761c1c633732d4f2fa267596a88aaf5d4a9c081c034d0adfbeb9113b5266720d8 last ack 505a41434b303032d800000000000000410100000000000032893c44b96dc3ad
+  process launch to resident marker 1796.8 ms
+  PASS boot, handoff and continued execution
+RAM MiB 256 invalid keys injected 0
+  attempt=1 GetMemoryMap_PC=0xfe91751 map_key=0x414 sent=0x414 exit_PC=0xfe9f1f0 ExitBootServices=0x0000000000000000
+  RIP=0x4013fa RSP=0x426000 CPL=0 IF=0 boot_services=NULL crc=OK map=113x48 key=0x414 conventional_pages=53702
+  map SHA256 999932bce42dec63414ba90c1d1bf25a417092cac2d48578110dab0bc681383b
+  ACKs=324 accepted=321 denied=3 heartbeat=283612->620696 queue=empty
+  serial host roundtrip ms median=0.120 p95=0.478
+  challenge suffix 6c99e0ed51736a5baa78219b351db5da425adf07727abb55cb2f37f02f4fffea8fa2469f35bfc12e2f9dae08b1abdbe99101b3490956d02a3801a8c6d4df91fd last ack 505a41434b303032fd000000000000004101000000000000e4a8d7f682fa84f2
+  PASS boot, handoff and continued execution
+RAM MiB 256 invalid keys injected 1
+  attempt=1 GetMemoryMap_PC=0xfe91751 map_key=0x414 sent=0x415 exit_PC=0xfe9f1f0 ExitBootServices=0x8000000000000002
+  attempt=2 GetMemoryMap_PC=0xfe91751 map_key=0x414 sent=0x414 exit_PC=0xfe9f1f0 ExitBootServices=0x0000000000000000
+  RIP=0x4013f5 RSP=0x426000 CPL=0 IF=0 boot_services=NULL crc=OK map=113x48 key=0x414 conventional_pages=53702
+  map SHA256 999932bce42dec63414ba90c1d1bf25a417092cac2d48578110dab0bc681383b
+  ACKs=324 accepted=321 denied=3 heartbeat=256879->573280 queue=empty
+  serial host roundtrip ms median=0.193 p95=0.438
+  challenge suffix bfcf689dfb6af44fdfa314a884913d8b715eeffd761784b05c9a77135214fb982b590562fd624ae1576d0560c81cfe66283517f88951090b515c448e945bafc8 last ack 505a41434b303032c80000000000000041010000000000002b220be83c241662
+  PASS boot, handoff and continued execution
+RAM MiB 256 invalid keys injected 4
+  attempt=1 GetMemoryMap_PC=0xfe91751 map_key=0x414 sent=0x415 exit_PC=0xfe9f1f0 ExitBootServices=0x8000000000000002
+  attempt=2 GetMemoryMap_PC=0xfe91751 map_key=0x414 sent=0x415 exit_PC=0xfe9f1f0 ExitBootServices=0x8000000000000002
+  attempt=3 GetMemoryMap_PC=0xfe91751 map_key=0x414 sent=0x415 exit_PC=0xfe9f1f0 ExitBootServices=0x8000000000000002
+  attempt=4 GetMemoryMap_PC=0xfe91751 map_key=0x414 sent=0x415 exit_PC=0xfe9f1f0 ExitBootServices=0x8000000000000002
+  PASS terminal refusal after four firmware rejections, CPU halted, zero resident work
+qemu-system-x86_64: terminating on signal 15 from pid 111 (python3)
+PASS i440FX/IDE 384 MiB serial-only replay 1024 verified responses, 1021 accepted, 3 denied
+  input SHA256 58607efb8403b38fd8ef486778ea65330b5bb71465f9e09062a86741fb29ce3f response SHA256 7053bc7f7a50cb5475fc19ae7012de4236f49f03e44d1e1dfe4126426fb3e401
+bytes 1101 entries {'init': 0, 'alloc': 389, 'free': 458, 'memory_validate': 556}
+499 bytes {'map': 0, 'protect': 11, 'unmap': 22}
+EFI bytes 12800 report RVA 0x5000 root 0x1604
+PASS exact physical allocator, arena, EFI, GPT/FAT32 rebuild
+PASS independent GPT primary+backup CRC and partition, FAT32 mirrored FAT+FSInfo, allocation chain, exact EFI/BOOT/BOOTX64.EFI payload
+Sectors=131072 ESP=2048..131038 clusters=126973 allocated=28
+Image SHA256 b6e6846a9b0f2b9186f4ec01c578a369798599538b281cf3fe46ca8f7e87318a
+EFI SHA256 7cde21fc9fc55735c036ba9d7639876328981361bbceb9b784e0c1859d4ac3af
+PASS 280 native exact frame-state initializations, 31 atomic refusals incl alias/overflow and malformed map, 8 guard-page state/init/alloc/free cases
+PASS 710 native independent allocator state transitions including exhaustion, runtime/reserved/mapped/unknown and boundary refusal
+BENCH 1 descriptors, native init via ctypes median 19157 ns/call
+BENCH 16 descriptors, native init via ctypes median 15353 ns/call
+BENCH 64 descriptors, native init via ctypes median 18373 ns/call
+SHA256 110697f70fbfa1c9e2287022e8da25cbf25777907a7dd55a9e588a2ca39bcce7 bytes 1101 offsets {'init': 0, 'alloc': 389, 'free': 458}
+SHA256 b6f81d9bd6403000c48b5fbcc44e558f1a33c2344c147308fbec95f54febe036 499 bytes {'map': 0, 'protect': 11, 'unmap': 22}
+PASS independent exact 12,000 seeded mutation states; [success,refusal] {'map': [2206, 3815], 'protect': [2487, 1033], 'unmap': [1978, 481]}
+PASS explicit edge cases + read/write/execute permission combinations + malformed PTE and alias/pointer refusals; total {'map': [2213, 3840], 'protect': [2631, 1092], 'unmap': [1985, 543]} extra malformed pointer calls 33
+BENCH map/protect/unmap triple 7x10000 median 3209.0 ns/cycle (includes host ctypes, excludes guest INVLPG)
+PASS R31-C native relocated PE refusal tests: 33 including 64 KiB late overlap, no exit attempts or resident writes
+QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)
+OVMF_CODE SHA256 624e06de18b4fa535e90db7160d00d3d07d206422b89999bf1e27d920264e4e0
+OVMF_VARS SHA256 5d2ac383371b408398accee7ec27c8c09ea5b74a0de0ceea6513388b15be5d1e
+disk SHA256 b6e6846a9b0f2b9186f4ec01c578a369798599538b281cf3fe46ca8f7e87318a
+EFI SHA256 7cde21fc9fc55735c036ba9d7639876328981361bbceb9b784e0c1859d4ac3af
+RAM MiB 256 unmodified boot
+  actual CR3=0x528000 (old 0xf801000) CR0=0x80010033 EFER=0xd00
+  exact code/constants and UEFI exit; map 113x48, key=0x414, SHA256=4bfb912ea284bffc255842ff853ae8b6212c40b9a08e87c41d3c5629b90691fa
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=53270, mapped=2, freed frame=0x102000
+  all page tables: 9 table pages, 310 4KiB leaves exact, no extra aliases/W+X/user mappings, arena only slots 0 + 511
+  actual IDTR=0x534000 GDTR=0x535000 PF gate target=0x402206; all 255 others target one fail-stop handler
+    actual #PF 01: error=0x11 CR2=0x100000000 RIP=0x100000000
+    actual #PF 02: error=0x03 CR2=0x100000000 RIP=0x00401b44
+    actual #PF 03: error=0x03 CR2=0x100000000 RIP=0x00401bc5
+    actual #PF 04: error=0x11 CR2=0x100000000 RIP=0x100000000
+    actual #PF 05: error=0x00 CR2=0x1001ff000 RIP=0x00401d25
+    actual #PF 06: error=0x00 CR2=0x00417000 RIP=0x00401e30
+    actual #PF 07: error=0x00 CR2=0x00427000 RIP=0x00401e7e
+    actual #PF 08: error=0x00 CR2=0x00000000 RIP=0x00401ecf
+    actual #PF 09: error=0x03 CR2=0x00401000 RIP=0x00401f1d
+    actual #PF 10: error=0x03 CR2=0x00404000 RIP=0x00401f6b
+    actual #PF 11: error=0x03 CR2=0x00534000 RIP=0x00401fb9
+    actual #PF 12: error=0x00 CR2=0x00100000 RIP=0x00402004
+  exactly 12 hardware #PF events under new CR3; all match expected address/error/RIP and guest records; final frame bytes exact
+  checked arena API calls=13, extension filled=510, drained=510
+  continued serial ACKs=324 accepted=321 denied=3 heartbeat=281243->690202 queue=empty
+  serial host roundtrip ms median=0.119 p95=0.437
+  input SHA256 9b96f08dd00e63a2385188a6656592effe10fbb87d741c822aed45f2e46f9488 response SHA256 a4395acb9336cb6f4a28ab061661a190e0a96460710c6112ef117e29dfefab17
+  all page tables: 9 table pages, 310 4KiB leaves exact, no extra aliases/W+X/user mappings, arena only slots 0 + 511
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=53270, mapped=2, freed frame=0x102000
+  process launch to protected resident marker 1793.7 ms
+  PASS protected resident boot, mapping/allocations, actual page-fault recovery and continued serial execution
+RAM MiB 512 unmodified boot
+  actual CR3=0x528000 (old 0x1f801000) CR0=0x80010033 EFER=0xd00
+  exact code/constants and UEFI exit; map 113x48, key=0x414, SHA256=af2282cc500fb071bee3511b02afe60f685ba210b668bb389290e8b5c1052835
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=118806, mapped=2, freed frame=0x102000
+  all page tables: 9 table pages, 310 4KiB leaves exact, no extra aliases/W+X/user mappings, arena only slots 0 + 511
+  actual IDTR=0x534000 GDTR=0x535000 PF gate target=0x402206; all 255 others target one fail-stop handler
+    actual #PF 01: error=0x11 CR2=0x100000000 RIP=0x100000000
+    actual #PF 02: error=0x03 CR2=0x100000000 RIP=0x00401b44
+    actual #PF 03: error=0x03 CR2=0x100000000 RIP=0x00401bc5
+    actual #PF 04: error=0x11 CR2=0x100000000 RIP=0x100000000
+    actual #PF 05: error=0x00 CR2=0x1001ff000 RIP=0x00401d25
+    actual #PF 06: error=0x00 CR2=0x00417000 RIP=0x00401e30
+    actual #PF 07: error=0x00 CR2=0x00427000 RIP=0x00401e7e
+    actual #PF 08: error=0x00 CR2=0x00000000 RIP=0x00401ecf
+    actual #PF 09: error=0x03 CR2=0x00401000 RIP=0x00401f1d
+    actual #PF 10: error=0x03 CR2=0x00404000 RIP=0x00401f6b
+    actual #PF 11: error=0x03 CR2=0x00534000 RIP=0x00401fb9
+    actual #PF 12: error=0x00 CR2=0x00100000 RIP=0x00402004
+  exactly 12 hardware #PF events under new CR3; all match expected address/error/RIP and guest records; final frame bytes exact
+  checked arena API calls=13, extension filled=510, drained=510
+  continued serial ACKs=324 accepted=321 denied=3 heartbeat=306899->558806 queue=empty
+  serial host roundtrip ms median=0.118 p95=0.499
+  input SHA256 64a8c514e34db624b88988f78633b294aa8c44796c6b983f8d5cce9145dc7c50 response SHA256 76580b6e8fc66c156d93c953b294962941554639e401de4477344a0c0901ef0a
+  all page tables: 9 table pages, 310 4KiB leaves exact, no extra aliases/W+X/user mappings, arena only slots 0 + 511
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=118806, mapped=2, freed frame=0x102000
+  process launch to protected resident marker 1928.5 ms
+  PASS protected resident boot, mapping/allocations, actual page-fault recovery and continued serial execution
+RAM MiB 256 peak debugger checkpoint
+  independent peak checkpoint at 0x4020c9: 820 exact 4KiB leaves, all 512 mapped frame states, 510 RO/NX interior slots, slot0 RX and slot511 RW/NX, complete 2MiB contents exact
+  actual CR3=0x528000 (old 0xf801000) CR0=0x80010033 EFER=0xd00
+  exact code/constants and UEFI exit; map 113x48, key=0x414, SHA256=4bfb912ea284bffc255842ff853ae8b6212c40b9a08e87c41d3c5629b90691fa
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=53270, mapped=2, freed frame=0x102000
+  all page tables: 9 table pages, 310 4KiB leaves exact, no extra aliases/W+X/user mappings, arena only slots 0 + 511
+  actual IDTR=0x534000 GDTR=0x535000 PF gate target=0x402206; all 255 others target one fail-stop handler
+    actual #PF 01: error=0x11 CR2=0x100000000 RIP=0x100000000
+    actual #PF 02: error=0x03 CR2=0x100000000 RIP=0x00401b44
+    actual #PF 03: error=0x03 CR2=0x100000000 RIP=0x00401bc5
+    actual #PF 04: error=0x11 CR2=0x100000000 RIP=0x100000000
+    actual #PF 05: error=0x00 CR2=0x1001ff000 RIP=0x00401d25
+    actual #PF 06: error=0x00 CR2=0x00417000 RIP=0x00401e30
+    actual #PF 07: error=0x00 CR2=0x00427000 RIP=0x00401e7e
+    actual #PF 08: error=0x00 CR2=0x00000000 RIP=0x00401ecf
+    actual #PF 09: error=0x03 CR2=0x00401000 RIP=0x00401f1d
+    actual #PF 10: error=0x03 CR2=0x00404000 RIP=0x00401f6b
+    actual #PF 11: error=0x03 CR2=0x00534000 RIP=0x00401fb9
+    actual #PF 12: error=0x00 CR2=0x00100000 RIP=0x00402004
+  exactly 12 hardware #PF events under new CR3; all match expected address/error/RIP and guest records; final frame bytes exact
+  checked arena API calls=13, extension filled=510, drained=510
+  continued serial ACKs=324 accepted=321 denied=3 heartbeat=245890->547225 queue=empty
+  serial host roundtrip ms median=0.143 p95=0.342
+  input SHA256 a06c9eefeb5af2a91c0f78e984755a55937f194010c57e97acb3bd44c4a5aa41 response SHA256 60b23d07278348eaa8f90c11bf830bac0dcf1205c18b9e9875623b945abaa79f
+  all page tables: 9 table pages, 310 4KiB leaves exact, no extra aliases/W+X/user mappings, arena only slots 0 + 511
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=53270, mapped=2, freed frame=0x102000
+  PASS protected resident boot, mapping/allocations, actual page-fault recovery and continued serial execution
+PASS independent i440FX/IDE 384MiB serial-only 1024 replies 1021 accepted 3 denied
+  input SHA256 b1fc9f9d993d9f0e39a51c82dd6c29d9bcc33e50e9566c9ae0f6f123534713c8 response SHA256 ec0b1705d7df42e94bbef0c0daca6c44079a88e1fc4e45c198fec02468e3bce9
+qemu-system-x86_64: terminating on signal 15 from pid 129 (python3)
+PASS no-NX CPU q35/256MiB: actual fail-stop before tables activated, CPU halted, no resident serial work
+PASS reattempt of identical hardware page fault after disarm: refused and halted, controlled count unchanged

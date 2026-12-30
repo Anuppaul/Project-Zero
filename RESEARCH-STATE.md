@@ -1,6 +1,8 @@
 # Project Zero research checkpoint
 
-**Current OS checkpoint — [R31-B](research/R31-B.md), OS-02 passed (2/12).** The [VM image](os31b/project-zero-r31b.img.gz) stays resident after a successful firmware exit. Five boots verified 2,320 responses. The sixth exercised terminal refusal. The lab still inherits firmware mappings and polls COM1 with interrupts masked. [OS-03 memory protection](os31/ARCHITECTURE.md) is next.
+**Current OS checkpoint — [R31-C](research/R31-C.md), OS-03 passed (3/12).** The [VM image](os31c/project-zero-r31c.img.gz) uses private CR3 and an independently verified physical allocator and protected mapping arena. Single-core polling and a limited controlled page-fault handler remain the runtime scope. [OS-04 interrupt architecture](os31/ARCHITECTURE.md) is next.
+
+[R31-B](research/R31-B.md) verified UEFI exit, private-stack resident entry and the serial event loop in QEMU/OVMF (OS-02).
 
 [R31-A](research/R31-A.md) established the native record queue, resource checks, memory summary and preboot image. The [original EFI file](os31/BOOTX64.EFI) returns to firmware.
 

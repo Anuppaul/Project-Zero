@@ -77,7 +77,7 @@ def firmware(a):
     h('4883c430 415f 415e 415d 415c 5f 5e 5b c3')
     L('unrelocated'); h('48b8'); a.q(0x8000000000000001); rel('e9','return_efi')
 
-def resident(a):
+def resident(a, memory_hook=None, ready=READY):
     h, L, rel = a.h, a.l, a.r
     def fail(cc='85'):
         rel('0f'+cc,'panic')
@@ -94,6 +94,9 @@ def resident(a):
     rel('e8','memory')
     h('4885c0'); fail()
     h('418b87cc000000 413b4744'); fail()
+    if memory_hook is not None:
+        rel('e8',memory_hook)
+        h('4885c0'); fail()
     # Workspace: queue at +0, request +0x420, take +0x450, response +0x470.
     h('498d9f00100100 4889df 31c0 b900020000 f348ab')
     h('48b8505a4f5351303031 488903 c7430820000000 48c7431001000000')
@@ -104,7 +107,7 @@ def resident(a):
     h('66baf803 b001 ee 66baf903 30c0 ee 66bafb03 b003 ee')
     h('66bafa03 b007 ee 66bafc03 b003 ee')
     rel('488d35','message')
-    h('41b8'); a.raw.extend(struct.pack('<I',len(READY)))
+    h('41b8'); a.raw.extend(struct.pack('<I',len(ready)))
     rel('e8','tx')
     h('49c7878000000002000000')
     # VM diagnostics only: record, former system table, entry address.

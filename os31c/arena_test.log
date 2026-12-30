@@ -1,0 +1,4 @@
+SHA256 b6f81d9bd6403000c48b5fbcc44e558f1a33c2344c147308fbec95f54febe036 499 bytes {'map': 0, 'protect': 11, 'unmap': 22}
+PASS independent exact 12,000 seeded mutation states; [success,refusal] {'map': [2206, 3815], 'protect': [2487, 1033], 'unmap': [1978, 481]}
+PASS explicit edge cases + read/write/execute permission combinations + malformed PTE and alias/pointer refusals; total {'map': [2213, 3840], 'protect': [2631, 1092], 'unmap': [1985, 543]} extra malformed pointer calls 33
+BENCH map/protect/unmap triple 7x10000 median 2507.7 ns/cycle (includes host ctypes, excludes guest INVLPG)

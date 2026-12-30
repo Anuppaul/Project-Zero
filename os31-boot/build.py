@@ -80,7 +80,7 @@ def image(payload=bytes.fromhex('31c0c3')):
 
 def package(a,message,extra=0):
     """Shared PE container. Optional zero-filled space follows the fixed map."""
-    if extra<0 or extra>0x100000:raise ValueError('invalid additional data extent')
+    if extra<0 or extra>0x200000:raise ValueError('invalid additional data extent')
     rva_ro=align(TEXT+len(a.raw),4096)
     rva_data=align(rva_ro+len(message),4096)
     rva_map=rva_data+0x100

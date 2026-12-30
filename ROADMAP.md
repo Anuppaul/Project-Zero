@@ -1,6 +1,8 @@
 # Roadmap
 
-**Next OS gate — OS-03.** Reserve the image, active stack, firmware runtime pages and MMIO, implement the physical allocator and private mappings, then verify NX/W^X and refusal paths. [OS-02](research/R31-B.md) passed in QEMU/OVMF with live handoff, retry and serial work. [Current ledger](os31/ARCHITECTURE.md) · 2/12 OS gates accepted.
+**Next OS gate — OS-04.** Implement the complete descriptor and interrupt architecture (GDT, IDT, TSS/IST, guarded exception paths, interrupt controller and monotonic timer). [R31-C](research/R31-C.md) passed OS-03 with private CR3, low-4-GiB allocation, 512-slot virtual arena, hardware NX/W^X and fault witnesses. [Current ledger](os31/ARCHITECTURE.md) · 3/12 OS gates accepted.
+
+[R31-B](research/R31-B.md) verified UEFI exit, private-stack resident entry and the serial event loop in QEMU/OVMF (OS-02).
 
 [R31-A](research/R31-A.md) established the native record queue, resource checks, memory summary and preboot image. The [original EFI file](os31/BOOTX64.EFI) returns to firmware.
 

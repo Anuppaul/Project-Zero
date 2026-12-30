@@ -1,6 +1,8 @@
 # Project Zero — Direct Binary Engineering System (DBES)
 
-[R31-B](research/R31-B.md) reuses the R31-A memory, dispatch, authority and queue bytes after the UEFI handoff. The [resident COM1 event loop](os31b/) ran in QEMU/OVMF. OS-02 passed, bringing the OS to 2/12 gates. The Linux SDK profile remains unchanged.
+[R31-C](research/R31-C.md) introduces the physical frame allocator and virtual arena, with private x86-64 page tables and NX/W^X tested in QEMU/OVMF. OS-03 passes the bounded memory profile (3/12 OS gates). The Linux SDK remains unchanged.
+
+[R31-B](research/R31-B.md) verified UEFI exit, private-stack resident entry and the serial event loop in QEMU/OVMF (OS-02).
 
 [R31-A](research/R31-A.md) established the native record queue, resource checks, memory summary and preboot image. The [original EFI file](os31/BOOTX64.EFI) returns to firmware.
 

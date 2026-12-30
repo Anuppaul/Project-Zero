@@ -2,7 +2,9 @@
 
 ## Unreleased
 
-- [R31-B](research/R31-B.md) adds a direct x86-64 UEFI exit path, bounded map-key retries, a private stack and a resident serial record loop. [OS-02 evidence](os31b/verification.log) covers q35/virtio and i440FX/IDE, including four real firmware refusals in the terminal case.
+- [R31-C](research/R31-C.md) adds direct x86-64 frame allocation, map/protect/unmap, targeted TLB invalidation, two nonpresent stack guards and private paging with NX/W^X. [Actual VM evidence](os31c/verification.log) covers full arena occupancy, permissions, content, fault recovery and safe terminal refusal.
+
+- [R31-B](research/R31-B.md) verified UEFI exit, private-stack resident entry and the serial event loop in QEMU/OVMF (OS-02).
 
 - [R31-A](research/R31-A.md) established the native record queue, resource checks, memory summary and preboot image. The [original EFI file](os31/BOOTX64.EFI) returns to firmware.
 

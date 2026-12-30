@@ -1,0 +1,89 @@
+QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)
+OVMF_CODE SHA256 624e06de18b4fa535e90db7160d00d3d07d206422b89999bf1e27d920264e4e0
+OVMF_VARS SHA256 5d2ac383371b408398accee7ec27c8c09ea5b74a0de0ceea6513388b15be5d1e
+disk SHA256 b6e6846a9b0f2b9186f4ec01c578a369798599538b281cf3fe46ca8f7e87318a
+EFI SHA256 7cde21fc9fc55735c036ba9d7639876328981361bbceb9b784e0c1859d4ac3af
+RAM MiB 256 unmodified boot
+  actual CR3=0x528000 (old 0xf801000) CR0=0x80010033 EFER=0xd00
+  exact code/constants and UEFI exit; map 113x48, key=0x414, SHA256=4bfb912ea284bffc255842ff853ae8b6212c40b9a08e87c41d3c5629b90691fa
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=53270, mapped=2, freed frame=0x102000
+  all page tables: 9 table pages, 310 4KiB leaves exact, no extra aliases/W+X/user mappings, arena only slots 0 + 511
+  actual IDTR=0x534000 GDTR=0x535000 PF gate target=0x402206; all 255 others target one fail-stop handler
+    actual #PF 01: error=0x11 CR2=0x100000000 RIP=0x100000000
+    actual #PF 02: error=0x03 CR2=0x100000000 RIP=0x00401b44
+    actual #PF 03: error=0x03 CR2=0x100000000 RIP=0x00401bc5
+    actual #PF 04: error=0x11 CR2=0x100000000 RIP=0x100000000
+    actual #PF 05: error=0x00 CR2=0x1001ff000 RIP=0x00401d25
+    actual #PF 06: error=0x00 CR2=0x00417000 RIP=0x00401e30
+    actual #PF 07: error=0x00 CR2=0x00427000 RIP=0x00401e7e
+    actual #PF 08: error=0x00 CR2=0x00000000 RIP=0x00401ecf
+    actual #PF 09: error=0x03 CR2=0x00401000 RIP=0x00401f1d
+    actual #PF 10: error=0x03 CR2=0x00404000 RIP=0x00401f6b
+    actual #PF 11: error=0x03 CR2=0x00534000 RIP=0x00401fb9
+    actual #PF 12: error=0x00 CR2=0x00100000 RIP=0x00402004
+  exactly 12 hardware #PF events under new CR3; all match expected address/error/RIP and guest records; final frame bytes exact
+  checked arena API calls=13, extension filled=510, drained=510
+  continued serial ACKs=324 accepted=321 denied=3 heartbeat=262807->581054 queue=empty
+  serial host roundtrip ms median=0.147 p95=0.416
+  input SHA256 0f35763246e91ca1b89463e0f2553e39a329908621cc83fe7f1efa6c5fa55fd5 response SHA256 e7f39141151fe6788ff6ffddcf67ec52a9dc0fb941f9def6b665d13d9d1baf10
+  all page tables: 9 table pages, 310 4KiB leaves exact, no extra aliases/W+X/user mappings, arena only slots 0 + 511
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=53270, mapped=2, freed frame=0x102000
+  process launch to protected resident marker 1840.4 ms
+  PASS protected resident boot, mapping/allocations, actual page-fault recovery and continued serial execution
+RAM MiB 512 unmodified boot
+  actual CR3=0x528000 (old 0x1f801000) CR0=0x80010033 EFER=0xd00
+  exact code/constants and UEFI exit; map 113x48, key=0x414, SHA256=af2282cc500fb071bee3511b02afe60f685ba210b668bb389290e8b5c1052835
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=118806, mapped=2, freed frame=0x102000
+  all page tables: 9 table pages, 310 4KiB leaves exact, no extra aliases/W+X/user mappings, arena only slots 0 + 511
+  actual IDTR=0x534000 GDTR=0x535000 PF gate target=0x402206; all 255 others target one fail-stop handler
+    actual #PF 01: error=0x11 CR2=0x100000000 RIP=0x100000000
+    actual #PF 02: error=0x03 CR2=0x100000000 RIP=0x00401b44
+    actual #PF 03: error=0x03 CR2=0x100000000 RIP=0x00401bc5
+    actual #PF 04: error=0x11 CR2=0x100000000 RIP=0x100000000
+    actual #PF 05: error=0x00 CR2=0x1001ff000 RIP=0x00401d25
+    actual #PF 06: error=0x00 CR2=0x00417000 RIP=0x00401e30
+    actual #PF 07: error=0x00 CR2=0x00427000 RIP=0x00401e7e
+    actual #PF 08: error=0x00 CR2=0x00000000 RIP=0x00401ecf
+    actual #PF 09: error=0x03 CR2=0x00401000 RIP=0x00401f1d
+    actual #PF 10: error=0x03 CR2=0x00404000 RIP=0x00401f6b
+    actual #PF 11: error=0x03 CR2=0x00534000 RIP=0x00401fb9
+    actual #PF 12: error=0x00 CR2=0x00100000 RIP=0x00402004
+  exactly 12 hardware #PF events under new CR3; all match expected address/error/RIP and guest records; final frame bytes exact
+  checked arena API calls=13, extension filled=510, drained=510
+  continued serial ACKs=324 accepted=321 denied=3 heartbeat=240972->598223 queue=empty
+  serial host roundtrip ms median=0.217 p95=0.485
+  input SHA256 cb6aaf19894bc7700a2113b71eaa3955e96976c9d7e953346de3c8eb03fc03f0 response SHA256 e345b0fee46023591751aad62819b6ae7be1a3116cdcbe56feacc98b6a7ac508
+  all page tables: 9 table pages, 310 4KiB leaves exact, no extra aliases/W+X/user mappings, arena only slots 0 + 511
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=118806, mapped=2, freed frame=0x102000
+  process launch to protected resident marker 1822.6 ms
+  PASS protected resident boot, mapping/allocations, actual page-fault recovery and continued serial execution
+RAM MiB 256 peak debugger checkpoint
+  independent peak checkpoint at 0x4020c9: 820 exact 4KiB leaves, all 512 mapped frame states, 510 RO/NX interior slots, slot0 RX and slot511 RW/NX, complete 2MiB contents exact
+  actual CR3=0x528000 (old 0xf801000) CR0=0x80010033 EFER=0xd00
+  exact code/constants and UEFI exit; map 113x48, key=0x414, SHA256=4bfb912ea284bffc255842ff853ae8b6212c40b9a08e87c41d3c5629b90691fa
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=53270, mapped=2, freed frame=0x102000
+  all page tables: 9 table pages, 310 4KiB leaves exact, no extra aliases/W+X/user mappings, arena only slots 0 + 511
+  actual IDTR=0x534000 GDTR=0x535000 PF gate target=0x402206; all 255 others target one fail-stop handler
+    actual #PF 01: error=0x11 CR2=0x100000000 RIP=0x100000000
+    actual #PF 02: error=0x03 CR2=0x100000000 RIP=0x00401b44
+    actual #PF 03: error=0x03 CR2=0x100000000 RIP=0x00401bc5
+    actual #PF 04: error=0x11 CR2=0x100000000 RIP=0x100000000
+    actual #PF 05: error=0x00 CR2=0x1001ff000 RIP=0x00401d25
+    actual #PF 06: error=0x00 CR2=0x00417000 RIP=0x00401e30
+    actual #PF 07: error=0x00 CR2=0x00427000 RIP=0x00401e7e
+    actual #PF 08: error=0x00 CR2=0x00000000 RIP=0x00401ecf
+    actual #PF 09: error=0x03 CR2=0x00401000 RIP=0x00401f1d
+    actual #PF 10: error=0x03 CR2=0x00404000 RIP=0x00401f6b
+    actual #PF 11: error=0x03 CR2=0x00534000 RIP=0x00401fb9
+    actual #PF 12: error=0x00 CR2=0x00100000 RIP=0x00402004
+  exactly 12 hardware #PF events under new CR3; all match expected address/error/RIP and guest records; final frame bytes exact
+  checked arena API calls=13, extension filled=510, drained=510
+  continued serial ACKs=324 accepted=321 denied=3 heartbeat=232683->540839 queue=empty
+  serial host roundtrip ms median=0.151 p95=0.405
+  input SHA256 baa542cc600acfdc8abff7ca9c0d5f0e213efb4087e27002531c75a9e1ebbaf1 response SHA256 a5c636978787eaaecc3b1fc4a3621f7e9070de2c6bfcbd3d6fb2048226acece0
+  all page tables: 9 table pages, 310 4KiB leaves exact, no extra aliases/W+X/user mappings, arena only slots 0 + 511
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=53270, mapped=2, freed frame=0x102000
+  PASS protected resident boot, mapping/allocations, actual page-fault recovery and continued serial execution
+PASS independent i440FX/IDE 384MiB serial-only 1024 replies 1021 accepted 3 denied
+  input SHA256 5b5bb2ffb50135b19efb876cf98bd1194b8b839f85defa3a8091612e3e2f18d9 response SHA256 a607f8f1eee0f8f08b0e6bf5ff059d6ba249262f760fff62b887d8ab33a2ee6e
+PASS no-NX CPU q35/256MiB: actual fail-stop before tables activated, CPU halted, no resident serial work
