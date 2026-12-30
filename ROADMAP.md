@@ -1,6 +1,6 @@
 # Roadmap
 
-**Next OS gate — OS-12 (R31-L).** Reproducible full release, boot/install/update/rollback, VM and physical hardware regression/qualification. R31-K passed bounded OS-11 for three immutable boot-time authorized apps, exact SDK services, scheduler budgets and reclaim. [Current ledger](os31/ARCHITECTURE.md) · 11/12 OS gates accepted.
+**Remaining OS-12 qualification.** [R31-L](research/R31-L.md) verifies native bounded VM install/update/rollback, exact immutable release admission and crash-phase recovery. Physical hardware, generalized disk provisioning, release-signing/key lifecycle and broader security qualification remain open; no physical test is inferred from QEMU. [Full ledger](os31/ARCHITECTURE.md) · 11/12 full gates; all 12 have VM evidence.
 
 
 

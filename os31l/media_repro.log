@@ -1,0 +1,13 @@
+deployment EFI 4200960 54bb50ec67d9abee8c9c29bff141f338c76a34ad44af611a4a2e5301433aba90 disk adce2ba914929f0668ef72e77be4c1da0e09dd931d82843fb24fe645e4c52c25
+install EFI 4200960 2c3bfa61c2a453d359e859ebf514ea0cd4cbcb9a98c510decca0f499f470d5bb disk eab8562fd6781eee88ebecb5c2a8e4ac62c87a77ee181936b9db42262a7dbb73
+update EFI 4200960 fc234c0007945dae754c4879e4f7a6b0e9d634e86fcba0ea7b0a00213ef55edb disk 2377c69fbe92ddfe780cd0dc68892a79b3e99d55c92b8f19455409bf19945291
+rollback EFI 4200960 9132cde1e9018ce3e773a7fab79fc301b61bb0e50be352dde0e5646d4822ad07 disk 362ba2d99427a38c5da0af002f70f29936ae4c28aab4172a986af3307e46ec92
+PASS exact rebuild RESIDENT-L.EFI
+PASS exact rebuild deployment.efi
+PASS exact rebuild install.efi
+PASS exact rebuild update.efi
+PASS exact rebuild rollback.efi
+PASS exact rebuild deployment.img.gz
+PASS exact rebuild install.img.gz
+PASS exact rebuild update.img.gz
+PASS exact rebuild rollback.img.gz

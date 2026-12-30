@@ -1,6 +1,8 @@
 # Project Zero research checkpoint
 
-**Current OS checkpoint — [R31-K](research/R31-K.md), OS-11 passed (11/12).** Exact authorized boot-time application records, separate native scheduler and SDK service ABI, full W^X lifecycle, isolated fault and timeout. [VM image](os31k/project-zero-r31k.img.gz) · [Application volume](os31k/pzapps.img.gz) · [Actual scanout](os31k/apps-screen.png). Bounded VM-only; OS-12 release and hardware qualification next.
+**Current OS checkpoint — [R31-L](research/R31-L.md), OS-12 VM release portion passed.** Native UEFI release manager, provisioned disk installation, dual immutable slots, update/rollback and actual process-loss recovery. [Images](os31l/) · [Lifecycle evidence](os31l/qualification.log) · [Crash evidence](os31l/crash_check.log). Full original ledger 11/12 until physical hardware/security qualification; all 12 have bounded VM evidence.
+
+**Previous OS checkpoint — [R31-K](research/R31-K.md), OS-11 passed (11/12).** Exact authorized boot-time application records, separate native scheduler and SDK service ABI, full W^X lifecycle, isolated fault and timeout. [VM image](os31k/project-zero-r31k.img.gz) · [Application volume](os31k/pzapps.img.gz) · [Actual scanout](os31k/apps-screen.png). Bounded VM-only; OS-12 release and hardware qualification next.
 
 **Previous OS checkpoint — [R31-J](research/R31-J.md), OS-10 passed (10/12).** Native VGA, protected framebuffer, window records, keyboard lifecycle and exact SDK text integration. [VM image](os31j/project-zero-r31j.img.gz) · [Actual scanout](os31j/screen-initial.png) · [Independent tests](os31j/gui_check.log). Bounded VM-only, not physical hardware or general dynamic app desktop. Next OS-11.
 

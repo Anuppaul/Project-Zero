@@ -1,0 +1,18 @@
+PASS actual hardware-breakpoint SIGKILL mode=1, phase=3 (rel_phase_payload_verified), observed prefix=3, recovered=None, SHA256=d9c9dee3b7cb0325ef168364b9502dad3918280bff3a87a39758fbb0b3210496
+PASS boot refused without execution or target writes
+PASS native install: Record(generation=1, active=1, previous=0, copy=0), full-disk oracle c3747c63d54f8337b3073d7eaaed06f61923ef64f6281d6ccfe4b59ff428071e, 4.140s
+PASS selected resident version 1 actual SDK apps and live COM1; full oracle False
+PASS boot v1 256MiB; 3.888s wall; entire target unchanged
+PASS actual hardware-breakpoint SIGKILL mode=2, phase=3 (rel_phase_payload_verified), observed prefix=3, recovered=Record(generation=1, active=1, previous=0, copy=0), SHA256=04f6ae24dbb245912b6488152d2105244cf9d0767bb65ea003d02a393d2ede7b
+PASS selected resident version 1 actual SDK apps and live COM1; full oracle False
+PASS boot v1 256MiB; 4.014s wall; entire target unchanged
+PASS native update: Record(generation=2, active=2, previous=1, copy=1), full-disk oracle 3bd93e272a47262fc83e2691550b0f33f4446aca0ff88499affd2428b74fa60c, 4.293s
+PASS selected resident version 2 actual SDK apps and live COM1; full oracle False
+PASS boot v2 256MiB; 3.866s wall; entire target unchanged
+PASS actual hardware-breakpoint SIGKILL mode=3, phase=3 (rel_phase_payload_verified), observed prefix=3, recovered=Record(generation=2, active=2, previous=1, copy=1), SHA256=3bd93e272a47262fc83e2691550b0f33f4446aca0ff88499affd2428b74fa60c
+PASS selected resident version 2 actual SDK apps and live COM1; full oracle False
+PASS boot v2 256MiB; 3.726s wall; entire target unchanged
+PASS native rollback: Record(generation=3, active=1, previous=2, copy=0), full-disk oracle 3905dfba5bf408d2eea1f6cecc332f40b909caf1e152c4f2aa4dbaf1ae564323, 3.832s
+PASS selected resident version 1 actual SDK apps and live COM1; full oracle False
+PASS boot v1 256MiB; 3.437s wall; entire target unchanged
+PASS real prepublication interruption and native retry: install/update/rollback
