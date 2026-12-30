@@ -1,5 +1,7 @@
 # Research profile
 
+[R30-L through N](research/R30-L-N.md) passed the database, worker pool and multimedia lab gates. The [integrated lab kit](r30next/) contains 168 records and 13 tested applications. Native Wayland surfaces and English/Bengali composition passed their checks. XWayland and broader text interoperability remain open.
+
 [R30-G through K](research/R30-G-K.md) passed five bounded profiles covering animation, raster effects, core utilities, private file snapshots and IPv4 client protocols. [Five native applications](r30gk/) exercise the extended SDK. The catalog reached 152 records.
 
 [R30-F responsive controls](research/R30-F.md) passed the bounded Xorg and AT-SPI lab. The [Preferences window](r30f/preview.png) retains focus on [resize](r30f/compact.png) and exposes checkbox actions and state changes to libatspi. The candidate grew to 130 records.
