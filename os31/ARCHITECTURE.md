@@ -1,4 +1,4 @@
-# Project Zero OS — R31-A record-native architecture
+# Project Zero OS — record-native architecture through R31-B
 
 ## Goal and selection
 
@@ -8,21 +8,21 @@ Use existing hardware interfaces, not the structure of a proprietary or existing
 
 ## Execution and ownership model
 
-1. **Firmware aperture**: UEFI x64 EFI application obtains an exact bounded memory snapshot. The versioned PZBOOT01 handoff feeds native record admission. The current artifact returns to firmware; it does not take machine ownership.
-2. **Resource fabric**: PZAUTH01 immutable generation-tagged authority snapshots encode subject/resource/operation rights. In the next resident phase, a trusted publisher alone selects the current generation, authenticates subject identity from protected execution context and maps grants read-only. Caller-supplied identifiers are not authentication.
+1. **Firmware aperture**: UEFI x64 EFI application obtains an exact bounded memory snapshot. The versioned PZBOOT01 handoff feeds native record admission. R31-A returns to firmware. [R31-B](../os31b/) passes the final map key to ExitBootServices and starts a private-stack polling loop.
+2. **Resource fabric**: PZAUTH01 immutable generation-tagged authority snapshots encode subject/resource/operation rights. In a future isolation phase, a trusted publisher alone selects the current generation, authenticates subject identity from protected execution context and maps grants read-only. Caller-supplied identifiers are not authentication.
 3. **Event plane**: PZOSQ001 bounded records describe ready ticks, priority, identity and FIFO insertion sequence. PZ resource #1 denotes the first queue; its signal permission (bit 3) gates native enqueue through the dispatcher. Today the scheduler selects records, not CPU contexts. Resident executors will have hardware-bound event sources and private stacks; per-core queues, budgets and starvation tests are future gates.
 4. **Memory fabric**: PZMEM001 summarizes validated nonoverlapping firmware physical ranges. Conventional pages are candidates, not allocations. A future allocator protects firmware runtime, loader image, handoff, MMIO and active stacks, transitions to private page tables and enforces writable/non-executable data and executable/non-writable code.
 5. **Boundary and compartments**: In a resident build a small privileged control plane owns the page tables, interrupt vectors, scheduler state and authority snapshots. Device services and applications execute in separately mapped compartments. Cross-compartment work is an authenticated record transaction with explicit bounded handles, not arbitrary pointers. Hardware privilege transitions, copy/validation, revocation and fault containment must be qualified before claiming security.
 6. **SDK bridge**: Port reusable DBES routines whose contracts are genuinely freestanding, one by one. Linux/Xlib/GLib/syscall-based SDK apps are not OS-native merely because their instruction bytes are native. New display, block, filesystem, input, network and user runtime services must implement their own hardware and record contracts.
 
-## New acceptance ledger
+## OS acceptance ledger
 
-These gates are a prospectively declared engineering plan for the independent OS; they are not equally weighted effort estimates. R31-A is deliberately a bounded host-native preboot foundation gate. No resident OS or firmware boot is implied.
+The twelve original gates track verified functionality. R31-A covers the host preboot foundation. [R31-B](../research/R31-B.md) adds an actual UEFI VM transition and ongoing serial work. The lab uses inherited page tables with maskable interrupts disabled.
 
-| Gate | Required acceptance | R31-A status |
+| Gate | Required acceptance | R31-B status |
 |---|---|---|
 | OS-01 | Native preboot record foundation; repeatable EFI/GPT media, actual host CPU execution and refusal oracles | PASS (bounded host lab) |
-| OS-02 | Actual UEFI VM boot, live map and firmware handoff, ExitBootServices transition, resident entry | OPEN; VM witness unavailable |
+| OS-02 | Actual UEFI VM boot, live map and firmware handoff, ExitBootServices transition, resident entry | [PASS in QEMU/OVMF](../os31b/verification.log) |
 | OS-03 | Native protected physical memory allocator and virtual mapping, NX/W^X, reservations | OPEN |
 | OS-04 | IDT/GDT/TSS, exception recovery, interrupt controller, monotonic timer | OPEN |
 | OS-05 | Independent task context, guarded stacks, isolation, scheduling and fault containment | OPEN |
@@ -34,7 +34,7 @@ These gates are a prospectively declared engineering plan for the independent OS
 | OS-11 | Native application ABI, executable admission, SDK tools/services and consuming apps | OPEN |
 | OS-12 | Reproducible full OS release, boot/install/update/rollback, VM and hardware regression/security qualification | OPEN |
 
-Progress: 1/12 newly enumerated bounded gates passed. This is a count, not an estimate of remaining implementation effort. Historical OS 5% was a research estimate and is superseded by the explicit gate ledger.
+**2/12 OS gates passed.** Gate count (16.7%) does not measure engineering effort. Historical OS 5% was a research estimate and is superseded by the explicit gate ledger.
 
 ## Technical reference boundaries
 

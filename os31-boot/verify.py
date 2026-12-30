@@ -47,7 +47,7 @@ def ms_callback(callback,n):
     b.extend(bytes.fromhex('4881c4a8000000 5e 5f c3'))
     return execblock(b,n)
 class Loaded:
-    def __init__(self,raw,relocate=True):
+    def __init__(self,raw,relocate=True,extra=0):
         assert raw[:2]==b'MZ';pe=u32(raw,60)
         assert raw[pe:pe+4]==b'PE\0\0'
         machine,count,timestamp,ptrsym,nsym,optsz,flags=struct.unpack_from('<HHIIIHH',raw,pe+4)
@@ -80,7 +80,7 @@ class Loaded:
         C.memmove(self.base,raw,header)
         for vs,va,rs,ro,ch in sec.values():C.memmove(self.base+va,raw[ro:ro+rs],rs)
         self.report=self.base+sec['.data'][1];self.map=self.report+256
-        assert sec['.data'][0]==256+65536 and C.string_at(self.report,96)==bytes(96)
+        assert sec['.data'][0]==256+65536+extra and C.string_at(self.report,96)==bytes(96)
         rva,rsize=dirs[5];assert rva==sec['.reloc'][1] and rsize==12
         page,block,typeoff,abs_zero=struct.unpack('<IIHH',C.string_at(self.base+rva,12))
         assert page==sec['.data'][1] and block==12 and typeoff==0xa060 and abs_zero==0

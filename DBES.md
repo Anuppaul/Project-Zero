@@ -1,6 +1,8 @@
 # Project Zero — Direct Binary Engineering System (DBES)
 
-[R31-A Project Zero OS](research/R31-A.md) starts the original [record-native OS architecture](os31/ARCHITECTURE.md). Literal x86-64 firmware entry, validated memory snapshot, resource-authority predicate, deterministic event queue and mediated dispatch execute on the host CPU, including the exact relocated PE EFI image with independent fixture callbacks. Deterministic GPT/FAT32 media verified. **OS: 1/12 bounded foundation gates accepted (8.3% by gate count)**; actual firmware boot and resident ExitBootServices transition remain OPEN (no QEMU/OVMF here). The 14/14 revised SDK profile remains unchanged. This begins the OS research/lab implementation, not production or firmware boot certification.
+[R31-B](research/R31-B.md) reuses the R31-A memory, dispatch, authority and queue bytes after the UEFI handoff. The [resident COM1 event loop](os31b/) ran in QEMU/OVMF. OS-02 passed, bringing the OS to 2/12 gates. The Linux SDK profile remains unchanged.
+
+[R31-A](research/R31-A.md) established the native record queue, resource checks, memory summary and preboot image. The [original EFI file](os31/BOOTX64.EFI) returns to firmware.
 
 [R30-W native X11 SDK](research/R30-W.md) completes **14/14 gates (100%) for the owner-revised bounded Linux x86-64 / Xorg / pinned LTR English–Bengali profile**. The [GTK/Pango-free active kit](r30w/) contains **184 reusable records and 18 applications** (plus two native SDK tools); 17 prior applications preserved, three historic GTK editors excluded and retained in the R30-V release. Native default Unicode line opportunities, layout, viewport, real Xorg/XIM/XKB/clipboard, and lifecycle evidence passed. The original wider target remains 12/14 historically; XWayland and external IBus are explicitly deferred, not passed. General Unicode shaping/BiDi and production acceptance are outside the revised profile. OS implementation has not begun.
 
