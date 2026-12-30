@@ -1,0 +1,8 @@
+PASS 10274 official Unicode 15.1 inputs vs independent default-policy oracle; 34 tailoring-specific differences; all old/new ID167 bytes equal
+PASS 110 extended-context maps including 2048 bytes
+PASS 609 exact integrated layouts / query-write-short capacity; 19 narrow refusals; 857440 compared layout bytes; 241 intentional changes from ID295 space-only policy
+PASS 213 native viewport cases, 56761344 pixel bytes, 0 atomic clipping refusals
+PASS 14 descriptor/source/alias refusals and exact read-only guard-page map/layout transaction tests
+BENCH layout 9×1000 calls median 2489 ns/call
+PASS 19 ID303 malformed/alias/stale layout refusals and exact read-only guarded inputs/writable output
+BENCH viewport 120 calls median 32809 ns; p95 107870 ns

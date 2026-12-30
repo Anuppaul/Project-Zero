@@ -1,0 +1,98 @@
+{
+  "profile": "actual native XWayland / IBus / Fcitx independent gate preflight only",
+  "executables": {
+    "Xorg": true,
+    "Xwayland": false,
+    "Xvfb": false,
+    "weston": false,
+    "labwc": false,
+    "sway": false,
+    "cage": false,
+    "kwin_wayland": false,
+    "mutter": false,
+    "ibus-daemon": false,
+    "fcitx5": false,
+    "fcitx": false,
+    "dbus-run-session": true
+  },
+  "directory_present": {
+    "/tmp/.X11-unix": false,
+    "/var/lib/apt/lists": false,
+    "/var/cache/apt/archives": false
+  },
+  "display_variables_set": {
+    "DISPLAY": false,
+    "WAYLAND_DISPLAY": false,
+    "WAYLAND_SOCKET": false,
+    "DBUS_SESSION_BUS_ADDRESS": false,
+    "IBUS_ADDRESS": false
+  },
+  "socket_unix_stream": "errno=1: Operation not permitted",
+  "socket_unix_pair": "available",
+  "socket_tcp": "available",
+  "dbus_private_session_probe": {
+    "exit": 127,
+    "output": "dbus-daemon[8]: Failed to start message bus: Failed to open socket: Operation not permitted\ndbus-run-session: EOF reading address from bus daemon"
+  },
+  "apt_readonly_install_simulation": {
+    "exit": 100,
+    "output": "NOTE: This is only a simulation!\n      apt-get needs root privileges for real execution.\n      Keep also in mind that locking is deactivated,\n      so don't depend on the relevance to the real current situation!\nReading package lists...\nBuilding dependency tree...\nW: Unable to read /etc/apt/apt.conf.d/80-applied-apt-retries - open (13: Permission denied)\nE: Unable to locate package xwayland\nE: Unable to locate package weston\nE: Unable to locate package ibus\nE: Unable to locate package fcitx5"
+  },
+  "libraries": {
+    "X11": {
+      "available": true,
+      "symbols": {
+        "XOpenDisplay": true,
+        "XOpenIM": true,
+        "XCreateIC": true,
+        "XSetICValues": true,
+        "Xutf8LookupString": true,
+        "XFilterEvent": true,
+        "XRegisterIMInstantiateCallback": true,
+        "Xutf8ResetIC": true,
+        "XCreateImage": true,
+        "XPutImage": true,
+        "XGetWindowProperty": true,
+        "XConvertSelection": true,
+        "XSendEvent": true
+      }
+    },
+    "gio": {
+      "available": true,
+      "symbols": {
+        "g_dbus_connection_new_for_address_sync": true,
+        "g_dbus_connection_call_sync": true,
+        "g_dbus_connection_signal_subscribe": true,
+        "g_dbus_connection_get_peer_credentials": true,
+        "g_variant_new": true,
+        "g_variant_get": true,
+        "g_main_context_iteration": true
+      }
+    },
+    "dbus": {
+      "available": true,
+      "symbols": {
+        "dbus_connection_open_private": true,
+        "dbus_connection_send_with_reply_and_block": true,
+        "dbus_connection_add_filter": true,
+        "dbus_connection_read_write_dispatch": true,
+        "dbus_message_iter_init": true,
+        "dbus_message_iter_recurse": true
+      }
+    },
+    "ibus": {
+      "available": false,
+      "symbols": {}
+    }
+  },
+  "status": "BLOCKED",
+  "blockers": [
+    "Xwayland unavailable",
+    "ibus-daemon unavailable",
+    "fcitx5 unavailable",
+    "no named Wayland compositor session",
+    "ordinary Unix stream socket unavailable",
+    "libibus unavailable"
+  ],
+  "acceptance": "NOT_RUN"
+}

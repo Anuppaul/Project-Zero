@@ -8,6 +8,16 @@ machine code, with external byte packing/layout/tests only. Any reused
 operating-system dependency or separately supplied library must be
 explicitly declared and qualified; no hiding compiled replacement runtime.
 
+## Current R30-W owner-revised acceptance scope (30 December 2026)
+
+**14/14 (100%) for the bounded Linux x86-64, Xorg/local XIM, pinned LTR English/Bengali profile.** This is an explicit narrowing of the original wider interoperability scope, not artificial certification. The project owner deferred XWayland and external IBus. Fcitx and wider shaping/BiDi/font and production qualification are outside this profile. The original 12/14 record below is historical and unchanged.
+
+- Revised R30-B: actual Xorg native host presentation/upload, resize, expose, remap, close, destruction and bounded disconnect PASS; previously qualified native headless Wayland retained. XWayland deferred.
+- Revised R30-C: pinned English/Bengali shaping and native default line opportunity/wrap/layout, viewport editing, grapheme navigation, selection, pointer/scroll/resize, local Xlib XIM Compose/XKB physical commits and peer clipboard PASS. Inline external IME preedit, arbitrary-script shaping, BiDi, fallback and line-context reshaping not certified.
+- Other 12 previously accepted gates are unchanged. All 181 predecessor records retained; 184 selection and corrupt-digest replays passed. The active kit contains 18 applications and two SDK tools, no Gtk/Gdk/Pango/Cairo ELF dependency. Three legacy GTK applications remain in R30-V only.
+
+See [R30-W](R30-W.md) and [independent gate review](../r30w/GATES.md). No production/OS promotion. Historical ledger follows.
+
 Each gate requires a versioned ABI, reusable native artifacts, deterministic
 build, independent positive/negative oracle, an actual consuming application,
 legacy compatibility and reproducible evidence. A gate is counted only
@@ -34,7 +44,7 @@ after its entire stated scope passes. The gates are not equal effort.
 | R30-M | Native bounded concurrency: synchronization, worker lifecycle, queues, parallel execution and cancellation | [PASS in bounded lab](R30-L-N.md) |
 | R30-N | Native multimedia surface/audio/video I/O and documented image/codec scope; test actual consuming apps and integrated expanded SDK release | [PASS in bounded lab](R30-L-N.md) |
 
-Progress: **12/14 gates verified** (85.7% of identified gates, not effort
+Historical prior-profile progress: **12/14 gates verified** (85.7% of identified gates, not effort
 or universal completion). **175-entry candidate catalog (160 RX and 15 R data assets; includes the 20 frozen records)**; original released bounded SDK remains 20 entries. Frozen selector limit remains 64 entries. [R30-C-I](R30-C-I.md) separately qualifies 1,024 entries and 8 MiB total catalog bytes, retaining original wire format and selected/ELF limits; no synthetic entries count as genuine components. The genuine 175-entry catalog now requires the expanded candidate; frozen release remains unchanged.
 The existing R29-Q lab evidence and production limitations remain unchanged.
 Expand the concrete contracts as needed before implementation, record any
