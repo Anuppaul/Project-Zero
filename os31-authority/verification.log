@@ -1,0 +1,9 @@
+PASS exhaustive masks, same/different subjects/resources, stale requests and unsigned extremes 5313
+PASS mutations, truncated/oversized extents, unsorted/duplicate records and wrap/null refusals 3398
+PASS deterministic seeded snapshots, exact matching, stale/current publication semantics 23847
+PASS read-only exact spans and adjacent unmapped guards 54
+PASS total native oracle/refusal decisions 32612 by status {0: 7318, -13: 14620, -22: 3493, -116: 7181}
+BENCH native batch authority full-scan  1 records: 4.97 ns/query median, min 4.62 ns/query, 9x100000 calls
+BENCH native batch authority full-scan 16 records: 35.64 ns/query median, min 29.83 ns/query, 9x100000 calls
+BENCH native batch authority full-scan 64 records: 141.39 ns/query median, min 112.49 ns/query, 9x100000 calls
+SHA256 167e93a678f2b498d7c5e0c6bbe582b5df8d109173acc26e9f9551c3822b9cbe bytes 407

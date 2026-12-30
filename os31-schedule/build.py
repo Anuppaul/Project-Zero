@@ -1,0 +1,131 @@
+"""Literal x86-64 code layout, only relative fixups by host Python."""
+from pathlib import Path
+import struct
+class Image:
+    def __init__(self): self.b=bytearray(); self.labels={}; self.fix=[]
+    def h(self,s): self.b.extend(bytes.fromhex(s))
+    def label(self,n): assert n not in self.labels; self.labels[n]=len(self.b)
+    def rel(self,op,n): self.h(op); self.fix.append((len(self.b),n)); self.h('00000000')
+    def finish(self):
+        for p,n in self.fix: struct.pack_into('<i',self.b,p,self.labels[n]-p-4)
+        return bytes(self.b)
+
+def build():
+    a=Image(); h,L,j=a.h,a.label,a.rel
+    h('53 55 4154 4155 4156 4157')
+    h('4881fe20040000');j('0f85','bad')
+    h('4885ff');j('0f84','bad')
+    h('4989fc 4c8dbf20040000 4d39e7');j('0f82','bad')
+    h('4883fa03');j('0f87','bad')
+    h('89d5 4989cd 4d89ce')
+    # common state validation
+    h('48b8505a4f5351303031 49390424');j('0f85','bad')
+    h('41837c240820');j('0f85','bad')
+    h('418b5c240c 83fb20');j('0f87','bad')
+    h('49837c241000');j('0f84','bad')
+    h('49837c241800');j('0f85','bad')
+    # active validation. rdi current, ecx remaining, r10 last sequence.
+    h('498d7c2420 89d9 4531d2')
+    L('valid_loop')
+    h('85c9');j('0f84','inactive')
+    h('4c8b1f 4d85db');j('0f84','bad')
+    h('837f1007');j('0f87','bad')
+    h('837f1400');j('0f85','bad')
+    h('488b5718 4c39d2');j('0f86','bad')
+    h('493b542410');j('0f83','bad')
+    h('4989d2 498d742420')
+    L('valid_prior')
+    h('4839fe');j('0f84','valid_next')
+    h('4c391e');j('0f84','bad')
+    h('4883c620');j('e9','valid_prior')
+    L('valid_next')
+    h('4883c720 ffc9');j('e9','valid_loop')
+    # inactive bytes canonical zero (4 qwords per slot).
+    L('inactive')
+    h('4c39ff');j('0f84','op_select')
+    h('48833f00');j('0f85','bad')
+    h('4883c708');j('e9','inactive')
+    L('op_select')
+    h('83fd00');j('0f84','check')
+    h('83fd01');j('0f84','enqueue')
+    h('83fd02');j('0f84','take')
+    j('e9','cancel')
+
+    L('check')
+    h('4d85ed');j('0f85','bad')
+    h('4d85c0');j('0f85','bad')
+    h('4d85f6');j('0f85','bad')
+    j('e9','ok')
+    L('enqueue')
+    # check argument pointer exact 24 bytes, output NULL, no overlap with state.
+    h('4983f818');j('0f85','bad')
+    h('4d85f6');j('0f85','bad')
+    h('4d85ed');j('0f84','bad')
+    h('498d4518 4c39e8');j('0f82','bad')
+    h('4c39e0');j('0f86','enq_input')
+    h('4d39fd');j('0f82','bad')
+    L('enq_input')
+    h('4d8b5d00 4d85db');j('0f84','bad')
+    h('41837d1007');j('0f87','bad')
+    h('41837d1400');j('0f85','bad')
+    # find duplicate before capacity failure
+    h('498d7c2420 89d9')
+    L('enq_find')
+    h('85c9');j('0f84','enq_room')
+    h('4c391f');j('0f84','exists')
+    h('4883c720 ffc9');j('e9','enq_find')
+    L('enq_room')
+    h('83fb20');j('0f84','full')
+    h('498b442410 4883f8ff');j('0f84','overflow')
+    # rdi is first unused record. copy argument and assign sequence.
+    h('4c891f 498b5508 48895708 498b5510 48895710 48894718')
+    h('48ffc0 4989442410 41ff44240c');j('e9','ok')
+
+    L('take')
+    # logical time scalar, zero arg_size, output valid 32-byte non-overlap.
+    h('4d85c0');j('0f85','bad')
+    h('4d85f6');j('0f84','bad')
+    h('498d4620 4c39f0');j('0f82','bad')
+    h('4c39e0');j('0f86','take_begin')
+    h('4d39fe');j('0f82','bad')
+    L('take_begin')
+    # rdi scan pointer, ecx count, rsi best pointer, r13 now.
+    h('498d7c2420 89d9 31f6')
+    L('take_loop')
+    h('85c9');j('0f84','take_done')
+    h('4c396f08');j('0f87','take_next')
+    h('4885f6');j('0f84','take_best')
+    h('8b4710 3b4610');j('0f82','take_best');j('0f87','take_next')
+    h('488b4708 483b4608');j('0f83','take_next')
+    L('take_best')
+    h('4889fe')
+    L('take_next')
+    h('4883c720 ffc9');j('e9','take_loop')
+    L('take_done')
+    h('4885f6');j('0f84','missing')
+    h('488b06 498906 488b4608 49894608 488b4610 49894610 488b4618 49894618')
+    j('e9','remove')
+
+    L('cancel')
+    h('4d85ed');j('0f84','bad')
+    h('4d85c0');j('0f85','bad')
+    h('4d85f6');j('0f85','bad')
+    h('498d742420 89d9')
+    L('cancel_loop')
+    h('85c9');j('0f84','missing')
+    h('4c392e');j('0f84','remove')
+    h('4883c620 ffc9');j('e9','cancel_loop')
+    L('remove')
+    # rsi selected record. rdi dest, rsi src; tail count = end active - src.
+    h('4889f7 4883c620 89d8 48c1e005 498d540420 4829f2 48c1ea03 89d1 fc f348a5')
+    h('31c0 488907 48894708 48894710 48894718 41ff4c240c')
+    j('e9','ok')
+    for name,val in [('bad',-22),('full',-28),('exists',-17),('missing',-2),('overflow',-75),('ok',0)]:
+        L(name);h('48c7c0'+struct.pack('<i',val).hex());j('e9','ret')
+    L('ret')
+    h('415f 415e 415d 415c 5d 5b c3')
+    return a.finish()
+
+if __name__=='__main__':
+    import sys
+    Path(sys.argv[1] if len(sys.argv)>1 else Path(__file__).with_name('schedule.bin')).write_bytes(build())

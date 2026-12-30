@@ -1,0 +1,5 @@
+SHA256 74107fb20fa612c19ea860f56ce1e51e4df4918064566ae39473a76ddb8ac766 923 bytes
+PASS 25,000 seeded operations + capacity, sequence, explicit ordering; counts {'enqueue': 7253, 'take': 3976, 'cancel': 3274, 'validate': 1465, 'errors': 9110, 'changed': 14503, 'full': 1, 'duplicate': 6063, 'missing': 3045, 'overflow': 1}
+PASS 3924 malformed/overlap/bounds refusals, exact guard-page spans
+BENCH validate full 9x10000, median 1006.7 ns/call, min 926.4 max 11774.9
+BENCH enqueue/take cycle 9x10000, median 1887.4 ns/cycle, min 1702.1 max 2185.6

@@ -1,0 +1,29 @@
+dispatch 1627 {'aq_ok': 152, 'qr_ok': 170, 'ar_ok': 188, 'bad': 271, 'done': 278, 'auth': 288, 'scheduler': 704}
+PASS byte-exact rebuild of components, EFI and GPT/FAT32 image
+PASS exhaustive masks, same/different subjects/resources, stale requests and unsigned extremes 5313
+PASS mutations, truncated/oversized extents, unsorted/duplicate records and wrap/null refusals 3398
+PASS deterministic seeded snapshots, exact matching, stale/current publication semantics 23847
+PASS read-only exact spans and adjacent unmapped guards 54
+PASS total native oracle/refusal decisions 32612 by status {0: 7318, -13: 14620, -22: 3493, -116: 7181}
+BENCH native batch authority full-scan  1 records: 6.16 ns/query median, min 4.63 ns/query, 9x100000 calls
+BENCH native batch authority full-scan 16 records: 36.34 ns/query median, min 31.16 ns/query, 9x100000 calls
+BENCH native batch authority full-scan 64 records: 140.84 ns/query median, min 129.71 ns/query, 9x100000 calls
+SHA256 167e93a678f2b498d7c5e0c6bbe582b5df8d109173acc26e9f9551c3822b9cbe bytes 407
+SHA256 74107fb20fa612c19ea860f56ce1e51e4df4918064566ae39473a76ddb8ac766 923 bytes
+PASS 25,000 seeded operations + capacity, sequence, explicit ordering; counts {'enqueue': 7253, 'take': 3976, 'cancel': 3274, 'validate': 1465, 'errors': 9110, 'changed': 14503, 'full': 1, 'duplicate': 6063, 'missing': 3045, 'overflow': 1}
+PASS 3924 malformed/overlap/bounds refusals, exact guard-page spans
+BENCH validate full 9x10000, median 1003.1 ns/call, min 961.6 max 1578.8
+BENCH enqueue/take cycle 9x10000, median 1650.7 ns/cycle, min 1559.4 max 1762.5
+PASS 603 independent exact memory summaries, 21 atomic refusal cases, exact guard-page and read-only source
+BENCH 64 descriptors, 18000 native calls via ctypes; median 2655 ns/call; sha256 44f0c9dd5f8daf2e00631386254467ce90aa3599be54a2eb661f9b6bf4703451
+PASS 5000 mediated native operations; allowed 479 denied 1412 stale 856 malformed 1152 duplicate/full 386 ready takes 448 plus six alias/extent refusals
+PASS 200 native MS ABI payload runs, 15 handoff/overlap refusals; no firmware or Linux syscalls in payload
+PASS 7 successful native handoffs (one payload-return status probe); 27 refusal/status cases; PE relocation, guard pages, ABI, 64KiB map and exact console tested
+PASS external PE image: guarded, relocated, native Win64 EFI ABI and map/handoff
+PASS integrated payload no-console handoff and overlapping descriptor refusal
+PASS primary/backup GPT CRCs, partition, mirrored FAT32, FSInfo, directory chain, byte-exact EFI recovery, 3 corruption refusals
+raw disk bytes 67108864 sha256 d92008c71d2493c5f9b34b9466c34c0042e4473120bd953003477c371c377edb EFI bytes 7168 sha256 51c139a63077586f0261ec3c137aee6d44aa4afe0da6f415d9ff3b22d8621ef5
+PASS independent GPT primary+backup CRC and partition, FAT32 mirrored FAT+FSInfo, allocation chain, exact EFI/BOOT/BOOTX64.EFI payload
+Sectors=131072 ESP=2048..131038 clusters=126973 allocated=17
+Image SHA256 d92008c71d2493c5f9b34b9466c34c0042e4473120bd953003477c371c377edb
+EFI SHA256 51c139a63077586f0261ec3c137aee6d44aa4afe0da6f415d9ff3b22d8621ef5
