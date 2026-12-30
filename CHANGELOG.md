@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- [R30-G through K](research/R30-G-K.md) passed five bounded profiles covering animation, raster effects, core utilities, private file snapshots and IPv4 client protocols. [Five native applications](r30gk/) exercise the extended SDK. The catalog reached 152 records.
+
 - [R30-F responsive controls](research/R30-F.md) passed the bounded Xorg and AT-SPI lab. The [Preferences window](r30f/preview.png) retains focus on [resize](r30f/compact.png) and exposes checkbox actions and state changes to libatspi. The candidate grew to 130 records.
 
 - [R30-E native navigation](research/R30-E.md) passed the bounded Xorg gate for dropdown, menu, scroll view, list, table, modal and tabs. The [window](r30e/preview.png) uses three new reusable entries. The E checkpoint held 127 records.

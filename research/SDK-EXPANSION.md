@@ -21,17 +21,17 @@ after its entire stated scope passes. The gates are not equal effort.
 | R30-D | Reusable button, label, input, checkbox, radio, toggle, slider, progressbar, card, chart/graph widgets with state and event contracts | [PASS in bounded Xorg lab](R30-D-D.md) |
 | R30-E | Reusable dropdown, menu, scroll view, list, table, modal/dialog, tabs with keyboard and pointer operation | [PASS in bounded Xorg lab](R30-E.md) |
 | R30-F | Responsive layout, focus traversal, navigation, accessibility semantics and assistive technology integration | [PASS in bounded Xorg and AT-SPI lab](R30-F.md) |
-| R30-G | Time-based native event/animation scheduler, transitions, cancellation, interpolation, bounded repaint and live frame pacing | Pending |
-| R30-H | Anti-aliased shapes, strokes, alpha compositing, shadows, blur, texture/image sampling, transforms and image assets | Pending |
-| R30-I | Native general-purpose numerical, string, Unicode, serialization, memory and collection library | Pending |
-| R30-J | Native filesystem traversal, file management, safe paths, atomic writes and explicit recovery | Pending |
-| R30-K | Native network API, TCP/UDP, DNS, HTTP, HTTPS and WebSocket with explicit security/dependency boundaries | Pending |
+| R30-G | Time-based native event/animation scheduler, transitions, cancellation, interpolation, bounded repaint and live frame pacing | [PASS in bounded lab](R30-G-K.md) |
+| R30-H | Anti-aliased shapes, strokes, alpha compositing, shadows, blur, texture/image sampling, transforms and image assets | [PASS in bounded lab](R30-G-K.md) |
+| R30-I | Native general-purpose numerical, string, Unicode, serialization, memory and collection library | [PASS in bounded lab](R30-G-K.md) |
+| R30-J | Native filesystem traversal, file management, safe paths, atomic writes and explicit recovery | [PASS in bounded lab](R30-G-K.md) |
+| R30-K | Native network API, TCP/UDP, DNS, HTTP, HTTPS and WebSocket with explicit security/dependency boundaries | [PASS in bounded lab](R30-G-K.md) |
 | R30-L | Native embedded persistent database: records, queries/indexes, transactions, integrity and recovery | Pending |
 | R30-M | Native bounded concurrency: synchronization, worker lifecycle, queues, parallel execution and cancellation | Pending |
 | R30-N | Native multimedia surface/audio/video I/O and documented image/codec scope; test actual consuming apps and integrated expanded SDK release | Pending |
 
-Progress: **4/14 gates verified** (28.6% of identified gates, not effort
-or universal completion). **130-entry candidate catalog (20 frozen + 99 additional RX + 11 R data assets)**; original released bounded SDK remains 20 entries. Frozen selector limit remains 64 entries. [R30-C-I](R30-C-I.md) separately qualifies 1,024 entries and 8 MiB total catalog bytes, retaining original wire format and selected/ELF limits; no synthetic entries count as genuine components. The genuine 130-entry catalog now requires the expanded candidate; frozen release remains unchanged.
+Progress: **9/14 gates verified** (64.3% of identified gates, not effort
+or universal completion). **152-entry candidate catalog (20 frozen + 120 additional RX + 12 R data assets)**; original released bounded SDK remains 20 entries. Frozen selector limit remains 64 entries. [R30-C-I](R30-C-I.md) separately qualifies 1,024 entries and 8 MiB total catalog bytes, retaining original wire format and selected/ELF limits; no synthetic entries count as genuine components. The genuine 152-entry catalog now requires the expanded candidate; frozen release remains unchanged.
 The existing R29-Q lab evidence and production limitations remain unchanged.
 Expand the concrete contracts as needed before implementation, record any
 scope changes explicitly, and do not label arbitrary unsupported platform,
@@ -57,6 +57,8 @@ Evidence: [R30-A](R30-A.md) · [R30-B Xorg subgate](R30-B.md). The full R30-B ga
 
 [R30-C-Y](R30-C-Y.md) qualifies complete Unicode Joining_Type lookup and bounded explicit-run Arabic single-substitution glyph/advance and GPOS mark-base anchors against pinned font data and selected HarfBuzz sequences. Required ligatures, mark stacking, native bidi-to-shaping orchestration and RTL editing remain open. Full R30-C remains open.
 
+
+[R30-G through K](R30-G-K.md) passed five bounded profiles covering animation, raster effects, core utilities, private file snapshots and IPv4 client protocols. [Five native applications](../r30gk/) exercise the extended SDK. The catalog reached 152 records.
 
 [R30-F responsive controls](R30-F.md) passed the bounded Xorg and AT-SPI lab. The [Preferences window](../r30f/preview.png) retains focus on [resize](../r30f/compact.png) and exposes checkbox actions and state changes to libatspi. The candidate grew to 130 records.
 
