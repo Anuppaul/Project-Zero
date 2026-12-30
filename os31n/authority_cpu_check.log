@@ -1,0 +1,3 @@
+LIMIT demonstrated: same-copy replay of authentic epoch1 after epoch3 restores epoch2 authorization; hardware monotonic anchor not supplied
+BENCH host native epoch3 load, two RSA-2048 verifications, 100 samples after 10 warmups: median 2.648 ms; p95 3.395 ms; max 5.487 ms
+PASS actual x86-64 signed trust authority: 178 cases; epoch/mode pairing, malformed records, signer policy, every IO failure

@@ -1,6 +1,8 @@
 # Project Zero research checkpoint
 
-**Current OS checkpoint — [R31-M](research/R31-M.md), native claimed-disk provisioning VM portion passed.** Direct-byte UEFI preflight of all 131072 sectors, exact deterministic GPT/FAT provisioning, ordered flush, marker publication, recovery and subsequent R31-L lifecycle. [Images and tests](os31m/). Full original ledger 11/12 until physical/security qualification; all 12 have bounded VM evidence.
+**Current OS checkpoint — [R31-N](research/R31-N.md): bounded native authenticated release/key lifecycle verified.** Two exact release payloads, three RSA-signed trust epochs, native signature verification and offline native signing. [Media and actual VM tests](os31n/). Historical signed-sector replay remains possible absent a monotonic anchor. Full original ledger 11/12; no production-complete claim.
+
+**Previous OS checkpoint — [R31-M](research/R31-M.md), native claimed-disk provisioning VM portion passed.** Direct-byte UEFI preflight of all 131072 sectors, exact deterministic GPT/FAT provisioning, ordered flush, marker publication, recovery and subsequent R31-L lifecycle. [Images and tests](os31m/). Full original ledger 11/12 until physical/security qualification; all 12 have bounded VM evidence.
 
 **Previous OS checkpoint — [R31-L](research/R31-L.md), OS-12 VM release portion passed.** Native UEFI release manager, provisioned disk installation, dual immutable slots, update/rollback and actual process-loss recovery. [Images](os31l/) · [Lifecycle evidence](os31l/qualification.log) · [Crash evidence](os31l/crash_check.log). Full original ledger 11/12 until physical hardware/security qualification; all 12 have bounded VM evidence.
 

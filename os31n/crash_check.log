@@ -1,0 +1,47 @@
+PASS independently verified three root policy signatures, two exact release signatures; wrong signer, signature and message rejected
+PASS actual QEMU install accepted, version=1, SHA256=79ea45b8d90126be1362d3ffa2454808cc30b1c8abb82ef512e0ef26e7620785, 4.024s
+  independent RSA + full-disk oracle: epoch 0->1, release=Record(generation=1, active=1, previous=0, copy=0)
+PASS actual QEMU rotate accepted, version=1, SHA256=bdbd1a342ca313fcef8e368588c4657f153064009777937ec8d28b68e2852b7c, 3.853s
+  independent RSA + full-disk oracle: epoch 1->2, release=Record(generation=1, active=1, previous=0, copy=0)
+PASS actual QEMU update accepted, version=2, SHA256=50bd5c091b9f11bde42a0721ff358dd49c14c9897baf0f8294695e943785a53c, 3.951s
+  independent RSA + full-disk oracle: epoch 2->2, release=Record(generation=2, active=2, previous=1, copy=1)
+PASS actual QEMU boot fail closed, no resident executed and target unchanged
+PASS actual QEMU install accepted, version=1, SHA256=79ea45b8d90126be1362d3ffa2454808cc30b1c8abb82ef512e0ef26e7620785, 3.510s
+PASS actual QEMU hardware breakpoint SIGKILL mode=1, phase=1, recovered epoch=1, disk SHA256=90f0345bb2d588a0de43dea428862a3a7bbaae74a9cc983db625feda23e49928
+PASS actual QEMU boot fail closed, no resident executed and target unchanged
+PASS actual QEMU install accepted, version=1, SHA256=79ea45b8d90126be1362d3ffa2454808cc30b1c8abb82ef512e0ef26e7620785, 4.205s
+PASS actual QEMU hardware breakpoint SIGKILL mode=1, phase=2, recovered epoch=1, disk SHA256=90f0345bb2d588a0de43dea428862a3a7bbaae74a9cc983db625feda23e49928
+PASS actual QEMU boot fail closed, no resident executed and target unchanged
+PASS actual QEMU install accepted, version=1, SHA256=79ea45b8d90126be1362d3ffa2454808cc30b1c8abb82ef512e0ef26e7620785, 3.714s
+PASS actual QEMU hardware breakpoint SIGKILL mode=1, phase=3, recovered epoch=1, disk SHA256=90f0345bb2d588a0de43dea428862a3a7bbaae74a9cc983db625feda23e49928
+PASS selected resident version 1 actual SDK apps and live COM1; full oracle False
+PASS boot v1 256MiB; 3.996s wall; entire target unchanged
+PASS actual QEMU rotate refused, version=None, SHA256=bdbd1a342ca313fcef8e368588c4657f153064009777937ec8d28b68e2852b7c, 3.575s
+  verified refusal: completed trust transition is not replayed
+PASS actual QEMU hardware breakpoint SIGKILL mode=4, phase=1, recovered epoch=2, disk SHA256=bdbd1a342ca313fcef8e368588c4657f153064009777937ec8d28b68e2852b7c
+PASS selected resident version 1 actual SDK apps and live COM1; full oracle False
+PASS boot v1 256MiB; 3.809s wall; entire target unchanged
+PASS actual QEMU rotate refused, version=None, SHA256=bdbd1a342ca313fcef8e368588c4657f153064009777937ec8d28b68e2852b7c, 3.236s
+  verified refusal: completed trust transition is not replayed
+PASS actual QEMU hardware breakpoint SIGKILL mode=4, phase=2, recovered epoch=2, disk SHA256=bdbd1a342ca313fcef8e368588c4657f153064009777937ec8d28b68e2852b7c
+PASS selected resident version 1 actual SDK apps and live COM1; full oracle False
+PASS boot v1 256MiB; 4.276s wall; entire target unchanged
+PASS actual QEMU rotate refused, version=None, SHA256=bdbd1a342ca313fcef8e368588c4657f153064009777937ec8d28b68e2852b7c, 3.741s
+  verified refusal: completed trust transition is not replayed
+PASS actual QEMU hardware breakpoint SIGKILL mode=4, phase=3, recovered epoch=2, disk SHA256=bdbd1a342ca313fcef8e368588c4657f153064009777937ec8d28b68e2852b7c
+PASS selected resident version 2 actual SDK apps and live COM1; full oracle False
+PASS boot v2 256MiB; 4.016s wall; entire target unchanged
+PASS actual QEMU revoke refused, version=None, SHA256=2c9679c2d2bf38910108eb52cc82650d49bd5fb9d554fbc084f12fb9914c3feb, 3.570s
+  verified refusal: completed trust transition is not replayed
+PASS actual QEMU hardware breakpoint SIGKILL mode=5, phase=1, recovered epoch=3, disk SHA256=2c9679c2d2bf38910108eb52cc82650d49bd5fb9d554fbc084f12fb9914c3feb
+PASS selected resident version 2 actual SDK apps and live COM1; full oracle False
+PASS boot v2 256MiB; 3.888s wall; entire target unchanged
+PASS actual QEMU revoke refused, version=None, SHA256=2c9679c2d2bf38910108eb52cc82650d49bd5fb9d554fbc084f12fb9914c3feb, 3.302s
+  verified refusal: completed trust transition is not replayed
+PASS actual QEMU hardware breakpoint SIGKILL mode=5, phase=2, recovered epoch=3, disk SHA256=2c9679c2d2bf38910108eb52cc82650d49bd5fb9d554fbc084f12fb9914c3feb
+PASS selected resident version 2 actual SDK apps and live COM1; full oracle False
+PASS boot v2 256MiB; 3.865s wall; entire target unchanged
+PASS actual QEMU revoke refused, version=None, SHA256=2c9679c2d2bf38910108eb52cc82650d49bd5fb9d554fbc084f12fb9914c3feb, 3.417s
+  verified refusal: completed trust transition is not replayed
+PASS actual QEMU hardware breakpoint SIGKILL mode=5, phase=3, recovered epoch=3, disk SHA256=2c9679c2d2bf38910108eb52cc82650d49bd5fb9d554fbc084f12fb9914c3feb
+PASS all 9 trust publication QEMU process-loss cutpoints, fresh observed recovery

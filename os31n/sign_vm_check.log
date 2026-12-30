@@ -1,0 +1,5 @@
+QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)
+PASS QEMU/OVMF native n_sign exact 256-byte COM1 signature; independent RSA reference verified
+PASS actual 1140224-byte R31-K EFI input; elapsed 7.990s; signature_sha256=b9ddc90feaaa416b2d870e18582584e52db84c1397bdf324a976f35edcd54982
+PASS independent QMP readback: all 32 qwords of private input area zero
+PASS private exponent received through live COM1 after ready; guest input area cleared; EFI and disk contain no private key; no private data written to files
