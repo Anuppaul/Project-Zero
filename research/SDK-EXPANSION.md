@@ -19,7 +19,7 @@ after its entire stated scope passes. The gates are not equal effort.
 | R30-B | Native window surface presentation, buffer upload, resize, redraw, disconnect and resource lifecycle in authorized X11/XWayland; planned Wayland qualification separate inside gate | Xorg lab PASS; actual XWayland/native Wayland OPEN |
 | R30-C | Native text/font measurement, Unicode rendering, editable text, selection, clipboard, keyboard navigation | Scalar text, fixed-cell font, basic GUI keyboard, bounded Xorg clipboard and Unicode 15.1 default grapheme lab PASS; bounded Bengali font shaping, variable-width raster and single-line LTR visual cluster/caret/selection and actual bounded Xorg Bengali editing lab PASS; bounded native multiline wrap, viewport scroll/reveal and clipping lab PASS; actual bounded multiline Xorg editing, vertical arrows and wheel scrolling lab PASS; all Unicode 15.1 raw line-break properties and bounded 17-class line opportunities, offscreen word-aware wrapping lab PASS; actual bounded word-aware Bengali Xorg editing, emergency wrap and live reflow lab PASS; all 47 valid-scalar raw classes and all 10,274 official Unicode 15.1 vectors (Example 7 tailoring) with live Bengali digit/danda Xorg lab PASS; separate default numeric policy with differential native/CLI and Xorg lab PASS; 63 additional pinned-font punctuation/number/symbol scalars, mixed Bengali shaping and live keyboard/Xorg lab PASS; bounded Bengali–Latin fallback, canonical aliases, native pair kerning and real Xorg editing lab PASS; general shaping/bidi, IME and broader interoperability OPEN |
 | R30-D | Reusable button, label, input, checkbox, radio, toggle, slider, progressbar, card, chart/graph widgets with state and event contracts | [PASS in bounded Xorg lab](R30-D-D.md) |
-| R30-E | Reusable dropdown, menu, scroll view, list, table, modal/dialog, tabs with keyboard and pointer operation | Pending |
+| R30-E | Reusable dropdown, menu, scroll view, list, table, modal/dialog, tabs with keyboard and pointer operation | [PASS in bounded Xorg lab](R30-E.md) |
 | R30-F | Responsive layout, focus traversal, navigation, accessibility semantics and assistive technology integration | Pending |
 | R30-G | Time-based native event/animation scheduler, transitions, cancellation, interpolation, bounded repaint and live frame pacing | Pending |
 | R30-H | Anti-aliased shapes, strokes, alpha compositing, shadows, blur, texture/image sampling, transforms and image assets | Pending |
@@ -30,8 +30,8 @@ after its entire stated scope passes. The gates are not equal effort.
 | R30-M | Native bounded concurrency: synchronization, worker lifecycle, queues, parallel execution and cancellation | Pending |
 | R30-N | Native multimedia surface/audio/video I/O and documented image/codec scope; test actual consuming apps and integrated expanded SDK release | Pending |
 
-Progress: **2/14 gates verified** (14.3% of identified gates, not effort
-or universal completion). **124-entry candidate catalog (20 frozen + 93 additional RX + 11 R data assets)**; original released bounded SDK remains 20 entries. Frozen selector limit remains 64 entries. [R30-C-I](R30-C-I.md) separately qualifies 1,024 entries and 8 MiB total catalog bytes, retaining original wire format and selected/ELF limits; no synthetic entries count as genuine components. The genuine 124-entry catalog now requires the expanded candidate; frozen release remains unchanged.
+Progress: **3/14 gates verified** (21.4% of identified gates, not effort
+or universal completion). **127-entry candidate catalog (20 frozen + 96 additional RX + 11 R data assets)**; original released bounded SDK remains 20 entries. Frozen selector limit remains 64 entries. [R30-C-I](R30-C-I.md) separately qualifies 1,024 entries and 8 MiB total catalog bytes, retaining original wire format and selected/ELF limits; no synthetic entries count as genuine components. The genuine 127-entry catalog now requires the expanded candidate; frozen release remains unchanged.
 The existing R29-Q lab evidence and production limitations remain unchanged.
 Expand the concrete contracts as needed before implementation, record any
 scope changes explicitly, and do not label arbitrary unsupported platform,
@@ -58,7 +58,9 @@ Evidence: [R30-A](R30-A.md) · [R30-B Xorg subgate](R30-B.md). The full R30-B ga
 [R30-C-Y](R30-C-Y.md) qualifies complete Unicode Joining_Type lookup and bounded explicit-run Arabic single-substitution glyph/advance and GPOS mark-base anchors against pinned font data and selected HarfBuzz sequences. Required ligatures, mark stacking, native bidi-to-shaping orchestration and RTL editing remain open. Full R30-C remains open.
 
 
-[R30-D-D integrated native controls](R30-D-D.md) passed the R30-D widget gate in the Xorg lab. The [captured application](../r30dd/preview.png) combines bilingual editing, live controls and charts. Expanded SDK progress is 2/14 gates (14.3% by count), with 124 candidate records.
+[R30-E native navigation](R30-E.md) passed the bounded Xorg gate for dropdown, menu, scroll view, list, table, modal and tabs. The [window](../r30e/preview.png) uses three new reusable entries. Expanded SDK progress is 3/14 gates (21.4% by count), with 127 candidate records.
+
+[R30-D-D integrated native controls](R30-D-D.md) passed the R30-D widget gate in the Xorg lab. The [captured application](../r30dd/preview.png) combines bilingual editing, live controls and charts. The D-D checkpoint held 124 records.
 
 [R30-D-C native forms](R30-D-C.md) adds English/Bengali labels, keyboard routing, focus traversal and shared palettes. A native Xorg form exercises mixed text entry and two actions. The D-C checkpoint held 122 records.
 

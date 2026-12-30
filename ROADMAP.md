@@ -1,6 +1,8 @@
 # Roadmap
 
-[R30-D-D integrated native controls](research/R30-D-D.md) passed the R30-D widget gate in the Xorg lab. The [captured application](r30dd/preview.png) combines bilingual editing, live controls and charts. Expanded SDK progress is 2/14 gates (14.3% by count), with 124 candidate records.
+[R30-E native navigation](research/R30-E.md) passed the bounded Xorg gate for dropdown, menu, scroll view, list, table, modal and tabs. The [window](r30e/preview.png) uses three new reusable entries. Expanded SDK progress is 3/14 gates (21.4% by count), with 127 candidate records.
+
+[R30-D-D integrated native controls](research/R30-D-D.md) passed the R30-D widget gate in the Xorg lab. The [captured application](r30dd/preview.png) combines bilingual editing, live controls and charts. The D-D checkpoint held 124 records.
 
 [R30-D-C native forms](research/R30-D-C.md) adds English/Bengali labels, keyboard routing, focus traversal and shared palettes. A native Xorg form exercises mixed text entry and two actions. The D-C checkpoint held 122 records.
 
