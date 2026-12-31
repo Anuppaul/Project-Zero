@@ -2,6 +2,8 @@
 
 **[OS target architecture and R31-O through R43 roadmap](TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
 
+**[R31-O-C counter transactions](../research/R31-O-C.md)** · 14 Q35 VM cases passed, including two interrupted policy transitions. The positive path used a disposable libtpms engine over a test-only COM2 adapter. Authenticated provisioning and positive firmware TCG2 qualification remain open.
+
 **R31-O-B checkpoint:** [bounded Q35 authenticated resident SDK compatibility](../research/R31-O-B.md). The TPM binding and crash-safe anti-replay gate remains open; no change to the full ledger.
 
 ## Goal and selection

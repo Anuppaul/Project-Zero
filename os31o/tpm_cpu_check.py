@@ -20,7 +20,7 @@ def main():
         code=f(b,mode,len(wire) if cap is None else cap,C.byref(out))
         assert (code,out.value)==(status,value),(wire.hex(),mode,code,out.value,status,value,cap)
         count+=1
-    def reply(data):return struct.pack('>HIII',0x8002,19+len(data),0,len(data))+data+bytes(5)
+    def reply(data):return struct.pack('>HIII',0x8002,19+len(data),0,len(data))+data+bytes.fromhex('0000010000')
     zero=reply(b'');check(zero,0,0)
     for n in [0,1,2,255,256,2**32,2**63,2**64-1]+[random.Random(i).getrandbits(64) for i in range(32)]:
         b=reply(struct.pack('>HQ',8,n));check(b,1,0,n)
@@ -31,5 +31,13 @@ def main():
             if mode==1 and 16<=off<24:continue
             bad=bytearray(wire);bad[off]^=1;check(bytes(bad),mode,1)
         check(wire,2,1);check(wire,0xffffffff,1)
+    # Captured password responses from a disposable libtpms 0.9.2 instance.
+    # Preserve these separately so a synthetic builder cannot silently
+    # normalize both the expected and actual session attributes.
+    for mode,wire in enumerate(('80020000001300000000000000000000010000',
+                               '80020000001d000000000000000a000800000000000000010000010000')):
+        captured=bytes.fromhex(wire)
+        check(captured,mode,0,mode)
+        check(captured[:-5]+bytes(5),mode,1)
     print('PASS literal native TPM response parser:',count,'cases (exact framing, counter endian, malformed lengths, status, session fields, mode)')
 if __name__=='__main__':main()

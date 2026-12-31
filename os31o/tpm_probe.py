@@ -67,7 +67,7 @@ def efi(mode):
 def emit_response(a):
     """RCX buffer, EDX operation (0 empty/1 counter), R8D actual accessible
     capacity; return RAX status, RDX counter (zero on failure).
-    Fixed command's session response must have empty nonce/HMAC and attrs.
+    Fixed command's session response requires empty nonce/HMAC and continueSession=1.
     """
     h,L,r=a.h,a.l,a.r
     def bad(cc):r('0f'+cc,'tpm_parse_bad')
@@ -82,14 +82,14 @@ def emit_response(a):
     h('85d2');r('0f85','tpm_parse_read')
     h('83f813');bad('85')
     h('83790a00');bad('85')
-    h('83790e00');bad('85')
+    h('81790e00000100');bad('85')
     h('80791200');bad('85')
     h('31c0 31d2 c3')
     L('tpm_parse_read')
     h('83f81d');bad('85')
     h('81790a0000000a');bad('85')
     h('6681790e0008');bad('85')
-    h('83791800');bad('85')
+    h('81791800000100');bad('85')
     h('80791c00');bad('85')
     h('488b5110 480fca 31c0 c3')
     L('tpm_parse_bad');h('b801000000 31d2 c3')

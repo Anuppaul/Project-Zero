@@ -1,0 +1,13 @@
+read TPM False receipt (1, 0)
+Traceback (most recent call last):
+  File "/workspace/scratch/0564c007a9ed/os31o/tpm_vm_check.py", line 55, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/workspace/scratch/0564c007a9ed/os31o/tpm_vm_check.py", line 47, in main
+    assert boot('read',state)[0]==1
+           ^^^^^^^^^^^^^^^^^^
+  File "/workspace/scratch/0564c007a9ed/os31o/tpm_vm_check.py", line 28, in boot
+    if emu.poll() is not None:raise RuntimeError(emu.stderr.read().decode())
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: swtpm: Could not open UnixIO socket
+

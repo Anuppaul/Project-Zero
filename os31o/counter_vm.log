@@ -1,0 +1,75 @@
+libtpms counter 1
+Unsigned native resident SHA256 c33c8d7da83ae16401ec69be371c325f02839c9604c96e1c7e7e9e45d4d3277a
+Unsigned native resident SHA256 ba7457a4c40266ed5ef2c77aec4200627d282fba3208e3a58cd3eef461b7bd14
+Prepared six disposable signed release media; starting actual VM
+START TCG2 missing, refused before policy write
+PASS TCG2 missing, refused before policy write wire [] full target exact
+START install A at enrolled epoch 1
+PASS install A at enrolled epoch 1 wire ['read', 'read', 'read'] full target exact
+START cut after durable policy before increment
+PASS cut after durable policy before increment wire ['read', 'read', 'read', 'increment'] full target exact
+libtpms counter 1
+START staged epoch 2 cannot authorize B
+PASS staged epoch 2 cannot authorize B wire ['read'] full target exact
+START staged epoch 2 boots A at counter 1
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=45518, mapped=2, freed frame=0x102000
+PASS 256MiB: 1481 exact supervisor leaves, 9 kernel guards, no W+X
+  live sealed GDT/TSS/IDT: exact 256 gates, sole DPL3 INT80, user CS 0x33 SS 0x2b
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0xbffce4a old RSP=0xc132fe8 IST1 frame=0xc24ffc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0xbffce9a old RSP=0xc132fe8 IST1 frame=0xc24ffc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0xbffcee7 old RSP=0xc132fe8 IST1 frame=0xc24ffc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0xbffcf40 old RSP=0xc132fe8 IST1 frame=0xc24ffc8
+    actual exception 5: vector=14 err=0x0 CR2=0xc123000 saved RIP=0xbffcf9a old RSP=0xc132fe8 IST1 frame=0xc24ffc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  exact 10 task roots and 40 private paging pages; 1481 supervisor leaves shared identically; each task has only 3 user leaves, 2 guard holes; exact 10 private data/stack pairs and 10 distinct immutable user code pages
+  PASS actual CPL3 I/O refusal at port 0x1ce, IOPL0; task2 display backbuffer read PF
+PASS F scheduler trace: 100 ordered dispatches, 40 preemptions (20/20 workers), 52 syscalls (49 IPC), 0 user NMI; 10 exact terminal frames and full GPRs
+PASS IPC: 49 native audit records match independent endpoint/epoch/FIFO model and actual CPL3 inputs; errors={-13: 11, -22: 5, -11: 10, -116: 2}
+  exact ep0 epoch=2 send=4 recv=2 purge=2; ep1 epoch=1 send=2 recv=2; trusted sender despite forged claim, revocation and survivor verified
+  PASS all policy rights, counters, queue heads, sequence numbers, slots, audit bytes, and three user validation receipts
+PASS actual isolated app schedule: mask=0x7, 15 ordered dispatches, 0 PIT preemptions, 14 syscalls (11 SDK), 2 completions, 1 failures (0 budget), 0 NMIs; all terminal frames and empty records exact
+  PASS exact per-app SDK authority and result receipts [(4, 1, 0, 1, 0, 2, 0, 10), (4, 0, 1, 1, 0, 2, 0, 8589934593), (3, 0, 0, 0, 3, 0, -13, 0)]
+  PASS actual VGA application summary and all 307200 pixels against independent desktop oracle
+PASS selected resident version 1 actual SDK apps and live COM1; full oracle True
+PASS staged epoch 2 boots A at counter 1 wire ['read'] full target exact
+START resume authorized rotation once
+PASS resume authorized rotation once wire ['read', 'read', 'read', 'increment', 'read'] full target exact
+libtpms counter 2
+START restored epoch 1 snapshot refused
+PASS restored epoch 1 snapshot refused wire ['read'] full target exact
+START install B under epoch 2
+PASS install B under epoch 2 wire ['read'] full target exact
+START cut after increment before response
+PASS cut after increment before response wire ['read', 'read', 'read', 'increment'] full target exact
+libtpms counter 3
+START uncertain revocation cannot increment twice
+PASS uncertain revocation cannot increment twice wire ['read'] full target exact
+START restored epoch 2 snapshot refused
+PASS restored epoch 2 snapshot refused wire ['read'] full target exact
+START revoked A rollback refused
+PASS revoked A rollback refused wire ['read'] full target exact
+START corrupt signed policy refused
+PASS corrupt signed policy refused wire [] full target exact
+START recovered epoch 3 boots B
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=45518, mapped=2, freed frame=0x102000
+PASS 256MiB: 1481 exact supervisor leaves, 9 kernel guards, no W+X
+  live sealed GDT/TSS/IDT: exact 256 gates, sole DPL3 INT80, user CS 0x33 SS 0x2b
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0xbffce4a old RSP=0xc132fe8 IST1 frame=0xc24ffc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0xbffce9a old RSP=0xc132fe8 IST1 frame=0xc24ffc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0xbffcee7 old RSP=0xc132fe8 IST1 frame=0xc24ffc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0xbffcf40 old RSP=0xc132fe8 IST1 frame=0xc24ffc8
+    actual exception 5: vector=14 err=0x0 CR2=0xc123000 saved RIP=0xbffcf9a old RSP=0xc132fe8 IST1 frame=0xc24ffc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  exact 10 task roots and 40 private paging pages; 1481 supervisor leaves shared identically; each task has only 3 user leaves, 2 guard holes; exact 10 private data/stack pairs and 10 distinct immutable user code pages
+  PASS actual CPL3 I/O refusal at port 0x1ce, IOPL0; task2 display backbuffer read PF
+PASS F scheduler trace: 84 ordered dispatches, 23 preemptions (11/12 workers), 53 syscalls (50 IPC), 0 user NMI; 10 exact terminal frames and full GPRs
+PASS IPC: 50 native audit records match independent endpoint/epoch/FIFO model and actual CPL3 inputs; errors={-13: 11, -22: 5, -11: 11, -116: 2}
+  exact ep0 epoch=2 send=4 recv=2 purge=2; ep1 epoch=1 send=2 recv=2; trusted sender despite forged claim, revocation and survivor verified
+  PASS all policy rights, counters, queue heads, sequence numbers, slots, audit bytes, and three user validation receipts
+PASS actual isolated app schedule: mask=0x7, 16 ordered dispatches, 1 PIT preemptions, 14 syscalls (11 SDK), 2 completions, 1 failures (0 budget), 0 NMIs; all terminal frames and empty records exact
+  PASS exact per-app SDK authority and result receipts [(4, 1, 0, 1, 0, 2, 0, 10), (4, 0, 1, 1, 0, 2, 0, 8589934593), (3, 0, 0, 0, 3, 0, -13, 0)]
+  PASS actual VGA application summary and all 307200 pixels against independent desktop oracle
+PASS selected resident version 2 actual SDK apps and live COM1; full oracle True
+PASS recovered epoch 3 boots B wire ['read'] full target exact
+libtpms counter 3
+PASS COM2 lab only, separate QEMU processes, one persistent libtpms process. No positive TCG2 or physical claim.
