@@ -2,6 +2,8 @@
 
 **[OS target architecture and R31-O through R43 roadmap](os31/TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
 
+**[R33-E runtime scaling and TPM-backed catalog recovery](research/R33-E.md)** · Two pinned services plus up to six concurrent Ring 3 applications, four RX pages per app, and native TPM 2.0 TIS disk freshness checks. The VM suite completed 39 boots including enrolled Q35, recovered from six forced stops and passed 18 R33-D regression boots. The TPM protects application catalog history and package selection on the qualified VM. Physical provisioning and full release-chain qualification remain open.
+
 **[R33-D dynamic catalog and segmented loader](research/R33-D.md)** · Native named package import, 32 catalog rows, 8 KiB RX plus RO/NX and RW/NX segments, signing-key rotation and live revocation. Verified in 18 lifecycle boots, two additional same-image discovery boots, four interrupted revocations, enrolled Q35 and an R33-C regression. Two runtime slots and eight key positions. Independent rollback protection remains open.
 
 **[R33-C native persistent application registry](research/R33-C.md)** · Two signed persistent identities with 4,096-byte executable admission, transactional install/update/uninstall, retained version floor and generation-bound permission lifecycle. 16 lifecycle boots, one live-upgrade VM, five actual crash/recovery cases and R33-B2 regression passed. Bounded profile verified; extensible catalog, multi-page loader and R31-O production trust remain open.
