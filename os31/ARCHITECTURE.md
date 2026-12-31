@@ -2,6 +2,8 @@
 
 **[OS target architecture and R31-O through R43 roadmap](TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
 
+**[R32-B persistent service recovery](../research/R32-B.md)** · Native post-ready Ring 3 time slices, selected-slot fault cleanup and restart, stale grant denial, bounded quarantine and continuing SDK workers. Seven PC cases, two extended profiles, an enrolled signed Q35 direct-resident case and four R32-A regression cases passed. Bounded R32-B profile verified; broader isolated restart-policy, dynamic applications and R31-O trust remain open.
+
 **[R32-A service recovery checkpoint](../research/R32-A.md)** · Actual PC/OVMF Ring 3 fault and one restart, stale generation denial, exact reclamation, prior SDK receipts and live resident UART; two positive and two fail-closed VM cases. Full R32 and R31-O remain open; no gate promotion.
 
 **[R31-O-C counter transactions](../research/R31-O-C.md)** · 14 Q35 VM cases passed, including two interrupted policy transitions. The positive path used a disposable libtpms engine over a test-only COM2 adapter. Authenticated provisioning and positive firmware TCG2 qualification remain open.
