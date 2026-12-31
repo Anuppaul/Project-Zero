@@ -1,0 +1,30 @@
+swtpm: Data client disconnected
+boot catalog36 1 ccb3c32e0fe261e2579356e8ab1dea3b2822fc69ec953733a23f52e923e41a2b
+Physical frame map exact, active/taken/returned/peak/refused/resizes 0 0 0 0 0 0
+PASS supervisor leaves 1631 44 guard gaps, NX, no writable executable aliases
+CPU switches/preemptions/heap requests/remote root checks/slot mask [(44, 0, 0, 0, '0x3')]
+Epoch, tickets, queued tickets, peak simultaneous dispatch 0 27 0 1
+CPU loads, placements, transfers, cleared contexts, FX saves [2] 1 0 0 44
+swtpm: Data client disconnected
+PASS catalog36 1 5 881ce9c272872503f03aa6d22c46151cc7f0462d17eddae38d0dda1a80473aea 9.892s
+swtpm: Data client disconnected
+SEED 1372168 f370ff10cb3754ef630d596af8d3061fdc696685b4c1d03f6bdb9ce4df87b4d0 selector 10248 21c9c12ad45c973269fee1d0485fcde520b43dff64781917b1ccca624339c897 anchor bb8ec073cd9c6476db782ef1765729322cd264b1a5735dd8063c8a4c1f3f3a59
+PASS sbverify resident primary spare, disposable key removed
+SIGNED 10248 21c9c12ad45c973269fee1d0485fcde520b43dff64781917b1ccca624339c897 64520 e41805d4c535d6ff4b59795068b73aeb9b9a6025774de9fb8effac29d1c5ac8f pin c7b7c59828fef3e253f0daec9e1bbfde87124307b6d3f932441ff0dd5c7b5ffe
+BASE 4e39abe5172aebf4b871caf9faf67d537ebc6a6f35e09fcc7d4433b5797e1591 abdba96a6535a0bc882c5b6f0dd1bfc2f8def3a68baeda51bab60edca1698f91 bb8ec073cd9c6476db782ef1765729322cd264b1a5735dd8063c8a4c1f3f3a59 646621d935182dcc287da63cf535d35f5aaab29828fd016d72ef1a2d03444a06
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+BEFORE both (0, 0, 0, 0) b':0\r\nPZREL:TARGET\r\nPZ43:SECURE\r\nPZ43E:SOURCE\r\nPZREL:FAIL\r\n'
+DISK both same True restored False
+swtpm: Data client disconnected
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+BEFORE primary (16896, 2, 0, 0) b':0\r\nPZREL:TARGET\r\nPZ43:SECURE\r\nPZ43E:SOURCE\r\nPZ43E:ADMITTED\r\nPZ43E:VERIFIED\r\nPZREL:SUCCESS\r\nPZREL:VERSION:1\r\nApps 0/2\r\nProject Zero R31-K | resident ready | COM1 115200 8N1\r\n'
+DISK primary same False restored True
+swtpm: Data client disconnected
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+BEFORE backup (16896, 2, 0, 0) b':0\r\nPZREL:TARGET\r\nPZ43:SECURE\r\nPZ43E:SOURCE\r\nPZ43E:ADMITTED\r\nPZ43E:VERIFIED\r\nPZREL:SUCCESS\r\nPZREL:VERSION:1\r\nApps 0/2\r\nProject Zero R31-K | resident ready | COM1 115200 8N1\r\n'
+DISK backup same False restored True
+swtpm: Data client disconnected
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+BEFORE mbr-primary (0, 0, 0, 0) b':0\r\nPZREL:TARGET\r\nPZ43:SECURE\r\nPZ43E:SOURCE\r\nPZREL:FAIL\r\n'
+DISK mbr-primary same True restored False
+swtpm: Data client disconnected

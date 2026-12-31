@@ -1,0 +1,19 @@
+PASS restore.bin 4227 f51ba3eb455240be66f74761fef76bc6057b2f99f49e88ca7e361b39be61feab
+PASS components.json 2334 94cb6ec98e125db1f8b44597e8855c87ee4bba0e5ded584ea02680c1da5ab70c
+PASS independent signatures, two builds, PE sections, seven writes and readbacks, six negative controls
+PASS eight desktop boots, file-only and metadata-only writes, two independent cold starts
+PASS eleven refusals, both matching bindings restored, original bank-only spare unchanged
+PASS seven interrupted transfers, two I/O faults, durable prefix checks and retries
+PASS private bundle drill and signed R43-D regression
+PASS 39 QMP sessions including one missing-TPM control and three predecessor sessions
+PASS eight desktop boots, file-only and metadata-only writes, two independent cold starts
+PASS eleven refusals, both matching bindings restored, original bank-only spare unchanged
+PASS seven interrupted transfers, two I/O faults, durable prefix checks and retries
+PASS private bundle drill and signed R43-D regression
+PASS 39 QMP sessions including one missing-TPM control and three predecessor sessions
+REJECT power 15360, 6, 512
+REJECT full 1588224, 8, 8
+REJECT trust PASS pin unchanged
+REJECT denial TPM []
+REJECT drill source unchanged
+REJECT signed COMPLETE signed

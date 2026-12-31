@@ -1,0 +1,32 @@
+swtpm: Data client disconnected
+boot catalog36 1 ccb3c32e0fe261e2579356e8ab1dea3b2822fc69ec953733a23f52e923e41a2b
+Physical frame map exact, active/taken/returned/peak/refused/resizes 0 0 0 0 0 0
+PASS supervisor leaves 1631 44 guard gaps, NX, no writable executable aliases
+CPU switches/preemptions/heap requests/remote root checks/slot mask [(55, 0, 0, 0, '0x3')]
+Epoch, tickets, queued tickets, peak simultaneous dispatch 0 33 0 1
+CPU loads, placements, transfers, cleared contexts, FX saves [2] 1 0 0 55
+swtpm: Data client disconnected
+PASS catalog36 1 5 881ce9c272872503f03aa6d22c46151cc7f0462d17eddae38d0dda1a80473aea 9.747s
+swtpm: Data client disconnected
+SEED 1372168 2f0deeb7d5dd7cd839f0e7cce504b2e4d8c07d8f41dabf37448d14aaae71483c selector 10248 ed212844b8a15f09b70f556aaa8632e64dc8ff340334dc19ec1dc4ccc2232e53 anchor ce36c53b2b5bf40352589c5983661185e79e9382b0a69f2319b2eadc1139b950
+PASS sbverify resident primary spare, disposable key removed
+SIGNED 10248 ed212844b8a15f09b70f556aaa8632e64dc8ff340334dc19ec1dc4ccc2232e53 67592 9796f3a05773ce40c563fe58bb08d330165430c089df49657242d76cba5226d1 pin 1662240e0acb8d78e31c2eead7f2e8eb7c3a8e2a7fe21c9b54bce24004e7cba4
+BASE 2b1d93776ca1d31ca41310ebc8f77a32348a2930800c9f4619f7f9b54e44ca33 4e9508cd947b301b31e675867813d0ed280ac7465b7eabecea03820fcc249311 ce36c53b2b5bf40352589c5983661185e79e9382b0a69f2319b2eadc1139b950 646621d935182dcc287da63cf535d35f5aaab29828fd016d72ef1a2d03444a06
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+BARRIER current 1 False (16896, 1, 0) [(1, 512), (2, 16384)] live True events ['CHECKED', 'VERIFIED']
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+AUDIT 2b1d93776ca1d31ca41310ebc8f77a32348a2930800c9f4619f7f9b54e44ca33 4e9508cd947b301b31e675867813d0ed280ac7465b7eabecea03820fcc249311 ce36c53b2b5bf40352589c5983661185e79e9382b0a69f2319b2eadc1139b950 646621d935182dcc287da63cf535d35f5aaab29828fd016d72ef1a2d03444a06
+PASS current 1 durable
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+BARRIER current 131071 False (16896, 1, 0) [(131071, 512), (131039, 16384)] live True events ['CHECKED', 'VERIFIED']
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+AUDIT 2b1d93776ca1d31ca41310ebc8f77a32348a2930800c9f4619f7f9b54e44ca33 4e9508cd947b301b31e675867813d0ed280ac7465b7eabecea03820fcc249311 ce36c53b2b5bf40352589c5983661185e79e9382b0a69f2319b2eadc1139b950 646621d935182dcc287da63cf535d35f5aaab29828fd016d72ef1a2d03444a06
+PASS current 131071 durable
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+BARRIER current 1 True (16896, 0, 16896) [(1, 512), (2, 16384)] live False events ['CHECKED']
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+AUDIT e98228b56a9902145aa4d28e2b041ae54729851115e98f7982c949daee27ecdd 4e9508cd947b301b31e675867813d0ed280ac7465b7eabecea03820fcc249311 ce36c53b2b5bf40352589c5983661185e79e9382b0a69f2319b2eadc1139b950 646621d935182dcc287da63cf535d35f5aaab29828fd016d72ef1a2d03444a06
+PASS current 1 lost

@@ -91,6 +91,8 @@ For R31-O, validate signed policy slots and the independent counter. Keep the cu
 
 **R43-E implementation decision** — [Recovery evidence](../research/R43-E.md). Keep the routine signed boot selector and its bank-only repair privileges intact. Give a separately signed rescue image seven fixed write ranges on the dedicated EFI partition. Require the exact deployment layout, disk claim, Secure Boot policy, TPM record and signed bank digest. Restore only differing ranges, flush and compare each, then recheck the complete managed region and identity before dispatch. Refuse unknown metadata. Test the repaired system with both recovery devices detached. The release and catalog anchors stay read-only during rescue.
 
+**R43-F implementation decision** — [GPT evidence](../research/R43-F.md). Confine the five partition metadata writes to a separately signed rescue image with a matching claim and authenticated OS record. All addresses and lengths come from the fixed deployment. Reject conflicting headers and unexpected partitions. Restore the backup array and header first, then the primary pair, then the protective MBR if needed. Revalidate the snapshot around each write. Even an apparently intact GPT can be the result of a volatile firmware repair. Flush, read both copies again and verify both header and array checksums before entering EFI recovery. Keep firmware writes separate from guest writes in qualification reports.
+
 ## Delivery sequence and acceptance
 
 | Stage | Deliverable | Evidence required before acceptance |

@@ -1,0 +1,116 @@
+swtpm: Data client disconnected
+boot catalog36 1 ccb3c32e0fe261e2579356e8ab1dea3b2822fc69ec953733a23f52e923e41a2b
+Physical frame map exact, active/taken/returned/peak/refused/resizes 0 0 0 0 0 0
+PASS supervisor leaves 1631 44 guard gaps, NX, no writable executable aliases
+CPU switches/preemptions/heap requests/remote root checks/slot mask [(24, 1, 0, 0, '0x3')]
+Epoch, tickets, queued tickets, peak simultaneous dispatch 0 16 0 1
+CPU loads, placements, transfers, cleared contexts, FX saves [2] 1 0 0 24
+swtpm: Data client disconnected
+PASS catalog36 1 5 881ce9c272872503f03aa6d22c46151cc7f0462d17eddae38d0dda1a80473aea 9.057s
+swtpm: Data client disconnected
+SEED 1372168 910aa25a9c4b6c9942f570bb84585fdbe77960cbaa12521f5a93045c97b733db selector 10248 635e561e3b6e4e2007b40dbe91ad57e64ce699d13a061b9dc47832ebf91f3f0c anchor 0cabcb7b8d6b5fe0f2b753eec79bf3a57d0c6a41c7f85717d88ab5f59e0f42dd
+PASS sbverify resident primary spare, disposable key removed
+SIGNED 10248 635e561e3b6e4e2007b40dbe91ad57e64ce699d13a061b9dc47832ebf91f3f0c 67592 bc28397e4e65f096ce92de392c26d5dcfd57290813b4ac92836cc085fdacc6fe pin ceed643f60fe9cadc41467fbea7b00876d36d9b5ae941c05951bdd078b76cb61
+BASE 1ee3078a97f653d92338441d973815362cf2065e142ad546ee259bee1c3c85d3 0417627ba56d4f13f6f70867e28baa05b213d562878edb67b802808689034196 0cabcb7b8d6b5fe0f2b753eec79bf3a57d0c6a41c7f85717d88ab5f59e0f42dd 646621d935182dcc287da63cf535d35f5aaab29828fd016d72ef1a2d03444a06
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xc3ca000 state 0xc51a000 frames 2
+BOOT 1 seconds 13.3769 release (1622528, 13, 14, 0) events ['SOURCE', 'ADMITTED', 'FILE', 'DIRECTORIES', 'FAT2', 'FAT1', 'BACKUP', 'FSINFO', 'VBR', 'VERIFIED']
+PASS private RW/NX pages 392 user roots 2 no W+X
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+AUDIT a33867d5519519b627a952c381b62ad6f951ba2316b4d33e0dc58a4bcf29d3b0 0417627ba56d4f13f6f70867e28baa05b213d562878edb67b802808689034196 0cabcb7b8d6b5fe0f2b753eec79bf3a57d0c6a41c7f85717d88ab5f59e0f42dd 646621d935182dcc287da63cf535d35f5aaab29828fd016d72ef1a2d03444a06
+FRAME 7c971196bd5e45ea8ddc74096220565523ad7d26c2628984102847f6a0684b73
+SERIAL b'0\r\nPZREL:TARGET\r\nPZ43:SECURE\r\nPZ43E:SOURCE\r\nPZ43F:CHECKED\r\nPZ43E:ADMITTED\r\nPZ43:REPAIR\r\nPZ43:RESTORED\r\nPZ43F:REAR_TABLE\r\nPZ43F:REAR_HEADER\r\nPZ43F:FRONT_TABLE\r\nPZ43F:FRONT_HEADER\r\nPZ43F:PMBR\r\nPZ43F:VERIFIED\r\nPZ43E:FILE\r\nPZ43E:DIRECTORIES\r\nPZ43E:FAT2\r\nPZ43E:FAT1\r\nPZ43E:BACKUP\r\nPZ43E:FSINFO\r\nPZ43E:VBR\r\nPZ43E:VERIFIED\r\nPZREL:SUCCESS\r\nPZREL:VERSION:1\r\nApps 0/2\r\nProject Zero R31-K | resident ready | COM1 115200 8N1\r\n'
+PASS GPT ['CHECKED', 'REAR_TABLE', 'REAR_HEADER', 'FRONT_TABLE', 'FRONT_HEADER', 'PMBR', 'VERIFIED'] native bytes 1622528 firmware bytes 0
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xc413000 state 0xc563000 frames 1
+BOOT 0 seconds 8.7586 release (0, 0, 6, 0) events []
+PASS private RW/NX pages 392 user roots 2 no W+X
+PASS private RW/NX pages 392 user roots 3 no W+X
+PASS signed install refused and Goals live
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+AUDIT a33867d5519519b627a952c381b62ad6f951ba2316b4d33e0dc58a4bcf29d3b0 0417627ba56d4f13f6f70867e28baa05b213d562878edb67b802808689034196 0cabcb7b8d6b5fe0f2b753eec79bf3a57d0c6a41c7f85717d88ab5f59e0f42dd 646621d935182dcc287da63cf535d35f5aaab29828fd016d72ef1a2d03444a06
+FRAME 7c971196bd5e45ea8ddc74096220565523ad7d26c2628984102847f6a0684b73
+PASS independent boot with both recovery devices detached and all five canaries
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xbf52000 state 0xc0a2000 frames 2
+BOOT 1 seconds 9.5425 release (0, 0, 1, 0) events ['SOURCE', 'ADMITTED', 'VERIFIED']
+PASS private RW/NX pages 392 user roots 2 no W+X
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+AUDIT a33867d5519519b627a952c381b62ad6f951ba2316b4d33e0dc58a4bcf29d3b0 0417627ba56d4f13f6f70867e28baa05b213d562878edb67b802808689034196 0cabcb7b8d6b5fe0f2b753eec79bf3a57d0c6a41c7f85717d88ab5f59e0f42dd 646621d935182dcc287da63cf535d35f5aaab29828fd016d72ef1a2d03444a06
+FRAME 7c971196bd5e45ea8ddc74096220565523ad7d26c2628984102847f6a0684b73
+SERIAL b'0\r\nPZREL:TARGET\r\nPZ43:SECURE\r\nPZ43E:SOURCE\r\nPZ43F:CHECKED\r\nPZ43E:ADMITTED\r\nPZ43F:VERIFIED\r\nPZ43E:VERIFIED\r\nPZREL:SUCCESS\r\nPZREL:VERSION:1\r\nApps 0/2\r\nProject Zero R31-K | resident ready | COM1 115200 8N1\r\n'
+PASS GPT ['CHECKED', 'VERIFIED'] native bytes 0 firmware bytes 0
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xc3ea000 state 0xc53a000 frames 2
+BOOT 1 seconds 7.085 release (1024, 2, 3, 0) events ['SOURCE', 'ADMITTED', 'VERIFIED']
+PASS private RW/NX pages 392 user roots 2 no W+X
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+AUDIT a33867d5519519b627a952c381b62ad6f951ba2316b4d33e0dc58a4bcf29d3b0 0417627ba56d4f13f6f70867e28baa05b213d562878edb67b802808689034196 0cabcb7b8d6b5fe0f2b753eec79bf3a57d0c6a41c7f85717d88ab5f59e0f42dd 646621d935182dcc287da63cf535d35f5aaab29828fd016d72ef1a2d03444a06
+FRAME 7c971196bd5e45ea8ddc74096220565523ad7d26c2628984102847f6a0684b73
+SERIAL b'0\r\nPZREL:TARGET\r\nPZ43:SECURE\r\nPZ43E:SOURCE\r\nPZ43F:CHECKED\r\nPZ43E:ADMITTED\r\nPZ43F:REAR_HEADER\r\nPZ43F:FRONT_HEADER\r\nPZ43F:VERIFIED\r\nPZ43E:VERIFIED\r\nPZREL:SUCCESS\r\nPZREL:VERSION:1\r\nApps 0/2\r\nProject Zero R31-K | resident ready | COM1 115200 8N1\r\n'
+PASS GPT ['CHECKED', 'REAR_HEADER', 'FRONT_HEADER', 'VERIFIED'] native bytes 1024 firmware bytes 0
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xc3ea000 state 0xc53a000 frames 2
+BOOT 1 seconds 7.1663 release (17408, 3, 4, 0) events ['SOURCE', 'ADMITTED', 'VERIFIED']
+PASS private RW/NX pages 392 user roots 2 no W+X
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+AUDIT a33867d5519519b627a952c381b62ad6f951ba2316b4d33e0dc58a4bcf29d3b0 0417627ba56d4f13f6f70867e28baa05b213d562878edb67b802808689034196 0cabcb7b8d6b5fe0f2b753eec79bf3a57d0c6a41c7f85717d88ab5f59e0f42dd 646621d935182dcc287da63cf535d35f5aaab29828fd016d72ef1a2d03444a06
+FRAME 7c971196bd5e45ea8ddc74096220565523ad7d26c2628984102847f6a0684b73
+SERIAL b'0\r\nPZREL:TARGET\r\nPZ43:SECURE\r\nPZ43E:SOURCE\r\nPZ43F:CHECKED\r\nPZ43E:ADMITTED\r\nPZ43F:FRONT_TABLE\r\nPZ43F:FRONT_HEADER\r\nPZ43F:PMBR\r\nPZ43F:VERIFIED\r\nPZ43E:VERIFIED\r\nPZREL:SUCCESS\r\nPZREL:VERSION:1\r\nApps 0/2\r\nProject Zero R31-K | resident ready | COM1 115200 8N1\r\n'
+PASS GPT ['CHECKED', 'FRONT_TABLE', 'FRONT_HEADER', 'PMBR', 'VERIFIED'] native bytes 17408 firmware bytes 0
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xc3ea000 state 0xc53a000 frames 2
+BOOT 1 seconds 7.3403 release (17408, 3, 4, 0) events ['SOURCE', 'ADMITTED', 'VERIFIED']
+PASS private RW/NX pages 392 user roots 2 no W+X
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+AUDIT a33867d5519519b627a952c381b62ad6f951ba2316b4d33e0dc58a4bcf29d3b0 0417627ba56d4f13f6f70867e28baa05b213d562878edb67b802808689034196 0cabcb7b8d6b5fe0f2b753eec79bf3a57d0c6a41c7f85717d88ab5f59e0f42dd 646621d935182dcc287da63cf535d35f5aaab29828fd016d72ef1a2d03444a06
+FRAME 7c971196bd5e45ea8ddc74096220565523ad7d26c2628984102847f6a0684b73
+SERIAL b'0\r\nPZREL:TARGET\r\nPZ43:SECURE\r\nPZ43E:SOURCE\r\nPZ43F:CHECKED\r\nPZ43E:ADMITTED\r\nPZ43F:REAR_TABLE\r\nPZ43F:REAR_HEADER\r\nPZ43F:PMBR\r\nPZ43F:VERIFIED\r\nPZ43E:VERIFIED\r\nPZREL:SUCCESS\r\nPZREL:VERSION:1\r\nApps 0/2\r\nProject Zero R31-K | resident ready | COM1 115200 8N1\r\n'
+PASS GPT ['CHECKED', 'REAR_TABLE', 'REAR_HEADER', 'PMBR', 'VERIFIED'] native bytes 17408 firmware bytes 0
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xc3ea000 state 0xc53a000 frames 2
+BOOT 1 seconds 21.1515 release (512, 1, 2, 0) events ['SOURCE', 'ADMITTED', 'VERIFIED']
+PASS private RW/NX pages 392 user roots 2 no W+X
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+AUDIT a33867d5519519b627a952c381b62ad6f951ba2316b4d33e0dc58a4bcf29d3b0 0417627ba56d4f13f6f70867e28baa05b213d562878edb67b802808689034196 0cabcb7b8d6b5fe0f2b753eec79bf3a57d0c6a41c7f85717d88ab5f59e0f42dd 646621d935182dcc287da63cf535d35f5aaab29828fd016d72ef1a2d03444a06
+FRAME 7c971196bd5e45ea8ddc74096220565523ad7d26c2628984102847f6a0684b73
+SERIAL b'0\r\nPZREL:TARGET\r\nPZ43:SECURE\r\nPZ43E:SOURCE\r\nPZ43F:CHECKED\r\nPZ43E:ADMITTED\r\nPZ43F:PMBR\r\nPZ43F:VERIFIED\r\nPZ43E:VERIFIED\r\nPZREL:SUCCESS\r\nPZREL:VERSION:1\r\nApps 0/2\r\nProject Zero R31-K | resident ready | COM1 115200 8N1\r\n'
+PASS GPT ['CHECKED', 'PMBR', 'VERIFIED'] native bytes 512 firmware bytes 0
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xc3ea000 state 0xc53a000 frames 2
+BOOT 1 seconds 7.0446 release (32768, 2, 3, 0) events ['SOURCE', 'ADMITTED', 'VERIFIED']
+PASS private RW/NX pages 392 user roots 2 no W+X
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+AUDIT a33867d5519519b627a952c381b62ad6f951ba2316b4d33e0dc58a4bcf29d3b0 0417627ba56d4f13f6f70867e28baa05b213d562878edb67b802808689034196 0cabcb7b8d6b5fe0f2b753eec79bf3a57d0c6a41c7f85717d88ab5f59e0f42dd 646621d935182dcc287da63cf535d35f5aaab29828fd016d72ef1a2d03444a06
+FRAME 7c971196bd5e45ea8ddc74096220565523ad7d26c2628984102847f6a0684b73
+SERIAL b'0\r\nPZREL:TARGET\r\nPZ43:SECURE\r\nPZ43E:SOURCE\r\nPZ43F:CHECKED\r\nPZ43E:ADMITTED\r\nPZ43F:REAR_TABLE\r\nPZ43F:FRONT_TABLE\r\nPZ43F:VERIFIED\r\nPZ43E:VERIFIED\r\nPZREL:SUCCESS\r\nPZREL:VERSION:1\r\nApps 0/2\r\nProject Zero R31-K | resident ready | COM1 115200 8N1\r\n'
+PASS GPT ['CHECKED', 'REAR_TABLE', 'FRONT_TABLE', 'VERIFIED'] native bytes 32768 firmware bytes 0
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xbf52000 state 0xc0a2000 frames 2
+BOOT 1 seconds 6.9311 release (16896, 2, 1, 0) events ['SOURCE', 'ADMITTED', 'VERIFIED']
+PASS private RW/NX pages 392 user roots 2 no W+X
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+AUDIT a33867d5519519b627a952c381b62ad6f951ba2316b4d33e0dc58a4bcf29d3b0 0417627ba56d4f13f6f70867e28baa05b213d562878edb67b802808689034196 0cabcb7b8d6b5fe0f2b753eec79bf3a57d0c6a41c7f85717d88ab5f59e0f42dd 646621d935182dcc287da63cf535d35f5aaab29828fd016d72ef1a2d03444a06
+FRAME 7c971196bd5e45ea8ddc74096220565523ad7d26c2628984102847f6a0684b73
+SERIAL b'0\r\nPZREL:TARGET\r\nPZ43:SECURE\r\nPZ43E:SOURCE\r\nPZ43F:CHECKED\r\nPZ43E:ADMITTED\r\nPZ43F:VERIFIED\r\nPZ43E:VERIFIED\r\nPZREL:SUCCESS\r\nPZREL:VERSION:1\r\nApps 0/2\r\nProject Zero R31-K | resident ready | COM1 115200 8N1\r\n'
+PASS GPT ['CHECKED', 'VERIFIED'] native bytes 0 firmware bytes 16896
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xbf52000 state 0xc0a2000 frames 2
+BOOT 1 seconds 7.1987 release (16896, 2, 1, 0) events ['SOURCE', 'ADMITTED', 'VERIFIED']
+PASS private RW/NX pages 392 user roots 2 no W+X
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+AUDIT a33867d5519519b627a952c381b62ad6f951ba2316b4d33e0dc58a4bcf29d3b0 0417627ba56d4f13f6f70867e28baa05b213d562878edb67b802808689034196 0cabcb7b8d6b5fe0f2b753eec79bf3a57d0c6a41c7f85717d88ab5f59e0f42dd 646621d935182dcc287da63cf535d35f5aaab29828fd016d72ef1a2d03444a06
+FRAME 7c971196bd5e45ea8ddc74096220565523ad7d26c2628984102847f6a0684b73
+SERIAL b'0\r\nPZREL:TARGET\r\nPZ43:SECURE\r\nPZ43E:SOURCE\r\nPZ43F:CHECKED\r\nPZ43E:ADMITTED\r\nPZ43F:VERIFIED\r\nPZ43E:VERIFIED\r\nPZREL:SUCCESS\r\nPZREL:VERSION:1\r\nApps 0/2\r\nProject Zero R31-K | resident ready | COM1 115200 8N1\r\n'
+PASS GPT ['CHECKED', 'VERIFIED'] native bytes 0 firmware bytes 16896
+PASS recovered both sides, firmware-only controls and clean spare
