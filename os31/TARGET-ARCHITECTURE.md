@@ -93,6 +93,8 @@ For R31-O, validate signed policy slots and the independent counter. Keep the cu
 
 **R43-F implementation decision** — [GPT evidence](../research/R43-F.md). Confine the five partition metadata writes to a separately signed rescue image with a matching claim and authenticated OS record. All addresses and lengths come from the fixed deployment. Reject conflicting headers and unexpected partitions. Restore the backup array and header first, then the primary pair, then the protective MBR if needed. Revalidate the snapshot around each write. Even an apparently intact GPT can be the result of a volatile firmware repair. Flush, read both copies again and verify both header and array checksums before entering EFI recovery. Keep firmware writes separate from guest writes in qualification reports.
 
+**R43-G implementation decision** — [Replacement evidence](../research/R43-G.md). Preserve the normal selector’s requirement for a paired live claim. Give a separate signed maintenance image authority to initialize one blank namespace. Bind it to the archive identity, release, catalog, target path, namespace identifier, EUI and geometry. Require the same enrolled platform. Flush and verify a pending identity before binding the TPM grant. Validate already written extents in publication order and check every unused sector. Verify the entire payload and spend the grant before publishing the live claim. Boot the ordinary image only after that claim is durable. The lab issuer, emulator state and storage identity form the trust boundary for this profile.
+
 ## Delivery sequence and acceptance
 
 | Stage | Deliverable | Evidence required before acceptance |

@@ -1,0 +1,21 @@
+PASS gpt.bin 3172 ca29542c718f212e64a3555ef4b54ac063687ba095c7748d36098495a292d7a8
+PASS components.json 2319 f2035ce6e665603f04138457ada2237f453750c85f8561cc7b50147ab29de967
+PASS PE section flags, three linked calls, five fixed write ranges, 25 altered operands per build
+PASS firmware-only I/O, two reproduced losses, two durable repairs and flush refusal
+PASS ten functional sessions, five canaries, exact writes and cold desktop
+PASS five chained power cuts and four fault injections
+PASS sixteen refusals, two ordinary durability checks and matching retries
+PASS private copy and corruption controls, total QMP sessions 54
+PASS firmware-only I/O, two reproduced losses, two durable repairs and flush refusal
+PASS ten functional sessions, five canaries, exact writes and cold desktop
+PASS five chained power cuts and four fault injections
+PASS sixteen refusals, two ordinary durability checks and matching retries
+PASS private copy and corruption controls, total QMP sessions 54
+REJECT base DISK both same True
+REJECT before 16896, 0, 16896
+REJECT after live False
+REJECT check 1622528, 13, 14
+REJECT power CUT pmbr (1024, 1, 512)
+REJECT deny TPM []
+REJECT binding ORDINARY 1 (16896, 1, 0)
+REJECT drill PASS repeatable copy drill

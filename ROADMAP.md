@@ -2,6 +2,8 @@
 
 **[OS target architecture and R31-O through R43 roadmap](os31/TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
 
+**[R43-G · Replace a lost OS disk](research/R43-G.md)** · A signed recovery image and a single-use TPM grant provision a blank NVMe namespace from a paired archive. The Q35 guest recovered across 11 consecutive interrupted writes and cold-booted without the two recovery drives. [Repeat the drill](os43g/README.md) · [Power cuts](os43g/power.log) · [TPM transitions](os43g/boundary.log).
+
 **[R43-F · Recover both GPT copies](research/R43-F.md)** · The signed recovery image restores the paired disk’s partition tables and verifies both CRCs per copy. A final flush also preserves firmware repairs during an abrupt VM exit. [Recovery drill](os43f/README.md) · [Before](os43f/before.log) · [After](os43f/after.log).
 
 **[R43-E · Recover the signed EFI boot path](research/R43-E.md)** · A separate read-only rescue disk can restore the dedicated EFI partition and the TPM-bound OS bank. In QEMU the desktop then cold-booted with both recovery disks detached. [Run the recovery drill](os43e/README.md) · [Power cuts and I/O failures](os43e/power.log).
