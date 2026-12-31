@@ -1,6 +1,8 @@
-# Project Zero OS — record-native architecture through R36
+# Project Zero OS — record-native architecture through R37
 
 **[OS target architecture and R31-O through R43 roadmap](TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
+
+**[R37 native desktop](../research/R37.md)** · The launcher, taskbar, file manager, search and notifications run together. QEMU verified 425 full frames, including Bengali input isolation, compositor recovery and cold-boot file persistence. [Desktop capture](../os37/desktop.png) · [Run the VM](../os37/README.md).
 
 **[R36 native GUI SDK](../research/R36.md)** · Notes and Goals use a shared set of eight controls, timer-driven animation and English/Bengali editing. QEMU verified 334 full frames across 1, 2, 4 and 8 vCPUs. [VM display](../os36/recovery.png) · [SDK and reproduction](../os36/README.md).
 

@@ -2,6 +2,8 @@
 
 **[OS target architecture and R31-O through R43 roadmap](os31/TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
 
+**[R37 native desktop](research/R37.md)** · The launcher, taskbar, file manager, search and notifications run together. QEMU verified 425 full frames, including Bengali input isolation, compositor recovery and cold-boot file persistence. [Desktop capture](os37/desktop.png) · [Run the VM](os37/README.md).
+
 **[R36 native GUI SDK](research/R36.md)** · Notes and Goals use a shared set of eight controls, timer-driven animation and English/Bengali editing. QEMU verified 334 full frames across 1, 2, 4 and 8 vCPUs. [VM display](os36/recovery.png) · [SDK and reproduction](os36/README.md).
 
 **[R35 native compositor](research/R35.md)** · Signed apps now own independent windows. The CPU compositor passed 76 pixel comparisons on 1, 2, 4 and 8 vCPUs, including focus changes and recovery. The archive records 23 successful boots and one catalog failure that did not recur in three fresh repeats. [VM screen](os35/tab.png) · [Reproduction](os35/README.md).
