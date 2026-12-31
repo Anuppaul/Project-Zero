@@ -1,0 +1,41 @@
+swtpm: Data client disconnected
+boot catalog36 4 15e97eab7ff9456ff74fba1d3d76fa3b00a3a44210d9455f9e8ed5e8b289da4f
+Physical frame map exact, active/taken/returned/peak/refused/resizes 0 0 0 0 0 0
+PASS supervisor leaves 1631 44 guard gaps, NX, no writable executable aliases
+CPU switches/preemptions/heap requests/remote root checks/slot mask [(60, 0, 0, 0, '0x3'), (0, 0, 0, 0, '0x0'), (0, 0, 0, 0, '0x0'), (0, 0, 0, 0, '0x0')]
+Epoch, tickets, queued tickets, peak simultaneous dispatch 121 34 0 1
+CPU loads, placements, transfers, cleared contexts, FX saves [2, 0, 0, 0] 1 0 0 60
+swtpm: Data client disconnected
+PASS catalog36 4 4 5b22a9fd4d6810e0c0a51aaef7c35999b9e8a4ecba1fb20d87b4380fcda8745a 11.632s
+swtpm: Data client disconnected
+R39 template f333bc52e36c6d56ca0b674b2daa1a3a118cdcfd4ef23fb85e2ef134998e381e
+session37 4 fault False 1305088 2362c813b8beb1e7635bc2cd43c79405109f59a524ffee08abe6c02d1103fd45 input aa5e63cb77223e17a03131b70da17f738e9f9e66ad27086bd1dafb613b015e75
+audio: Could not create a backend for voice `ac97.pi'
+audio: Could not create a backend for voice `ac97.mc'
+audio: Could not create a backend for voice `ac97.pi'
+audio: Could not create a backend for voice `ac97.mc'
+Traceback (most recent call last):
+  File "os39/check39.py", line 285, in <module>
+    run(path,n,mod,ps,state,raw)
+  File "os39/check39.py", line 271, in run
+    with session39(path,n,mod,raw,state,srv.config,srv.key,devices='uans') as (g,p,bounds):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "stdlib/contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "os39/lab39.py", line 40, in session39
+    boot38(path,n,mod,raw,state,devices=devices,fault=fault) as (g,p,bounds):
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "stdlib/contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "os38/lab38.py", line 108, in boot38
+    session(n,mod,raw,state,fault) as (g,p,bounds):
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "stdlib/contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "os37/lab37.py", line 27, in session
+    magic,p,_,entry=struct.unpack('<8sQQQ',g.wait());assert magic==b'PZLIVE02'
+                                                            ^^^^^^^^^^^^^^^^^^
+AssertionError

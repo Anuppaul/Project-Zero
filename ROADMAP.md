@@ -2,6 +2,8 @@
 
 **[OS target architecture and R31-O through R43 roadmap](os31/TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
 
+**[R40 native application ecosystem](research/R40.md)** · Install signed packages from NVMe, launch them side by side, update, revoke and remove them in the desktop. A new publisher joined after the guest image was built. VM tests checked admission, recovery and the TPM-backed version floor. [Two live apps](os40/running.png) · [Try Packages](os40/README.md).
+
 **[R39 native networking](research/R39.md)** · Goals exchanged Bengali text with OpenSSL over authenticated DTLS. Notes remained denied. The VM verified grant withdrawal, controller reset, offline editing and reconnection. [VM screenshot](os39/connected.png) · [Run the desktop](os39/README.md).
 
 **[R38 native drivers](research/R38.md)** · USB keyboard and mouse input, AC’97 playback and capture, and NVMe draft storage passed the QEMU profile. The tests verified 202 full frames, device reattachment, controller reset, audio samples and cold-boot data. [VM screenshot](os38/action.png) · [Run the desktop](os38/README.md).
