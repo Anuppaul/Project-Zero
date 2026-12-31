@@ -1,0 +1,51 @@
+R43-C power
+swtpm: Data client disconnected
+boot catalog36 1 b811f925e7606780bfa5a6b4aa75edbb30015c7c225eb25eebc2db8aa24bd175
+Physical frame map exact, active/taken/returned/peak/refused/resizes 0 0 0 0 0 0
+PASS supervisor leaves 1631 44 guard gaps, NX, no writable executable aliases
+CPU switches/preemptions/heap requests/remote root checks/slot mask [(38, 0, 0, 0, '0x3')]
+Epoch, tickets, queued tickets, peak simultaneous dispatch 0 24 0 1
+CPU loads, placements, transfers, cleared contexts, FX saves [2] 1 0 0 38
+swtpm: Data client disconnected
+PASS catalog36 1 5 881ce9c272872503f03aa6d22c46151cc7f0462d17eddae38d0dda1a80473aea 15.742s
+swtpm: Data client disconnected
+SEED 1370624 4faee8b9e22836aa6cd1a1c8e18f8d8529900a84fe6654645ff18027a77acb4e selector 8704 4b6992165083e2b9ac01b2fcf33b384b2ef986b0a8ab970364815476332b02eb anchor 93d53f0c6a61a13a4c04eb6cc8e63ddecaf4ab546f831794c2e43604515d5a82
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xd633000 state 0xd783000 frames 2
+DECODE gen 0 app 0x0 references 6138 noncanonical displacements 0 slot 51ad923e6681dc3aee1429484eea8edbf3687e39e09af9b6fd2903ff96da3f4e anchor 93d53f0c6a61a13a4c04eb6cc8e63ddecaf4ab546f831794c2e43604515d5a82
+DECODE gen 1 app 0x5601 references 6138 noncanonical displacements 19 slot 95a7cc61a9d32c0b6433555977117d3ff6f335a4432274ae36d49c95ee0a1ab9 anchor 1a61fffbb4b6da06683461e1a2e6f9bd79dc1765682639995b28c8272af9770d
+PASS guest image 1 changed bytes 7093 normalized 58bb29cbc8b909b2fdfbae1d85bbd06cacff13ef12b4886305b193b2cff70bb8
+PREVIEW ms 1447.41
+swtpm: Data client disconnected
+PASS SIGKILL mirror_compare RVA 0x203b5 writes (0, 1) generation 0
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xd653000 state 0xd7a3000 frames 1
+DECODE gen 0 app 0x0 references 6138 noncanonical displacements 0 slot 51ad923e6681dc3aee1429484eea8edbf3687e39e09af9b6fd2903ff96da3f4e anchor 93d53f0c6a61a13a4c04eb6cc8e63ddecaf4ab546f831794c2e43604515d5a82
+DECODE gen 1 app 0x5601 references 6138 noncanonical displacements 19 slot 95a7cc61a9d32c0b6433555977117d3ff6f335a4432274ae36d49c95ee0a1ab9 anchor 1a61fffbb4b6da06683461e1a2e6f9bd79dc1765682639995b28c8272af9770d
+PASS guest image 1 changed bytes 7093 normalized 58bb29cbc8b909b2fdfbae1d85bbd06cacff13ef12b4886305b193b2cff70bb8
+PREVIEW ms 5748.13
+swtpm: Data client disconnected
+PASS SIGKILL primary_write RVA 0x203da writes (0, 1) generation 0
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xd653000 state 0xd7a3000 frames 2
+DECODE gen 0 app 0x0 references 6138 noncanonical displacements 0 slot 51ad923e6681dc3aee1429484eea8edbf3687e39e09af9b6fd2903ff96da3f4e anchor 93d53f0c6a61a13a4c04eb6cc8e63ddecaf4ab546f831794c2e43604515d5a82
+DECODE gen 1 app 0x5601 references 6138 noncanonical displacements 19 slot 95a7cc61a9d32c0b6433555977117d3ff6f335a4432274ae36d49c95ee0a1ab9 anchor 1a61fffbb4b6da06683461e1a2e6f9bd79dc1765682639995b28c8272af9770d
+PASS guest image 1 changed bytes 7093 normalized 58bb29cbc8b909b2fdfbae1d85bbd06cacff13ef12b4886305b193b2cff70bb8
+PREVIEW ms 2385.36
+swtpm: Data client disconnected
+PASS SIGKILL db_before_extend RVA 0x2048b writes (1, 1) generation 0
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xd653000 state 0xd7a3000 frames 2
+DECODE gen 0 app 0x0 references 6138 noncanonical displacements 0 slot 51ad923e6681dc3aee1429484eea8edbf3687e39e09af9b6fd2903ff96da3f4e anchor 93d53f0c6a61a13a4c04eb6cc8e63ddecaf4ab546f831794c2e43604515d5a82
+DECODE gen 1 app 0x5601 references 6138 noncanonical displacements 19 slot 95a7cc61a9d32c0b6433555977117d3ff6f335a4432274ae36d49c95ee0a1ab9 anchor 1a61fffbb4b6da06683461e1a2e6f9bd79dc1765682639995b28c8272af9770d
+PASS guest image 1 changed bytes 7093 normalized 58bb29cbc8b909b2fdfbae1d85bbd06cacff13ef12b4886305b193b2cff70bb8
+PREVIEW ms 978.38
+swtpm: Data client disconnected
+PASS SIGKILL db_after_extend RVA 0x20498 writes (1, 1) generation 1
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xd653000 state 0xd7a3000 frames 2
+PASS private RW/NX pages 392 user roots 3 no W+X
+PASS F8 activated goals036
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+PASS post-commit loss of entire new primary bank, cold repair and F8 Goals

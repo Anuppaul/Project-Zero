@@ -85,6 +85,8 @@ For R31-O, validate signed policy slots and the independent counter. Keep the cu
 
 **R43-B implementation decision** — [vTPM evidence](../research/R43-B.md). Keep the TPM emulator control socket private to the lab processes. Require QMP to confirm the selected device and accelerator. On the signed policy path, admit only the provisioned TPM 2.0 counter definition and its expected Name. Read back after every confirmed change and use a fresh read after any interruption. An index Name binds public attributes. A deployment must establish platform identity separately and keep an independent trust anchor outside a restorable VM snapshot.
 
+**R43-C implementation decision** — [Boot timeout evidence](../research/R43-C.md). Use elapsed device time for storage waits. Retain a bounded refusal for a stopped clock and stop immediately on a reported device error. Keep diagnostic state in supervisor memory. Require tests for delayed completion, rollover, timeout and loss of power during the flush on each drive. Use fresh PC fixtures to pick up the new resident page. Existing TPM-bound media keep their installed image.
+
 ## Delivery sequence and acceptance
 
 | Stage | Deliverable | Evidence required before acceptance |

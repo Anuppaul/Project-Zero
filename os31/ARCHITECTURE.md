@@ -1,6 +1,8 @@
-# Project Zero OS — record-native architecture through R43-B VM work
+# Project Zero OS — record-native architecture through R43-C VM work
 
 **[OS target architecture and R31-O through R43 roadmap](TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
+
+**[R43-C · Boot recovery under storage latency](../research/R43-C.md)** · The native PC driver now measures elapsed time while waiting for both ATA drives. QEMU with vTPM 2.0 verified delayed flushes, cold repair and interrupted publication. [Run the desktop and tests](../os43c/README.md).
 
 **[R43-B · QEMU vTPM 2.0](../research/R43-B.md)** · The firmware counter passed cold boots with TIS and CRB. A signed manager enforced rotation and revocation across two interrupted transactions. The R43 desktop also exercised the same socket transport. QEMU used TCG. KVM and physical qualification remain unverified. [Reproduce](../os43b/README.md).
 
@@ -82,6 +84,8 @@ Use existing hardware interfaces, not the structure of a proprietary or existing
     [R43](../research/R43.md) adds a paired release archive to the same publication boundary. The resident stages and verifies the archive before writing the primary. A single TPM state identifies the committed bank on both. Only the selector can repair the primary at boot. A signed profile also checks a pinned bank digest and denies local OS builds. A separate [inventory utility](../os43/probe43.py) exercises firmware discovery without provisioning a machine.
 
     [R43-B](../research/R43-B.md) verifies an inherited vTPM control channel and keeps the policy counter separate from both desktop extend indices. The signed manager checks the TPM family, written counter attributes and SHA-256 Name before NV use. A fresh emulator without the enrolled index grants no release authority.
+
+    [R43-C](../research/R43-C.md) bounds the PC release and archive ATA waits with the admitted PIIX4 power management timer. The supervisor records status, clock progress and the wait site privately. A pending or failed flush grants no publication authority. The signed Q35 rescue path remains unchanged.
 
 
 

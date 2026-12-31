@@ -1,0 +1,30 @@
+PROFILE legacy
+swtpm: Data client disconnected
+boot catalog36 1 b811f925e7606780bfa5a6b4aa75edbb30015c7c225eb25eebc2db8aa24bd175
+Physical frame map exact, active/taken/returned/peak/refused/resizes 0 0 0 0 0 0
+PASS supervisor leaves 1631 44 guard gaps, NX, no writable executable aliases
+CPU switches/preemptions/heap requests/remote root checks/slot mask [(127, 1, 0, 0, '0x3')]
+Epoch, tickets, queued tickets, peak simultaneous dispatch 0 68 0 1
+CPU loads, placements, transfers, cleared contexts, FX saves [2] 1 0 0 127
+swtpm: Data client disconnected
+PASS catalog36 1 5 881ce9c272872503f03aa6d22c46151cc7f0462d17eddae38d0dda1a80473aea 12.632s
+swtpm: Data client disconnected
+SEED 1370624 948f9742e4c737ae77866779fb361f98b41bb913d1c3d348de437845931f633f selector 8704 2b60e3b460b2f92f7eb36e223dbcc1d3f8d209590b58f627b83ea181d864ade3 anchor 852bffa2685a6bafbd35cf093ce084f3a16cb3837fd4288c3f7dcca110639f5f
+swtpm: Data client disconnected
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+CASE eio record 505a4641494c3032150000000000008001000000000000000030780d00000000 flush_s 0 primary (1572864, 0, 1572864) failed 1 mirror (0, 0, 0)
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+PASS eio cold media, release and catalog TPM indices
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+CASE slow record 505a4641494c30321500000000000080010000000000000000307a0d00000000 flush_s 0.4991 primary (1572864, 0, 1572864) failed 0 mirror (0, 0, 0)
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+PASS slow cold media, release and catalog TPM indices
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+TRACE pending RCX 1037522 1020464 1011843 alt 0xc0 DX 0x3f6 returns 0x1f253 0x1f9aa
+TRACE bad 0x1f2bd RAX RCX RDX [('00000000000000c0', '0000000000000000', '00000000000003f6'), ('0000000000000001', '0000000000000000', '00000000000003f6')]
+CASE trace record 505a4641494c30321500000000000080010000000000000000307a0d00000000 flush_s 0.6504 primary (1572864, 0, 1572864) failed 0 mirror (0, 0, 0)
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+PASS trace cold media, release and catalog TPM indices

@@ -1,0 +1,24 @@
+R43-C cache
+swtpm: Data client disconnected
+boot catalog36 1 b811f925e7606780bfa5a6b4aa75edbb30015c7c225eb25eebc2db8aa24bd175
+Physical frame map exact, active/taken/returned/peak/refused/resizes 0 0 0 0 0 0
+PASS supervisor leaves 1631 44 guard gaps, NX, no writable executable aliases
+CPU switches/preemptions/heap requests/remote root checks/slot mask [(21, 1, 0, 0, '0x3')]
+Epoch, tickets, queued tickets, peak simultaneous dispatch 0 15 0 1
+CPU loads, placements, transfers, cleared contexts, FX saves [2] 1 0 0 21
+swtpm: Data client disconnected
+PASS catalog36 1 5 881ce9c272872503f03aa6d22c46151cc7f0462d17eddae38d0dda1a80473aea 8.798s
+swtpm: Data client disconnected
+SEED 1370624 6ef9f43ca45235b78de71fe27dd32ecae9ab230d8428dba7b3659bc7f01db558 selector 8704 14e49c73d27725c22a88424e065f158bd3766f913b254b73df34b362788ffeb0 anchor fc86037caf425aad103286beb2724cc41ff42219c80cbb50e0d5da92881a9cd7
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PASS PC cut inside repair, lost volatile bytes 131072
+swtpm: Data client disconnected
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PC resident entry 0 (1572864, 1, 0)
+PC stable after cut True
+swtpm: Data client disconnected
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PC resident entry 1 (0, 0, 0)
+PC stable after cut True
+swtpm: Data client disconnected
+PASS PC repair survived cache loss, second boot had no OS writes

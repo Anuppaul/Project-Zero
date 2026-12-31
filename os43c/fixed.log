@@ -1,0 +1,53 @@
+PROFILE R43-C
+swtpm: Data client disconnected
+boot catalog36 1 b811f925e7606780bfa5a6b4aa75edbb30015c7c225eb25eebc2db8aa24bd175
+Physical frame map exact, active/taken/returned/peak/refused/resizes 0 0 0 0 0 0
+PASS supervisor leaves 1631 44 guard gaps, NX, no writable executable aliases
+CPU switches/preemptions/heap requests/remote root checks/slot mask [(54, 1, 0, 0, '0x3')]
+Epoch, tickets, queued tickets, peak simultaneous dispatch 0 31 0 1
+CPU loads, placements, transfers, cleared contexts, FX saves [2] 1 0 0 54
+swtpm: Data client disconnected
+PASS catalog36 1 5 881ce9c272872503f03aa6d22c46151cc7f0462d17eddae38d0dda1a80473aea 7.770s
+swtpm: Data client disconnected
+SEED 1370624 48de8299c60e04d54cc229b22c1463ccb5e44c4a6e3bbe22eb512a2c0d8cf0a5 selector 8704 cf09e2465fd9940b59f9de49671ecc289de86527563d69b203f5f32c935dd989 anchor 6318e614106519ad15d6fa042051ce037e3b5c5f373cab633f27cad3501d53df
+swtpm: Data client disconnected
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+CASE eio record 505a4641494c3032150000000000008001000000000000000030780d00000000 flush_s 0 primary (1572864, 0, 1572864) failed 1 mirror (0, 0, 0)
+NATIVE eio return 0x1f301 status 0x41 ticks 0 wraps 0 reason 2 timer 0xb008
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+PASS eio cold media, release and catalog TPM indices
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+CASE slow record 505a4c495645303200307a0d0000000018c05e0f000000000040650d00000000 flush_s 2.3483 primary (1572864, 1, 0) failed 0 mirror (0, 0, 0)
+NATIVE slow return 0x1f301 status 0x50 ticks 8066034 wraps 1 reason 0 timer 0xb008
+PZLIVE02 boot 0 base 0xd653000 state 0xd7a3000 frames 2
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+PASS slow cold media, release and catalog TPM indices
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+CASE wrap record 505a4c495645303200307a0d0000000018c05e0f000000000040650d00000000 flush_s 5.5578 primary (1572864, 1, 0) failed 0 mirror (0, 0, 0)
+NATIVE wrap return 0x1f301 status 0x50 ticks 19070497 wraps 2 reason 0 timer 0xb008
+PZLIVE02 boot 0 base 0xd653000 state 0xd7a3000 frames 2
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+PASS wrap cold media, release and catalog TPM indices
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+CASE timeout record 505a4641494c30321500000000000080010000000000000000307a0d00000000 flush_s 8.0057 primary (1572864, 0, 1572864) failed 0 mirror (0, 0, 0)
+NATIVE timeout return 0x1f301 status 0xc0 ticks 28636797 wraps 2 reason 3 timer 0xb008
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+PASS timeout cold media, release and catalog TPM indices
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+CASE retry record 505a4c495645303200307a0d0000000018c05e0f000000000040650d00000000 flush_s 0.5537 primary (1572864, 1, 0) failed 0 mirror (0, 0, 0)
+NATIVE retry return 0x1f301 status 0x50 ticks 1105107 wraps 0 reason 0 timer 0xb008
+PZLIVE02 boot 0 base 0xd653000 state 0xd7a3000 frames 2
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+PASS retry cold media, release and catalog TPM indices
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+CASE clean record 505a4c495645303200307a0d0000000018c05e0f000000000040650d00000000 flush_s 0 primary (0, 0, 0) failed 0 mirror (0, 0, 0)
+NATIVE clean return 0x1f301 status 0x50 ticks 0 wraps 0 reason 0 timer 0xb008
+PZLIVE02 boot 0 base 0xd653000 state 0xd7a3000 frames 2
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+PASS clean cold media, release and catalog TPM indices

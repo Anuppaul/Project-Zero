@@ -2,6 +2,8 @@
 
 **[OS target architecture and R31-O through R43 roadmap](os31/TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
 
+**[R43-C · Boot recovery under storage latency](research/R43-C.md)** · The native PC driver now measures elapsed time while waiting for both ATA drives. QEMU with vTPM 2.0 verified delayed flushes, cold repair and interrupted publication. [Run the desktop and tests](os43c/README.md).
+
 **[R43-B · QEMU vTPM 2.0](research/R43-B.md)** · The firmware counter passed cold boots with TIS and CRB. A signed manager enforced rotation and revocation across two interrupted transactions. The R43 desktop also exercised the same socket transport. QEMU used TCG. KVM and physical qualification remain unverified. [Reproduce](os43b/README.md).
 
 **[R43 recovery and hardware qualification](research/R43.md)** · The VM restored the TPM-committed OS from a paired drive, including a Secure Boot run from separate read-only media. The hardware probe and short stress tests ran in QEMU. Physical qualification, extended endurance and production release approval remain open. [Run the tests](os43/README.md) · [Probe screen](os43/pc.png).
