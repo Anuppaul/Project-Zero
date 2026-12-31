@@ -1,0 +1,24 @@
+swtpm: Data client disconnected
+boot seed 4 4b7421c3471b10d17a1f1b15d3011f8938388ccd87db2337970652ea59c0f6fd
+Physical frame map exact, active/taken/returned/peak/refused/resizes 0 0 0 0 0 0
+PASS supervisor leaves 1594 44 guard gaps, NX, no writable executable aliases
+CPU switches/preemptions/heap requests/remote root checks/slot mask [(19, 0, 0, 0, '0x3'), (0, 0, 0, 0, '0x0'), (0, 0, 0, 0, '0x0'), (0, 0, 0, 0, '0x0')]
+Epoch, tickets, queued tickets, peak simultaneous dispatch 39 8 0 1
+swtpm: Data client disconnected
+PASS seed 4 4 45a0081313537c32ec13f2c1736160a5cf647efcc0f3002e941d4a7f82891e31 13.045s
+boot stress 4 277ef9a7fbe6fabf02793656c70dcb9796fe245aad3ded87408597f0c60df101
+Physical frame map exact, active/taken/returned/peak/refused/resizes 44 940 896 58 0 388
+PASS supervisor leaves 1638 44 guard gaps, NX, no writable executable aliases
+CPU switches/preemptions/heap requests/remote root checks/slot mask [(432, 16, 97, 0, '0x23'), (428, 14, 97, 1704, '0x4'), (426, 17, 97, 1704, '0x8'), (424, 16, 97, 1704, '0x10')]
+Epoch, tickets, queued tickets, peak simultaneous dispatch 865 421 62 4
+PASS 128 heap cycles, 388 requests, per-task timer preemptions [14, 17, 16, 15] GPR canaries and CPUID verified
+swtpm: Data client disconnected
+PASS stress 4 5 1a4454e36da5b58d442d0e4ab39372492330640d66021863d659586be51cfc9c 25.090s
+boot watchdog 4 e5a2f0b4707866cbbcbc189ae5a3052d6e7d529c01eb195049b63cdbe2fe70b5
+Physical frame map exact, active/taken/returned/peak/refused/resizes 23 54 31 48 0 4
+PASS supervisor leaves 1617 44 guard gaps, NX, no writable executable aliases
+CPU switches/preemptions/heap requests/remote root checks/slot mask [(190, 0, 0, 0, '0x3'), (32, 32, 0, 215, '0x4'), (182, 0, 6, 215, '0x8'), (0, 0, 0, 215, '0x0')]
+Epoch, tickets, queued tickets, peak simultaneous dispatch 381 20 0 3
+PASS isolated AP budget stop after 32 preemptions, survivor heartbeat 170
+swtpm: Data client disconnected
+PASS watchdog 4 7 bea2a64f4aad8927bbf39fb24e53bc6728c6ebf8e7655e7e9afa53cf66327e4d 23.998s
