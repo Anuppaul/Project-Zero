@@ -43,6 +43,8 @@ Keep English and Bengali as the initial text scope. Move shaping, glyph data, fo
 
 ## Storage, devices and network
 
+**R33-C implementation decision:** preserve the original small PZFS records and use a separately bounded dual-bank application registry (signed canonical body, seal, ordered flush and per-identity retained version floor). The two runtime identities now execute independently from immutable pages up to 4 KiB. See [measured evidence](../research/R33-C.md); extensible storage allocation, arbitrary native package source, multi-segment loader and independent anti-replay anchor are future gates.
+
 Extend PZFS with bounded file handles, atomic publication, durable flush ordering, recovery, quotas and concurrent access. Preserve prior valid snapshots. Expose selected files to applications through revocable rights. Add NVMe and USB support, keyboard, mouse and audio playback, recording and mixing. Keep service APIs independent of individual controllers. Add network configuration, routing, transport, name resolution and authenticated secure channels behind per-application network rights. Verify disconnected operation, reset and recovery without losing unrelated work.
 
 ## Trust and release

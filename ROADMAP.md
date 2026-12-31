@@ -2,6 +2,8 @@
 
 **[OS target architecture and R31-O through R43 roadmap](os31/TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
 
+**[R33-C native persistent application registry](research/R33-C.md)** · Two signed persistent identities with 4,096-byte executable admission, transactional install/update/uninstall, retained version floor and generation-bound permission lifecycle. 16 lifecycle boots, one live-upgrade VM, five actual crash/recovery cases and R33-B2 regression passed. Bounded profile verified; extensible catalog, multi-page loader and R31-O production trust remain open.
+
 **[R33-B2 native dynamic application pool](research/R33-B2.md)** · Two independently signed runtime applications plus two boot services, native first-free allocation, generation-bound authority, independent fault restart/quarantine and exact seven-page reclamation. Twelve PC profiles, enrolled Q35 and three predecessor regressions passed. Bounded four-slot pool verified; persistent package authority and R31-O trust remain open.
 
 **[R33-B1 independently signed applications](research/R33-B1.md)** · Native RSA-2048/SHA-256 authentication of deferred manifests, separate identity/version/SDK-rights policy, runtime close/relaunch and signed fault recovery. Fifteen PC profiles, one enrolled Q35 and three R33-A regressions passed. Single deferred slot verified; multi-slot allocation, package authority lifecycle and R31-O trust remain open.
