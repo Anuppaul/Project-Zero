@@ -10,6 +10,8 @@
 
 **[OS target architecture and R31-O through R43 roadmap](os31/TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
 
+**[R33-A native runtime admission](research/R33-A.md)** · Deferred package launched after readiness through authenticated manager rights, exact-generation close and relaunch, isolated fault restart, no-launch and missing/altered refusal. Eight PC profiles, signed Q35 direct resident, two R32-C regressions passed. Fixed pinned-package profile verified; independently signed arbitrary app admission/dynamic slot allocation and R31-O trust remain open.
+
 **[R32-C isolated recovery policy](research/R32-C.md)** · Native Ring 3 supervisor decides restart or quarantine through authenticated generation-bound capability records. Wrong rights, foreign objects, stale/duplicate decisions and excessive retry requests refused; missing/faulted/stalled policy fails closed. Ten PC cases, one enrolled Q35 signed direct-resident case and two R32-B regressions passed. Fixed-profile R32 lab criteria verified; dynamic capability allocation, R33 and R31-O production trust remain open.
 
 **[R32-B persistent service recovery](research/R32-B.md)** · Native post-ready Ring 3 time slices, selected-slot fault cleanup and restart, stale grant denial, bounded quarantine and continuing SDK workers. Seven PC cases, two extended profiles, an enrolled signed Q35 direct-resident case and four R32-A regression cases passed. Bounded R32-B profile verified; broader isolated restart-policy, dynamic applications and R31-O trust remain open.

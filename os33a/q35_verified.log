@@ -1,0 +1,21 @@
+Q35 raw EFI 1144320 e950980bfdb3ad399d7fdac183918d4766e75601ad06fba678409ebc6fcf4ade
+Disposable signed EFI SHA256 ba5020768c4cdd2b8bbb5b9b5537883c3fcd752163c19a7028bd6709691379d3
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=47106, mapped=2, freed frame=0x102000
+PASS 256MiB: 1482 exact supervisor leaves, 9 kernel guards, no W+X
+  live sealed GDT/TSS/IDT: exact 256 gates, sole DPL3 INT80, user CS 0x33 SS 0x2b
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0xc91be4a old RSP=0xca52fe8 IST1 frame=0xcb6ffc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0xc91be9a old RSP=0xca52fe8 IST1 frame=0xcb6ffc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0xc91bee7 old RSP=0xca52fe8 IST1 frame=0xcb6ffc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0xc91bf40 old RSP=0xca52fe8 IST1 frame=0xcb6ffc8
+    actual exception 5: vector=14 err=0x0 CR2=0xca43000 saved RIP=0xc91bf9a old RSP=0xca52fe8 IST1 frame=0xcb6ffc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  exact 10 task roots and 40 private paging pages; 1482 supervisor leaves shared identically; each task has only 3 user leaves, 2 guard holes; exact 10 private data/stack pairs and 10 distinct immutable user code pages
+  PASS actual CPL3 I/O refusal at port 0x1ce, IOPL0; task2 display backbuffer read PF
+PASS F scheduler trace: 114 ordered dispatches, 56 preemptions (29/27 workers), 50 syscalls (47 IPC), 0 user NMI; 10 exact terminal frames and full GPRs
+PASS IPC: 47 native audit records match independent endpoint/epoch/FIFO model and actual CPL3 inputs; errors={-13: 11, -22: 5, -11: 8, -116: 2}
+  exact ep0 epoch=2 send=4 recv=2 purge=2; ep1 epoch=1 send=2 recv=2; trusted sender despite forged claim, revocation and survivor verified
+  PASS all policy rights, counters, queue heads, sequence numbers, slots, audit bytes, and three user validation receipts
+  PASS actual VGA application summary and all 307200 pixels against independent desktop oracle
+  lifecycle (0, 2, 1, 2, 2, 0, 0, 1, 10, 2) service (2, 0, 2, 1, 0, 1, 0, 0, 0, 0, 10, 3, 104)
+PASS cycle 256 MiB missing=False altered=False: runtime lifecycle, actual CPL3 caller, survivor 5 -> 19 -> 29, exact mappings, unchanged disk; 9.331s
+PASS enrolled Q35 Secure Boot direct signed resident runtime application lifecycle, not signed release manager/TPM
