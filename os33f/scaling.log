@@ -1,0 +1,218 @@
+swtpm: Data client disconnected
+Physical frame map exact, active/taken/returned/peak/refused/resizes 0 0 0 0 0 0
+PASS 256MiB: 1512 exact supervisor leaves, 9 kernel guards, no W+X
+  live sealed GDT/TSS/IDT: exact 256 gates, sole DPL3 INT80, user CS 0x33 SS 0x2b
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0xdb27e4a old RSP=0xdc67fe8 IST1 frame=0xdd84fc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0xdb27e9a old RSP=0xdc67fe8 IST1 frame=0xdd84fc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0xdb27ee7 old RSP=0xdc67fe8 IST1 frame=0xdd84fc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0xdb27f40 old RSP=0xdc67fe8 IST1 frame=0xdd84fc8
+    actual exception 5: vector=14 err=0x0 CR2=0xdc58000 saved RIP=0xdb27f9a old RSP=0xdc67fe8 IST1 frame=0xdd84fc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  exact 10 task roots and 40 private paging pages; 1512 supervisor leaves shared identically; each task has only 3 user leaves, 2 guard holes; exact 10 private data/stack pairs and 10 distinct immutable user code pages
+  PASS actual CPL3 I/O refusal at port 0x1ce, IOPL0; task2 display backbuffer read PF
+PASS F scheduler trace: 104 ordered dispatches, 48 preemptions (26/22 workers), 48 syscalls (45 IPC), 0 user NMI; 10 exact terminal frames and full GPRs
+PASS IPC: 45 native audit records match independent endpoint/epoch/FIFO model and actual CPL3 inputs; errors={-13: 11, -22: 5, -11: 6, -116: 2}
+  exact ep0 epoch=2 send=4 recv=2 purge=2; ep1 epoch=1 send=2 recv=2; trusted sender despite forged claim, revocation and survivor verified
+  PASS all policy rights, counters, queue heads, sequence numbers, slots, audit bytes, and three user validation receipts
+boot install 256 015036ce062a8f442affe9b71270c9e5873ebbd4a8a56fbe2f687280f123d1df
+observed install ('5d513654fd7ec20aa6243569fffa36de314d4281acf896340c9ff794d100bd7b', (3904674015360539216, 1, 0, 0), (0, 0, 0, 4), (3904674015360539216, 4), (3760558848827152976, 1, 1, 0), [(20478, 1, 5, 1, 1, 0, 65536, 33), (20479, 1, 1, 1, 1, 0, 20461, 33), (20480, 1, 1, 1, 1, 0, 24557, 33)])
+Physical frame map exact, active/taken/returned/peak/refused/resizes 41 63 22 51 0 8
+  PASS actual VGA application summary and all 307200 pixels against independent desktop oracle
+Bound, peak, active mask 4 4 0xf
+QMP bytes/ops/flush/errors (247296, 483, 15, 0) exact disk, catalog health, slot isolation and CPL3 trace
+PASS install {2: 'alpha001', 3: 'beta0001'} 715cf874404c504f0578f8dd7cf2fafa2b5f9b162b8758a9c23e762578232056 17.523s
+swtpm: Data client disconnected
+TPM permanent state verified 4 5d513654fd7ec20aa6243569fffa36de314d4281acf896340c9ff794d100bd7b
+Physical frame map exact, active/taken/returned/peak/refused/resizes 0 0 0 0 0 0
+PASS 256MiB: 1512 exact supervisor leaves, 9 kernel guards, no W+X
+  live sealed GDT/TSS/IDT: exact 256 gates, sole DPL3 INT80, user CS 0x33 SS 0x2b
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0xdb27e4a old RSP=0xdc67fe8 IST1 frame=0xdd84fc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0xdb27e9a old RSP=0xdc67fe8 IST1 frame=0xdd84fc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0xdb27ee7 old RSP=0xdc67fe8 IST1 frame=0xdd84fc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0xdb27f40 old RSP=0xdc67fe8 IST1 frame=0xdd84fc8
+    actual exception 5: vector=14 err=0x0 CR2=0xdc58000 saved RIP=0xdb27f9a old RSP=0xdc67fe8 IST1 frame=0xdd84fc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  exact 10 task roots and 40 private paging pages; 1512 supervisor leaves shared identically; each task has only 3 user leaves, 2 guard holes; exact 10 private data/stack pairs and 10 distinct immutable user code pages
+  PASS actual CPL3 I/O refusal at port 0x1ce, IOPL0; task2 display backbuffer read PF
+PASS F scheduler trace: 106 ordered dispatches, 49 preemptions (26/23 workers), 49 syscalls (46 IPC), 0 user NMI; 10 exact terminal frames and full GPRs
+PASS IPC: 46 native audit records match independent endpoint/epoch/FIFO model and actual CPL3 inputs; errors={-13: 11, -22: 5, -11: 7, -116: 2}
+  exact ep0 epoch=2 send=4 recv=2 purge=2; ep1 epoch=1 send=2 recv=2; trusted sender despite forged claim, revocation and survivor verified
+  PASS all policy rights, counters, queue heads, sequence numbers, slots, audit bytes, and three user validation receipts
+boot pressure 256 a2604c66182896638313801dfa0b1d0657ce1d2cee25057931c1976faedb122f
+observed pressure ('5d513654fd7ec20aa6243569fffa36de314d4281acf896340c9ff794d100bd7b', (3904674015360539216, 1, 0, 0), (0, 0, 0, 0), (3904674015360539216, 4), (3760558848827152976, 1, 1, 0), [(20478, 1, 5, 1, 1, 0, 65536, 33), (20479, 1, 1, 1, 1, 0, 20461, 33), (20480, 1, 1, 1, 1, 0, 24557, 33)])
+Physical frame map exact, active/taken/returned/peak/refused/resizes 26 44 18 31 1 4
+  PASS actual VGA application summary and all 307200 pixels against independent desktop oracle
+Bound, peak, active mask 3 3 0x7
+QMP bytes/ops/flush/errors (0, 0, 0, 0) exact disk, catalog health, slot isolation and CPL3 trace
+PASS pressure {2: 'alpha001'} e8d2c526d5a62cf6bf593e42bbfd82cacaf3c1d0a4c896812dcdc52979f127e2 19.420s
+swtpm: Data client disconnected
+TPM permanent state verified 4 5d513654fd7ec20aa6243569fffa36de314d4281acf896340c9ff794d100bd7b
+Physical frame map exact, active/taken/returned/peak/refused/resizes 0 0 0 0 0 0
+PASS 256MiB: 1512 exact supervisor leaves, 9 kernel guards, no W+X
+  live sealed GDT/TSS/IDT: exact 256 gates, sole DPL3 INT80, user CS 0x33 SS 0x2b
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0xdb27e4a old RSP=0xdc67fe8 IST1 frame=0xdd84fc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0xdb27e9a old RSP=0xdc67fe8 IST1 frame=0xdd84fc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0xdb27ee7 old RSP=0xdc67fe8 IST1 frame=0xdd84fc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0xdb27f40 old RSP=0xdc67fe8 IST1 frame=0xdd84fc8
+    actual exception 5: vector=14 err=0x0 CR2=0xdc58000 saved RIP=0xdb27f9a old RSP=0xdc67fe8 IST1 frame=0xdd84fc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  exact 10 task roots and 40 private paging pages; 1512 supervisor leaves shared identically; each task has only 3 user leaves, 2 guard holes; exact 10 private data/stack pairs and 10 distinct immutable user code pages
+  PASS actual CPL3 I/O refusal at port 0x1ce, IOPL0; task2 display backbuffer read PF
+PASS F scheduler trace: 82 ordered dispatches, 24 preemptions (13/11 workers), 50 syscalls (47 IPC), 0 user NMI; 10 exact terminal frames and full GPRs
+PASS IPC: 47 native audit records match independent endpoint/epoch/FIFO model and actual CPL3 inputs; errors={-13: 11, -22: 5, -11: 8, -116: 2}
+  exact ep0 epoch=2 send=4 recv=2 purge=2; ep1 epoch=1 send=2 recv=2; trusted sender despite forged claim, revocation and survivor verified
+  PASS all policy rights, counters, queue heads, sequence numbers, slots, audit bytes, and three user validation receipts
+boot expand 256 e68cd5c3bb1b9c7e5df0e47689fab89ffcadefd6855cc79381b02840e717ac01
+observed expand ('1c6544edbd731ceedda3886d130183d9b4fc830dde6f02cb77e9674d60ff0bf8', (3904674015360539216, 1, 0, 0), (0, 0, 0, 4), (3904674015360539216, 8), (3760558848827152976, 1, 1, 0), [(20478, 1, 5, 1, 1, 0, 65536, 33), (20479, 1, 1, 1, 1, 0, 20461, 33), (20480, 1, 1, 1, 1, 0, 24557, 33)])
+Physical frame map exact, active/taken/returned/peak/refused/resizes 0 0 0 0 0 0
+  PASS actual VGA application summary and all 307200 pixels against independent desktop oracle
+Bound, peak, active mask 2 2 0x3
+QMP bytes/ops/flush/errors (321536, 628, 16, 0) exact disk, catalog health, slot isolation and CPL3 trace
+PASS expand {} e664d51f4d077ee95f83bc89baa9c926898774e24bcc2a8621f3294b9150809d 24.225s
+swtpm: Data client disconnected
+TPM permanent state verified 8 1c6544edbd731ceedda3886d130183d9b4fc830dde6f02cb77e9674d60ff0bf8
+Physical frame map exact, active/taken/returned/peak/refused/resizes 0 0 0 0 0 0
+PASS 256MiB: 1512 exact supervisor leaves, 9 kernel guards, no W+X
+  live sealed GDT/TSS/IDT: exact 256 gates, sole DPL3 INT80, user CS 0x33 SS 0x2b
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0xdb27e4a old RSP=0xdc67fe8 IST1 frame=0xdd84fc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0xdb27e9a old RSP=0xdc67fe8 IST1 frame=0xdd84fc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0xdb27ee7 old RSP=0xdc67fe8 IST1 frame=0xdd84fc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0xdb27f40 old RSP=0xdc67fe8 IST1 frame=0xdd84fc8
+    actual exception 5: vector=14 err=0x0 CR2=0xdc58000 saved RIP=0xdb27f9a old RSP=0xdc67fe8 IST1 frame=0xdd84fc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  exact 10 task roots and 40 private paging pages; 1512 supervisor leaves shared identically; each task has only 3 user leaves, 2 guard holes; exact 10 private data/stack pairs and 10 distinct immutable user code pages
+  PASS actual CPL3 I/O refusal at port 0x1ce, IOPL0; task2 display backbuffer read PF
+PASS F scheduler trace: 90 ordered dispatches, 30 preemptions (16/14 workers), 52 syscalls (49 IPC), 0 user NMI; 10 exact terminal frames and full GPRs
+PASS IPC: 49 native audit records match independent endpoint/epoch/FIFO model and actual CPL3 inputs; errors={-13: 11, -22: 5, -11: 9, -116: 2}
+  exact ep0 epoch=2 send=4 recv=2 purge=2; ep1 epoch=1 send=2 recv=2; trusted sender despite forged claim, revocation and survivor verified
+  PASS all policy rights, counters, queue heads, sequence numbers, slots, audit bytes, and three user validation receipts
+boot more 256 36c98554f0671126b9403367c3db3692e0bb7ef87d0d276115c1348be762dc9d
+observed more ('f44dcae01e46dc2867b7a661b1ac15e7e1a538d5250a7a78b488ed17f07812b7', (3904674015360539216, 1, 0, 0), (0, 0, 0, 4), (3904674015360539216, 12), (3760558848827152976, 1, 1, 0), [(20478, 1, 5, 1, 1, 0, 65536, 33), (20479, 1, 1, 1, 1, 0, 20461, 33), (20480, 1, 1, 1, 1, 0, 24557, 33)])
+Physical frame map exact, active/taken/returned/peak/refused/resizes 0 0 0 0 0 0
+  PASS actual VGA application summary and all 307200 pixels against independent desktop oracle
+Bound, peak, active mask 2 2 0x3
+QMP bytes/ops/flush/errors (321536, 628, 16, 0) exact disk, catalog health, slot isolation and CPL3 trace
+PASS more {} f32c4baff968f022a0579c2f77975e5045e0b686eeb7e6e2db99b65fc91531d5 11.827s
+swtpm: Data client disconnected
+TPM permanent state verified 12 f44dcae01e46dc2867b7a661b1ac15e7e1a538d5250a7a78b488ed17f07812b7
+Physical frame map exact, active/taken/returned/peak/refused/resizes 0 0 0 0 0 0
+PASS 256MiB: 1512 exact supervisor leaves, 9 kernel guards, no W+X
+  live sealed GDT/TSS/IDT: exact 256 gates, sole DPL3 INT80, user CS 0x33 SS 0x2b
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0xdb27e4a old RSP=0xdc67fe8 IST1 frame=0xdd84fc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0xdb27e9a old RSP=0xdc67fe8 IST1 frame=0xdd84fc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0xdb27ee7 old RSP=0xdc67fe8 IST1 frame=0xdd84fc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0xdb27f40 old RSP=0xdc67fe8 IST1 frame=0xdd84fc8
+    actual exception 5: vector=14 err=0x0 CR2=0xdc58000 saved RIP=0xdb27f9a old RSP=0xdc67fe8 IST1 frame=0xdd84fc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  exact 10 task roots and 40 private paging pages; 1512 supervisor leaves shared identically; each task has only 3 user leaves, 2 guard holes; exact 10 private data/stack pairs and 10 distinct immutable user code pages
+  PASS actual CPL3 I/O refusal at port 0x1ce, IOPL0; task2 display backbuffer read PF
+PASS F scheduler trace: 82 ordered dispatches, 23 preemptions (12/11 workers), 51 syscalls (48 IPC), 0 user NMI; 10 exact terminal frames and full GPRs
+PASS IPC: 48 native audit records match independent endpoint/epoch/FIFO model and actual CPL3 inputs; errors={-13: 11, -22: 5, -11: 9, -116: 2}
+  exact ep0 epoch=2 send=4 recv=2 purge=2; ep1 epoch=1 send=2 recv=2; trusted sender despite forged claim, revocation and survivor verified
+  PASS all policy rights, counters, queue heads, sequence numbers, slots, audit bytes, and three user validation receipts
+boot last 256 2fdeeb627a2714a5332f337a5cf183c55b55b58972e96bf14fa5664e7d22b41e
+observed last ('167ed01e99ea0ba33796f94c46cd9b7d0446c3caae1bd0086535e2b860a243ed', (3904674015360539216, 1, 0, 0), (0, 0, 0, 4), (3904674015360539216, 16), (3760558848827152976, 1, 1, 0), [(20478, 1, 5, 1, 1, 0, 65536, 33), (20479, 1, 1, 1, 1, 0, 20461, 33), (20480, 1, 1, 1, 1, 0, 24557, 33)])
+Physical frame map exact, active/taken/returned/peak/refused/resizes 0 0 0 0 0 0
+  PASS actual VGA application summary and all 307200 pixels against independent desktop oracle
+Bound, peak, active mask 2 2 0x3
+QMP bytes/ops/flush/errors (321536, 628, 16, 0) exact disk, catalog health, slot isolation and CPL3 trace
+PASS last {} d185d44a5eb63f3100421cfe542aea89783df039003017fcd40c03ddcefbaedb 13.330s
+swtpm: Data client disconnected
+TPM permanent state verified 16 167ed01e99ea0ba33796f94c46cd9b7d0446c3caae1bd0086535e2b860a243ed
+Physical frame map exact, active/taken/returned/peak/refused/resizes 74 80 6 74 0 3
+PASS 256MiB: 1586 exact supervisor leaves, 9 kernel guards, no W+X
+  live sealed GDT/TSS/IDT: exact 256 gates, sole DPL3 INT80, user CS 0x33 SS 0x2b
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0xdb27e4a old RSP=0xdc67fe8 IST1 frame=0xdd84fc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0xdb27e9a old RSP=0xdc67fe8 IST1 frame=0xdd84fc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0xdb27ee7 old RSP=0xdc67fe8 IST1 frame=0xdd84fc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0xdb27f40 old RSP=0xdc67fe8 IST1 frame=0xdd84fc8
+    actual exception 5: vector=14 err=0x0 CR2=0xdc58000 saved RIP=0xdb27f9a old RSP=0xdc67fe8 IST1 frame=0xdd84fc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  exact 10 task roots and 40 private paging pages; 1586 supervisor leaves shared identically; each task has only 3 user leaves, 2 guard holes; exact 10 private data/stack pairs and 10 distinct immutable user code pages
+  PASS actual CPL3 I/O refusal at port 0x1ce, IOPL0; task2 display backbuffer read PF
+PASS F scheduler trace: 93 ordered dispatches, 34 preemptions (17/17 workers), 51 syscalls (48 IPC), 0 user NMI; 10 exact terminal frames and full GPRs
+PASS IPC: 48 native audit records match independent endpoint/epoch/FIFO model and actual CPL3 inputs; errors={-13: 11, -22: 5, -11: 9, -116: 2}
+  exact ep0 epoch=2 send=4 recv=2 purge=2; ep1 epoch=1 send=2 recv=2; trusted sender despite forged claim, revocation and survivor verified
+  PASS all policy rights, counters, queue heads, sequence numbers, slots, audit bytes, and three user validation receipts
+boot full 256 b519487dcd81b45e35d90711a1652b1f1c9f0e2c9290d13cabad30346af71637
+observed full ('167ed01e99ea0ba33796f94c46cd9b7d0446c3caae1bd0086535e2b860a243ed', (3904674015360539216, 1, 0, 0), (0, 0, 0, 0), (3904674015360539216, 16), (3760558848827152976, 1, 1, 0), [(20478, 1, 5, 1, 1, 0, 65536, 33), (20479, 1, 1, 1, 1, 0, 20461, 33), (20480, 1, 1, 1, 1, 0, 24557, 33)])
+Physical frame map exact, active/taken/returned/peak/refused/resizes 283 437 154 293 0 56
+  PASS actual VGA application summary and all 307200 pixels against independent desktop oracle
+Bound, peak, active mask 16 16 0xffff
+QMP bytes/ops/flush/errors (0, 0, 0, 0) exact disk, catalog health, slot isolation and CPL3 trace
+PASS full {2: 'alpha001', 3: 'beta0001', 4: 'gamma001', 5: 'scale001', 6: 'scale002', 7: 'scale003', 8: 'scale004', 9: 'scale005', 10: 'scale006', 11: 'scale007', 12: 'scale008', 13: 'scale009', 14: 'scale010', 15: 'scale011'} 72f67f77931532a242124352c6ecf831636cf079ff69b16253239d0a97056768 19.901s
+swtpm: Data client disconnected
+TPM permanent state verified 16 167ed01e99ea0ba33796f94c46cd9b7d0446c3caae1bd0086535e2b860a243ed
+Physical frame map exact, active/taken/returned/peak/refused/resizes 58 58 0 58 0 1
+PASS 256MiB: 1570 exact supervisor leaves, 9 kernel guards, no W+X
+  live sealed GDT/TSS/IDT: exact 256 gates, sole DPL3 INT80, user CS 0x33 SS 0x2b
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0xdb27e4a old RSP=0xdc67fe8 IST1 frame=0xdd84fc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0xdb27e9a old RSP=0xdc67fe8 IST1 frame=0xdd84fc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0xdb27ee7 old RSP=0xdc67fe8 IST1 frame=0xdd84fc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0xdb27f40 old RSP=0xdc67fe8 IST1 frame=0xdd84fc8
+    actual exception 5: vector=14 err=0x0 CR2=0xdc58000 saved RIP=0xdb27f9a old RSP=0xdc67fe8 IST1 frame=0xdd84fc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  exact 10 task roots and 40 private paging pages; 1570 supervisor leaves shared identically; each task has only 3 user leaves, 2 guard holes; exact 10 private data/stack pairs and 10 distinct immutable user code pages
+  PASS actual CPL3 I/O refusal at port 0x1ce, IOPL0; task2 display backbuffer read PF
+PASS F scheduler trace: 106 ordered dispatches, 48 preemptions (25/23 workers), 50 syscalls (47 IPC), 0 user NMI; 10 exact terminal frames and full GPRs
+PASS IPC: 47 native audit records match independent endpoint/epoch/FIFO model and actual CPL3 inputs; errors={-13: 11, -22: 5, -11: 8, -116: 2}
+  exact ep0 epoch=2 send=4 recv=2 purge=2; ep1 epoch=1 send=2 recv=2; trusted sender despite forged claim, revocation and survivor verified
+  PASS all policy rights, counters, queue heads, sequence numbers, slots, audit bytes, and three user validation receipts
+boot reuse 256 eb80391076033c79391ccc2f0dd7b3e99799c4e735da1866dc020d6c14082105
+observed reuse ('167ed01e99ea0ba33796f94c46cd9b7d0446c3caae1bd0086535e2b860a243ed', (3904674015360539216, 1, 0, 0), (0, 0, 0, 0), (3904674015360539216, 16), (3760558848827152976, 1, 1, 0), [(20478, 1, 5, 1, 1, 0, 65536, 33), (20479, 1, 1, 1, 1, 0, 20461, 33), (20480, 1, 1, 1, 1, 0, 24557, 33)])
+Physical frame map exact, active/taken/returned/peak/refused/resizes 280 461 181 293 0 60
+  PASS actual VGA application summary and all 307200 pixels against independent desktop oracle
+Bound, peak, active mask 16 16 0xffff
+QMP bytes/ops/flush/errors (0, 0, 0, 0) exact disk, catalog health, slot isolation and CPL3 trace
+PASS reuse {2: 'alpha001', 3: 'beta0001', 4: 'scale012', 5: 'scale001', 6: 'scale002', 7: 'scale003', 8: 'scale004', 9: 'scale005', 10: 'scale006', 11: 'scale007', 12: 'scale008', 13: 'scale009', 14: 'scale010', 15: 'scale011'} c1c4aa96ebf9fff8bbaf67076d991eb73a2b2b7a977742789055d6be22fc9895 24.272s
+swtpm: Data client disconnected
+TPM permanent state verified 16 167ed01e99ea0ba33796f94c46cd9b7d0446c3caae1bd0086535e2b860a243ed
+Physical frame map exact, active/taken/returned/peak/refused/resizes 24 24 0 24 0 0
+PASS 256MiB: 1536 exact supervisor leaves, 9 kernel guards, no W+X
+  live sealed GDT/TSS/IDT: exact 256 gates, sole DPL3 INT80, user CS 0x33 SS 0x2b
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0xdb27e4a old RSP=0xdc67fe8 IST1 frame=0xdd84fc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0xdb27e9a old RSP=0xdc67fe8 IST1 frame=0xdd84fc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0xdb27ee7 old RSP=0xdc67fe8 IST1 frame=0xdd84fc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0xdb27f40 old RSP=0xdc67fe8 IST1 frame=0xdd84fc8
+    actual exception 5: vector=14 err=0x0 CR2=0xdc58000 saved RIP=0xdb27f9a old RSP=0xdc67fe8 IST1 frame=0xdd84fc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  exact 10 task roots and 40 private paging pages; 1536 supervisor leaves shared identically; each task has only 3 user leaves, 2 guard holes; exact 10 private data/stack pairs and 10 distinct immutable user code pages
+  PASS actual CPL3 I/O refusal at port 0x1ce, IOPL0; task2 display backbuffer read PF
+PASS F scheduler trace: 80 ordered dispatches, 21 preemptions (11/10 workers), 51 syscalls (48 IPC), 0 user NMI; 10 exact terminal frames and full GPRs
+PASS IPC: 48 native audit records match independent endpoint/epoch/FIFO model and actual CPL3 inputs; errors={-13: 11, -22: 5, -11: 9, -116: 2}
+  exact ep0 epoch=2 send=4 recv=2 purge=2; ep1 epoch=1 send=2 recv=2; trusted sender despite forged claim, revocation and survivor verified
+  PASS all policy rights, counters, queue heads, sequence numbers, slots, audit bytes, and three user validation receipts
+boot shrink 256 3cd61ec17161a41bebf9a24594ddf941de594c69f46648cb39cedd1e97717b9c
+observed shrink ('167ed01e99ea0ba33796f94c46cd9b7d0446c3caae1bd0086535e2b860a243ed', (3904674015360539216, 1, 0, 0), (0, 0, 0, 0), (3904674015360539216, 16), (3760558848827152976, 1, 1, 0), [(20478, 1, 5, 1, 1, 0, 65536, 33), (20479, 1, 1, 1, 1, 0, 20461, 33), (20480, 1, 1, 1, 1, 0, 24557, 33)])
+Physical frame map exact, active/taken/returned/peak/refused/resizes 0 437 437 293 0 56
+  PASS actual VGA application summary and all 307200 pixels against independent desktop oracle
+Bound, peak, active mask 2 16 0x3
+QMP bytes/ops/flush/errors (0, 0, 0, 0) exact disk, catalog health, slot isolation and CPL3 trace
+PASS shrink {} ea33a32460bb34eabbedb555876444f67c26e9f21c4159ef0f29ea86dadb942e 16.173s
+swtpm: Data client disconnected
+TPM permanent state verified 16 167ed01e99ea0ba33796f94c46cd9b7d0446c3caae1bd0086535e2b860a243ed
+Physical frame map exact, active/taken/returned/peak/refused/resizes 53 59 6 53 0 4
+PASS 256MiB: 1565 exact supervisor leaves, 9 kernel guards, no W+X
+  live sealed GDT/TSS/IDT: exact 256 gates, sole DPL3 INT80, user CS 0x33 SS 0x2b
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0xdb27e4a old RSP=0xdc67fe8 IST1 frame=0xdd84fc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0xdb27e9a old RSP=0xdc67fe8 IST1 frame=0xdd84fc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0xdb27ee7 old RSP=0xdc67fe8 IST1 frame=0xdd84fc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0xdb27f40 old RSP=0xdc67fe8 IST1 frame=0xdd84fc8
+    actual exception 5: vector=14 err=0x0 CR2=0xdc58000 saved RIP=0xdb27f9a old RSP=0xdc67fe8 IST1 frame=0xdd84fc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  exact 10 task roots and 40 private paging pages; 1565 supervisor leaves shared identically; each task has only 3 user leaves, 2 guard holes; exact 10 private data/stack pairs and 10 distinct immutable user code pages
+  PASS actual CPL3 I/O refusal at port 0x1ce, IOPL0; task2 display backbuffer read PF
+PASS F scheduler trace: 88 ordered dispatches, 27 preemptions (13/14 workers), 53 syscalls (50 IPC), 0 user NMI; 10 exact terminal frames and full GPRs
+PASS IPC: 50 native audit records match independent endpoint/epoch/FIFO model and actual CPL3 inputs; errors={-13: 11, -22: 5, -11: 11, -116: 2}
+  exact ep0 epoch=2 send=4 recv=2 purge=2; ep1 epoch=1 send=2 recv=2; trusted sender despite forged claim, revocation and survivor verified
+  PASS all policy rights, counters, queue heads, sequence numbers, slots, audit bytes, and three user validation receipts
+boot fault 256 440bda1735e8962bcb910fd2a087232296a54eac724cfbbd900500205f2eed33
+observed fault ('0f148b7913048dbe44f4ccfc684e74a8efa9fe59da2e9bf73ad8b49e273b4957', (3904674015360539216, 1, 0, 0), (0, 0, 0, 1), (3904674015360539216, 17), (3760558848827152976, 1, 1, 0), [(20478, 1, 5, 1, 1, 0, 65536, 33), (20479, 1, 1, 1, 1, 0, 20461, 33), (20480, 1, 1, 1, 1, 0, 24557, 33)])
+Physical frame map exact, active/taken/returned/peak/refused/resizes 26 65 39 53 0 8
+  PASS actual VGA application summary and all 307200 pixels against independent desktop oracle
+PASS retired slot 3 after heap read fault [(3, 14, 4, 549755920384)] decision timeout, survivor heartbeat 32
+Bound, peak, active mask 3 4 0x7
+QMP bytes/ops/flush/errors (80384, 157, 4, 0) exact disk, catalog health, slot isolation and CPL3 trace
+PASS fault {2: 'alpha001'} 1b483a5cf4e4a75f056dd7ca0ebb692a3a9668335abb05b993c63e13f357a602 13.254s
+swtpm: Data client disconnected
+TPM permanent state verified 17 0f148b7913048dbe44f4ccfc684e74a8efa9fe59da2e9bf73ad8b49e273b4957

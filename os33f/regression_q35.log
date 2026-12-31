@@ -1,0 +1,25 @@
+Q35 raw EFI 1176576 de9da4780a402923a611f2ac7c3c832199031a2bf158e0e4d8e5c3db9ac12e4b
+Disposable signed EFI SHA256 105a8d80b646b304235de4912951f0ff6cd51ad56a356ba4ccc97145c1aad12a
+swtpm: Data client disconnected
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=46954, mapped=2, freed frame=0x102000
+PASS 256MiB: 1570 exact supervisor leaves, 9 kernel guards, no W+X
+  live sealed GDT/TSS/IDT: exact 256 gates, sole DPL3 INT80, user CS 0x33 SS 0x2b
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0xc87fe4a old RSP=0xc9befe8 IST1 frame=0xcadbfc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0xc87fe9a old RSP=0xc9befe8 IST1 frame=0xcadbfc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0xc87fee7 old RSP=0xc9befe8 IST1 frame=0xcadbfc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0xc87ff40 old RSP=0xc9befe8 IST1 frame=0xcadbfc8
+    actual exception 5: vector=14 err=0x0 CR2=0xc9af000 saved RIP=0xc87ff9a old RSP=0xc9befe8 IST1 frame=0xcadbfc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  exact 10 task roots and 40 private paging pages; 1570 supervisor leaves shared identically; each task has only 3 user leaves, 2 guard holes; exact 10 private data/stack pairs and 10 distinct immutable user code pages
+  PASS actual CPL3 I/O refusal at port 0x1ce, IOPL0; task2 display backbuffer read PF
+PASS F scheduler trace: 177 ordered dispatches, 105 preemptions (46/59 workers), 64 syscalls (61 IPC), 0 user NMI; 10 exact terminal frames and full GPRs
+PASS IPC: 61 native audit records match independent endpoint/epoch/FIFO model and actual CPL3 inputs; errors={-13: 11, -22: 5, -11: 22, -116: 2}
+  exact ep0 epoch=2 send=4 recv=2 purge=2; ep1 epoch=1 send=2 recv=2; trusted sender despite forged claim, revocation and survivor verified
+  PASS all policy rights, counters, queue heads, sequence numbers, slots, audit bytes, and three user validation receipts
+boot install 256 105a8d80b646b304235de4912951f0ff6cd51ad56a356ba4ccc97145c1aad12a
+observed install ('0e2ac6ef4d61231f68abe7ad0e4d1cd3edc6d03300f7ce38913889ecb3cb4d45', (3832616421322611280, 1, 0, 0), (0, 0, 0, 4), (3832616421322611280, 4), (3760558848827152976, 1, 1, 0), [(20478, 1, 5, 1, 1, 0, 15313, 33), (20479, 1, 1, 1, 1, 0, 15313, 33), (20480, 1, 1, 1, 1, 0, 15313, 33)])
+  PASS actual VGA application summary and all 307200 pixels against independent desktop oracle
+QMP bytes/ops/flush/errors (99840, 195, 15, 0) exact disk, catalog health, slot isolation and CPL3 trace
+PASS install {2: 'alpha001', 3: 'beta0001'} a1bb3f15e19503e7a4337eb6a0a3e3df9a9f266ae65fc44b8ffa1b605b8ef8bc 34.852s
+swtpm: Data client disconnected
+PASS enrolled Q35/SMM direct resident with concurrent independently signed apps, native TPM-TIS application catalog NV verified
