@@ -39,6 +39,8 @@ Keep the privileged core small. Retain the existing supervisor mechanisms while 
 
 ## Desktop and graphics
 
+**R35 implementation decision** — [Native scene and recovery evidence](../research/R35.md). Keep the keyboard queue, focus changes, surface authority and final display copy in trusted code. Give the pinned Ring 3 compositor a read-only snapshot and a writable CPU buffer. Grant client drawing explicitly through v6 permission bit 0x08. Composite retained records in z-order within the dirty bounds. Preserve applications across restart. After two failed retries, stop delivering input, blank the display and require explicit rearm. Keep the [pixel and fault tests](../os35/README.md) for future graphics backends.
+
 An application owns a private surface and submits bounded visual records through its granted endpoint. The compositor validates the scene, clips to the owned region, tracks focus, z-order, occlusion and damage, then presents a complete frame. An app changing one progress bar should submit one change. Repaint all affected regions including shadows and exposed areas. Compare incremental output against a full-render reference. Use immutable submitted frames or explicit buffer handoff to prevent mutation during rendering.
 
 Start with a deterministic CPU renderer. Keep it available for recovery when GPU acceleration is unavailable or fails. Add independent windows, pointer capture, keyboard and touch focus, animation, curves, rounded corners, shadows, transparency, blur, gradients, textures, charts, high-DPI scaling and multiple monitors. Restrict input to its recipient. Require explicit permission for clipboard transfer and capture. Preserve application state across a compositor restart where possible.
