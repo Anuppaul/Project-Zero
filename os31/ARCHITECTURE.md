@@ -1,5 +1,7 @@
 # Project Zero OS — record-native architecture through R31-N
 
+**[OS target architecture and R31-O through R43 roadmap](TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
+
 **R31-O-B checkpoint:** [bounded Q35 authenticated resident SDK compatibility](../research/R31-O-B.md). The TPM binding and crash-safe anti-replay gate remains open; no change to the full ledger.
 
 ## Goal and selection

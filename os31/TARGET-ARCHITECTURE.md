@@ -1,0 +1,74 @@
+# Project Zero OS target architecture
+
+Adopted 2026-12-31. Baseline [3473931](https://github.com/Anuppaul/Project-Zero/commit/34739316ffab7f4fa39e659482889c0f82938a2b). This document records the design direction and release criteria. See the [implementation ledger](ARCHITECTURE.md) and [R31-O-B evidence](../research/R31-O-B.md) for measured results. Keep this document in version control as the design evolves. Record superseding decisions with their reason, migration and test evidence.
+
+## What works and what must change
+
+The existing record-native resident takes control after UEFI ExitBootServices. The bounded Q35 VM boots two signed resident variants with native SDK checks. Earlier tests cover single-CPU integer contexts, ten isolated test tasks, a limited PZFS volume, fixed-peer ARP/IPv4/UDP, standard VGA at 640×480, two built-in windows and keyboard input. The three preauthorized 192-byte packages have up to 160 bytes of code each. The boot batch finishes and its private slots are reclaimed before GUI startup. Applications still need persistent execution and independent windows.
+
+The original ledger has 11 of 12 gates accepted within their profiles. This fraction only counts those gates. It measures neither production readiness nor the work remaining through R43. The last gate includes security and physical qualification. Document QEMU, host CPU, emulator and physical evidence separately.
+
+## Native boundary and ownership
+
+Author resident code, drivers, services, SDK runtime, applications, recovery and eventual development tools as direct x86-64 instruction bytes. Preserve explicit byte layout, relocation and record contracts. No compiler, assembler, language VM or dependency on a host kernel in the delivered system. Python is currently confined to external layout, fixtures, orchestration and independent verification. External signing and VM tools stay outside the OS. Keep Linux-hosted SDK compatibility work separate. The native desktop requires no Xorg, Wayland, GTK, Qt, Pango or host C runtime. Hardware protocols, firmware, microcode and required vendor firmware remain explicit platform dependencies.
+
+    Ring 3  Editor, terminal, media and browser applications
+            DBES freestanding SDK, UI toolkit and client record adapters
+            Shell, launcher, taskbar, file manager, search and notifications
+            Isolated compositor, fonts, input, storage, network, audio,
+            device workers and a recovery supervisor
+                    | authenticated IPC and controlled mappings |
+    Ring 0  Physical frames, address spaces, CPU dispatch, IRQs, faults,
+            capability checks, IPC, device grants and emergency recovery
+                    | bounded platform and hardware access |
+            CPU, RAM, timers, PCI, displays, GPU, NVMe, USB, NIC and IOMMU
+
+Keep the privileged core small. Retain the existing supervisor mechanisms while moving one service at a time behind the same record interface. Validate each move against the previous implementation. The core owns scheduling, time accounting, interrupt acknowledgement, address-space changes, resource ownership and revocation. Ordinary service restart policy belongs in an isolated supervisor. Retain a minimal independent emergency console. Driver access is limited to granted registers, interrupts and buffers. Require working DMA isolation before granting an isolated bus-mastering driver direct DMA access. Otherwise keep DMA under trusted control or disable the device.
+
+## Execution and communication
+
+- Derive caller identity from the running task and address space. Enforce subject, object, operation, bounds, lifetime and generation on each request. Reject stale handles after close, crash, revocation or slot reuse. Prevent generation wrap from reviving authority.
+- Use versioned records with explicit lengths and bounded queues. Validate sizes and offsets before access. Copy small messages or grant bounded pages with explicit read/write ownership and completion. Never treat application pointers or claimed identities as authority. Define backpressure, cancellation and timeout behavior.
+- Join resident events and CPU dispatch through authenticated wakeups. Add blocking waits, preemption, per-service CPU and memory budgets, fair ready queues and a tested idle path. Separate runnable, waiting, faulted and retiring tasks. Revoke mappings before page reuse and scrub private state. Add complete CPU context handling before allowing additional register sets.
+- Admit versioned signed application packages from PZFS. Validate package identity, version, executable ranges and requested rights. Map immutable RX code and private RW/NX data with guard pages. Support launch after boot, multiple instances, wait, close, restart and clean reclamation. Preserve the earlier diagnostic batch as regression fixtures.
+- Isolate faults. Stop new requests, cancel outstanding work, quiesce hardware, revoke grants, reclaim resources, advance generations and restart with bounded retries. Never silently repeat an operation whose commit result is uncertain.
+
+## Desktop and graphics
+
+An application owns a private surface and submits bounded visual records through its granted endpoint. The compositor validates the scene, clips to the owned region, tracks focus, z-order, occlusion and damage, then presents a complete frame. An app changing one progress bar should submit one change. Repaint all affected regions including shadows and exposed areas. Compare incremental output against a full-render reference. Use immutable submitted frames or explicit buffer handoff to prevent mutation during rendering.
+
+Start with a deterministic CPU renderer. Keep it available for recovery when GPU acceleration is unavailable or fails. Add independent windows, pointer capture, keyboard and touch focus, animation, curves, rounded corners, shadows, transparency, blur, gradients, textures, charts, high-DPI scaling and multiple monitors. Restrict input to its recipient. Require explicit permission for clipboard transfer and capture. Preserve application state across a compositor restart where possible.
+
+Keep English and Bengali as the initial text scope. Move shaping, glyph data, font validation, rasterization, editing geometry, wrapping, scrolling and text input behind native interfaces. Share validated read-only assets. In the measured 1,140,224-byte Q35 resident image, five text records (133, 177, 290, 291, 292) occupy 1,030,533 bytes including code and data. Measure resident and total storage, peak RAM, cold start and frame time after splitting them. Moving bytes alone establishes no saving.
+
+## Storage, devices and network
+
+Extend PZFS with bounded file handles, atomic publication, durable flush ordering, recovery, quotas and concurrent access. Preserve prior valid snapshots. Expose selected files to applications through revocable rights. Add NVMe and USB support, keyboard, mouse and audio playback, recording and mixing. Keep service APIs independent of individual controllers. Add network configuration, routing, transport, name resolution and authenticated secure channels behind per-application network rights. Verify disconnected operation, reset and recovery without losing unrelated work.
+
+## Trust and release
+
+Default deny. The editor starts with its own surface and explicitly selected files. The media player can additionally request playback. A browser needs a network grant. Microphone, camera, clipboard, capture and broader file access require separate grants. No ordinary application receives raw device access or another app's private memory.
+
+Authenticate the manager, release, policy and executable package separately. Keep production private keys outside the repository. Treat the firmware root, policy keys, TPM provisioning, rotation and revocation as distinct lifecycle operations. Pin the intended platform and counter identity and establish an authenticated baseline. A missing, cleared, replaced or inconsistent counter must never cause silent re-enrollment.
+
+For R31-O, validate signed policy slots and the independent counter. Keep the current policy while staging the authorized successor in the alternate slot. Flush and verify it before requesting one counter advance. Read back the counter before publishing new authority. After interruption, re-read both sources and choose the exact committed epoch. An uncertain increment must never trigger a blind retry. Refuse mismatches, stale snapshots and unauthorized rollback. Track release rollback separately from policy freshness. Replaying a disk within a policy epoch needs its own release-generation protection. Test power loss at each boundary, malformed records, revoked keys, missing TPM and restored old media. Distinguish disk-only rollback from rollback of both disk and virtual TPM state. Require a trust anchor outside the rollback domain for the latter.
+
+## Delivery sequence and acceptance
+
+| Stage | Deliverable | Evidence required before acceptance |
+| --- | --- | --- |
+| R31-O | TPM 2.0, authenticated counter binding and anti-replay | Enrolled VM, actual guest counter persistence, replay rejection, interruption recovery and signed resident regression |
+| R32 | Minimal privileged core and isolated services | First restartable service, denied stale grants, exact cleanup and continued unrelated work |
+| R33 | Dynamic applications and executable lifecycle | Launch after boot, concurrent apps, fault, restart and exact reclamation |
+| R34 | Multicore execution and dynamic memory | Multi-vCPU scheduling, context preservation, concurrent map/unmap, cross-core invalidation and stress |
+| R35 | Native compositor | App-owned windows, focus isolation, damage correctness, restart and CPU fallback |
+| R36 | Advanced DBES native GUI SDK | Two consuming apps, reusable controls, English/Bengali editing and rendering regression |
+| R37 | Working desktop | Launcher, shell, taskbar, file manager, search and notifications in one persistent session |
+| R38 | Hardware drivers | USB, keyboard, pointer, audio, NVMe, detach/reset, DMA ownership and data integrity |
+| R39 | Network and secure connectivity | Permission denial, configuration, real peer interoperability, secure sessions and network loss recovery |
+| R40 | Application ecosystem | Install, verify, run, update, revoke and uninstall independently distributed native apps |
+| R41 | GPU acceleration | Measured frame latency, isolation, reset, display scaling and software fallback |
+| R42 | Self-hosted DBES | Build, verify, install and boot a successor on Project Zero without a host OS, Python, compiler or assembler in the build path |
+| R43 | Physical qualification | Documented hardware matrix, extended soak, power loss, performance, security review and release recovery |
+
+Dependencies may be prototyped earlier. Record deviations explicitly. Keep the original release and a recovery path available. Publish reproducible inputs, hashes, VM profiles, negative tests and measured regressions. A successful component test alone cannot close an integration gate.

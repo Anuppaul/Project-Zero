@@ -8,6 +8,8 @@
   <a href="#development-progress">Progress</a> · <a href="#applications">Applications</a> · <a href="#run">Run locally</a> · <a href="#studies">Research map</a> · <a href="research/evidence/README.md">Evidence archive</a> · <a href="ROADMAP.md">Roadmap</a> · <a href="CITATION.cff">Cite</a>
 </p>
 
+**[OS target architecture and R31-O through R43 roadmap](os31/TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
+
 **Latest completed bounded OS milestone** · [R31-N native release signing and key lifecycle](research/R31-N.md) · [Signed release media and tests](os31n/) · [11/12 full OS gates; final VM release verified](os31/ARCHITECTURE.md)
 
 **R31-O-B verification checkpoint** · [R31-O-B](research/R31-O-B.md) resolves the Q35 native PCI secondary IDE timing admission failure: both newly built and custom-key Secure Boot signed resident versions pass the full live SDK oracle; nine signed release transactions, absent/ambiguous negative topologies and legacy PC regression pass. Positive guest TPM transport, authenticated counter binding and crash-safe anti-replay remain open. No change to the full OS gate count. [Code and tests](os31o/).

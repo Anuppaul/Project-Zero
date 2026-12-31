@@ -1,5 +1,7 @@
 # Roadmap
 
+**[OS target architecture and R31-O through R43 roadmap](os31/TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
+
 [R31-O-B](research/R31-O-B.md) resolves the Q35 native PCI secondary IDE timing admission failure: both newly built and custom-key Secure Boot signed resident versions pass the full live SDK oracle; nine signed release transactions, absent/ambiguous negative topologies and legacy PC regression pass. Positive guest TPM transport, authenticated counter binding and crash-safe anti-replay remain open. No change to the full OS gate count. [Code and tests](os31o/).
 
 **Remaining OS-12 qualification.** [R31-L](research/R31-L.md) verifies bounded VM install/update/rollback; [R31-M](research/R31-M.md) adds native deterministic disk provisioning from an explicit claim and otherwise empty disk. [R31-N](research/R31-N.md) verifies signing and two-key lifecycle for the two exact resident releases, including authorized rollback and revocation. General geometry, arbitrary future releases/key enrollment, authenticated manager boot chain, hardware monotonic anti-replay, broader security and physical hardware qualification remain open; no physical test inferred from QEMU. [Full ledger](os31/ARCHITECTURE.md) · 11/12 full gates; all 12 have VM evidence.
