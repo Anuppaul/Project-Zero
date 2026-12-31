@@ -2,7 +2,7 @@
 
 Adopted 2026-12-31. Baseline [3473931](https://github.com/Anuppaul/Project-Zero/commit/34739316ffab7f4fa39e659482889c0f82938a2b). This document records the design direction and release criteria. See the [implementation ledger](ARCHITECTURE.md) and [R31-O-B evidence](../research/R31-O-B.md) for measured results. Keep this document in version control as the design evolves. Record superseding decisions with their reason, migration and test evidence.
 
-## What works and what must change
+## Baseline at adoption
 
 The existing record-native resident takes control after UEFI ExitBootServices. The bounded Q35 VM boots two signed resident variants with native SDK checks. Earlier tests cover single-CPU integer contexts, ten isolated test tasks, a limited PZFS volume, fixed-peer ARP/IPv4/UDP, standard VGA at 640×480, two built-in windows and keyboard input. The three preauthorized 192-byte packages have up to 160 bytes of code each. The boot batch finishes and its private slots are reclaimed before GUI startup. Applications still need persistent execution and independent windows.
 
@@ -38,6 +38,8 @@ Keep the privileged core small. Retain the existing supervisor mechanisms while 
 - Isolate faults. Stop new requests, cancel outstanding work, quiesce hardware, revoke grants, reclaim resources, advance generations and restart with bounded retries. Never silently repeat an operation whose commit result is uncertain.
 
 ## Desktop and graphics
+
+**R36 implementation decision** — [Native GUI SDK evidence](../research/R36.md). Keep application text, selection and animation state private. Submit bounded, pointer-free controls through the R35 endpoint. Validate extended-grapheme endpoints before retention. Give only the pinned compositor the shared SDK text pages, immutable control snapshot and guarded rendering workspace. Keep the [two signed consumers and full-frame oracle](../os36/README.md) for future desktop regressions. The keyboard profile limits each control to 84 UTF-8 bytes.
 
 **R35 implementation decision** — [Native scene and recovery evidence](../research/R35.md). Keep the keyboard queue, focus changes, surface authority and final display copy in trusted code. Give the pinned Ring 3 compositor a read-only snapshot and a writable CPU buffer. Grant client drawing explicitly through v6 permission bit 0x08. Composite retained records in z-order within the dirty bounds. Preserve applications across restart. After two failed retries, stop delivering input, blank the display and require explicit rearm. Keep the [pixel and fault tests](../os35/README.md) for future graphics backends.
 
