@@ -21,7 +21,7 @@ from release_media import make
 import vm_release as vm
 import release_oracle as rel
 import resident_q35
-def run():
+def run(study=None):
     with tempfile.TemporaryDirectory(prefix='pz-secure-release-') as d:
         tmp=Path(d);fw,k,c=keypair(tmp);variables=enrolled(tmp,c)
         varfile=tmp/'vars.fd';varfile.write_bytes(variables)
@@ -55,18 +55,16 @@ def run():
             release_n.emit(a,tuple(map(len,imgs)))
             release_n.emit_signatures(a,tuple(map(len,imgs)),mods[1:],sigs)
             authority.emit(a,mods[0],records,fps)
-            counter_io.emit(a,transport=transport)
+            if callable(transport):transport(a)
+            else:counter_io.emit(a,transport=transport)
             emit_gate(a);crypto.emit(a)
             ro=align(0x1000+len(a.raw),4096)
             a.labels['rel_v1']=ro;a.labels['rel_v2']=ro+0x200000
             efi=manager_o.pack(a,b''.join(img.ljust(0x200000,b'\0') for img in imgs),state_bytes=0x224000)
             return sign_pe(efi,tmp,k,c)
-        media=[bytes(make(artifact(i),deployment=i==0)) for i in range(6)]
-        print('Prepared six disposable signed release media; starting actual VM',flush=True)
-        no_tpm=bytes(make(artifact(1,'tcg2'),deployment=False))
         real=subprocess.Popen
         fds=[]
-        wire=True
+        wire=study is None
         topology="unique"
         def launch(args,**kw):
             args=list(args)
@@ -97,6 +95,17 @@ def run():
             at=(100003+(e-1)%2)*512
             return disk[:at]+records[e-1]+disk[at+512:]
 
+        # The vTPM profile shares the same signed inputs and Q35 wiring.
+        # It builds no COM2 media and never uses the host device relay.
+        if study is not None:
+            try:return study(artifact,imgs,policy,launch)
+            finally:
+                vm.v.c.CODE,vm.v.c.VARS=oldcode,oldvars
+                vm.K,vm.L=originals
+
+        media=[bytes(make(artifact(i),deployment=i==0)) for i in range(6)]
+        print('Prepared six disposable signed release media; starting actual VM',flush=True)
+        no_tpm=bytes(make(artifact(1,'tcg2'),deployment=False))
         def boot(title,disk,mode,expected,version=None,cut=None,tcg=False):
             nonlocal wire
             wire=not tcg

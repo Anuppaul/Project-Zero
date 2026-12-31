@@ -2,6 +2,12 @@
 
 Verified parent R31-N: `1e3de42c1dcf03e980d31b2f93cc5addde40dbc2`. R31-O remains open. All guest runtime logic is literal x86-64; Python performs external layout, signing/verification adapters, test orchestration and independent oracles.
 
+## R43-B vTPM integration
+
+[QEMU results](../research/R43-B.md) · [Reproduction](../os43b/README.md) · [Configuration](vtpm.py) · [TIS log](tpm_vm_check.log) · [CRB log](../os43b/crb.log)
+
+The original EFI counter probe now uses an inherited socket pair. The signed policy study uses direct EFI TCG2 submissions with native family and NV definition checks. The older COM2 experiment remains independently runnable. Its transport limitations below describe that earlier run.
+
 ## R31-O-C counter and signed policy experiment
 
 See the [policy transaction study](../research/R31-O-C.md) and [Q35 VM results](counter_vm.log). Test only on disposable media. This lab uses temporary custom Secure Boot keys, a preinitialized counter at 1, single-writer policy changes and an external COM2 device fixture backed by libtpms. No production keys, authenticated enrollment, or positive TCG2 VM claim. The historical R31-O-B media and tests keep their original behavior.
@@ -28,7 +34,7 @@ sha256sum -c os31o/SHA256SUMS
 - `manager_o.py`: R31-N release manager copied with a native SecureBoot/SetupMode check before block I/O, no edit to R31-N binaries. `secure_release_vm.py`: Q35/SMM VM release transactions with two exact, newly firmware-signed R31-K/L resident images, fresh root and A/B test keys, independent full-disk byte oracle; six accepted and three refusal transactions. The older pc/PIIX profile yielded no terminal serial receipt with secure firmware. Separate real resident probes for both versions observed the authenticated manager version receipt but not certified native SDK readiness on q35. Do not infer resident SDK readiness from a manager version receipt.
 - `tpm_probe.py`: native EFI TCG2 LocateProtocol/SubmitCommand and fixed disposable NV counter commands; 137 CPU parser cases with the R31-O-C correction. `epoch_gate.py`: 144 actual CPU epoch predicate cases; requires independently authenticated counter. Not connected to the manager.
 - `tpm_model_check.py`: actual external libtpms engine counter 1 -> 2, permanent state reload -> 2; not a positive guest VM. Missing TPM negative actual guest refused.
-- `tpm_vm_check.py`: positive test harness requires ordinary swtpm Unix socket. Current sandbox denies AF_UNIX socket creation; QEMU TPM-positive test remains blocked.
+- [The original socket-path attempt](tcg2_retry.log) failed. [The updated test](tpm_vm_check.py) passed cold vTPM reads using an inherited control connection.
 
 ## Reproduce
 
@@ -50,7 +56,7 @@ python os31o/tpm_vm_check.py
 
 The package setup above is lab-local; an equivalent authorized host installation may be used. TPM tests must use disposable emulator state only. Empty owner authorization and fixed test index are lab-only, not production provisioning. Temporary signing keys are not committed.
 
-See [VM boot evidence](secure_vm_check.log), [release transactions](secure_release_vm.log), [CPU regression](cpu_regression.log), [TPM blocker](tpm_vm_check.log), [socket preflight](socket_preflight.log), [legacy profile blocker](secure_release_pc_blocked.log), [research](../research/R31-O-A.md).
+See [VM boot evidence](secure_vm_check.log), [release transactions](secure_release_vm.log), [CPU regression](cpu_regression.log), [vTPM results](tpm_vm_check.log), [socket preflight](socket_preflight.log), [legacy profile blocker](secure_release_pc_blocked.log), [research](../research/R31-O-A.md).
 
 ## R31-O-B verified Q35 compatibility
 
@@ -76,4 +82,4 @@ python os31o/pci_legacy_vm.py
 
 ## Still open
 
-Positive guest TPM transport; authenticated TPM provisioning, counter-to-signed-policy binding, increment/commit crash recovery and state-rollback resistance; production trust enrollment, key custody, physical qualification. Authenticated firmware boot does not by itself prevent replay of earlier authentic signed trust sectors. Do not claim full R31-O or promote the OS gate count. No existing R31-N released media are modified.
+The QEMU tests establish persistence of disposable TPM state, signed policy selection and interrupted counter transitions. Authenticated device enrollment, production key custody, joint disk and vTPM snapshot rollback protection, KVM execution and physical durability still require separate evidence. The release media for R31-N remain unchanged.

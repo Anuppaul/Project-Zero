@@ -1,0 +1,29 @@
+PASS TCG2 guarded counter 1151 08f68d97aa94e9b4abbd50848276de09d26b25164180eee9feebef53fe57a32e NV name 000bf336563bf17a71323464df8c755636121cb79103690426f2040802fcd5f3d1a4
+read synthetic EFI ns/call including host bridge and reset [1949, 1824, 1975, 2453, 1850, 1886, 1734] median 1886
+increment synthetic EFI ns/call including host bridge and reset [923, 1449, 1881, 1899, 2435, 1926, 1797] median 1881
+PASS 190 native CPU cases, request sequence, family and NV public checks, EFI errors and cleared results
+PASS literal native TPM response parser: 137 cases (exact framing, counter endian, malformed lengths, status, session fields, mode)
+PASS actual native selector 142 bytes 343 Cartesian cases
+PASS native state selection: epoch 1 -> 2 old/staged/committed/replayed
+PASS native state selection: epoch 2 -> 3 old/staged/committed/replayed
+NOT end-to-end crash qualification: authenticated transport and durable ordering not exercised
+PASS native signed selection, invalid/missing counter, enroll baseline and malformed sectors 54
+PASS epoch 1 -> 2 10 I/O failures, lost reply, successful commit, invalid releases and counter drift
+PASS epoch 2 -> 3 10 I/O failures, lost reply, successful commit, invalid releases and counter drift
+PASS 86 native CPU scenarios with RAM-backed lab I/O and actual RSA checks
+PASS 9 actual x86-64 TCG2 adapter cases with synthetic EFI tables and real libtpms replies
+PASS GUID, protocol pointer, input wire, output capacity, fifth argument, status, counter 1 and 2, error clearing
+External ABI fixture only. Positive firmware TCG2 remains open.
+volatile43.py: OK
+PASS QUALIFY.EFI 6144 b3f66a42ab14f36f5a84f85100ccc989ae10ffadc42f1acec364a34387df2fbe
+PASS banks.bin 4096 8f67a3921bd9fa3e9a06b762a03492af6d8f1a7086d4187eb8a3dfdfd2c7a325
+PASS dbes.bin 3193 47a52352bfb7610bb4f1a0793ce00c8c06dc7b419bcfc50b63ae7e763006d1a8
+PASS developer.bin 8704 afbf916540b4aad2b8b694f22ed6cd8e1dba9b794fcf8adf651fb6e9cb4789eb
+PASS sealed.bin 8704 3da5831b734d6a0d4f3be389965520391fba5930d34f5c230b1a70b0fddf4c94
+PASS components.json 2237 434dd07b59d4d221fc4d6e2837519175357b511c1f4b50f333968c0332e2de2a
+PASS 2 vCPUs, resident boots and hash chain
+PASS 4 vCPUs, resident boots and hash chain
+PASS baseline 602.736 871 1742 2742 88
+PASS resident 600.851 788 1576 3233 79
+PASS final 300.419 330 660 1483 33
+PASS probe, recovery, publication boundaries and independent evidence checks. Physical acceptance remains open.

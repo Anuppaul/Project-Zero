@@ -1,0 +1,21 @@
+KVM unavailable: qemu-system-x86_64: Could not access KVM kernel module: No such file or directory
+qemu-system-x86_64: failed to initialize kvm: No such file or directory
+QMP tcg KVM enabled False TPM []
+read TPM False receipt (1, 0)
+QMP tcg KVM enabled False TPM [{'model': 'tpm-crb', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+read TPM True receipt (1, 0)
+QMP tcg KVM enabled False TPM [{'model': 'tpm-crb', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+define TPM True receipt (0, 0)
+QMP tcg KVM enabled False TPM [{'model': 'tpm-crb', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+increment TPM True receipt (0, 0)
+QMP tcg KVM enabled False TPM [{'model': 'tpm-crb', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+read TPM True receipt (0, 1)
+QMP tcg KVM enabled False TPM [{'model': 'tpm-crb', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+increment TPM True receipt (0, 0)
+QMP tcg KVM enabled False TPM [{'model': 'tpm-crb', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+read TPM True receipt (0, 2)
+QMP tcg KVM enabled False TPM [{'model': 'tpm-crb', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+define TPM True receipt (1, 0)
+QMP tcg KVM enabled False TPM [{'model': 'tpm-crb', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+read TPM True receipt (0, 2)
+PASS tpm-crb tcg native TCG2 NV 1 -> 2 -> 2, fresh QEMU and swtpm per boot, missing TPM, undefined index and duplicate definition denied

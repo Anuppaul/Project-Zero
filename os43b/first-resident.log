@@ -1,0 +1,73 @@
+START flush and retry
+swtpm: Data client disconnected
+boot catalog36 1 b811f925e7606780bfa5a6b4aa75edbb30015c7c225eb25eebc2db8aa24bd175
+Physical frame map exact, active/taken/returned/peak/refused/resizes 0 0 0 0 0 0
+PASS supervisor leaves 1631 44 guard gaps, NX, no writable executable aliases
+CPU switches/preemptions/heap requests/remote root checks/slot mask [(107, 1, 0, 0, '0x3')]
+Epoch, tickets, queued tickets, peak simultaneous dispatch 0 58 0 1
+CPU loads, placements, transfers, cleared contexts, FX saves [2] 1 0 0 107
+swtpm: Data client disconnected
+PASS catalog36 1 5 881ce9c272872503f03aa6d22c46151cc7f0462d17eddae38d0dda1a80473aea 9.016s
+swtpm: Data client disconnected
+SEED 1370624 bd02be3ce23afee36baa601a0bb51164405fe17085f5328e7e4107d229e8487b selector 8704 4a38c7ae13e3787e2113f6c26eb9715b929b5e92bb852f3fbc4ab8dd604eaee9 anchor 579e610be1c8017dbe05b438ad3bcf78f699bd31924380757d296a9bf50bf420
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+swtpm: Data client disconnected
+PASS failed ATA flush after firmware readback, stopped before desktop, unchanged archive and TPM
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xd653000 state 0xd7a3000 frames 2
+swtpm: Data client disconnected
+PASS fresh boot retried and persisted the identical OS
+START secure boot
+swtpm: Data client disconnected
+boot catalog36 1 b811f925e7606780bfa5a6b4aa75edbb30015c7c225eb25eebc2db8aa24bd175
+Physical frame map exact, active/taken/returned/peak/refused/resizes 0 0 0 0 0 0
+PASS supervisor leaves 1631 44 guard gaps, NX, no writable executable aliases
+CPU switches/preemptions/heap requests/remote root checks/slot mask [(43, 2, 0, 0, '0x3')]
+Epoch, tickets, queued tickets, peak simultaneous dispatch 0 25 0 1
+CPU loads, placements, transfers, cleared contexts, FX saves [2] 1 0 0 43
+swtpm: Data client disconnected
+PASS catalog36 1 5 881ce9c272872503f03aa6d22c46151cc7f0462d17eddae38d0dda1a80473aea 21.154s
+swtpm: Data client disconnected
+SEED 1372168 f0e55d46f0606e8ec1dd25f1443db6c73fb42675d36bf032a612369d1a55818b selector 10248 90cd2a94bf9fd4792ca29d78df382e2d999c0945a8a9459efc6cb67de14010c2 anchor baf3c85f360bc64b8668b88a49526dd2de9749e040194c1899f96a8c56ae192a
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PASS signed selector refused SetupMode, no repair
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xc3e1000 state 0xc531000 frames 2
+PASS private RW/NX pages 392 user roots 2 no W+X
+PASS private RW/NX pages 392 user roots 3 no W+X
+PASS OVMF Secure Boot, signed selector and signed desktop, exact pinned repair, unsigned DBES install disabled, Goals live
+RECEIPTS b'0\r\nPZREL:TARGET\r\nPZ43:SECURE\r\nPZ43:REPAIR\r\nPZ43:RESTORED\r\nPZREL:SUCCESS\r\nPZREL:VERSION:1\r\nApps 0/2\r\nProject Zero R31-K | resident ready | COM1 115200 8N1\r\n'
+swtpm: Data client disconnected
+START missing TPM and replay
+swtpm: Data client disconnected
+boot catalog36 1 b811f925e7606780bfa5a6b4aa75edbb30015c7c225eb25eebc2db8aa24bd175
+Physical frame map exact, active/taken/returned/peak/refused/resizes 0 0 0 0 0 0
+PASS supervisor leaves 1631 44 guard gaps, NX, no writable executable aliases
+CPU switches/preemptions/heap requests/remote root checks/slot mask [(49, 1, 0, 0, '0x3')]
+Epoch, tickets, queued tickets, peak simultaneous dispatch 0 29 0 1
+CPU loads, placements, transfers, cleared contexts, FX saves [2] 1 0 0 49
+swtpm: Data client disconnected
+PASS catalog36 1 5 881ce9c272872503f03aa6d22c46151cc7f0462d17eddae38d0dda1a80473aea 22.299s
+swtpm: Data client disconnected
+SEED 1370624 7020dc90ff0ee19dad147b294cc68aae27aa326b6ce70bc7e458b72b4df53568 selector 8704 9d9657de43fa31c6a0f95de97225833a9c4d70d6f2b85257670ac592af3bf40d anchor 8df03ab56214c70bc207d09052a8a888fa4ba7eb3d615789914557c7f89fc84b
+QMP tcg KVM enabled False TPM []
+PASS no TPM, no writes, no desktop
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xd634000 state 0xd784000 frames 2
+DECODE gen 0 app 0x0 references 6118 noncanonical displacements 0 slot 1c33d19d8b0b54b4c6e838e0ca4435a0e2d22f3a00ad4a7f0536cb48cad86b5e anchor 8df03ab56214c70bc207d09052a8a888fa4ba7eb3d615789914557c7f89fc84b
+DECODE gen 1 app 0x5601 references 6118 noncanonical displacements 19 slot 80fda91314c173e72fc69c152434b4b855bd9fc2c4bf847e67ea3fc4868428ef anchor 64cd6e839a9eaacf5e93ac5dc3523993955c9fc86338287185ecf0be90ed07bd
+PASS guest image 1 changed bytes 7135 normalized ece89d7506e1bd9e5ef892fbcec277749cfd4bb08779385f8318f18579e000a7
+PREVIEW ms 1954.88
+PZLIVE02 boot 1 base 0xd653000 state 0xd7a3000 frames 2
+swtpm: Data client disconnected
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+swtpm: Data client disconnected
+PASS replay of both complete seed disks rejected against generation 1
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xd653000 state 0xd7a3000 frames 2
+PASS private RW/NX pages 392 user roots 3 no W+X
+PASS F8 activated goals036
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+PASS current archive alone restored committed generation 1 and launched Goals
+PASS R43 desktop fixture, 7 TIS launches and 1 no-device control, same vTPM transport

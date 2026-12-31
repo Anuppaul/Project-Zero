@@ -1,0 +1,128 @@
+Unsigned native resident SHA256 c33c8d7da83ae16401ec69be371c325f02839c9604c96e1c7e7e9e45d4d3277a
+Unsigned native resident SHA256 ba7457a4c40266ed5ef2c77aec4200627d282fba3208e3a58cd3eef461b7bd14
+swtpm: Data client disconnected
+PASS independent ordinary NV fixture reads 1 at the same handle
+START absent device
+QMP tcg KVM enabled False TPM []
+NATIVE phase 1 checks 0 epoch/mask (0, 0) stage/result (0, 1)
+PASS absent device NV None target 8364a40ead3fdf5ad667c360a2356b9a60633622d4a957fdd96755e53b0f6993 seconds 9.651
+START undefined counter
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+NATIVE phase 3 checks 0 epoch/mask (0, 0) stage/result (0, 1)
+PASS undefined counter NV None target 8364a40ead3fdf5ad667c360a2356b9a60633622d4a957fdd96755e53b0f6993 seconds 6.527
+START ordinary NV rejected
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+NATIVE phase 3 checks 0 epoch/mask (0, 0) stage/result (0, 1)
+PASS ordinary NV rejected NV None target 8364a40ead3fdf5ad667c360a2356b9a60633622d4a957fdd96755e53b0f6993 seconds 5.918
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+define TPM True receipt (0, 0)
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+increment TPM True receipt (0, 0)
+swtpm: Data client disconnected
+START install A
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+NATIVE phase 4 checks 3 epoch/mask (1, 1) stage/result (5, 0)
+swtpm: Data client disconnected
+PASS install A NV 1 target 7daf52295c95ccfe672078493ae56556b5c37fd7611c6d33def3e26848e76bed seconds 8.191
+START cut before increment
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+NATIVE phase 4 checks 4 epoch/mask (1, 1) stage/result (3, 0)
+swtpm: Data client disconnected
+PASS cut before increment NV 1 target 4f178ca3588e9ce22f1bdc60c431af9920f8b5f43012dd58f2ff6055140b671e seconds 8.189
+START staging cannot enable B
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+NATIVE phase 4 checks 1 epoch/mask (1, 1) stage/result (0, 0)
+swtpm: Data client disconnected
+PASS staging cannot enable B NV 1 target 4f178ca3588e9ce22f1bdc60c431af9920f8b5f43012dd58f2ff6055140b671e seconds 17.924
+START staged boots A
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=45455, mapped=2, freed frame=0x102000
+PASS 256MiB: 1481 exact supervisor leaves, 9 kernel guards, no W+X
+  live sealed GDT/TSS/IDT: exact 256 gates, sole DPL3 INT80, user CS 0x33 SS 0x2b
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0xbfc2e4a old RSP=0xc0f8fe8 IST1 frame=0xc215fc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0xbfc2e9a old RSP=0xc0f8fe8 IST1 frame=0xc215fc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0xbfc2ee7 old RSP=0xc0f8fe8 IST1 frame=0xc215fc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0xbfc2f40 old RSP=0xc0f8fe8 IST1 frame=0xc215fc8
+    actual exception 5: vector=14 err=0x0 CR2=0xc0e9000 saved RIP=0xbfc2f9a old RSP=0xc0f8fe8 IST1 frame=0xc215fc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  exact 10 task roots and 40 private paging pages; 1481 supervisor leaves shared identically; each task has only 3 user leaves, 2 guard holes; exact 10 private data/stack pairs and 10 distinct immutable user code pages
+  PASS actual CPL3 I/O refusal at port 0x1ce, IOPL0; task2 display backbuffer read PF
+PASS F scheduler trace: 82 ordered dispatches, 21 preemptions (10/11 workers), 53 syscalls (50 IPC), 0 user NMI; 10 exact terminal frames and full GPRs
+PASS IPC: 50 native audit records match independent endpoint/epoch/FIFO model and actual CPL3 inputs; errors={-13: 11, -22: 5, -11: 11, -116: 2}
+  exact ep0 epoch=2 send=4 recv=2 purge=2; ep1 epoch=1 send=2 recv=2; trusted sender despite forged claim, revocation and survivor verified
+  PASS all policy rights, counters, queue heads, sequence numbers, slots, audit bytes, and three user validation receipts
+PASS actual isolated app schedule: mask=0x7, 15 ordered dispatches, 0 PIT preemptions, 14 syscalls (11 SDK), 2 completions, 1 failures (0 budget), 0 NMIs; all terminal frames and empty records exact
+  PASS exact per-app SDK authority and result receipts [(4, 1, 0, 1, 0, 2, 0, 10), (4, 0, 1, 1, 0, 2, 0, 8589934593), (3, 0, 0, 0, 3, 0, -13, 0)]
+  PASS actual VGA application summary and all 307200 pixels against independent desktop oracle
+PASS selected resident version 1 actual SDK apps and live COM1; full oracle True
+swtpm: Data client disconnected
+PASS staged boots A NV 1 target 4f178ca3588e9ce22f1bdc60c431af9920f8b5f43012dd58f2ff6055140b671e seconds 16.058
+START rotate once
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+NATIVE phase 4 checks 5 epoch/mask (2, 3) stage/result (5, 0)
+swtpm: Data client disconnected
+PASS rotate once NV 2 target 4f178ca3588e9ce22f1bdc60c431af9920f8b5f43012dd58f2ff6055140b671e seconds 7.933
+START older epoch 1 denied
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+NATIVE phase 4 checks 1 epoch/mask (0, 0) stage/result (0, -13)
+swtpm: Data client disconnected
+PASS older epoch 1 denied NV 2 target 7daf52295c95ccfe672078493ae56556b5c37fd7611c6d33def3e26848e76bed seconds 8.504
+START install B
+QMP tcg KVM enabled False TPM [{'model': 'tpm-crb', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+NATIVE phase 4 checks 1 epoch/mask (2, 3) stage/result (0, 0)
+swtpm: Data client disconnected
+PASS install B NV 2 target 80f553ceb9286c4cab2bce759caed7a2dd3e2b177e982669aec139be8d9ef84f seconds 9.134
+START cut after increment before parsing
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+NATIVE phase 4 checks 4 epoch/mask (2, 3) stage/result (3, 0)
+swtpm: Data client disconnected
+PASS cut after increment before parsing NV 3 target 960be54a3cbb0ae898ac424bfea7d4f33afcbec12fb37783eb0dc411d6b07fb8 seconds 9.461
+START no duplicate revocation
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+NATIVE phase 4 checks 1 epoch/mask (0, 0) stage/result (0, -13)
+swtpm: Data client disconnected
+PASS no duplicate revocation NV 3 target 960be54a3cbb0ae898ac424bfea7d4f33afcbec12fb37783eb0dc411d6b07fb8 seconds 9.597
+START older epoch 2 denied
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+NATIVE phase 4 checks 1 epoch/mask (0, 0) stage/result (0, -13)
+swtpm: Data client disconnected
+PASS older epoch 2 denied NV 3 target 80f553ceb9286c4cab2bce759caed7a2dd3e2b177e982669aec139be8d9ef84f seconds 11.544
+START revoked A denied
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+NATIVE phase 4 checks 1 epoch/mask (3, 2) stage/result (0, 0)
+swtpm: Data client disconnected
+PASS revoked A denied NV 3 target 960be54a3cbb0ae898ac424bfea7d4f33afcbec12fb37783eb0dc411d6b07fb8 seconds 9.428
+START damaged policy
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+NATIVE phase 0 checks 0 epoch/mask (0, 0) stage/result (0, -74)
+swtpm: Data client disconnected
+PASS damaged policy NV 3 target 1b1a5757b33832ff9326e5b1e2c34e5ca4a0b8dcda83c81cf9778150ded26ce9 seconds 8.278
+START fresh replacement denied
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+NATIVE phase 3 checks 0 epoch/mask (0, 0) stage/result (0, 1)
+PASS fresh replacement denied NV None target 960be54a3cbb0ae898ac424bfea7d4f33afcbec12fb37783eb0dc411d6b07fb8 seconds 7.771
+START recovered B
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=45455, mapped=2, freed frame=0x102000
+PASS 256MiB: 1481 exact supervisor leaves, 9 kernel guards, no W+X
+  live sealed GDT/TSS/IDT: exact 256 gates, sole DPL3 INT80, user CS 0x33 SS 0x2b
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0xbfc2e4a old RSP=0xc0f8fe8 IST1 frame=0xc215fc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0xbfc2e9a old RSP=0xc0f8fe8 IST1 frame=0xc215fc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0xbfc2ee7 old RSP=0xc0f8fe8 IST1 frame=0xc215fc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0xbfc2f40 old RSP=0xc0f8fe8 IST1 frame=0xc215fc8
+    actual exception 5: vector=14 err=0x0 CR2=0xc0e9000 saved RIP=0xbfc2f9a old RSP=0xc0f8fe8 IST1 frame=0xc215fc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  exact 10 task roots and 40 private paging pages; 1481 supervisor leaves shared identically; each task has only 3 user leaves, 2 guard holes; exact 10 private data/stack pairs and 10 distinct immutable user code pages
+  PASS actual CPL3 I/O refusal at port 0x1ce, IOPL0; task2 display backbuffer read PF
+PASS F scheduler trace: 84 ordered dispatches, 26 preemptions (14/12 workers), 50 syscalls (47 IPC), 0 user NMI; 10 exact terminal frames and full GPRs
+PASS IPC: 47 native audit records match independent endpoint/epoch/FIFO model and actual CPL3 inputs; errors={-13: 11, -22: 5, -11: 8, -116: 2}
+  exact ep0 epoch=2 send=4 recv=2 purge=2; ep1 epoch=1 send=2 recv=2; trusted sender despite forged claim, revocation and survivor verified
+  PASS all policy rights, counters, queue heads, sequence numbers, slots, audit bytes, and three user validation receipts
+PASS actual isolated app schedule: mask=0x7, 15 ordered dispatches, 0 PIT preemptions, 14 syscalls (11 SDK), 2 completions, 1 failures (0 budget), 0 NMIs; all terminal frames and empty records exact
+  PASS exact per-app SDK authority and result receipts [(4, 1, 0, 1, 0, 2, 0, 10), (4, 0, 1, 1, 0, 2, 0, 8589934593), (3, 0, 0, 0, 3, 0, -13, 0)]
+  PASS actual VGA application summary and all 307200 pixels against independent desktop oracle
+PASS selected resident version 2 actual SDK apps and live COM1; full oracle True
+swtpm: Data client disconnected
+PASS recovered B NV 3 target 960be54a3cbb0ae898ac424bfea7d4f33afcbec12fb37783eb0dc411d6b07fb8 seconds 23.552
+swtpm: Data client disconnected
+PASS signed TCG2 transactions 17 cases, two cuts, exact target disks, both SDK boots, NV 1 -> 2 -> 3

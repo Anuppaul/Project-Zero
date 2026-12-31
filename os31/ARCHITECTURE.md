@@ -1,6 +1,8 @@
-# Project Zero OS — record-native architecture through R43 VM work
+# Project Zero OS — record-native architecture through R43-B VM work
 
 **[OS target architecture and R31-O through R43 roadmap](TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
+
+**[R43-B · QEMU vTPM 2.0](../research/R43-B.md)** · The firmware counter passed cold boots with TIS and CRB. A signed manager enforced rotation and revocation across two interrupted transactions. The R43 desktop also exercised the same socket transport. QEMU used TCG. KVM and physical qualification remain unverified. [Reproduce](../os43b/README.md).
 
 **[R43 recovery and hardware qualification](../research/R43.md)** · The VM restored the TPM-committed OS from a paired drive, including a Secure Boot run from separate read-only media. The hardware probe and short stress tests ran in QEMU. Physical qualification, extended endurance and production release approval remain open. [Run the tests](../os43/README.md) · [Probe screen](../os43/pc.png).
 
@@ -44,7 +46,7 @@
 
 **[R32-A service recovery checkpoint](../research/R32-A.md)** · Actual PC/OVMF Ring 3 fault and one restart, stale generation denial, exact reclamation, prior SDK receipts and live resident UART; two positive and two fail-closed VM cases. Full R32 and R31-O remain open; no gate promotion.
 
-**[R31-O-C counter transactions](../research/R31-O-C.md)** · 14 Q35 VM cases passed, including two interrupted policy transitions. The positive path used a disposable libtpms engine over a test-only COM2 adapter. Authenticated provisioning and positive firmware TCG2 qualification remain open.
+**[R31-O-C counter transactions](../research/R31-O-C.md)** · 14 Q35 VM cases passed, including two interrupted policy transitions. The positive path used a disposable libtpms engine over a test-only COM2 adapter. The later [R43-B study](../research/R43-B.md) exercised firmware TCG2. Authenticated platform enrollment remains open.
 
 **R31-O-B checkpoint:** [bounded Q35 authenticated resident SDK compatibility](../research/R31-O-B.md). The TPM binding and crash-safe anti-replay gate remains open; no change to the full ledger.
 
@@ -78,6 +80,8 @@ Use existing hardware interfaces, not the structure of a proprietary or existing
     [R42](../research/R42.md) gives the pinned launcher separate build, install and discard requests. The resident resolves the selected app against the current catalog, emits a successor from its immutable sections, verifies its layout and relative references, writes the inactive bank and publishes it through a dedicated TPM extend index. The [UEFI selector](../os42/boot42.py) verifies the full record before loading. The original release-signing profile remains separate.
 
     [R43](../research/R43.md) adds a paired release archive to the same publication boundary. The resident stages and verifies the archive before writing the primary. A single TPM state identifies the committed bank on both. Only the selector can repair the primary at boot. A signed profile also checks a pinned bank digest and denies local OS builds. A separate [inventory utility](../os43/probe43.py) exercises firmware discovery without provisioning a machine.
+
+    [R43-B](../research/R43-B.md) verifies an inherited vTPM control channel and keeps the policy counter separate from both desktop extend indices. The signed manager checks the TPM family, written counter attributes and SHA-256 Name before NV use. A fresh emulator without the enrolled index grants no release authority.
 
 
 

@@ -83,6 +83,8 @@ For R31-O, validate signed policy slots and the independent counter. Keep the cu
 
 **R43 implementation decision** — [Recovery evidence and open gates](../research/R43.md). Give a second physical role to a paired copy of the OS record. Commit once after comparing both inactive banks. Keep the recovery selector outside the resident and allow it to repair only the exact committed bank on the identified primary. Preserve the archive, application catalog and trust state during recovery. Separate the self-hosting lab from the signed release profile. In the latter, require firmware trust, the signed selector's release digest and the existing TPM state to agree. Retain independently bootable recovery media. Require physical power cuts and long-duration measurements on each supported hardware profile before release.
 
+**R43-B implementation decision** — [vTPM evidence](../research/R43-B.md). Keep the TPM emulator control socket private to the lab processes. Require QMP to confirm the selected device and accelerator. On the signed policy path, admit only the provisioned TPM 2.0 counter definition and its expected Name. Read back after every confirmed change and use a fresh read after any interruption. An index Name binds public attributes. A deployment must establish platform identity separately and keep an independent trust anchor outside a restorable VM snapshot.
+
 ## Delivery sequence and acceptance
 
 | Stage | Deliverable | Evidence required before acceptance |

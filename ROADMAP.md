@@ -2,6 +2,8 @@
 
 **[OS target architecture and R31-O through R43 roadmap](os31/TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
 
+**[R43-B · QEMU vTPM 2.0](research/R43-B.md)** · The firmware counter passed cold boots with TIS and CRB. A signed manager enforced rotation and revocation across two interrupted transactions. The R43 desktop also exercised the same socket transport. QEMU used TCG. KVM and physical qualification remain unverified. [Reproduce](os43b/README.md).
+
 **[R43 recovery and hardware qualification](research/R43.md)** · The VM restored the TPM-committed OS from a paired drive, including a Secure Boot run from separate read-only media. The hardware probe and short stress tests ran in QEMU. Physical qualification, extended endurance and production release approval remain open. [Run the tests](os43/README.md) · [Probe screen](os43/pc.png).
 
 **[R42 self-hosted DBES](research/R42.md)** · Zero OS built, verified, installed and booted two successive native desktops in the same VM. The first successor built the second. The tests covered 1, 2, 4 and 8 vCPUs, interrupted installs and disk replay. [Build a successor](os42/README.md) · [Verified preview](os42/preview2.png).
@@ -44,9 +46,9 @@
 
 **[R32-A service recovery checkpoint](research/R32-A.md)** · Actual PC/OVMF Ring 3 fault and one restart, stale generation denial, exact reclamation, prior SDK receipts and live resident UART; two positive and two fail-closed VM cases. Full R32 and R31-O remain open; no gate promotion.
 
-**[R31-O-C counter transactions](research/R31-O-C.md)** · 14 Q35 VM cases passed, including two interrupted policy transitions. The positive path used a disposable libtpms engine over a test-only COM2 adapter. Authenticated provisioning and positive firmware TCG2 qualification remain open.
+**[R31-O-C counter transactions](research/R31-O-C.md)** · 14 Q35 VM cases passed, including two interrupted policy transitions. The positive path used a disposable libtpms engine over a test-only COM2 adapter. The later [R43-B study](research/R43-B.md) exercised firmware TCG2. Authenticated platform enrollment remains open.
 
-[R31-O-B](research/R31-O-B.md) resolves the Q35 native PCI secondary IDE timing admission failure: both newly built and custom-key Secure Boot signed resident versions pass the full live SDK oracle; nine signed release transactions, absent/ambiguous negative topologies and legacy PC regression pass. Positive guest TPM transport, authenticated counter binding and crash-safe anti-replay remain open. No change to the full OS gate count. [Code and tests](os31o/).
+[R31-O-B](research/R31-O-B.md) resolves the Q35 native PCI secondary IDE timing admission failure: both newly built and custom-key Secure Boot signed resident versions pass the full live SDK oracle; nine signed release transactions, absent/ambiguous negative topologies and legacy PC regression pass. [R43-B](research/R43-B.md) subsequently verified a guest vTPM and interrupted policy changes. Provisioning and deployment trust remain open. No change to the full OS gate count. [Code and tests](os31o/).
 
 **Remaining OS-12 qualification.** [R31-L](research/R31-L.md) verifies bounded VM install/update/rollback; [R31-M](research/R31-M.md) adds native deterministic disk provisioning from an explicit claim and otherwise empty disk. [R31-N](research/R31-N.md) verifies signing and two-key lifecycle for the two exact resident releases, including authorized rollback and revocation. General geometry, arbitrary future releases/key enrollment, authenticated manager boot chain, hardware monotonic anti-replay, broader security and physical hardware qualification remain open; no physical test inferred from QEMU. [Full ledger](os31/ARCHITECTURE.md) · 11/12 full gates; all 12 have VM evidence.
 
