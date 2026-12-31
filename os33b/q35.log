@@ -1,0 +1,20 @@
+Q35 raw EFI 1147904 dabd069f79fbcbf9c90528e21167c958c93d860daeca36d7f27c1ab278693e5c
+Disposable signed EFI SHA256 9be9d6cf51d2c61dfff3764bf670b566796b2a09482ef1f75a3e9cfcbe7496f0
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=47105, mapped=2, freed frame=0x102000
+PASS 256MiB: 1483 exact supervisor leaves, 9 kernel guards, no W+X
+  live sealed GDT/TSS/IDT: exact 256 gates, sole DPL3 INT80, user CS 0x33 SS 0x2b
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0xc919e4a old RSP=0xca51fe8 IST1 frame=0xcb6efc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0xc919e9a old RSP=0xca51fe8 IST1 frame=0xcb6efc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0xc919ee7 old RSP=0xca51fe8 IST1 frame=0xcb6efc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0xc919f40 old RSP=0xca51fe8 IST1 frame=0xcb6efc8
+    actual exception 5: vector=14 err=0x0 CR2=0xca42000 saved RIP=0xc919f9a old RSP=0xca51fe8 IST1 frame=0xcb6efc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  exact 10 task roots and 40 private paging pages; 1483 supervisor leaves shared identically; each task has only 3 user leaves, 2 guard holes; exact 10 private data/stack pairs and 10 distinct immutable user code pages
+  PASS actual CPL3 I/O refusal at port 0x1ce, IOPL0; task2 display backbuffer read PF
+PASS F scheduler trace: 127 ordered dispatches, 69 preemptions (35/34 workers), 50 syscalls (47 IPC), 0 user NMI; 10 exact terminal frames and full GPRs
+PASS IPC: 47 native audit records match independent endpoint/epoch/FIFO model and actual CPL3 inputs; errors={-13: 11, -22: 5, -11: 8, -116: 2}
+  exact ep0 epoch=2 send=4 recv=2 purge=2; ep1 epoch=1 send=2 recv=2; trusted sender despite forged claim, revocation and survivor verified
+  PASS all policy rights, counters, queue heads, sequence numbers, slots, audit bytes, and three user validation receipts
+  PASS actual VGA application summary and all 307200 pixels against independent desktop oracle
+PASS signed admission valid 256 MiB audit=(2, 2, 0, 0, 4097, 2, 5); survivor 5 -> 25; disk unchanged; 14.634s
+PASS enrolled Q35 Secure Boot direct resident and independently RSA-signed application; no TPM/release-manager claim
