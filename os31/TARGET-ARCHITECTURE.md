@@ -51,6 +51,8 @@ An application owns a private surface and submits bounded visual records through
 
 Start with a deterministic CPU renderer. Keep it available for recovery when GPU acceleration is unavailable or fails. Add independent windows, pointer capture, keyboard and touch focus, animation, curves, rounded corners, shadows, transparency, blur, gradients, textures, charts, high-DPI scaling and multiple monitors. Restrict input to its recipient. Require explicit permission for clipboard transfer and capture. Preserve application state across a compositor restart where possible.
 
+**R41 implementation decision** — [Display evidence](../research/R41.md). Preserve the compositor’s logical pixels across display changes. Place physical pitch, scaling, device commands, completion and reset under the resident’s existing dispatch ticket. Give applications only the bounded scene interface. Let the pinned launcher request scale, backend policy and recovery. A failed engine must leave a usable software path when scanout remains available. Future drivers must repeat the [pixel and device checks](../os41/check41.py) and [recovery exercise](../os41/recovery41.py). Evaluate latency separately for each backend and device.
+
 Keep English and Bengali as the initial text scope. Move shaping, glyph data, font validation, rasterization, editing geometry, wrapping, scrolling and text input behind native interfaces. Share validated read-only assets. In the measured 1,140,224-byte Q35 resident image, five text records (133, 177, 290, 291, 292) occupy 1,030,533 bytes including code and data. Measure resident and total storage, peak RAM, cold start and frame time after splitting them. Moving bytes alone establishes no saving.
 
 ## Storage, devices and network

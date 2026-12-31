@@ -1,0 +1,22 @@
+swtpm: Data client disconnected
+boot catalog36 2 b811f925e7606780bfa5a6b4aa75edbb30015c7c225eb25eebc2db8aa24bd175
+Physical frame map exact, active/taken/returned/peak/refused/resizes 0 0 0 0 0 0
+PASS supervisor leaves 1631 44 guard gaps, NX, no writable executable aliases
+CPU switches/preemptions/heap requests/remote root checks/slot mask [(131, 1, 0, 0, '0x3'), (0, 0, 0, 0, '0x0')]
+Epoch, tickets, queued tickets, peak simultaneous dispatch 263 70 0 1
+CPU loads, placements, transfers, cleared contexts, FX saves [2, 0] 1 0 0 131
+swtpm: Data client disconnected
+PASS catalog36 2 5 881ce9c272872503f03aa6d22c46151cc7f0462d17eddae38d0dda1a80473aea 7.851s
+R41 normalized EFI 1313280 05d46a3aef60114d596b789f4742241fed2fcb09c980fdeb0b5b62fbf98417b6
+R40 normalized EFI 1313280 05d46a3aef60114d596b789f4742241fed2fcb09c980fdeb0b5b62fbf98417b6
+session37 2 fault False 1313280 44c073ab0c25276a5eee81c57088bfa7285abd3cfa0eb00ebc102fe4413601ee input f46101266638b07b3a4efa5420f1a1391f72b687a0b3abcccc8fba51f6fb4b3d
+PASS manager page tables, read-only code and restricted capability 34947 a6d72942709e6088671d4a2118c6e2cb55bf53058f537bdc06cb96bd75560741
+Unobserved start, backend / probes / misses / faults 2 0 12 0
+Traceback (most recent call last):
+  File "os41/recovery41.py", line 49, in <module>
+    with tempfile.TemporaryDirectory() as tmp,profile():recover(Path(tmp))
+                                                        ^^^^^^^^^^^^^^^^^^
+  File "os41/recovery41.py", line 19, in recover
+    assert x.reg(144)==1 and x.reg(148)<8 and x.reg(48)==0
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
