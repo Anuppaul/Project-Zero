@@ -1,0 +1,79 @@
+{
+  "public_pair_hex": "505a34332d5055424c49432d50414952",
+  "developer": {
+    "unsigned_efi_bytes": 1370624,
+    "normalized_sha256": "c8dd56f82f98496e17cff75d3aea5d636ef46a1493e08b31987e57fafab24ae8",
+    "resident_rvas": {
+      "disk42_probe": 126976,
+      "copy43_probe": 128195,
+      "mirror_begin": 131984,
+      "mirror_write": 131997,
+      "mirror_compare": 132021,
+      "mirror_durable": 132045,
+      "primary_write": 132058,
+      "db_before_extend": 132235,
+      "db_after_extend": 132248,
+      "db_request": 131136,
+      "ui_denied": 106223,
+      "boot43_sync": 129414,
+      "boot43_flush": 129438
+    },
+    "selector_rvas": {
+      "check_rescue": 6368,
+      "try_bank": 7066,
+      "read_nv": 7564,
+      "record": 7754,
+      "repair_write": 7263,
+      "repair_flush": 7300,
+      "repair_read": 7314
+    }
+  },
+  "sealed": {
+    "unsigned_efi_bytes": 1370624,
+    "normalized_sha256": "dfc84d3a5e50b68cd01dfdd93342659a9b20061c804e11c79510d9caae2b590c",
+    "resident_rvas": {
+      "disk42_probe": 126976,
+      "copy43_probe": 128195,
+      "mirror_begin": 131989,
+      "mirror_write": 132002,
+      "mirror_compare": 132026,
+      "mirror_durable": 132050,
+      "primary_write": 132063,
+      "db_before_extend": 132240,
+      "db_after_extend": 132253,
+      "db_request": 131136,
+      "ui_denied": 106586
+    },
+    "selector_rvas": {
+      "check_rescue": 6368,
+      "try_bank": 7095,
+      "read_nv": 7593,
+      "record": 7783,
+      "repair_write": 7292,
+      "repair_flush": 7329,
+      "repair_read": 7343
+    }
+  },
+  "files": {
+    "QUALIFY.EFI": {
+      "bytes": 6144,
+      "sha256": "b3f66a42ab14f36f5a84f85100ccc989ae10ffadc42f1acec364a34387df2fbe"
+    },
+    "banks.bin": {
+      "bytes": 4096,
+      "sha256": "8f67a3921bd9fa3e9a06b762a03492af6d8f1a7086d4187eb8a3dfdfd2c7a325"
+    },
+    "dbes.bin": {
+      "bytes": 3193,
+      "sha256": "47a52352bfb7610bb4f1a0793ce00c8c06dc7b419bcfc50b63ae7e763006d1a8"
+    },
+    "developer.bin": {
+      "bytes": 8704,
+      "sha256": "afbf916540b4aad2b8b694f22ed6cd8e1dba9b794fcf8adf651fb6e9cb4789eb"
+    },
+    "sealed.bin": {
+      "bytes": 8704,
+      "sha256": "3da5831b734d6a0d4f3be389965520391fba5930d34f5c230b1a70b0fddf4c94"
+    }
+  }
+}

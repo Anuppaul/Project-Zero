@@ -1,0 +1,49 @@
+swtpm: Data client disconnected
+boot catalog36 4 b811f925e7606780bfa5a6b4aa75edbb30015c7c225eb25eebc2db8aa24bd175
+Physical frame map exact, active/taken/returned/peak/refused/resizes 0 0 0 0 0 0
+PASS supervisor leaves 1631 44 guard gaps, NX, no writable executable aliases
+CPU switches/preemptions/heap requests/remote root checks/slot mask [(48, 1, 0, 0, '0x3'), (0, 0, 0, 0, '0x0'), (0, 0, 0, 0, '0x0'), (0, 0, 0, 0, '0x0')]
+Epoch, tickets, queued tickets, peak simultaneous dispatch 97 29 0 1
+CPU loads, placements, transfers, cleared contexts, FX saves [2, 0, 0, 0] 1 0 0 48
+swtpm: Data client disconnected
+PASS catalog36 4 5 881ce9c272872503f03aa6d22c46151cc7f0462d17eddae38d0dda1a80473aea 13.314s
+swtpm: Data client disconnected
+SEED 1370624 f7ae5d3f320b897ecfe2996ee3a71cd8caf582105c0caa6daf6725df936a7a80 selector 8704 7562eb03f9b485ab85726c9f77e1847c7595f97e2542a42e1e5bdaba5c061294 anchor cd4ec48f02315a62f5cc0b5ff42a4476349ca807c4128c7a465201928a3110da
+PZLIVE02 boot 0 base 0xd616000 state 0xd766000 frames 2
+PASS private RW/NX pages 392 user roots 2 no W+X
+SCREEN 0 7c971196bd5e45ea8ddc74096220565523ad7d26c2628984102847f6a0684b73
+DECODE gen 0 app 0x0 references 6118 noncanonical displacements 0 slot 5c488db57bcb66f25497048dbf497680e931f44979cd460ad2167a62b64e4ec3 anchor cd4ec48f02315a62f5cc0b5ff42a4476349ca807c4128c7a465201928a3110da
+DECODE gen 1 app 0x5601 references 6118 noncanonical displacements 19 slot 99bfeb5663b6cd06a476412f7db035a499a0119ee4ea9833f35cb093c4d00eec anchor 85e517c7aa6cc01d5684e196c28c25ac44336f14b7eefaf63b142d15c9843a00
+PASS guest image 1 changed bytes 7135 normalized bc192cd63336f566acb24a87b409cfa310506f3bd6bb20e4c9762de8659151b0
+PREVIEW ms 1739.92
+PZLIVE02 boot 1 base 0xd63b000 state 0xd78b000 frames 2
+INSTALL 1 ms 19239.992 both copies 99bfeb5663b6cd06a476412f7db035a499a0119ee4ea9833f35cb093c4d00eec
+PASS private RW/NX pages 392 user roots 2 no W+X
+SCREEN 1 156f3af383acf3a7703be897028ed07d2835f9a5bdb9ba758b9bc4bca6ab3d21
+PASS private RW/NX pages 392 user roots 3 no W+X
+PASS F8 activated goals036
+DECODE gen 1 app 0x5601 references 6118 noncanonical displacements 19 slot 99bfeb5663b6cd06a476412f7db035a499a0119ee4ea9833f35cb093c4d00eec anchor 85e517c7aa6cc01d5684e196c28c25ac44336f14b7eefaf63b142d15c9843a00
+DECODE gen 2 app 0x5600 references 6118 noncanonical displacements 0 slot a7583ef4ac7373ca6170241795277a0531e11284d14b37139529f778055948f1 anchor dfcac8f52e7193ad75c20e443cd3b968136e4c99253e68fbcb8a2c6d43d90872
+PASS guest image 2 changed bytes 7103 normalized cb4b67be9a7ec8a63f9f9dab5653cbc0c96d7e8ac8f5adcdecde6d0c67c93571
+PREVIEW ms 5169.58
+PZLIVE02 boot 2 base 0xd63b000 state 0xd78b000 frames 2
+INSTALL 2 ms 22592.832 both copies a7583ef4ac7373ca6170241795277a0531e11284d14b37139529f778055948f1
+PASS private RW/NX pages 392 user roots 2 no W+X
+SCREEN 2 22c7569936986e3432068fc3c65e101be5a41f281260f68bdbe5a1c46b7c4a49
+PASS private RW/NX pages 392 user roots 3 no W+X
+PASS F8 activated notes036
+swtpm: Data client disconnected
+PZLIVE02 boot 0 base 0xd63b000 state 0xd78b000 frames 1
+RESTORE ms 13446.603 UEFI writes (1572864, 12, 1, 0)
+PASS private RW/NX pages 392 user roots 3 no W+X
+PASS F8 activated notes036
+swtpm: Data client disconnected
+PZLIVE02 boot 0 base 0xd646000 state 0xd796000 frames 2
+DECODE gen 2 app 0x5600 references 6118 noncanonical displacements 0 slot a7583ef4ac7373ca6170241795277a0531e11284d14b37139529f778055948f1 anchor dfcac8f52e7193ad75c20e443cd3b968136e4c99253e68fbcb8a2c6d43d90872
+DECODE gen 3 app 0x5600 references 6118 noncanonical displacements 19 slot 4335b02d032dbe81ac851884e2f1e6a4c5f12fcc54124e4a1739e0d132af15b7 anchor d8c1eb987de86d534c8c455435405db9282d9e638cc2c589bad83b74cb8a9adb
+PASS guest image 3 changed bytes 7101 normalized 3d4dcfd81fda303d732e0fa03c6da9a3c20566bf0df2b56b19e4827d6ac73f3d
+PREVIEW ms 3220.4
+PASS missing mirror, desktop available, F6 refused before primary writes
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+PASS R43 4 vCPUs, A/B/A, two device comparison, cold exact repair, degraded read and both anchors

@@ -1,0 +1,49 @@
+swtpm: Data client disconnected
+boot catalog36 2 b811f925e7606780bfa5a6b4aa75edbb30015c7c225eb25eebc2db8aa24bd175
+Physical frame map exact, active/taken/returned/peak/refused/resizes 0 0 0 0 0 0
+PASS supervisor leaves 1631 44 guard gaps, NX, no writable executable aliases
+CPU switches/preemptions/heap requests/remote root checks/slot mask [(32, 2, 0, 0, '0x3'), (0, 0, 0, 0, '0x0')]
+Epoch, tickets, queued tickets, peak simultaneous dispatch 65 19 0 1
+CPU loads, placements, transfers, cleared contexts, FX saves [2, 0] 1 0 0 32
+swtpm: Data client disconnected
+PASS catalog36 2 5 881ce9c272872503f03aa6d22c46151cc7f0462d17eddae38d0dda1a80473aea 10.005s
+swtpm: Data client disconnected
+SEED 1370624 0beb7fd35c522e863999f12fc6278a6f43fc6e0df6584cef23c36673b6791456 selector 8704 9b9cc250b814d5934d8ec5f6c56d781bdc4469b63be916cc9dcc1888e47cb759 anchor 6df0da34b01d07d370c908f15bdd720253c04a7f88d53ef7511981102768db4d
+PZLIVE02 boot 0 base 0xd626000 state 0xd776000 frames 2
+PASS private RW/NX pages 392 user roots 2 no W+X
+SCREEN 0 7c971196bd5e45ea8ddc74096220565523ad7d26c2628984102847f6a0684b73
+DECODE gen 0 app 0x0 references 6118 noncanonical displacements 0 slot 85df5d2e33c60741a1b4076e611db4178c580df1ae119f43287eb1241ff690e5 anchor 6df0da34b01d07d370c908f15bdd720253c04a7f88d53ef7511981102768db4d
+DECODE gen 1 app 0x5601 references 6118 noncanonical displacements 19 slot b53882c28090ec927493522da2318c19a3e973d516d318fb7a1b2878275284f1 anchor 585c11717aa5e0aa237c4cd315fb35675047d3b170676756005c78370710da77
+PASS guest image 1 changed bytes 7135 normalized c3e2c5bcddb2ca25c96586721c9e0dfe35456804c6c1877ef96d6b636c434b44
+PREVIEW ms 1772.99
+PZLIVE02 boot 1 base 0xd64b000 state 0xd79b000 frames 2
+INSTALL 1 ms 19391.811 both copies b53882c28090ec927493522da2318c19a3e973d516d318fb7a1b2878275284f1
+PASS private RW/NX pages 392 user roots 2 no W+X
+SCREEN 1 156f3af383acf3a7703be897028ed07d2835f9a5bdb9ba758b9bc4bca6ab3d21
+PASS private RW/NX pages 392 user roots 3 no W+X
+PASS F8 activated goals036
+DECODE gen 1 app 0x5601 references 6118 noncanonical displacements 19 slot b53882c28090ec927493522da2318c19a3e973d516d318fb7a1b2878275284f1 anchor 585c11717aa5e0aa237c4cd315fb35675047d3b170676756005c78370710da77
+DECODE gen 2 app 0x5600 references 6118 noncanonical displacements 0 slot 6f404d36ebedc56e14b18df5d8a4eb9c53993c58fe686a6ec6b87c827beca89a anchor 2cc3a4f4ea912b9381b64c92d4600d360bbcf5b50ee8e5df8eaf0001f0b72dea
+PASS guest image 2 changed bytes 7103 normalized dcc32818072ccf5e9d770c7016303270f5cd458374ba74d1ede7b793a7bb6d2c
+PREVIEW ms 1613.67
+PZLIVE02 boot 2 base 0xd64b000 state 0xd79b000 frames 2
+INSTALL 2 ms 45889.39 both copies 6f404d36ebedc56e14b18df5d8a4eb9c53993c58fe686a6ec6b87c827beca89a
+PASS private RW/NX pages 392 user roots 2 no W+X
+SCREEN 2 22c7569936986e3432068fc3c65e101be5a41f281260f68bdbe5a1c46b7c4a49
+PASS private RW/NX pages 392 user roots 3 no W+X
+PASS F8 activated notes036
+swtpm: Data client disconnected
+PZLIVE02 boot 0 base 0xd64b000 state 0xd79b000 frames 2
+RESTORE ms 10529.889 UEFI writes (1572864, 12, 1, 0)
+PASS private RW/NX pages 392 user roots 3 no W+X
+PASS F8 activated notes036
+swtpm: Data client disconnected
+PZLIVE02 boot 0 base 0xd656000 state 0xd7a6000 frames 1
+DECODE gen 2 app 0x5600 references 6118 noncanonical displacements 0 slot 6f404d36ebedc56e14b18df5d8a4eb9c53993c58fe686a6ec6b87c827beca89a anchor 2cc3a4f4ea912b9381b64c92d4600d360bbcf5b50ee8e5df8eaf0001f0b72dea
+DECODE gen 3 app 0x5600 references 6118 noncanonical displacements 19 slot cbe5c669ae69529b29a16ffaf7c93d1d07e7f1a6325d1bf3f30fb1cf6f83b1f4 anchor b8d4715426b7568d7a97197fd71ac293d463d8ee27ae36aab43a51faf3515abd
+PASS guest image 3 changed bytes 7101 normalized 863bf64853ff95215eba05b8991aba0fd7466b202dd71736ba5c600737247fe1
+PREVIEW ms 3538.53
+PASS missing mirror, desktop available, F6 refused before primary writes
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+PASS R43 2 vCPUs, A/B/A, two device comparison, cold exact repair, degraded read and both anchors

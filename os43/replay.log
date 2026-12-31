@@ -1,0 +1,27 @@
+swtpm: Data client disconnected
+boot catalog36 1 b811f925e7606780bfa5a6b4aa75edbb30015c7c225eb25eebc2db8aa24bd175
+Physical frame map exact, active/taken/returned/peak/refused/resizes 0 0 0 0 0 0
+PASS supervisor leaves 1631 44 guard gaps, NX, no writable executable aliases
+CPU switches/preemptions/heap requests/remote root checks/slot mask [(44, 3, 0, 0, '0x3')]
+Epoch, tickets, queued tickets, peak simultaneous dispatch 0 25 0 1
+CPU loads, placements, transfers, cleared contexts, FX saves [2] 1 0 0 44
+swtpm: Data client disconnected
+PASS catalog36 1 5 881ce9c272872503f03aa6d22c46151cc7f0462d17eddae38d0dda1a80473aea 12.001s
+swtpm: Data client disconnected
+SEED 1370624 934b56e8bd35e6ed4d660a10ea9f564d9720edd17951e00b5d344674e6233095 selector 8704 d259b7a48895af9244ddbc8af55bbb8e0e0958034d1663ef037f3052a4a54b14 anchor 60fb68d72ff2a5d8010edef2e79df2d27a4d6a484bb80d9a387d7495e27f794f
+PASS no TPM, no writes, no desktop
+PZLIVE02 boot 0 base 0xd634000 state 0xd784000 frames 1
+DECODE gen 0 app 0x0 references 6118 noncanonical displacements 0 slot 36bb72b324ac811f1ed0227f546e8e28b6a131f6e0071102dcb4c52bd91b995b anchor 60fb68d72ff2a5d8010edef2e79df2d27a4d6a484bb80d9a387d7495e27f794f
+DECODE gen 1 app 0x5601 references 6118 noncanonical displacements 19 slot 9647c70b1c9c798b5ad67c73731db2c0d286038e9015805bd0378b7f06bb93a3 anchor 8697d46af83a97039c87d9ce6ff8a304a041a3e3ee483fb77aa9ee7fce55813a
+PASS guest image 1 changed bytes 7135 normalized b41c99c6ff63d86f7afede9b542274e95fb2713ec270f353e792361cc54b4740
+PREVIEW ms 4161.22
+PZLIVE02 boot 1 base 0xd653000 state 0xd7a3000 frames 2
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+PASS replay of both complete seed disks rejected against generation 1
+PZLIVE02 boot 0 base 0xd653000 state 0xd7a3000 frames 2
+PASS private RW/NX pages 392 user roots 3 no W+X
+PASS F8 activated goals036
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+PASS current archive alone restored committed generation 1 and launched Goals

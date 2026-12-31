@@ -1,6 +1,8 @@
-# Project Zero OS — record-native architecture through R42
+# Project Zero OS — record-native architecture through R43 VM work
 
 **[OS target architecture and R31-O through R43 roadmap](TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
+
+**[R43 recovery and hardware qualification](../research/R43.md)** · The VM restored the TPM-committed OS from a paired drive, including a Secure Boot run from separate read-only media. The hardware probe and short stress tests ran in QEMU. Physical qualification, extended endurance and production release approval remain open. [Run the tests](../os43/README.md) · [Probe screen](../os43/pc.png).
 
 **[R42 self-hosted DBES](../research/R42.md)** · Zero OS built, verified, installed and booted two successive native desktops in the same VM. The first successor built the second. The tests covered 1, 2, 4 and 8 vCPUs, interrupted installs and disk replay. [Build a successor](../os42/README.md) · [Verified preview](../os42/preview2.png).
 
@@ -74,6 +76,8 @@ Use existing hardware interfaces, not the structure of a proprietary or existing
     R31-N adds direct-byte RSA-2048/SHA-256 native verification and an offline signing primitive, persistent root-signed keyring records, rotation, authorization and revocation for the same two releases. A keyring policy failure is separate from ordinary release-data corruption. Historical authentic trust-sector replay remains possible in the absence of an external monotonic anchor; the boot manager itself remains a trusted input. General future release/key enrollment, authenticated manager boot chain and production security remain open.
 
     [R42](../research/R42.md) gives the pinned launcher separate build, install and discard requests. The resident resolves the selected app against the current catalog, emits a successor from its immutable sections, verifies its layout and relative references, writes the inactive bank and publishes it through a dedicated TPM extend index. The [UEFI selector](../os42/boot42.py) verifies the full record before loading. The original release-signing profile remains separate.
+
+    [R43](../research/R43.md) adds a paired release archive to the same publication boundary. The resident stages and verifies the archive before writing the primary. A single TPM state identifies the committed bank on both. Only the selector can repair the primary at boot. A signed profile also checks a pinned bank digest and denies local OS builds. A separate [inventory utility](../os43/probe43.py) exercises firmware discovery without provisioning a machine.
 
 
 

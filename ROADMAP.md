@@ -2,6 +2,8 @@
 
 **[OS target architecture and R31-O through R43 roadmap](os31/TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
 
+**[R43 recovery and hardware qualification](research/R43.md)** · The VM restored the TPM-committed OS from a paired drive, including a Secure Boot run from separate read-only media. The hardware probe and short stress tests ran in QEMU. Physical qualification, extended endurance and production release approval remain open. [Run the tests](os43/README.md) · [Probe screen](os43/pc.png).
+
 **[R42 self-hosted DBES](research/R42.md)** · Zero OS built, verified, installed and booted two successive native desktops in the same VM. The first successor built the second. The tests covered 1, 2, 4 and 8 vCPUs, interrupted installs and disk replay. [Build a successor](os42/README.md) · [Verified preview](os42/preview2.png).
 
 **[R41 native 2D display](research/R41.md)** · The resident issues SVGA II fills and copies, switches between 1× and 2× and recovers on the CPU. VM tests verified identical pixels after a compositor restart and denied app control of the GPU. [Restored desktop](os41/resumed.png) · [Run the lab](os41/README.md).

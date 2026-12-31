@@ -81,6 +81,8 @@ For R31-O, validate signed policy slots and the independent counter. Keep the cu
 
 **R42 implementation decision** — [Self-hosting evidence](../research/R42.md). Keep the build service at a joined supervisor boundary. Give the pinned manager an identity-based selection and an explicit install command. Keep executable placement records immutable, generated pages private and non-executable, and the OS anchor independent of application publication. Require the installed image to carry the builder and actually produce another bootable generation. Recheck the active image, catalog and preview before installation. Preserve the committed bank through flush, full comparison and TPM publication. The VM assumes a trusted selector and separately provisioned TPM. Production migration needs an authenticated selector and an independently recoverable trust root.
 
+**R43 implementation decision** — [Recovery evidence and open gates](../research/R43.md). Give a second physical role to a paired copy of the OS record. Commit once after comparing both inactive banks. Keep the recovery selector outside the resident and allow it to repair only the exact committed bank on the identified primary. Preserve the archive, application catalog and trust state during recovery. Separate the self-hosting lab from the signed release profile. In the latter, require firmware trust, the signed selector's release digest and the existing TPM state to agree. Retain independently bootable recovery media. Require physical power cuts and long-duration measurements on each supported hardware profile before release.
+
 ## Delivery sequence and acceptance
 
 | Stage | Deliverable | Evidence required before acceptance |

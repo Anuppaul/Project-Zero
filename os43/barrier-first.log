@@ -1,0 +1,24 @@
+swtpm: Data client disconnected
+boot catalog36 1 b811f925e7606780bfa5a6b4aa75edbb30015c7c225eb25eebc2db8aa24bd175
+Physical frame map exact, active/taken/returned/peak/refused/resizes 0 0 0 0 0 0
+PASS supervisor leaves 1631 44 guard gaps, NX, no writable executable aliases
+CPU switches/preemptions/heap requests/remote root checks/slot mask [(34, 4, 0, 0, '0x3')]
+Epoch, tickets, queued tickets, peak simultaneous dispatch 0 19 0 1
+CPU loads, placements, transfers, cleared contexts, FX saves [2] 1 0 0 34
+swtpm: Data client disconnected
+PASS catalog36 1 5 881ce9c272872503f03aa6d22c46151cc7f0462d17eddae38d0dda1a80473aea 19.960s
+swtpm: Data client disconnected
+SEED 1370624 3a75df99fd373cfc3186a6d3cdbeb6f038d5da98a92a57b7bde33e28107b0591 selector 8704 98e9c01800cce93a901777eaafc0b114687c8c3d10c4d1f916145cbf74d42eb3 anchor f66ab514bdf5bec1259928c5daddf814bf51d6c6ac321e90dd7f8608e3f79b24
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+PASS failed ATA flush after firmware readback, stopped before desktop, unchanged archive and TPM
+Traceback (most recent call last):
+  File "<repo>/os43/barrier43.py", line 34, in <module>
+    with tempfile.TemporaryDirectory() as td,profile():exercise(Path(td))
+                                                       ^^^^^^^^^^^^^^^^^^
+  File "<repo>/os43/barrier43.py", line 27, in exercise
+    boot(g,path,0)
+  File "<repo>/os42/lab42.py", line 68, in boot
+    assert magic==b'PZLIVE02'
+           ^^^^^^^^^^^^^^^^^^
+AssertionError

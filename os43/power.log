@@ -1,0 +1,49 @@
+swtpm: Data client disconnected
+boot catalog36 1 b811f925e7606780bfa5a6b4aa75edbb30015c7c225eb25eebc2db8aa24bd175
+Physical frame map exact, active/taken/returned/peak/refused/resizes 0 0 0 0 0 0
+PASS supervisor leaves 1631 44 guard gaps, NX, no writable executable aliases
+CPU switches/preemptions/heap requests/remote root checks/slot mask [(87, 1, 0, 0, '0x3')]
+Epoch, tickets, queued tickets, peak simultaneous dispatch 0 48 0 1
+CPU loads, placements, transfers, cleared contexts, FX saves [2] 1 0 0 87
+swtpm: Data client disconnected
+PASS catalog36 1 5 881ce9c272872503f03aa6d22c46151cc7f0462d17eddae38d0dda1a80473aea 28.877s
+swtpm: Data client disconnected
+SEED 1370624 c5184a52337f1498bd5a2c253ea227f7fd844f6b26a24ab33204ea24cffcf577 selector 8704 d41b1cfc28279a27aec6dbb5081277a2cb48935bca60cdde00b9d0fda21b5063 anchor fb33ef5734b6b3378da2210f2c80faeabbd6923171c095eb823111e3192e01b6
+PZLIVE02 boot 0 base 0xd633000 state 0xd783000 frames 2
+DECODE gen 0 app 0x0 references 6118 noncanonical displacements 0 slot 864af4118540f171d353b3314736f31b1d2437a288e2f62a327ceacb5630ab46 anchor fb33ef5734b6b3378da2210f2c80faeabbd6923171c095eb823111e3192e01b6
+DECODE gen 1 app 0x5601 references 6118 noncanonical displacements 19 slot e9da234417831e56ea6ff2f247790838f7055125da47df2295ec449b2145c812 anchor 1f65520020853e16b23c3f4356c295e73b3f602fa774130088c4ac4c81de5c0d
+PASS guest image 1 changed bytes 7135 normalized b91f97338e2772562fac55d4015b013ffa77b504edcf468ae504dfe3a6a733a8
+PREVIEW ms 7913.1
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+PASS SIGKILL mirror_compare RVA 0x203b5 writes (0, 1) generation 0
+PZLIVE02 boot 0 base 0xd653000 state 0xd7a3000 frames 2
+DECODE gen 0 app 0x0 references 6118 noncanonical displacements 0 slot 864af4118540f171d353b3314736f31b1d2437a288e2f62a327ceacb5630ab46 anchor fb33ef5734b6b3378da2210f2c80faeabbd6923171c095eb823111e3192e01b6
+DECODE gen 1 app 0x5601 references 6118 noncanonical displacements 19 slot e9da234417831e56ea6ff2f247790838f7055125da47df2295ec449b2145c812 anchor 1f65520020853e16b23c3f4356c295e73b3f602fa774130088c4ac4c81de5c0d
+PASS guest image 1 changed bytes 7135 normalized b91f97338e2772562fac55d4015b013ffa77b504edcf468ae504dfe3a6a733a8
+PREVIEW ms 1125.89
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+PASS SIGKILL primary_write RVA 0x203da writes (0, 1) generation 0
+PZLIVE02 boot 0 base 0xd653000 state 0xd7a3000 frames 2
+DECODE gen 0 app 0x0 references 6118 noncanonical displacements 0 slot 864af4118540f171d353b3314736f31b1d2437a288e2f62a327ceacb5630ab46 anchor fb33ef5734b6b3378da2210f2c80faeabbd6923171c095eb823111e3192e01b6
+DECODE gen 1 app 0x5601 references 6118 noncanonical displacements 19 slot e9da234417831e56ea6ff2f247790838f7055125da47df2295ec449b2145c812 anchor 1f65520020853e16b23c3f4356c295e73b3f602fa774130088c4ac4c81de5c0d
+PASS guest image 1 changed bytes 7135 normalized b91f97338e2772562fac55d4015b013ffa77b504edcf468ae504dfe3a6a733a8
+PREVIEW ms 2140.58
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+PASS SIGKILL db_before_extend RVA 0x2048b writes (1, 1) generation 0
+PZLIVE02 boot 0 base 0xd653000 state 0xd7a3000 frames 2
+DECODE gen 0 app 0x0 references 6118 noncanonical displacements 0 slot 864af4118540f171d353b3314736f31b1d2437a288e2f62a327ceacb5630ab46 anchor fb33ef5734b6b3378da2210f2c80faeabbd6923171c095eb823111e3192e01b6
+DECODE gen 1 app 0x5601 references 6118 noncanonical displacements 19 slot e9da234417831e56ea6ff2f247790838f7055125da47df2295ec449b2145c812 anchor 1f65520020853e16b23c3f4356c295e73b3f602fa774130088c4ac4c81de5c0d
+PASS guest image 1 changed bytes 7135 normalized b91f97338e2772562fac55d4015b013ffa77b504edcf468ae504dfe3a6a733a8
+PREVIEW ms 3127.45
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+PASS SIGKILL db_after_extend RVA 0x20498 writes (1, 1) generation 1
+PZLIVE02 boot 0 base 0xd653000 state 0xd7a3000 frames 2
+PASS private RW/NX pages 392 user roots 3 no W+X
+PASS F8 activated goals036
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+PASS post-commit loss of entire new primary bank, cold repair and F8 Goals

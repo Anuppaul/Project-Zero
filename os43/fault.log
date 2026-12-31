@@ -1,0 +1,26 @@
+swtpm: Data client disconnected
+boot catalog36 1 b811f925e7606780bfa5a6b4aa75edbb30015c7c225eb25eebc2db8aa24bd175
+Physical frame map exact, active/taken/returned/peak/refused/resizes 0 0 0 0 0 0
+PASS supervisor leaves 1631 44 guard gaps, NX, no writable executable aliases
+CPU switches/preemptions/heap requests/remote root checks/slot mask [(85, 1, 0, 0, '0x3')]
+Epoch, tickets, queued tickets, peak simultaneous dispatch 0 47 0 1
+CPU loads, placements, transfers, cleared contexts, FX saves [2] 1 0 0 85
+swtpm: Data client disconnected
+PASS catalog36 1 5 881ce9c272872503f03aa6d22c46151cc7f0462d17eddae38d0dda1a80473aea 23.411s
+swtpm: Data client disconnected
+SEED 1370624 fb9e6fa64a7fced58feb4dc17f4e8b52c724395c91b9347eba895efc998a07ed selector 8704 b6f84af125681b84bbc08ca9ac67d3b3d5d227f0650ab26b4c25039613c9e14b anchor 75183eb8b19860ef4d74e2778be3a430b7a8b6fd0bf8e0d06bf8c2194a1624aa
+swtpm: Data client disconnected
+PASS refused mismatched pair no writes or launch
+swtpm: Data client disconnected
+PASS refused changed archive tail no writes or launch
+PASS refused duplicate mirror
+PASS interrupted UEFI repair (131072, 1, 0, 1)
+swtpm: Data client disconnected
+PZLIVE02 boot 0 base 0xd653000 state 0xd7a3000 frames 2
+DECODE gen 0 app 0x0 references 6118 noncanonical displacements 0 slot 312e42064dcde51e7f6c7f76fb712fd47d4b58514a59f309075a8236553d5a22 anchor 75183eb8b19860ef4d74e2778be3a430b7a8b6fd0bf8e0d06bf8c2194a1624aa
+DECODE gen 1 app 0x5600 references 6118 noncanonical displacements 19 slot d01bc9a06a854cdab2e6b4b94c98fbd0dae47084ed515df7a53bc56e27308311 anchor 332e5a152414a7bff563770fae7fdd0434fd14f0cff65d276fcb28e425529a39
+PASS guest image 1 changed bytes 7134 normalized 004d98af39cb2aeeff4e5f1de5dd148c561813bfd27ea2268499f4cbc6948b5a
+PREVIEW ms 2046.85
+PASS cold exact repair, sector 18 archive EIO, no primary install
+swtpm: Data client disconnected
+PASS TPM unchanged for all rejected updates

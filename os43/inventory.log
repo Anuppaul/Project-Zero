@@ -1,0 +1,8 @@
+OBSERVED pc {'CPUID': 397233, 'ECX': 3254788097, 'EXT': 563346429, 'HV': 1, 'SB': 0, 'TCG2': 0, 'WIDTH': 1280, 'HEIGHT': 800, 'PCI': 9, 'READ': 9, 'IDE': 1, 'AHCI': 0, 'NVME': 1, 'NET': 1, 'USB': 1, 'AUDIO': 0, 'DISPLAY': 1, 'PIIX': 1, 'NE2K': 1, 'SVGA': 1, 'IOERR': 0, 'SWEEPS': 32, 'RAMERR': 0, 'TSC_HI': 0, 'TSC_LO': 398738766}
+QEMU [('0x8086', '0x1237', '0x600'), ('0x8086', '0x7000', '0x601'), ('0x8086', '0x7010', '0x101'), ('0x8086', '0x7113', '0x680'), ('0x1af4', '0x1001', '0x100'), ('0x15ad', '0x405', '0x300'), ('0x10ec', '0x8029', '0x200'), ('0x8086', '0x7020', '0xc03'), ('0x1b36', '0x10', '0x108')]
+SCREEN pc 1280 800 11bb43bbc909bd9f00955943995427db753aa856a0c0fef4d6cd517db31b7b8f
+PASS pc UEFI inventory and 32 scratch sweeps
+OBSERVED q35 {'CPUID': 397233, 'ECX': 3254788097, 'EXT': 563346429, 'HV': 1, 'SB': 0, 'TCG2': 0, 'WIDTH': 1280, 'HEIGHT': 800, 'PCI': 6, 'READ': 6, 'IDE': 0, 'AHCI': 1, 'NVME': 0, 'NET': 0, 'USB': 0, 'AUDIO': 0, 'DISPLAY': 1, 'PIIX': 0, 'NE2K': 0, 'SVGA': 0, 'IOERR': 0, 'SWEEPS': 32, 'RAMERR': 0, 'TSC_HI': 0, 'TSC_LO': 2780581972}
+QEMU [('0x8086', '0x29c0', '0x600'), ('0x1af4', '0x1001', '0x100'), ('0x1234', '0x1111', '0x300'), ('0x8086', '0x2918', '0x601'), ('0x8086', '0x2922', '0x106'), ('0x8086', '0x2930', '0xc05')]
+SCREEN q35 1280 800 eeba026a0ff5903dead1535db59e1f4f18069f42724ec0c7a2aee14ae4caf054
+PASS q35 UEFI inventory and 32 scratch sweeps
