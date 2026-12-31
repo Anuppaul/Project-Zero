@@ -1,0 +1,45 @@
+{
+  "efi_bytes": 1305088,
+  "template_sha256": "f333bc52e36c6d56ca0b674b2daa1a3a118cdcfd4ef23fb85e2ef134998e381e",
+  "catalog_sha256": "5b22a9fd4d6810e0c0a51aaef7c35999b9e8a4ecba1fb20d87b4380fcda8745a",
+  "desktop_sha256": "aa5e63cb77223e17a03131b70da17f738e9f9e66ad27086bd1dafb613b015e75",
+  "supervisor_offset": 4452352,
+  "supervisor_bytes": 12288,
+  "network_rva": 113146,
+  "zero_ranges": [
+    [
+      3233,
+      24
+    ],
+    [
+      4420,
+      16
+    ]
+  ],
+  "offsets": {
+    "link_identity": 0,
+    "link_api": 407,
+    "link_grant": 102,
+    "link_poll": 790,
+    "ip_work": 1082,
+    "ip_route": 1716,
+    "dns_answer": 2043,
+    "tls_begin": 3475,
+    "tls_keys": 3571,
+    "tls_confirm": 4012,
+    "tls_send": 4100,
+    "tls_prf": 4529,
+    "tls_ccm": 4735,
+    "ccm_aes": 5766
+  },
+  "binaries": {
+    "network.bin": {
+      "bytes": 5865,
+      "sha256": "961b9831c20e9ddbd3a772f8337a745313d2aa7192a177b350769fe29bbb0afe"
+    },
+    "shell.bin": {
+      "bytes": 29309,
+      "sha256": "4e9a911859126f6723ca1c613e2013b8d269b15287b36df879c2c40c65c189d4"
+    }
+  }
+}

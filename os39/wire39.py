@@ -1,0 +1,242 @@
+"""Native IPv4 / UDP / DNS / DTLS poll service at the post-join BSP boundary."""
+from ipaddress import IPv4Interface,IPv4Address
+from registry_abi import TICK,d,q
+from dtls39 import T,FLIGHT,SERVER,DONE,SWITCH,OPTIONS,VERIFY,HEADER
+from struct import pack
+DEV=0x1a1000
+RX,TX=DEV+4096,DEV+8192
+MAC=bytes.fromhex('525400310901')
+QNAME=b'\x04peer\x04test\0\0\1\0\1'
+QUERY=bytes.fromhex('01000001000000000000')+QNAME
+ANSWER=bytes.fromhex('81800001000100000000')+QNAME+bytes.fromhex('c00c00010001')
+CFG=0x800
+DEST,NEIGH,HW,SPORT,DPORT,XID=0x818,0x81c,0x820,0x826,0x828,0x82a
+
+def configuration(local,gateway,resolver,allowed,dns_port,service_port):
+    addr=IPv4Interface(local)
+    gateway,resolver,allowed=map(IPv4Address,(gateway,resolver,allowed))
+    if not 1<=addr.network.prefixlen<=30 or gateway not in addr.network:raise ValueError('route')
+    for x in (addr.ip,gateway,resolver,allowed):
+        if x.is_multicast or x.is_unspecified or x.is_loopback or x in (addr.network.network_address,addr.network.broadcast_address):
+            raise ValueError('unicast required')
+    if addr.ip in (gateway,resolver,allowed) or not min(dns_port,service_port)>0 or (resolver,dns_port)==(allowed,service_port):
+        raise ValueError('endpoint')
+    return b''.join(x.packed for x in (addr.ip,addr.netmask,gateway,resolver,allowed))+pack('!HH',dns_port,service_port)
+
+def emit(a,base,config):
+    if len(config)!=24:raise ValueError('configuration record')
+    h,L,j=a.h,a.l,a.r
+    def call(n):j('e8',n)
+    def br(c,n='ip_drop'):j('0f'+c,n)
+    def go(n):j('e9',n)
+    def phase(n):h('c74504'+d(n))
+    def match(n,label):h('837d04%02x'%n);br('84',label)
+    def copy(name,n):j('488d35',name);h('b9'+d(n)+'f3a4')
+    def check(name,delta,size):
+        h('498db7'+d(RX+delta));j('488d3d',name);h('b9'+d(size)+'f3a6');br('85')
+    def clear(start,stop):
+        h('488dbd'+d(start)+'31c0 b9'+d((stop-start)//8)+'f348ab')
+    def timeout(ticks=180):
+        h('498b87'+d(TICK)+'4805'+d(ticks)+'48894518')
+    # No device/crypto access in the applications. R15 is the resident base.
+    L('link_poll')
+    h('9c fa fc 50 51 52 53 55 56 57 4150 4151 4152 4153 4154 4155 4156 498daf'+d(base))
+    h('48ff4570 837d0000');br('85','ip_ready')
+    h('c74500ffffffff b801000000 0fa2 81e100000042 81f900000042');br('85','ip_exit')
+    h('0f20e0 a900020000');br('84','ip_exit')
+    h('c7450001000000')
+    L('ip_ready')
+    h('837d0001');br('85','ip_exit')
+    h('488b4d08 4885c9');br('84','ip_exit')
+    call('link_identity');h('85c0');br('85','ip_retire')
+    h('48395510');br('85','ip_retire')
+    match(0,'ip_exit')
+    h('0f20c0 50 0f06 480fae8500050000')
+    call('ip_work')
+    h('480fae8d00050000 58 0f22c0')
+    clear(0x500,0x700)
+    go('ip_exit')
+    L('ip_retire');call('link_wipe')
+    L('ip_exit');h('415e 415d 415c 415b 415a 4159 4158 5f 5e 5d 5b 5a 59 58 9d c3')
+    # Closing and re-admitting always repeats device, MAC and PCI checks.
+    L('link_reset_card')
+    h('ff4548');call('net_close')
+    h('49c787'+d(DEV)+d(0));clear(0x800,0x3000)
+    h('48894560 48894568 c7450400000000');call('net_init');h('c3')
+
+    L('ip_work')
+    match(1,'ip_connect');match(9,'ip_send')
+    h('498b87'+d(TICK)+'482b4518');br('88','ip_input')
+    match(8,'ip_expired');match(10,'ip_connect')
+    h('ff454c');go('ip_retry')
+    L('ip_expired');clear(0x800,0x3000);phase(0);h('c3')
+    L('ip_input');match(10,'ip_done')
+    call('net_rx');h('4883f8f5');br('84','ip_done')
+    h('4885c0');br('88','ip_io')
+    h('4189c4 4d8daf'+d(RX))
+    check('station39',0,6)
+    match(2,'arp_answer');match(4,'arp_answer')
+    # Accept only the resolved L2 source, fixed 20-byte IPv4, unfragmented
+    # UDP and exact IP / UDP lengths (zero padding allowed at Ethernet level).
+    h('498d7506 488dbd'+d(HW)+'6a0659 f3a6');br('85')
+    h('6641837d0c08');br('85')
+    h('41807d0e45');br('85')
+    h('6641f74514bfff');br('85')
+    h('41807d1600');br('84')
+    h('41807d1711');br('85')
+    for offset,expected in ((26,DEST),(30,CFG)):
+        h('418b45%02x 3b85'%offset+d(expected));br('85')
+    h('410fb75d10 66c1c308 83fb1c');br('82')
+    h('8d430e 4439e0');br('87')
+    h('498d7d0e 31c0 6a1459');call('svc_sum')
+    h('3dffff0000');br('85')
+    for offset,expected in ((34,DPORT),(36,SPORT)):
+        h('66418b45%02x 663b85'%offset+d(expected));br('85')
+    h('83eb14 410fb74526 66c1c008 39d8');br('85')
+    h('6641837d2800');br('84')
+    call('udp_sum');h('3dffff0000');br('85')
+    h('83eb08')
+    match(3,'dns_answer');match(5,'ip_server');match(12,'ip_server_done')
+    match(6,'ip_ccs');match(13,'ip_finish')
+    match(7,'ip_data');match(8,'ip_data');go('ip_drop')
+
+    L('ip_connect')
+    h('4983bf'+d(DEV+8)+'01');br('84','ip_online')
+    call('link_reset_card');h('4885c0');br('88','ip_retry')
+    L('ip_online')
+    clear(0x800,0x3000)
+    h('488dbd'+d(CFG));copy('ip_configuration',24)
+    call('tls_begin');h('85c0');br('85','ip_retry')
+    # Independent random transaction ID and ephemeral port.
+    h('8b85'+d(FLIGHT+27)+'668985'+d(XID)+'c1e810 0cc0 668985'+d(SPORT))
+    phase(2)
+    h('8b85'+d(CFG+12)+'668b95'+d(CFG+20))
+    L('ip_route')
+    h('8985'+d(DEST)+'668995'+d(DPORT)+'89c1 338d'+d(CFG)+'238d'+d(CFG+4));br('84','ip_direct')
+    h('8b85'+d(CFG+8))
+    L('ip_direct');h('8985'+d(NEIGH)+'498dbf'+d(TX));copy('arp_probe',28)
+    h('8b85'+d(CFG)+'ab 31c0 ab 66ab 8b85'+d(NEIGH)+'ab 31c0 ab ab ab ab 66ab')
+    timeout();h('6a3c58');go('ip_emit')
+
+    L('arp_answer');check('arp_ack',12,10)
+    h('498d7506 498d7d16 6a0659 f3a6');br('85')
+    h('41f6450601');br('85')
+    h('498d7506 31c0 4889f7 6a0659 f3ae');br('84')
+    check('station39',32,6)
+    for offset,expected in ((28,NEIGH),(38,CFG)):
+        h('418b45%02x 3b85'%offset+d(expected));br('85')
+    h('498d7506 488dbd'+d(HW)+'6a0659 f3a4')
+    match(4,'ip_hello')
+    phase(3)
+    h('498dbf'+d(TX+42)+'668b85'+d(XID)+'66ab');copy('dns_query',len(QUERY))
+    h('bb'+d(2+len(QUERY)));go('ip_udp')
+    L('dns_answer')
+    h('83fb2b');br('85')
+    h('66418b452a 663b85'+d(XID));br('85')
+    check('dns_response',44,len(ANSWER))
+    h('6641817d4f0004');br('85')
+    h('418b4551 3b85'+d(CFG+16));br('85')
+    phase(4);h('668b95'+d(CFG+22));go('ip_route')
+
+    L('ip_hello');phase(5);h('bb4b000000');go('ip_flight')
+    L('ip_server')
+    h('83fb6a');br('84','ip_hello_head')
+    h('81fb83000000');br('85')
+    L('ip_hello_head')
+    check('hello_head',42,len(SERVER))
+    h('41807d6520');br('85')
+    check('hello_opts',134,len(OPTIONS))
+    h('498d7537 488dbd'+d(T+62)+'b95d000000 f3a4')
+    phase(12);h('83fb6a');br('84','ip_done')
+    h('498db594000000');go('ip_done_part')
+    L('ip_server_done');h('83fb19');br('85')
+    h('498d752a')
+    L('ip_done_part');j('488d3d','hello_done');h('6a1959 f3a6');br('85')
+    h('4883ee0c 488dbd'+d(T+155)+'6a0c59 f3a4')
+    call('tls_keys');phase(6);h('bb6a000000');go('ip_flight')
+    L('ip_ccs')
+    h('83fb0e');br('84','ip_change')
+    h('83fb4b');br('85')
+    L('ip_change');check('dtls_ccs',42,14)
+    phase(13);h('83fb0e');br('84','ip_done')
+    h('498d7538');go('ip_finished')
+    L('ip_finish');h('83fb3d');br('85')
+    h('498d752a')
+    L('ip_finished')
+    h('488dbd'+d(FLIGHT)+'6a3d59 f3a4 488db5'+d(FLIGHT));j('488d3d','verify_head')
+    h('6a0d59 f3a6');br('85')
+    call('tls_confirm');h('85c0');br('85','ip_bad_tag')
+    h('ff452c 48b8'+q(1<<48)+'48894568 48ffc0 48894560')
+    L('ip_send')
+    call('tls_send');h('85c0');br('85','ip_retry')
+    phase(7);h('ff4530 8b5d50 83c325')
+    L('ip_flight')
+    h('488db5'+d(FLIGHT)+'498dbf'+d(TX+42)+'89d9 f3a4')
+    L('ip_udp')
+    h('4d8daf'+d(TX)+'488db5'+d(HW)+'4c89ef 6a0659 f3a4');copy('ip_template',20)
+    h('8b85'+d(CFG)+'ab 8b85'+d(DEST)+'ab 8b85'+d(SPORT)+'ab 83c308 89d8 66c1c008 66ab 31c0 66ab')
+    h('8d4314 66c1c008 6641894510 498d7d0e 6a1459 31c0');call('svc_sum')
+    h('f7d0 66c1c008 6641894518');call('udp_sum')
+    h('6635ffff');br('85','ip_checksum')
+    h('66b8ffff')
+    L('ip_checksum');h('66c1c008 6641894528')
+    timeout();h('8d4322')
+    L('ip_emit');call('net_tx');h('4885c0');br('85','ip_io')
+    L('ip_done');h('c3')
+    L('udp_sum')
+    h('8d4311 498d7d1a 6a0859');call('svc_sum')
+    h('498d7d22 89d9');go('svc_sum')
+    # One outstanding idempotent echo. Never accept a previous datagram as
+    # the reply to a new request, even if the new text happens to match.
+    L('ip_data')
+    h('83fb26');br('82')
+    check('data_head',42,5)
+    h('410fb74535 66c1c008 83c00d 39d8');br('85')
+    h('4d8b652d 490fcc 4c3b6568');br('86','ip_replay')
+    h('837d0407');br('85')
+    h('83eb25 81fb00020000');br('87')
+    h('837d5c03');br('84','ip_open')
+    h('3b5d50');br('85')
+    L('ip_open')
+    h('498d752a 89d9 6a015a');call('tls_ccm')
+    h('85c0');br('85','ip_bad_tag')
+    h('837d5c03');br('84','ip_deliver')
+    h('498d753f 488dbd80000000 89d9 f3a6');br('85')
+    L('ip_deliver');h('4c896568 498d753f 488dbd80020000 89d9 f3a4 895d54 ff4534')
+    h('c7455000000000 c7455800000000');phase(8);timeout(6000)
+    clear(0x80,0x280);clear(0x1800,0x1940);clear(0x2000,0x2300)
+    h('498dbf'+d(RX)+'b900020000 f348ab c3')
+    L('ip_replay');h('ff4544');go('ip_drop')
+    L('ip_bad_tag');h('ff4540');clear(0x2000,0x2300)
+    L('ip_drop');h('ff4538 c3')
+    L('ip_io');h('ff4578')
+    L('ip_retry')
+    h('837d5000');br('84','ip_expired')
+    h('837d0407');br('85','ip_idempotent')
+    h('837d5c03');br('84','ip_fail')
+    L('ip_idempotent');h('ff453c ff4558 837d5804');br('83','ip_fail')
+    call('link_reset_card')
+    phase(10)
+    h('8b4d58 b819000000 48d3e0 490387'+d(TICK)+'48894518 c3')
+    L('ip_fail');clear(0x800,0x3000);clear(0x80,0x280)
+    h('894550 c7455492ffffff');phase(0);h('c3')
+    for name,data in [
+        ('ip_configuration',config),('station39',MAC),
+        ('arp_probe',bytes([255])*6+MAC+bytes.fromhex('08060001080006040001')+MAC),
+        ('arp_ack',bytes.fromhex('08060001080006040002')),
+        ('ip_template',MAC+bytes.fromhex('0800 4500 0000 0000 4000 4011 0000')),
+        ('dns_query',QUERY),('dns_response',ANSWER),('hello_head',SERVER),('hello_opts',OPTIONS),
+        ('hello_done',DONE),('dtls_ccs',SWITCH),('verify_head',VERIFY[:13]),('data_head',HEADER)]:
+        L(name);a.raw.extend(data)
+
+def bootstrap(a):
+    # Retire the R31-I anonymous echo handler, including the old idle-loop
+    # receive. Only the BSP rendezvous owns the NIC in this image.
+    a.l('svc_init');a.l('svc_step');a.h('31c0 c3')
+    a.l('svc_sum');a.h('4883f902');a.r('0f82','ip_tail')
+    a.l('ip_words');a.h('0fb717 66c1c208 01d0 4883c702 4883e902 4883f902')
+    a.r('0f83','ip_words')
+    a.l('ip_tail');a.h('4885c9');a.r('0f84','ip_fold')
+    a.h('0fb617 c1e208 01d0')
+    a.l('ip_fold')
+    a.h('89c2 c1ea10 25ffff0000 01d0 89c2 c1ea10 25ffff0000 01d0 c3')

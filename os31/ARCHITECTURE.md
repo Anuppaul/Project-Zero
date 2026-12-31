@@ -1,6 +1,8 @@
-# Project Zero OS — record-native architecture through R38
+# Project Zero OS — record-native architecture through R39
 
 **[OS target architecture and R31-O through R43 roadmap](TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
+
+**[R39 native networking](../research/R39.md)** · Goals exchanged Bengali text with OpenSSL over authenticated DTLS. Notes remained denied. The VM verified grant withdrawal, controller reset, offline editing and reconnection. [VM screenshot](../os39/connected.png) · [Run the desktop](../os39/README.md).
 
 **[R38 native drivers](../research/R38.md)** · USB keyboard and mouse input, AC’97 playback and capture, and NVMe draft storage passed the QEMU profile. The tests verified 202 full frames, device reattachment, controller reset, audio samples and cold-boot data. [VM screenshot](../os38/action.png) · [Run the desktop](../os38/README.md).
 
