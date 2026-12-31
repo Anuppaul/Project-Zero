@@ -89,6 +89,8 @@ For R31-O, validate signed policy slots and the independent counter. Keep the cu
 
 **R43-D implementation decision** — [Shared ATA retry and VM evidence](../research/R43-D.md). Use the same admitted, elapsed-time work-disk driver for PC catalog provisioning and the resident desktop. On Q35 validate ICH9 and its own timer base before using that same wait algorithm. Latch uncertain I/O as a fault. Both PC release drives share a channel. After a timeout or a stalled clock, sample alternate status before selecting either role. Refuse a busy retry in supervisor memory, retain the first diagnostic and require fresh identity and bank checks once ready. Only the existing TPM commit publishes an update. Keep endurance monitoring outside the guest. Track a continuous KVM day and physical qualification [separately](../os43d/QUALIFICATION.md).
 
+**R43-E implementation decision** — [Recovery evidence](../research/R43-E.md). Keep the routine signed boot selector and its bank-only repair privileges intact. Give a separately signed rescue image seven fixed write ranges on the dedicated EFI partition. Require the exact deployment layout, disk claim, Secure Boot policy, TPM record and signed bank digest. Restore only differing ranges, flush and compare each, then recheck the complete managed region and identity before dispatch. Refuse unknown metadata. Test the repaired system with both recovery devices detached. The release and catalog anchors stay read-only during rescue.
+
 ## Delivery sequence and acceptance
 
 | Stage | Deliverable | Evidence required before acceptance |

@@ -1,6 +1,8 @@
-# Project Zero OS — record-native architecture through R43-D VM work
+# Project Zero OS — record-native architecture through R43-E VM work
 
 **[OS target architecture and R31-O through R43 roadmap](TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
+
+**[R43-E · Recover the signed EFI boot path](../research/R43-E.md)** · A separate read-only rescue disk can restore the dedicated EFI partition and the TPM-bound OS bank. In QEMU the desktop then cold-booted with both recovery disks detached. [Run the recovery drill](../os43e/README.md) · [Power cuts and I/O failures](../os43e/power.log).
 
 **[R43-D · Native ATA retry and endurance testing](../research/R43-D.md)** · The PC catalog uses elapsed time for disk waits. A busy release channel preserves the first timeout on retry. QEMU TCG with vTPM 2.0 passed the storage, power-cut and short desktop tests. [Run the lab](../os43d/README.md) · [24-hour KVM harness and open qualification](../os43d/QUALIFICATION.md).
 

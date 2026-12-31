@@ -1,0 +1,22 @@
+R43-D signed tcg
+swtpm: Data client disconnected
+boot catalog36 1 ccb3c32e0fe261e2579356e8ab1dea3b2822fc69ec953733a23f52e923e41a2b
+Physical frame map exact, active/taken/returned/peak/refused/resizes 0 0 0 0 0 0
+PASS supervisor leaves 1631 44 guard gaps, NX, no writable executable aliases
+CPU switches/preemptions/heap requests/remote root checks/slot mask [(40, 0, 0, 0, '0x3')]
+Epoch, tickets, queued tickets, peak simultaneous dispatch 0 25 0 1
+CPU loads, placements, transfers, cleared contexts, FX saves [2] 1 0 0 40
+swtpm: Data client disconnected
+PASS catalog36 1 5 881ce9c272872503f03aa6d22c46151cc7f0462d17eddae38d0dda1a80473aea 11.525s
+swtpm: Data client disconnected
+SEED 1372168 973981a2296e24bbb998c9878969dd29ca811903502ccd7b1591075cfa5ba497 selector 10248 a56e49e6b0d4c610eaba46093aa0ca7aa58ae91ce118f112388d9a362e884d1a anchor 74aba855d3c1497cffa4918cb032d768cc1866ba4f143c0765bd1779e58d1673
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PASS signed selector refused SetupMode, no repair
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xc3e1000 state 0xc531000 frames 2
+PASS private RW/NX pages 392 user roots 2 no W+X
+PASS private RW/NX pages 392 user roots 3 no W+X
+PASS OVMF Secure Boot, signed selector and signed desktop, exact pinned repair, unsigned DBES install disabled, Goals live
+RECEIPTS b'0\r\nPZREL:TARGET\r\nPZ43:SECURE\r\nPZ43:REPAIR\r\nPZ43:RESTORED\r\nPZREL:SUCCESS\r\nPZREL:VERSION:1\r\nApps 0/2\r\nProject Zero R31-K | resident ready | COM1 115200 8N1\r\n'
+swtpm: Data client disconnected
+COMPLETE signed tcg

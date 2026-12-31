@@ -1,0 +1,101 @@
+{
+  "extension_bytes": 4227,
+  "extension_sha256": "f51ba3eb455240be66f74761fef76bc6057b2f99f49e88ca7e361b39be61feab",
+  "extension_start_rva": 10192,
+  "scratch_end": 3473408,
+  "sectors": 30,
+  "spans": [
+    {
+      "flush_call_rva": 11452,
+      "lba": 3591,
+      "name": "file",
+      "sectors": 21,
+      "write_site_rva": 11299
+    },
+    {
+      "flush_call_rva": 11871,
+      "lba": 3588,
+      "name": "directories",
+      "sectors": 3,
+      "write_site_rva": 11718
+    },
+    {
+      "flush_call_rva": 12290,
+      "lba": 2834,
+      "name": "fat2",
+      "sectors": 1,
+      "write_site_rva": 12137
+    },
+    {
+      "flush_call_rva": 12709,
+      "lba": 2080,
+      "name": "fat1",
+      "sectors": 1,
+      "write_site_rva": 12556
+    },
+    {
+      "flush_call_rva": 13128,
+      "lba": 2054,
+      "name": "backup",
+      "sectors": 2,
+      "write_site_rva": 12975
+    },
+    {
+      "flush_call_rva": 13547,
+      "lba": 2049,
+      "name": "fsinfo",
+      "sectors": 1,
+      "write_site_rva": 13394
+    },
+    {
+      "flush_call_rva": 13966,
+      "lba": 2048,
+      "name": "vbr",
+      "sectors": 1,
+      "write_site_rva": 13813
+    }
+  ],
+  "symbols": {
+    "esp_backup": 30208,
+    "esp_check_site": 7082,
+    "esp_directories": 27648,
+    "esp_fail": 14409,
+    "esp_fat1": 29696,
+    "esp_fat2": 29184,
+    "esp_file": 16896,
+    "esp_front": 32256,
+    "esp_fsinfo": 31232,
+    "esp_identity": 10192,
+    "esp_metadata": 11191,
+    "esp_msg_admitted": 14552,
+    "esp_msg_backup": 14478,
+    "esp_msg_directories": 14432,
+    "esp_msg_fat1": 14465,
+    "esp_msg_fat2": 14452,
+    "esp_msg_file": 14419,
+    "esp_msg_fsinfo": 14493,
+    "esp_msg_source": 14537,
+    "esp_msg_vbr": 14508,
+    "esp_msg_verified": 14520,
+    "esp_next": 11208,
+    "esp_preflight": 10812,
+    "esp_rear": 49664,
+    "esp_restore": 11226,
+    "esp_skip_backup": 13340,
+    "esp_skip_directories": 12083,
+    "esp_skip_fat1": 12921,
+    "esp_skip_fat2": 12502,
+    "esp_skip_file": 11664,
+    "esp_skip_fsinfo": 13759,
+    "esp_skip_vbr": 14178,
+    "esp_vbr": 31744,
+    "esp_write_backup": 12975,
+    "esp_write_directories": 11718,
+    "esp_write_fat1": 12556,
+    "esp_write_fat2": 12137,
+    "esp_write_file": 11299,
+    "esp_write_fsinfo": 13394,
+    "esp_write_vbr": 13813
+  },
+  "unsigned_medium_efi_bytes": 62976
+}

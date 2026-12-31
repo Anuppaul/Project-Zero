@@ -1,0 +1,68 @@
+swtpm: Data client disconnected
+boot catalog36 1 ccb3c32e0fe261e2579356e8ab1dea3b2822fc69ec953733a23f52e923e41a2b
+Physical frame map exact, active/taken/returned/peak/refused/resizes 0 0 0 0 0 0
+PASS supervisor leaves 1631 44 guard gaps, NX, no writable executable aliases
+CPU switches/preemptions/heap requests/remote root checks/slot mask [(44, 0, 0, 0, '0x3')]
+Epoch, tickets, queued tickets, peak simultaneous dispatch 0 27 0 1
+CPU loads, placements, transfers, cleared contexts, FX saves [2] 1 0 0 44
+swtpm: Data client disconnected
+PASS catalog36 1 5 881ce9c272872503f03aa6d22c46151cc7f0462d17eddae38d0dda1a80473aea 9.533s
+swtpm: Data client disconnected
+SEED 1372168 e51918d4d17afed6839a18ee6e4c48aa695a059ee723c43fd8520dc5b9536c27 selector 10248 f5ab2dfb8ec14a8e0f027ec0cb0cbd871a0140a0abaf518a480fd2f877c13e09 anchor ab97cbf600691afa6f70ce90b5d99b23d7da66216d357a5da4a97bff6916034e
+PASS sbverify resident primary spare, disposable key removed
+SIGNED 10248 f5ab2dfb8ec14a8e0f027ec0cb0cbd871a0140a0abaf518a480fd2f877c13e09 64520 57652a58be06c15e491f50b1203cbdd9573704a2d5b983e75b8ccb7f8129ee2d pin 28637261209f013823ccbdc12f56c648fa8d103ca7d796e5cb26c0e2375135f3
+BASE e4898240c1eb37235f710363089bec45aa3dbab967fa5c4fcc4adec17d103af2 02892ee862c06e994817b4e722370fd22f90dd07df29e4c6dc7a9d110edcc562 ab97cbf600691afa6f70ce90b5d99b23d7da66216d357a5da4a97bff6916034e 646621d935182dcc287da63cf535d35f5aaab29828fd016d72ef1a2d03444a06
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+DENY front ['SOURCE']
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+AUDIT d315b62e56536af0bd4bdea4e3fd7a1263301d7b281e232d75f04f242a485018 02892ee862c06e994817b4e722370fd22f90dd07df29e4c6dc7a9d110edcc562 ab97cbf600691afa6f70ce90b5d99b23d7da66216d357a5da4a97bff6916034e 646621d935182dcc287da63cf535d35f5aaab29828fd016d72ef1a2d03444a06
+PASS front no writes or resident entry
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+DENY rear ['SOURCE']
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+AUDIT e10c6c2e50de6fae86ff05eaf7ff808018c79509730fb9565bfca27a72ffc393 02892ee862c06e994817b4e722370fd22f90dd07df29e4c6dc7a9d110edcc562 ab97cbf600691afa6f70ce90b5d99b23d7da66216d357a5da4a97bff6916034e 646621d935182dcc287da63cf535d35f5aaab29828fd016d72ef1a2d03444a06
+PASS rear no writes or resident entry
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+DENY fat ['SOURCE']
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+AUDIT 656755f7a3e2f7cd7ed424470f4834ca502f6d27402d67f27a55a66c14536739 02892ee862c06e994817b4e722370fd22f90dd07df29e4c6dc7a9d110edcc562 ab97cbf600691afa6f70ce90b5d99b23d7da66216d357a5da4a97bff6916034e 646621d935182dcc287da63cf535d35f5aaab29828fd016d72ef1a2d03444a06
+PASS fat no writes or resident entry
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+DENY dir ['SOURCE']
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+AUDIT 5d22736d95ba9ffb7d46b9e82a805d908162749c103a12a1734635d0e7b19b9e 02892ee862c06e994817b4e722370fd22f90dd07df29e4c6dc7a9d110edcc562 ab97cbf600691afa6f70ce90b5d99b23d7da66216d357a5da4a97bff6916034e 646621d935182dcc287da63cf535d35f5aaab29828fd016d72ef1a2d03444a06
+PASS dir no writes or resident entry
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+DENY claim []
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+AUDIT b53b1ebf34076c441528b0130b4830a4ec4785eac414d46b797c4f9ee17687d4 02892ee862c06e994817b4e722370fd22f90dd07df29e4c6dc7a9d110edcc562 ab97cbf600691afa6f70ce90b5d99b23d7da66216d357a5da4a97bff6916034e 646621d935182dcc287da63cf535d35f5aaab29828fd016d72ef1a2d03444a06
+PASS claim no writes or resident entry
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+DENY duplicate []
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+AUDIT 0b6f5f021286f5154482659fc90bd4ac960ed36c6db28d0d179fe6483b1d3508 02892ee862c06e994817b4e722370fd22f90dd07df29e4c6dc7a9d110edcc562 ab97cbf600691afa6f70ce90b5d99b23d7da66216d357a5da4a97bff6916034e 646621d935182dcc287da63cf535d35f5aaab29828fd016d72ef1a2d03444a06
+PASS duplicate no writes or resident entry
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+DENY archive ['SOURCE', 'ADMITTED']
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+AUDIT 0b6f5f021286f5154482659fc90bd4ac960ed36c6db28d0d179fe6483b1d3508 ae53a0d45a60fa0499a0bf292edfc7f4597d4f5e3f491be0bf361badfe4a266f ab97cbf600691afa6f70ce90b5d99b23d7da66216d357a5da4a97bff6916034e 646621d935182dcc287da63cf535d35f5aaab29828fd016d72ef1a2d03444a06
+PASS archive no writes or resident entry
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+DENY setup []
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+AUDIT 0b6f5f021286f5154482659fc90bd4ac960ed36c6db28d0d179fe6483b1d3508 02892ee862c06e994817b4e722370fd22f90dd07df29e4c6dc7a9d110edcc562 ab97cbf600691afa6f70ce90b5d99b23d7da66216d357a5da4a97bff6916034e 646621d935182dcc287da63cf535d35f5aaab29828fd016d72ef1a2d03444a06
+PASS setup no writes or resident entry
+QMP tcg KVM enabled False TPM []
+DENY no-tpm []
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+AUDIT 0b6f5f021286f5154482659fc90bd4ac960ed36c6db28d0d179fe6483b1d3508 02892ee862c06e994817b4e722370fd22f90dd07df29e4c6dc7a9d110edcc562 ab97cbf600691afa6f70ce90b5d99b23d7da66216d357a5da4a97bff6916034e 646621d935182dcc287da63cf535d35f5aaab29828fd016d72ef1a2d03444a06
+PASS no-tpm no writes or resident entry
