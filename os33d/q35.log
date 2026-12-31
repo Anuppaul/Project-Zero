@@ -1,0 +1,23 @@
+Q35 raw EFI 1156096 78143af9334d364544a3c771b83ee26815685344362a9029ad45a5b11115f3f6
+Disposable signed EFI SHA256 98bb53412d4ac957805f63b4b82f69108699b40209ebf65741d0202d8294a961
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=47081, mapped=2, freed frame=0x102000
+PASS 256MiB: 1507 exact supervisor leaves, 9 kernel guards, no W+X
+  live sealed GDT/TSS/IDT: exact 256 gates, sole DPL3 INT80, user CS 0x33 SS 0x2b
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0xc8ffe4a old RSP=0xca39fe8 IST1 frame=0xcb56fc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0xc8ffe9a old RSP=0xca39fe8 IST1 frame=0xcb56fc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0xc8ffee7 old RSP=0xca39fe8 IST1 frame=0xcb56fc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0xc8fff40 old RSP=0xca39fe8 IST1 frame=0xcb56fc8
+    actual exception 5: vector=14 err=0x0 CR2=0xca2a000 saved RIP=0xc8fff9a old RSP=0xca39fe8 IST1 frame=0xcb56fc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  exact 10 task roots and 40 private paging pages; 1507 supervisor leaves shared identically; each task has only 3 user leaves, 2 guard holes; exact 10 private data/stack pairs and 10 distinct immutable user code pages
+  PASS actual CPL3 I/O refusal at port 0x1ce, IOPL0; task2 display backbuffer read PF
+PASS F scheduler trace: 83 ordered dispatches, 23 preemptions (11/12 workers), 52 syscalls (49 IPC), 0 user NMI; 10 exact terminal frames and full GPRs
+PASS IPC: 49 native audit records match independent endpoint/epoch/FIFO model and actual CPL3 inputs; errors={-13: 11, -22: 5, -11: 10, -116: 2}
+  exact ep0 epoch=2 send=4 recv=2 purge=2; ep1 epoch=1 send=2 recv=2; trusted sender despite forged claim, revocation and survivor verified
+  PASS all policy rights, counters, queue heads, sequence numbers, slots, audit bytes, and three user validation receipts
+boot install 256 98bb53412d4ac957805f63b4b82f69108699b40209ebf65741d0202d8294a961
+observed install ((3760558827284683344, 1, 0, 0), (0, 0, 0, 4), (3760558827284683344, 4), (3760558848827152976, 1, 1, 0), [(66115, 1, 5, 1, 1, 0, 4817, 33), (2179941, 1, 1, 1, 1, 0, 4817, 33), (7742793, 1, 1, 1, 1, 0, 4817, 33)])
+  PASS actual VGA application summary and all 307200 pixels against independent desktop oracle
+QMP bytes/ops/flush/errors (71168, 139, 15, 0) exact disk, catalog health, slot isolation and CPL3 trace
+PASS install {2: 'alpha001', 3: 'beta0001'} 2c4edbc3ba3eefa917241e66663c0cf03cc5d436f688ba2c9954a3a8de04afa0 17.525s
+PASS enrolled Q35/SMM direct resident with concurrent independently signed apps, not TPM-backed release manager

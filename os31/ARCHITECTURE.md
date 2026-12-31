@@ -1,6 +1,8 @@
-# Project Zero OS — record-native architecture through R33-C
+# Project Zero OS — record-native architecture through R33-D
 
 **[OS target architecture and R31-O through R43 roadmap](TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
+
+**[R33-D dynamic catalog and segmented loader](../research/R33-D.md)** · Native named package import, 32 catalog rows, 8 KiB RX plus RO/NX and RW/NX segments, signing-key rotation and live revocation. Verified in 18 lifecycle boots, two additional same-image discovery boots, four interrupted revocations, enrolled Q35 and an R33-C regression. Two runtime slots and eight key positions. Independent rollback protection remains open.
 
 **[R33-C native persistent application registry](../research/R33-C.md)** · Two signed persistent identities with 4,096-byte executable admission, transactional install/update/uninstall, retained version floor and generation-bound permission lifecycle. 16 lifecycle boots, one live-upgrade VM, five actual crash/recovery cases and R33-B2 regression passed. Bounded profile verified; extensible catalog, multi-page loader and R31-O production trust remain open.
 
