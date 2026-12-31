@@ -1,0 +1,50 @@
+swtpm: Data client disconnected
+boot catalog36 8 b811f925e7606780bfa5a6b4aa75edbb30015c7c225eb25eebc2db8aa24bd175
+Physical frame map exact, active/taken/returned/peak/refused/resizes 0 0 0 0 0 0
+PASS supervisor leaves 1631 44 guard gaps, NX, no writable executable aliases
+CPU switches/preemptions/heap requests/remote root checks/slot mask [(123, 1, 0, 0, '0x3'), (0, 0, 0, 0, '0x0'), (0, 0, 0, 0, '0x0'), (0, 0, 0, 0, '0x0'), (0, 0, 0, 0, '0x0'), (0, 0, 0, 0, '0x0'), (0, 0, 0, 0, '0x0'), (0, 0, 0, 0, '0x0')]
+Epoch, tickets, queued tickets, peak simultaneous dispatch 247 66 0 1
+CPU loads, placements, transfers, cleared contexts, FX saves [2, 0, 0, 0, 0, 0, 0, 0] 1 0 0 123
+swtpm: Data client disconnected
+PASS catalog36 8 5 881ce9c272872503f03aa6d22c46151cc7f0462d17eddae38d0dda1a80473aea 17.117s
+swtpm: Data client disconnected
+Seed EFI 1370112 normalized ace510fd7342aeb2a12763939480e36ec24e27e385755de6cb128bfac925e73b selector eb894bfacd4ad46057b2c92168a09607a2b15603352f6a64104158fffc51adc7
+PZLIVE02 boot 0 base 0xd403000 state 0xd552000 frames 2
+DISK primary writes, operations, flushes, errors (0, 0, 0, 0)
+PASS private RW/NX pages 392 user roots 2 no W+X
+SCREEN gen0 2 2 7c971196bd5e45ea8ddc74096220565523ad7d26c2628984102847f6a0684b73 damage 0 0 640 480
+DECODE gen 0 app 0x0 references 6054 noncanonical displacements 0 slot 4b2f74b99acadbc44bed20b38380d6ecebe127c0c9ea852bacece6096a3df598 anchor ca7231b31ebe6616bd6f60848dc32878d80877faa2ce5a8d716048bc7bc8b890
+DECODE gen 1 app 0x5601 references 6054 noncanonical displacements 13 slot e61f9e0163d41ad5eb4a8b892936f396648d5d0dbd3dbfb188070ff95e6a1b6b anchor c83fe3f1a0ebc9a4a3970c473a9731c2c15f156fabef77a3eaf8544a23c4e998
+PASS guest image 1 changed bytes 7592 normalized e129298d46efe0e94e18c0dba3c6ee9384e96af45d9aeff58d781569d1462e8b
+PREVIEW ms 1508.9
+SCREEN preview1 2 1 2ddc98e9c2067c08b1c87d0c8af9d30775984c55e2c3a628113572cd76e50a10 damage 0 0 640 480
+PZLIVE02 boot 1 base 0xd427000 state 0xd576000 frames 2
+RESET to live ms 11551.24
+DISK primary writes, operations, flushes, errors (1572864, 3072, 1, 0)
+PASS private RW/NX pages 392 user roots 2 no W+X
+SCREEN gen1 2 1 156f3af383acf3a7703be897028ed07d2835f9a5bdb9ba758b9bc4bca6ab3d21 damage 0 0 640 480
+PASS private RW/NX pages 392 user roots 3 no W+X
+PASS F8 activated goals036
+SCREEN goals 2 1 6ea02498db85898defc3b2b1f81080c9419e4ee30ecff68dbc5ed5a0cdf2d1f9 damage 338 84 272 60
+PASS tally1.pzapp rc 0 generation 6 Enter to redraw ms 405.7
+DECODE gen 1 app 0x5601 references 6054 noncanonical displacements 13 slot e61f9e0163d41ad5eb4a8b892936f396648d5d0dbd3dbfb188070ff95e6a1b6b anchor c83fe3f1a0ebc9a4a3970c473a9731c2c15f156fabef77a3eaf8544a23c4e998
+DECODE gen 2 app 0x40200001 references 6054 noncanonical displacements 0 slot 3d08baf0658ab7b32832e1d91bc238b48360a1ee31981f2bc5c056c332192bd9 anchor fd5df473bc4ab10d1d576eee59a9d9197e9f9e188fad933c17b04d26f409edd9
+PASS guest image 2 changed bytes 7564 normalized ee987eee9014f130a5f680236d9630908c9ae17957cde89a13ad1c32bc752988
+PREVIEW ms 1622.79
+SCREEN preview2 2 1 b0b663e0711a3b65b2349d6a19e55bda690af191bd5503eed588bc85229cdcf0 damage 0 0 640 480
+PZLIVE02 boot 2 base 0xd427000 state 0xd576000 frames 1
+RESET to live ms 12096.38
+DISK primary writes, operations, flushes, errors (3145728, 6144, 2, 0)
+PASS private RW/NX pages 392 user roots 2 no W+X
+SCREEN gen2 2 1 b75573b1021c2db4052f99747430b6921f0a43001d3705dcbc79a10023d1d04f damage 0 0 640 480
+PASS live slot 2 generation 1 id 0x40200001 v 1 value 0 RX/RO/RW, 8 denied management calls
+PASS private RW/NX pages 392 user roots 3 no W+X
+PASS F8 activated tally1.pzapp
+PASS live slot 2 generation 1 id 0x40200001 v 1 value 1 RX/RO/RW, 8 denied management calls
+SCREEN tally 2 1 c06ef810864c53c272e5b166b7242887b70664ba28a2b606f363b60bd06491db damage 26 251 270 36
+PASS ('revoke', 3) rc 0 generation 7 Enter to redraw ms 210.8
+PASS released window, capability, slot and all frames 2
+PASS revoked shortcut cannot launch
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+PASS R42 8 vCPUs, one process, 0 -> 1 -> 2, A/B/A, both TPM indices, launcher and revocation

@@ -193,9 +193,13 @@ class Screen(Trial):
             assert self.app(3,T1,2)==gen
             self.key('up',True);assert self.app(3,T1,3)==gen
             ref=self.frame('resumed',1,2)
+            # ui_reset increments the restart counter before clearing BACK.
+            # Wait for the replacement to present before sampling its pixels.
             restarts=self.u(STATE+32)
+            frames=self.u(STATE+8)
             self.send('f12',True);time.sleep(.065);self.send('f12',False)
-            self.wait(lambda:self.u(STATE+32)==restarts+1,'compositor restart')
+            self.wait(lambda:self.u(STATE+32)==restarts+1 and self.u(STATE+8)>frames,
+                      'compositor restart and presentation')
             assert self.frame(mode=1,scale=2)==ref
             self.menu();self.key('g');self.key('esc')
             assert self.app(3,T1,3)==gen and self.frame(mode=0,scale=2)==ref

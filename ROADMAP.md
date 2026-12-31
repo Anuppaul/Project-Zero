@@ -2,6 +2,8 @@
 
 **[OS target architecture and R31-O through R43 roadmap](os31/TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
 
+**[R42 self-hosted DBES](research/R42.md)** · Zero OS built, verified, installed and booted two successive native desktops in the same VM. The first successor built the second. The tests covered 1, 2, 4 and 8 vCPUs, interrupted installs and disk replay. [Build a successor](os42/README.md) · [Verified preview](os42/preview2.png).
+
 **[R41 native 2D display](research/R41.md)** · The resident issues SVGA II fills and copies, switches between 1× and 2× and recovers on the CPU. VM tests verified identical pixels after a compositor restart and denied app control of the GPU. [Restored desktop](os41/resumed.png) · [Run the lab](os41/README.md).
 
 **[R40 native application ecosystem](research/R40.md)** · Install signed packages from NVMe, launch them side by side, update, revoke and remove them in the desktop. A new publisher joined after the guest image was built. VM tests checked admission, recovery and the TPM-backed version floor. [Two live apps](os40/running.png) · [Try Packages](os40/README.md).

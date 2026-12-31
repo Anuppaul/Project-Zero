@@ -1,6 +1,8 @@
-# Project Zero OS — record-native architecture through R41
+# Project Zero OS — record-native architecture through R42
 
 **[OS target architecture and R31-O through R43 roadmap](TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
+
+**[R42 self-hosted DBES](../research/R42.md)** · Zero OS built, verified, installed and booted two successive native desktops in the same VM. The first successor built the second. The tests covered 1, 2, 4 and 8 vCPUs, interrupted installs and disk replay. [Build a successor](../os42/README.md) · [Verified preview](../os42/preview2.png).
 
 **[R41 native 2D display](../research/R41.md)** · The resident issues SVGA II fills and copies, switches between 1× and 2× and recovers on the CPU. VM tests verified identical pixels after a compositor restart and denied app control of the GPU. [Restored desktop](../os41/resumed.png) · [Run the lab](../os41/README.md).
 
@@ -70,6 +72,8 @@ Use existing hardware interfaces, not the structure of a proprietary or existing
     R31-M extends the release fabric with native, claim-authorized deterministic provisioning. The fixed 64 MiB target may initially contain only PZPROV01 and zero sectors, or exact canonical-sector partial progress. Full native preflight precedes writes, dirty non-header chunks flush before header, full exact readback precedes final PZRELID1 publication. The resulting deployment is byte-identical to the R31-L canonical seed and supports its actual installer. General geometry and physical/security qualification remain open.
 
     R31-N adds direct-byte RSA-2048/SHA-256 native verification and an offline signing primitive, persistent root-signed keyring records, rotation, authorization and revocation for the same two releases. A keyring policy failure is separate from ordinary release-data corruption. Historical authentic trust-sector replay remains possible in the absence of an external monotonic anchor; the boot manager itself remains a trusted input. General future release/key enrollment, authenticated manager boot chain and production security remain open.
+
+    [R42](../research/R42.md) gives the pinned launcher separate build, install and discard requests. The resident resolves the selected app against the current catalog, emits a successor from its immutable sections, verifies its layout and relative references, writes the inactive bank and publishes it through a dedicated TPM extend index. The [UEFI selector](../os42/boot42.py) verifies the full record before loading. The original release-signing profile remains separate.
 
 
 

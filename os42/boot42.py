@@ -1,0 +1,50 @@
+"""Native UEFI bank selection. Only a TPM-matched bank reaches LoadImage."""
+from abi42 import *
+import importlib.util
+def module(name):
+    spec=importlib.util.spec_from_file_location('r42_'+name,ROOT/'os31l'/(name+'.py'))
+    mod=importlib.util.module_from_spec(spec);spec.loader.exec_module(mod)
+    return mod
+manager=module('manager')
+media=module('release_media')
+import crypto
+def emit(a):
+    h,L,j=a.h,a.l,a.r
+    def bad(cc='85'):j('0f'+cc,'boot42_bad')
+    def check():h('4885c0');bad()
+    L('rel_run');h('53 56 57 4883ec30 fc')
+    h('41817e0c48010000');bad('82')
+    h('4983be4001000000');bad('84')
+    j('488d0d','tcg42');h('31d2 4d8d8700080000 41ff9640010000');check()
+    h('498b8f00080000 4885c9');bad('84')
+    h('4883791800');bad('84')
+    h('ba'+d(len(READ)));j('4c8d05','read42')
+    h('41b900020000 498d87000a0000 4889442420 ff5118');check()
+    h('498db7000a0000');j('488d3d','resp42');h('b910000000 f3a6');bad()
+    h('817e2100010000');bad()
+    h('807e2000');bad()
+    h('31db')
+    L('boot42_scan')
+    h('89d9 c1e10c 81c1'+d(LBA)+'ba'+d(BANK)+'4d8d8700200000')
+    j('e8','rel_read');check()
+    h('498db700200000 48b8'+TAG.hex()+'483906');j('0f85','boot42_next')
+    h('8b4608 25' +d(1)+'39d8');j('0f85','boot42_next')
+    h('817e1000040000');j('0f82','boot42_next')
+    h('817e10'+d(BANK-512));j('0f87','boot42_next')
+    h('4889f1 ba'+d(BANK)+'4d8d87200c0000');j('e8','n_sha256')
+    h('4883c620 498dbf000c0000 6a0459 f348a5')
+    h('498d8f000c0000 ba40000000 4d8d87400c0000');j('e8','n_sha256')
+    h('498db7400c0000 498dbf100a0000 6a0459 f348a7');j('0f85','boot42_next')
+    h('498d8f00220000 418b9710200000 448d4301 31c0');j('e9','boot42_return')
+    L('boot42_next');h('ffc3 83fb02');j('0f82','boot42_scan')
+    L('boot42_bad');h('b801000000')
+    L('boot42_return');h('4883c430 5f5e5b c3')
+    L('tcg42');a.raw.extend(bytes.fromhex('6c767f605574be42930be4d76db2720f'))
+    L('read42');a.raw.extend(READ)
+    L('resp42');a.raw.extend(bytes.fromhex('80020000003500000000000000220020'))
+    crypto.emit(a)
+def selector():
+    a=manager.Bytes()
+    with patch.object(manager,'MARKER',CLAIM):manager.emit(a,0)
+    emit(a)
+    return manager.pack(a,b'PZBOOT42')

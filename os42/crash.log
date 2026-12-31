@@ -1,0 +1,38 @@
+swtpm: Data client disconnected
+boot catalog36 1 b811f925e7606780bfa5a6b4aa75edbb30015c7c225eb25eebc2db8aa24bd175
+Physical frame map exact, active/taken/returned/peak/refused/resizes 0 0 0 0 0 0
+PASS supervisor leaves 1631 44 guard gaps, NX, no writable executable aliases
+CPU switches/preemptions/heap requests/remote root checks/slot mask [(75, 1, 0, 0, '0x3')]
+Epoch, tickets, queued tickets, peak simultaneous dispatch 0 42 0 1
+CPU loads, placements, transfers, cleared contexts, FX saves [2] 1 0 0 75
+swtpm: Data client disconnected
+PASS catalog36 1 5 881ce9c272872503f03aa6d22c46151cc7f0462d17eddae38d0dda1a80473aea 13.740s
+swtpm: Data client disconnected
+Seed EFI 1370112 normalized ace510fd7342aeb2a12763939480e36ec24e27e385755de6cb128bfac925e73b selector eb894bfacd4ad46057b2c92168a09607a2b15603352f6a64104158fffc51adc7
+PZLIVE02 boot 0 base 0xd63b000 state 0xd78a000 frames 2
+DECODE gen 0 app 0x0 references 6054 noncanonical displacements 0 slot 8e3984f69cbeec664e248c53199407768a30c841767ceb6e11fee2a835d4c135 anchor a6735d3ebada63976609d8e2f6580574e51ec41263e12802e13599703dff665e
+DECODE gen 1 app 0x5601 references 6054 noncanonical displacements 13 slot 5a6e1dc8158b22eea135f4f8b145a9cbd54302fa40de46bb5c617fa1ba240af7 anchor ed7c69a50d5f0345629fd1a8e275fd4a9999e2af11996d3609e6a282430cba40
+PASS guest image 1 changed bytes 7592 normalized e129298d46efe0e94e18c0dba3c6ee9384e96af45d9aeff58d781569d1462e8b
+PREVIEW ms 1927.29
+swtpm: Data client disconnected
+SIGKILL db_before_extend RVA 0x20441 primary (1572864, 3072, 1, 0)
+swtpm: Data client disconnected
+PASS still anchored to generation 0 with a complete uncommitted bank
+PZLIVE02 boot 0 base 0xd65b000 state 0xd7aa000 frames 2
+DECODE gen 0 app 0x0 references 6054 noncanonical displacements 0 slot 8e3984f69cbeec664e248c53199407768a30c841767ceb6e11fee2a835d4c135 anchor a6735d3ebada63976609d8e2f6580574e51ec41263e12802e13599703dff665e
+DECODE gen 1 app 0x5601 references 6054 noncanonical displacements 13 slot 5a6e1dc8158b22eea135f4f8b145a9cbd54302fa40de46bb5c617fa1ba240af7 anchor ed7c69a50d5f0345629fd1a8e275fd4a9999e2af11996d3609e6a282430cba40
+PASS guest image 1 changed bytes 7592 normalized e129298d46efe0e94e18c0dba3c6ee9384e96af45d9aeff58d781569d1462e8b
+PREVIEW ms 2277.72
+swtpm: Data client disconnected
+SIGKILL db_after_extend RVA 0x2044e primary (1572864, 3072, 1, 0)
+swtpm: Data client disconnected
+PASS cold recovery to 0, identical rebuild, publication now selects generation 1
+PASS rejected pre-install disk replay before LoadImage, no resident or writes
+PASS rejected changed RX before LoadImage, no resident or writes
+PASS rejected changed padding before LoadImage, no resident or writes
+PZLIVE02 boot 0 base 0xd65b000 state 0xd7aa000 frames 1
+PASS private RW/NX pages 392 user roots 3 no W+X
+PASS F8 activated goals036
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+PASS restored exact committed pair, cold generation 1, F8 Goals, both indices
