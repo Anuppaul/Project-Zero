@@ -1,0 +1,52 @@
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=52352, mapped=2, freed frame=0x102000
+PASS 256MiB: 1482 exact supervisor leaves, 9 kernel guards, no W+X
+  live sealed GDT/TSS/IDT: exact 256 gates, sole DPL3 INT80, user CS 0x33 SS 0x2b
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0xdb8de4a old RSP=0xdcc4fe8 IST1 frame=0xdde1fc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0xdb8de9a old RSP=0xdcc4fe8 IST1 frame=0xdde1fc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0xdb8dee7 old RSP=0xdcc4fe8 IST1 frame=0xdde1fc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0xdb8df40 old RSP=0xdcc4fe8 IST1 frame=0xdde1fc8
+    actual exception 5: vector=14 err=0x0 CR2=0xdcb5000 saved RIP=0xdb8df9a old RSP=0xdcc4fe8 IST1 frame=0xdde1fc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  exact 10 task roots and 40 private paging pages; 1482 supervisor leaves shared identically; each task has only 3 user leaves, 2 guard holes; exact 10 private data/stack pairs and 10 distinct immutable user code pages
+  PASS actual CPL3 I/O refusal at port 0x1ce, IOPL0; task2 display backbuffer read PF
+PASS F scheduler trace: 106 ordered dispatches, 50 preemptions (26/24 workers), 48 syscalls (45 IPC), 0 user NMI; 10 exact terminal frames and full GPRs
+PASS IPC: 45 native audit records match independent endpoint/epoch/FIFO model and actual CPL3 inputs; errors={-13: 11, -22: 5, -11: 7, -116: 2}
+  exact ep0 epoch=2 send=4 recv=2 purge=2; ep1 epoch=1 send=2 recv=2; trusted sender despite forged claim, revocation and survivor verified
+  PASS all policy rights, counters, queue heads, sequence numbers, slots, audit bytes, and three user validation receipts
+  PASS actual VGA application summary and all 307200 pixels against independent desktop oracle
+PASS signed admission valid-b 256 MiB audit=(2, 2, 0, 0, 4098, 3, 1); survivor 13 -> 27; disk unchanged; 8.748s
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=52352, mapped=2, freed frame=0x102000
+PASS 256MiB: 1482 exact supervisor leaves, 9 kernel guards, no W+X
+  live sealed GDT/TSS/IDT: exact 256 gates, sole DPL3 INT80, user CS 0x33 SS 0x2b
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0xdb8de4a old RSP=0xdcc4fe8 IST1 frame=0xdde1fc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0xdb8de9a old RSP=0xdcc4fe8 IST1 frame=0xdde1fc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0xdb8dee7 old RSP=0xdcc4fe8 IST1 frame=0xdde1fc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0xdb8df40 old RSP=0xdcc4fe8 IST1 frame=0xdde1fc8
+    actual exception 5: vector=14 err=0x0 CR2=0xdcb5000 saved RIP=0xdb8df9a old RSP=0xdcc4fe8 IST1 frame=0xdde1fc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  exact 10 task roots and 40 private paging pages; 1482 supervisor leaves shared identically; each task has only 3 user leaves, 2 guard holes; exact 10 private data/stack pairs and 10 distinct immutable user code pages
+  PASS actual CPL3 I/O refusal at port 0x1ce, IOPL0; task2 display backbuffer read PF
+PASS F scheduler trace: 95 ordered dispatches, 37 preemptions (20/17 workers), 50 syscalls (47 IPC), 0 user NMI; 10 exact terminal frames and full GPRs
+PASS IPC: 47 native audit records match independent endpoint/epoch/FIFO model and actual CPL3 inputs; errors={-13: 11, -22: 5, -11: 8, -116: 2}
+  exact ep0 epoch=2 send=4 recv=2 purge=2; ep1 epoch=1 send=2 recv=2; trusted sender despite forged claim, revocation and survivor verified
+  PASS all policy rights, counters, queue heads, sequence numbers, slots, audit bytes, and three user validation receipts
+  PASS actual VGA application summary and all 307200 pixels against independent desktop oracle
+PASS signed admission bad-signature 256 MiB audit=(2, 0, 2, 3, 0, 0, 0); survivor 3 -> 23; disk unchanged; 6.579s
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=52352, mapped=2, freed frame=0x102000
+PASS 256MiB: 1482 exact supervisor leaves, 9 kernel guards, no W+X
+  live sealed GDT/TSS/IDT: exact 256 gates, sole DPL3 INT80, user CS 0x33 SS 0x2b
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0xdb8de4a old RSP=0xdcc4fe8 IST1 frame=0xdde1fc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0xdb8de9a old RSP=0xdcc4fe8 IST1 frame=0xdde1fc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0xdb8dee7 old RSP=0xdcc4fe8 IST1 frame=0xdde1fc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0xdb8df40 old RSP=0xdcc4fe8 IST1 frame=0xdde1fc8
+    actual exception 5: vector=14 err=0x0 CR2=0xdcb5000 saved RIP=0xdb8df9a old RSP=0xdcc4fe8 IST1 frame=0xdde1fc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  exact 10 task roots and 40 private paging pages; 1482 supervisor leaves shared identically; each task has only 3 user leaves, 2 guard holes; exact 10 private data/stack pairs and 10 distinct immutable user code pages
+  PASS actual CPL3 I/O refusal at port 0x1ce, IOPL0; task2 display backbuffer read PF
+PASS F scheduler trace: 100 ordered dispatches, 43 preemptions (23/20 workers), 49 syscalls (46 IPC), 0 user NMI; 10 exact terminal frames and full GPRs
+PASS IPC: 46 native audit records match independent endpoint/epoch/FIFO model and actual CPL3 inputs; errors={-13: 11, -22: 5, -11: 7, -116: 2}
+  exact ep0 epoch=2 send=4 recv=2 purge=2; ep1 epoch=1 send=2 recv=2; trusted sender despite forged claim, revocation and survivor verified
+  PASS all policy rights, counters, queue heads, sequence numbers, slots, audit bytes, and three user validation receipts
+  PASS actual VGA application summary and all 307200 pixels against independent desktop oracle
+  lifecycle (0, 0, 0, 1, 0, 0, 0, 0, 0, 0) service (0, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+PASS no_launch 256 MiB missing=False altered=False: runtime lifecycle, actual CPL3 caller, survivor 7 -> 13 -> 32, exact mappings, unchanged disk; 10.755s

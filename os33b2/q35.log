@@ -1,0 +1,22 @@
+Q35 raw EFI 1152000 e0f39c6bb07550871e81cb5200bbec033bf765eac9a2efbd119c7a63ea0e8b5d
+Disposable signed EFI SHA256 7dd6f38415313a2b4657fcae24a302f17ec9417970fff78d0946a65fc4392c3c
+  all 1,048,576 frame states exact; initial conventional/nonruntime free=47097, mapped=2, freed frame=0x102000
+PASS 256MiB: 1491 exact supervisor leaves, 9 kernel guards, no W+X
+  live sealed GDT/TSS/IDT: exact 256 gates, sole DPL3 INT80, user CS 0x33 SS 0x2b
+    actual exception 1: vector=0 err=0x0 CR2=0x100000 saved RIP=0xc910e4a old RSP=0xca49fe8 IST1 frame=0xcb66fc8
+    actual exception 2: vector=3 err=0x0 CR2=0x100000 saved RIP=0xc910e9a old RSP=0xca49fe8 IST1 frame=0xcb66fc8
+    actual exception 3: vector=6 err=0x0 CR2=0x100000 saved RIP=0xc910ee7 old RSP=0xca49fe8 IST1 frame=0xcb66fc8
+    actual exception 4: vector=13 err=0x0 CR2=0x100000 saved RIP=0xc910f40 old RSP=0xca49fe8 IST1 frame=0xcb66fc8
+    actual exception 5: vector=14 err=0x0 CR2=0xca3a000 saved RIP=0xc910f9a old RSP=0xca49fe8 IST1 frame=0xcb66fc8
+  PASS exactly five controlled exception frames, independent TCG trace and IST1 switch; inherited 12 R31-C events verified
+  exact 10 task roots and 40 private paging pages; 1491 supervisor leaves shared identically; each task has only 3 user leaves, 2 guard holes; exact 10 private data/stack pairs and 10 distinct immutable user code pages
+  PASS actual CPL3 I/O refusal at port 0x1ce, IOPL0; task2 display backbuffer read PF
+PASS F scheduler trace: 88 ordered dispatches, 30 preemptions (16/14 workers), 50 syscalls (47 IPC), 0 user NMI; 10 exact terminal frames and full GPRs
+PASS IPC: 47 native audit records match independent endpoint/epoch/FIFO model and actual CPL3 inputs; errors={-13: 11, -22: 5, -11: 8, -116: 2}
+  exact ep0 epoch=2 send=4 recv=2 purge=2; ep1 epoch=1 send=2 recv=2; trusted sender despite forged claim, revocation and survivor verified
+  PASS all policy rights, counters, queue heads, sequence numbers, slots, audit bytes, and three user validation receipts
+  PASS actual VGA application summary and all 307200 pixels against independent desktop oracle
+  concurrent generations 1,1 with private roots and heartbeats [(2, 5), (3, 3)]
+ lifecycle (3, 1, 7, 0, 1, 0, 0, 0, 0, 0, 2) pool2 (4097, 0, 2, 1, 0, 0, 0, 0, 4097, 2, 2, 2, 0, 0, 5, 0) pool3 (4098, 0, 1, 0, 0, 0, 0, 0, 4098, 3, 1, 1, 0, 0, 1, 0)
+PASS runtime pool cycle 256 MiB live=[2, 3] survivor 3 -> 34 exact paging, native authority and unchanged disk; 8.134s
+PASS enrolled Q35/SMM direct resident with concurrent independently signed apps, not TPM-backed release manager
