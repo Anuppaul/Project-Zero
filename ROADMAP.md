@@ -2,6 +2,8 @@
 
 **[OS target architecture and R31-O through R43 roadmap](os31/TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
 
+**[R34 live CPU migration](research/R34.md)** · 48 VM boots passed. The resident balances 16 slots across up to eight vCPUs and preserves x87, MXCSR and all 16 XMM registers when applications move. Signed apps verified CPU changes and clean slot reuse. [Reproduction](os34/README.md).
+
 **[R33-G native SMP](research/R33-G.md)** · 44 VM boots passed across 1, 2, 4 and 8 vCPUs. CPU-local scheduling ran 14 signed applications alongside two pinned services. Concurrent heap requests, timer preemption, cross-CPU mapping checks, live key revocation and enrolled Q35 were verified. The v6 media format is unchanged. [Reproduction](os33g/README.md).
 
 **[R33-F dynamic application memory](research/R33-F.md)** · The native allocator now supplies page tables, stacks, code, data and private heaps on demand. The scheduler supports 14 concurrent Ring 3 applications alongside two pinned services. Signed executable capacity increased to 64 KiB. The single-CPU VM profile includes allocator pressure, reclamation, TPM replay and crash recovery. Version 6 requires fresh media and signed re-import.

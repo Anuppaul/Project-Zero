@@ -27,6 +27,8 @@ Keep the privileged core small. Retain the existing supervisor mechanisms while 
 
 ## Execution and communication
 
+**R34 implementation decision** — [Migration and register evidence](../research/R34.md). Recompute application ownership when the live mask changes, after every CPU has left its user root. Count pinned services in CPU load. Preserve the private root and saved register bank for a migrating identity. Clear the bank upon retirement and require a clean first entry on reuse. The tested context includes integer state, x87, MXCSR and XMM0–15. Keep OSXSAVE disabled. Retain the remote root checks and acknowledgement barrier before resuming dispatch.
+
 **R33-G implementation decision** — [Native SMP evidence](../research/R33-G.md). Bring the R34 multicore VM work forward while preserving v6 media and the existing capability ABI. Use one owner CPU per slot, CPU-local round-robin selection, per-CPU interrupt stacks and a FIFO ticket for shared service mutations. Quiesce all application CPUs before retirement, then require CR3 reload and remote root checks before the next dispatch. This favors verifiable lifetime rules at the cost of a barrier each round. The tested profile covers 1, 2, 4 and 8 xAPIC vCPUs. Preserve these tests for later scheduling, topology and hardware changes.
 
 - Derive caller identity from the running task and address space. Enforce subject, object, operation, bounds, lifetime and generation on each request. Reject stale handles after close, crash, revocation or slot reuse. Prevent generation wrap from reviving authority.

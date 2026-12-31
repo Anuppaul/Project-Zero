@@ -1,0 +1,18 @@
+swtpm: Data client disconnected
+boot seed34 4 bd4fd82bbfeb98a507361c1a65b43de895289f1923e29f4a56f78bb0ad08c5c1
+Physical frame map exact, active/taken/returned/peak/refused/resizes 0 0 0 0 0 0
+PASS supervisor leaves 1598 44 guard gaps, NX, no writable executable aliases
+CPU switches/preemptions/heap requests/remote root checks/slot mask [(38, 0, 0, 0, '0x3'), (0, 0, 0, 0, '0x0'), (0, 0, 0, 0, '0x0'), (0, 0, 0, 0, '0x0')]
+Epoch, tickets, queued tickets, peak simultaneous dispatch 77 8 0 1
+CPU loads, placements, transfers, cleared contexts, FX saves [2, 0, 0, 0] 1 0 0 38
+swtpm: Data client disconnected
+PASS seed34 4 4 75a5219abf40cf4469e25b658e85dbe82ad30752313e034222c3ba872977649a 15.436s
+boot move34 4 9dd39e6c2f0ec932c7d1ed94cdc649f94f4023702cf3133dd8a5bc4ea4d31cb4
+Physical frame map exact, active/taken/returned/peak/refused/resizes 33 312 279 43 0 112
+PASS supervisor leaves 1631 44 guard gaps, NX, no writable executable aliases
+CPU switches/preemptions/heap requests/remote root checks/slot mask [(3449, 17, 0, 0, '0x3'), (3445, 2403, 60, 10090, '0xc'), (3443, 2450, 30, 10090, '0x18'), (3199, 2414, 30, 10090, '0x10')]
+Epoch, tickets, queued tickets, peak simultaneous dispatch 6899 155 17 4
+CPU loads, placements, transfers, cleared contexts, FX saves [2, 1, 1, 1] 6 4 1 13290
+PASS live migration, clean reuse, x87, MXCSR, 16 XMM registers, CPUID masks (2, 6, 12) timer preemptions [2107, 2409, 2611]
+swtpm: Data client disconnected
+PASS move34 4 5 f01a46c945a9d8049cfcf00a276da4abf96f0b63e5062bb5ae30c3ae5f064c6e 53.619s

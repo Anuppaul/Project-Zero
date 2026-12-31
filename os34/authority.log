@@ -1,0 +1,34 @@
+swtpm: Data client disconnected
+boot install 4 8d1eca302f59cb09c84907dfe74627982bc7b8df90f3b1d3dc8de503c68154a6
+Physical frame map exact, active/taken/returned/peak/refused/resizes 41 63 22 51 0 8
+PASS supervisor leaves 1639 44 guard gaps, NX, no writable executable aliases
+CPU switches/preemptions/heap requests/remote root checks/slot mask [(66, 0, 0, 0, '0x3'), (56, 0, 6, 112, '0x4'), (54, 0, 6, 112, '0x8'), (0, 0, 0, 112, '0x0')]
+Epoch, tickets, queued tickets, peak simultaneous dispatch 133 34 2 3
+CPU loads, placements, transfers, cleared contexts, FX saves [2, 1, 1, 0] 3 0 0 176
+swtpm: Data client disconnected
+PASS install 4 4 715cf874404c504f0578f8dd7cf2fafa2b5f9b162b8758a9c23e762578232056 10.760s
+boot rotate 4 243dee09ceb878fcde916e3d1df7e963055c225b04eb1c055e142e99999c0a78
+Physical frame map exact, active/taken/returned/peak/refused/resizes 41 63 22 51 0 8
+PASS supervisor leaves 1639 44 guard gaps, NX, no writable executable aliases
+CPU switches/preemptions/heap requests/remote root checks/slot mask [(333, 0, 0, 0, '0x3'), (325, 0, 6, 650, '0x4'), (323, 0, 6, 650, '0x8'), (0, 0, 0, 650, '0x0')]
+Epoch, tickets, queued tickets, peak simultaneous dispatch 667 33 1 3
+CPU loads, placements, transfers, cleared contexts, FX saves [2, 1, 1, 0] 3 0 0 981
+swtpm: Data client disconnected
+PASS rotate 4 6 57727980835c4627812c53dbaac1f645e12b6ec36dd183afb82066ef19bbde69 10.941s
+boot revoke 4 5e4ead1bf4ddf6a92c2aa6cb03a896eb4effb0276a39e5654e096289ff7fd9b2
+Physical frame map exact, active/taken/returned/peak/refused/resizes 15 63 48 51 0 8
+PASS supervisor leaves 1613 44 guard gaps, NX, no writable executable aliases
+CPU switches/preemptions/heap requests/remote root checks/slot mask [(66, 0, 0, 0, '0x3'), (64, 0, 6, 99, '0xc'), (34, 0, 6, 99, '0x8'), (0, 0, 0, 99, '0x0')]
+Epoch, tickets, queued tickets, peak simultaneous dispatch 133 33 3 3
+CPU loads, placements, transfers, cleared contexts, FX saves [2, 1, 0, 0] 4 1 1 128
+PASS live revocation on AP1, migrated survivor heartbeat 50
+swtpm: Data client disconnected
+PASS revoke 4 7 4065eaeb87ff0a64db4060650fe35c0a0f156ecb32530aefba7b74dd3ed55952 8.686s
+boot revoked 4 c83fd2c515775a900073190fabd1cf19a4ae025b8106e67e37c207de40c50a33
+Physical frame map exact, active/taken/returned/peak/refused/resizes 15 26 11 20 0 4
+PASS supervisor leaves 1613 44 guard gaps, NX, no writable executable aliases
+CPU switches/preemptions/heap requests/remote root checks/slot mask [(67, 0, 0, 0, '0x3'), (57, 0, 6, 58, '0x4'), (0, 0, 0, 58, '0x0'), (0, 0, 0, 58, '0x0')]
+Epoch, tickets, queued tickets, peak simultaneous dispatch 135 21 0 2
+CPU loads, placements, transfers, cleared contexts, FX saves [2, 1, 0, 0] 2 0 0 124
+swtpm: Data client disconnected
+PASS revoked 4 7 c89d2960afdd1b46a4b58e3843343c1d51552255c1505a2d2ed2babd740befe2 8.595s
