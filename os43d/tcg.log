@@ -1,0 +1,13 @@
+QEMU emulator version 10.0.13 (Debian 1:10.0.13+ds-0+deb13u1)
+TPM emulator version 0.7.1, Copyright (c) 2014-2021 IBM Corp.
+Accelerators supported in QEMU binary:
+tcg
+kvm
+CPU [('hypervisor', True), ('vmx', False), ('svm', False)]
+KVM device False read-write False
+REQUEST pc,accel=tcg qemu64,+nx,+aes,+rdrand
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PASS pc tcg {'enabled': False, 'present': True}
+REQUEST q35,accel=tcg qemu64,+nx,+aes,+rdrand
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PASS q35 tcg {'enabled': False, 'present': True}

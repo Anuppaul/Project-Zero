@@ -1,0 +1,54 @@
+R43-D generations tcg
+swtpm: Data client disconnected
+boot catalog36 2 ccb3c32e0fe261e2579356e8ab1dea3b2822fc69ec953733a23f52e923e41a2b
+Physical frame map exact, active/taken/returned/peak/refused/resizes 0 0 0 0 0 0
+PASS supervisor leaves 1631 44 guard gaps, NX, no writable executable aliases
+CPU switches/preemptions/heap requests/remote root checks/slot mask [(51, 1, 0, 0, '0x3'), (0, 0, 0, 0, '0x0')]
+Epoch, tickets, queued tickets, peak simultaneous dispatch 103 30 0 1
+CPU loads, placements, transfers, cleared contexts, FX saves [2, 0] 1 0 0 51
+swtpm: Data client disconnected
+PASS catalog36 2 5 881ce9c272872503f03aa6d22c46151cc7f0462d17eddae38d0dda1a80473aea 11.496s
+swtpm: Data client disconnected
+SEED 1370624 3c64e7781c005eed2f5d1bf1d9ca6929819bd380b58b3f4b891c099c24d60326 selector 8704 2c01d85c899dc42b5efbb50d0e010cfb8ccfa80399f1c4c8f21e5f411470f03f anchor cd16937e4a3622bb7b06dae3dfbb8d15c15e344538a9c427c558ad279e7d3e80
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xd626000 state 0xd776000 frames 2
+PASS private RW/NX pages 392 user roots 2 no W+X
+SCREEN 0 7c971196bd5e45ea8ddc74096220565523ad7d26c2628984102847f6a0684b73
+DECODE gen 0 app 0x0 references 6154 noncanonical displacements 0 slot 87c4bac878b6951b3408076b73f91c2a9ac0dfbcd4a04dd710ce6a668138ec76 anchor cd16937e4a3622bb7b06dae3dfbb8d15c15e344538a9c427c558ad279e7d3e80
+DECODE gen 1 app 0x5601 references 6154 noncanonical displacements 19 slot a5bfcdc7146a69664f1d123a2ca637fe9ccd5603c3a05b6be5f513e1dcc773f8 anchor 34f41f486df128641dae01cf376a498dc2a34b9c769de93fd886fffb2694f685
+PASS guest image 1 changed bytes 7029 normalized 594dc630e47ef43f6b6912a3df4dc94deeeddc9d2e8b76da92f528ede4b72aa6
+PREVIEW ms 1198.04
+PZLIVE02 boot 1 base 0xd64b000 state 0xd79b000 frames 2
+INSTALL 1 ms 29493.864 both copies a5bfcdc7146a69664f1d123a2ca637fe9ccd5603c3a05b6be5f513e1dcc773f8
+PASS private RW/NX pages 392 user roots 2 no W+X
+SCREEN 1 156f3af383acf3a7703be897028ed07d2835f9a5bdb9ba758b9bc4bca6ab3d21
+PASS private RW/NX pages 392 user roots 3 no W+X
+PASS F8 activated goals036
+DECODE gen 1 app 0x5601 references 6154 noncanonical displacements 19 slot a5bfcdc7146a69664f1d123a2ca637fe9ccd5603c3a05b6be5f513e1dcc773f8 anchor 34f41f486df128641dae01cf376a498dc2a34b9c769de93fd886fffb2694f685
+DECODE gen 2 app 0x5600 references 6154 noncanonical displacements 0 slot 580342e9e1df954e9d30c58ebe23a7adff1a31f2621409b3598dbd9c20a7bc2f anchor 0bbe27f9af361558fe013f2f05806385d192de8b779f3cb9819783ffd1e77535
+PASS guest image 2 changed bytes 6997 normalized 128649b3d313e0466f3097d241358f7586e7fd46180210e01fd6b23d90b2df2d
+PREVIEW ms 2975.7
+PZLIVE02 boot 2 base 0xd64b000 state 0xd79b000 frames 1
+INSTALL 2 ms 20492.683 both copies 580342e9e1df954e9d30c58ebe23a7adff1a31f2621409b3598dbd9c20a7bc2f
+PASS private RW/NX pages 392 user roots 2 no W+X
+SCREEN 2 22c7569936986e3432068fc3c65e101be5a41f281260f68bdbe5a1c46b7c4a49
+PASS private RW/NX pages 392 user roots 3 no W+X
+PASS F8 activated notes036
+swtpm: Data client disconnected
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xd64b000 state 0xd79b000 frames 1
+RESTORE ms 14094.13 UEFI writes (1572864, 12, 1, 0)
+PASS private RW/NX pages 392 user roots 3 no W+X
+PASS F8 activated notes036
+swtpm: Data client disconnected
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xd656000 state 0xd7a6000 frames 1
+DECODE gen 2 app 0x5600 references 6154 noncanonical displacements 0 slot 580342e9e1df954e9d30c58ebe23a7adff1a31f2621409b3598dbd9c20a7bc2f anchor 0bbe27f9af361558fe013f2f05806385d192de8b779f3cb9819783ffd1e77535
+DECODE gen 3 app 0x5600 references 6154 noncanonical displacements 19 slot 176c1576369430a221ed062cfc525e8f214034ef0645782fd54964c7add1209c anchor 482b534ba503d8de909a7ec00a83fac03aff4dd82961cc4795007e4a05d6a2ba
+PASS guest image 3 changed bytes 6995 normalized 2e063e32e09262a9bd14e23a6ecf84edb45d25f48da3fb2e3511cadedc1fb3ff
+PREVIEW ms 4187.31
+PASS missing mirror, desktop available, F6 refused before primary writes
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+PASS R43 2 vCPUs, A/B/A, two device comparison, cold exact repair, degraded read and both anchors
+COMPLETE generations tcg

@@ -1,0 +1,30 @@
+swtpm: Data client disconnected
+boot catalog36 1 b811f925e7606780bfa5a6b4aa75edbb30015c7c225eb25eebc2db8aa24bd175
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+manager fault vector, error, PC (6, 0, 549755814029)
+registry state, last request result, catalog generation 2 -5 0
+block status (3544385963885156944, 4, 16384, 512, 20, 1, 0, 0, 23, 1201722, 192, 18446744073709551506, 3, 192, 0, 1)
+TIMEOUT legacy elapsed 0.2144 status 0xc0 result -110 polls 1201722
+swtpm: Data client disconnected
+PASS legacy fault latched, no durable writes, TPM unchanged
+swtpm: Data client disconnected
+boot catalog36 1 ccb3c32e0fe261e2579356e8ab1dea3b2822fc69ec953733a23f52e923e41a2b
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+Physical frame map exact, active/taken/returned/peak/refused/resizes 0 0 0 0 0 0
+PASS supervisor leaves 1631 44 guard gaps, NX, no writable executable aliases
+CPU switches/preemptions/heap requests/remote root checks/slot mask [(62, 0, 0, 0, '0x3')]
+Epoch, tickets, queued tickets, peak simultaneous dispatch 0 36 0 1
+CPU loads, placements, transfers, cleared contexts, FX saves [2] 1 0 0 62
+swtpm: Data client disconnected
+PASS catalog36 1 5 881ce9c272872503f03aa6d22c46151cc7f0462d17eddae38d0dda1a80473aea 22.677s
+swtpm: Data client disconnected
+PASS slow catalog survived delay across clock rollover (253440, 18, 0)
+swtpm: Data client disconnected
+boot catalog36 1 ccb3c32e0fe261e2579356e8ab1dea3b2822fc69ec953733a23f52e923e41a2b
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+manager fault vector, error, PC (6, 0, 549755814029)
+registry state, last request result, catalog generation 2 -5 0
+block status (3544385963885156944, 4, 16384, 512, 20, 1, 0, 0, 23, 16236124, 192, 18446744073709551506, 3, 192, 0, 1)
+TIMEOUT timeout elapsed 8.0867 status 0xc0 result -110 polls 16236124
+swtpm: Data client disconnected
+PASS timeout fault latched, no durable writes, TPM unchanged

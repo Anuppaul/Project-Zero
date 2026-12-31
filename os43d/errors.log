@@ -1,0 +1,33 @@
+R43-D errors tcg
+swtpm: Data client disconnected
+boot catalog36 1 ccb3c32e0fe261e2579356e8ab1dea3b2822fc69ec953733a23f52e923e41a2b
+Physical frame map exact, active/taken/returned/peak/refused/resizes 0 0 0 0 0 0
+PASS supervisor leaves 1631 44 guard gaps, NX, no writable executable aliases
+CPU switches/preemptions/heap requests/remote root checks/slot mask [(67, 1, 0, 0, '0x3')]
+Epoch, tickets, queued tickets, peak simultaneous dispatch 0 38 0 1
+CPU loads, placements, transfers, cleared contexts, FX saves [2] 1 0 0 67
+swtpm: Data client disconnected
+PASS catalog36 1 5 881ce9c272872503f03aa6d22c46151cc7f0462d17eddae38d0dda1a80473aea 32.031s
+swtpm: Data client disconnected
+SEED 1370624 a8dbb49f312c720ed192ea4a086b8cffe1c357793ddc1a5dacb1ed376996c76f selector 8704 2b470cdd65bdfe51014f5c7fb2991d0efc0aad7e2f40d73efafdaa16b0c6c7d2 anchor 599925f16b9fcb95af21090253d1b6afbad37e7c8a0ffbd51045174b469b73c7
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+swtpm: Data client disconnected
+PASS refused mismatched pair no writes or launch
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+swtpm: Data client disconnected
+PASS refused changed archive tail no writes or launch
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PASS refused duplicate mirror
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PASS interrupted UEFI repair (131072, 1, 0, 1)
+swtpm: Data client disconnected
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xd653000 state 0xd7a3000 frames 2
+DECODE gen 0 app 0x0 references 6154 noncanonical displacements 0 slot 58afae0a3af6954e6863662ab14bfba2ca0b5140c889157da76c9aa52a34bdc6 anchor 599925f16b9fcb95af21090253d1b6afbad37e7c8a0ffbd51045174b469b73c7
+DECODE gen 1 app 0x5600 references 6154 noncanonical displacements 19 slot 3f4d0713f48acdf14968d29145524e8dc4328d25f78c7f81b9982e58611fbff0 anchor c6a572d0ae93f86e4264b7c13ecf19889318d4ad2c59fc2799cab79d5e2b7e0f
+PASS guest image 1 changed bytes 7028 normalized a95cce4ed188e20c833e1cc530d95a9f348a3f0ac016c2939955af1047463079
+PREVIEW ms 738.76
+PASS cold exact repair, sector 18 archive EIO, no primary install
+swtpm: Data client disconnected
+PASS TPM unchanged for all rejected updates
+COMPLETE errors tcg

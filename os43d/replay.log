@@ -1,0 +1,33 @@
+R43-D replay tcg
+swtpm: Data client disconnected
+boot catalog36 1 ccb3c32e0fe261e2579356e8ab1dea3b2822fc69ec953733a23f52e923e41a2b
+Physical frame map exact, active/taken/returned/peak/refused/resizes 0 0 0 0 0 0
+PASS supervisor leaves 1631 44 guard gaps, NX, no writable executable aliases
+CPU switches/preemptions/heap requests/remote root checks/slot mask [(68, 2, 0, 0, '0x3')]
+Epoch, tickets, queued tickets, peak simultaneous dispatch 0 37 0 1
+CPU loads, placements, transfers, cleared contexts, FX saves [2] 1 0 0 68
+swtpm: Data client disconnected
+PASS catalog36 1 5 881ce9c272872503f03aa6d22c46151cc7f0462d17eddae38d0dda1a80473aea 14.778s
+swtpm: Data client disconnected
+SEED 1370624 044d8c22184bf2b3da41c9a1db5d59ba2857cd4095605f15655819284fb88887 selector 8704 402712da6ae21f89c4c0da29415a605a18c55103534c9a097111d38dc7706b9b anchor 1d745cabe77f363ea349989bdeb6deb55aed001868a92e422951c415f7613a25
+QMP tcg KVM enabled False TPM []
+PASS no TPM, no writes, no desktop
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xd634000 state 0xd784000 frames 2
+DECODE gen 0 app 0x0 references 6154 noncanonical displacements 0 slot f95c39820a66f7835af285532ff56eedd41993abb1b2a89977e8f3166d6ac8e7 anchor 1d745cabe77f363ea349989bdeb6deb55aed001868a92e422951c415f7613a25
+DECODE gen 1 app 0x5601 references 6154 noncanonical displacements 19 slot 6fa46636621faf6897928498d630064239a11d1d22edcd3d6d2ebee18bcd9207 anchor c69f074d29331ebe821f44ffc5c4b29d570a2db098ef57aff3d6b3c889ff8f7a
+PASS guest image 1 changed bytes 7029 normalized fc57cd8a9e7f5629722d38a41d7ec8b190318674c0ae409568742151c65ec0ee
+PREVIEW ms 2797.24
+PZLIVE02 boot 1 base 0xd653000 state 0xd7a3000 frames 2
+swtpm: Data client disconnected
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+swtpm: Data client disconnected
+PASS replay of both complete seed disks rejected against generation 1
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xd653000 state 0xd7a3000 frames 2
+PASS private RW/NX pages 392 user roots 3 no W+X
+PASS F8 activated goals036
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+PASS current archive alone restored committed generation 1 and launched Goals
+COMPLETE replay tcg

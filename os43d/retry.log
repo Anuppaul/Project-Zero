@@ -1,0 +1,54 @@
+R43-D retry tcg
+swtpm: Data client disconnected
+boot catalog36 1 ccb3c32e0fe261e2579356e8ab1dea3b2822fc69ec953733a23f52e923e41a2b
+Physical frame map exact, active/taken/returned/peak/refused/resizes 0 0 0 0 0 0
+PASS supervisor leaves 1631 44 guard gaps, NX, no writable executable aliases
+CPU switches/preemptions/heap requests/remote root checks/slot mask [(86, 0, 0, 0, '0x3')]
+Epoch, tickets, queued tickets, peak simultaneous dispatch 0 48 0 1
+CPU loads, placements, transfers, cleared contexts, FX saves [2] 1 0 0 86
+swtpm: Data client disconnected
+PASS catalog36 1 5 881ce9c272872503f03aa6d22c46151cc7f0462d17eddae38d0dda1a80473aea 10.580s
+swtpm: Data client disconnected
+SEED 1370624 c343e20bb3bc6343b105e3b5d9826dc8460d8416a4beac138262bd9d99e2d54f selector 8704 c5ac35e110bb20592363717282130a7f8d485a6977f81c0609a7580c753255f4 anchor f013ed9ea31ba86728112d1ce922d36ad9026da145e9fdb411a72856ddbbc189
+swtpm: Data client disconnected
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+CASE eio record 505a4641494c3032150000000000008001000000000000000030780d00000000 flush_s 0 primary (1572864, 0, 1572864) failed 1 mirror (0, 0, 0)
+NATIVE eio return 0x1f32a status 0x41 ticks 0 wraps 0 reason 2 timer 0xb008
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+PASS eio cold media, release and catalog TPM indices
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+CASE slow record 505a4c495645303200307a0d0000000018c05e0f000000000040650d00000000 flush_s 3.3887 primary (1572864, 1, 0) failed 0 mirror (0, 0, 0)
+NATIVE slow return 0x1f32a status 0x50 ticks 11089378 wraps 1 reason 0 timer 0xb008
+PZLIVE02 boot 0 base 0xd653000 state 0xd7a3000 frames 1
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+PASS slow cold media, release and catalog TPM indices
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+CASE wrap record 505a4c495645303200307a0d0000000018c05e0f000000000040650d00000000 flush_s 5.4137 primary (1572864, 1, 0) failed 0 mirror (0, 0, 0)
+NATIVE wrap return 0x1f32a status 0x50 ticks 19062595 wraps 1 reason 0 timer 0xb008
+PZLIVE02 boot 0 base 0xd653000 state 0xd7a3000 frames 2
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+PASS wrap cold media, release and catalog TPM indices
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+CASE timeout record 505a4641494c30321500000000000080010000000000000000307a0d00000000 flush_s 8.0024 primary (1572864, 0, 1572864) failed 0 mirror (0, 0, 0)
+NATIVE timeout return 0x1f32a status 0xc0 ticks 28638314 wraps 2 reason 3 timer 0xb008
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+PASS timeout cold media, release and catalog TPM indices
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+CASE retry record 505a4c495645303200307a0d0000000018c05e0f000000000040650d00000000 flush_s 0.5691 primary (1572864, 1, 0) failed 0 mirror (0, 0, 0)
+NATIVE retry return 0x1f32a status 0x50 ticks 834615 wraps 0 reason 0 timer 0xb008
+PZLIVE02 boot 0 base 0xd653000 state 0xd7a3000 frames 1
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+PASS retry cold media, release and catalog TPM indices
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+CASE clean record 505a4c495645303200307a0d0000000018c05e0f000000000040650d00000000 flush_s 0 primary (0, 0, 0) failed 0 mirror (0, 0, 0)
+NATIVE clean return 0x1f32a status 0x50 ticks 839 wraps 0 reason 0 timer 0xb008
+PZLIVE02 boot 0 base 0xd653000 state 0xd7a3000 frames 2
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+PASS clean cold media, release and catalog TPM indices
+COMPLETE retry tcg

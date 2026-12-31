@@ -1,0 +1,69 @@
+{
+  "accel": "tcg",
+  "cpus": 2,
+  "finished_utc": "2026-12-31T12:53:40.046177+00:00",
+  "inputs_sha256": {
+    "OVMF_CODE": "624e06de18b4fa535e90db7160d00d3d07d206422b89999bf1e27d920264e4e0",
+    "OVMF_VARS": "5d2ac383371b408398accee7ec27c8c09ea5b74a0de0ceea6513388b15be5d1e",
+    "QEMU": "d3c1a558ad220e77a4412048c8d96b44f8c2b41c7ad2a4ecfe522a4b122fe067",
+    "SWTPM": "155ad04cf567a92d9be65bcb3866de1d044d48b3904f0be69ec933c63f5b2161"
+  },
+  "kvm_24h_verified": false,
+  "measurement": {
+    "accel": "tcg",
+    "chain": "0c45717a93a13e460eafb1d768d6fe6f816b39ec3fe6dc565bb43dac44a56334",
+    "cpus": 2,
+    "cycles": 287,
+    "edits": 574,
+    "efi": "28339b3122542cc5f82e222b558eaaf68798f4863dcc75c90d9d74cf1fa3e1f3",
+    "elapsed": 180.539422365,
+    "frames": 1088,
+    "last_utc_ns": 1798721619888808930,
+    "max_sample_gap": 15.864157123,
+    "min_free_bytes": {
+      "lab_free": 3053740032,
+      "output_free": 3053740032
+    },
+    "qemu": {
+      "major": 10,
+      "micro": 13,
+      "minor": 0
+    },
+    "resources": {
+      "observer": {
+        "avg_cpu_percent": 5.85,
+        "cpu_seconds": 10.56,
+        "peak_fds": 18,
+        "peak_rss_bytes": 162938880,
+        "peak_threads": 2
+      },
+      "qemu": {
+        "avg_cpu_percent": 105.85,
+        "cpu_seconds": 191.11,
+        "peak_fds": 25,
+        "peak_rss_bytes": 154386432,
+        "peak_threads": 7
+      },
+      "swtpm": {
+        "avg_cpu_percent": 0.0,
+        "cpu_seconds": 0.0,
+        "peak_fds": 9,
+        "peak_rss_bytes": 5140480,
+        "peak_threads": 1
+      }
+    },
+    "restarts": 29,
+    "samples": 12,
+    "start_utc_ns": 1798721438495124335,
+    "status": "SHORT",
+    "tpm": "tpm-tis",
+    "worst": 2.410230354
+  },
+  "python": "3.12.16",
+  "requested_seconds": 180,
+  "run.journal_sha256": "cbfbe7ac42860706d2a3d8c556724c8fd4aa88c339acc4397986b3427ec41d59",
+  "started_utc": "2026-12-31T12:50:13.158367+00:00",
+  "status": "COMPLETE_SHORT",
+  "worker.log_sha256": "7eb34b035bcb3aa2187a67e5650459c7524c58d81d789ab2bc7b4d975ae24de2",
+  "worker_exit": 0
+}

@@ -1,0 +1,25 @@
+R43-D secure-cache tcg
+swtpm: Data client disconnected
+boot catalog36 1 ccb3c32e0fe261e2579356e8ab1dea3b2822fc69ec953733a23f52e923e41a2b
+Physical frame map exact, active/taken/returned/peak/refused/resizes 0 0 0 0 0 0
+PASS supervisor leaves 1631 44 guard gaps, NX, no writable executable aliases
+CPU switches/preemptions/heap requests/remote root checks/slot mask [(27, 0, 0, 0, '0x3')]
+Epoch, tickets, queued tickets, peak simultaneous dispatch 0 19 0 1
+CPU loads, placements, transfers, cleared contexts, FX saves [2] 1 0 0 27
+swtpm: Data client disconnected
+PASS catalog36 1 5 881ce9c272872503f03aa6d22c46151cc7f0462d17eddae38d0dda1a80473aea 22.148s
+swtpm: Data client disconnected
+SEED 1372168 e6721125a8312235d8611bd8e2bf2abd408e381d205809d201b667533c96e34d selector 10248 75713b4d3031d44a7cdc9c85e6caa4f9198008a293787cfe13360467ad44ebfd anchor d9b6d4e6c971376e735a5a254a442a30efbc7270e64f14ae3bb825fed13f745c
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PASS Q35 cut inside repair, lost volatile bytes 1572864
+swtpm: Data client disconnected
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+Q35 resident entry 0 (1572864, 1, 0)
+Q35 stable after cut True
+swtpm: Data client disconnected
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+Q35 resident entry 1 (0, 0, 0)
+Q35 stable after cut True
+swtpm: Data client disconnected
+PASS Q35 repair survived cache loss, second boot had no OS writes
+COMPLETE secure-cache tcg

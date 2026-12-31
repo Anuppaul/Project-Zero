@@ -1,6 +1,8 @@
-# Project Zero OS — record-native architecture through R43-C VM work
+# Project Zero OS — record-native architecture through R43-D VM work
 
 **[OS target architecture and R31-O through R43 roadmap](TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
+
+**[R43-D · Native ATA retry and endurance testing](../research/R43-D.md)** · The PC catalog uses elapsed time for disk waits. A busy release channel preserves the first timeout on retry. QEMU TCG with vTPM 2.0 passed the storage, power-cut and short desktop tests. [Run the lab](../os43d/README.md) · [24-hour KVM harness and open qualification](../os43d/QUALIFICATION.md).
 
 **[R43-C · Boot recovery under storage latency](../research/R43-C.md)** · The native PC driver now measures elapsed time while waiting for both ATA drives. QEMU with vTPM 2.0 verified delayed flushes, cold repair and interrupted publication. [Run the desktop and tests](../os43c/README.md).
 

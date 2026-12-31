@@ -1,0 +1,33 @@
+swtpm: Data client disconnected
+boot catalog36 1 b811f925e7606780bfa5a6b4aa75edbb30015c7c225eb25eebc2db8aa24bd175
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+WRITE 951 bytes 512 prior (225792, 11, 58880)
+manager fault vector, error, PC (6, 0, 549755814029)
+registry state, last request result, catalog generation 2 -5 3
+block status (3544385963885156944, 4, 16384, 512, 778, 441, 11, 0, 1232, 9268026, 208, 18446744073709551506, 3, 951, 0, 1)
+TIMEOUT legacy elapsed 0.1822 status 0xd0 result -110 polls 9268026
+swtpm: Data client disconnected
+PASS legacy write fault latched at 951, prior catalog and TPM at 3
+swtpm: Data client disconnected
+boot catalog36 1 ccb3c32e0fe261e2579356e8ab1dea3b2822fc69ec953733a23f52e923e41a2b
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+WRITE 951 bytes 512 prior (225792, 11, 58880)
+Physical frame map exact, active/taken/returned/peak/refused/resizes 0 0 0 0 0 0
+PASS supervisor leaves 1631 44 guard gaps, NX, no writable executable aliases
+CPU switches/preemptions/heap requests/remote root checks/slot mask [(114, 1, 0, 0, '0x3')]
+Epoch, tickets, queued tickets, peak simultaneous dispatch 0 61 0 1
+CPU loads, placements, transfers, cleared contexts, FX saves [2] 1 0 0 114
+swtpm: Data client disconnected
+PASS catalog36 1 5 881ce9c272872503f03aa6d22c46151cc7f0462d17eddae38d0dda1a80473aea 31.716s
+swtpm: Data client disconnected
+PASS slow catalog survived delay across clock rollover (253440, 18, 0)
+swtpm: Data client disconnected
+boot catalog36 1 ccb3c32e0fe261e2579356e8ab1dea3b2822fc69ec953733a23f52e923e41a2b
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+WRITE 951 bytes 512 prior (225792, 11, 58880)
+manager fault vector, error, PC (6, 0, 549755814029)
+registry state, last request result, catalog generation 2 -5 3
+block status (3544385963885156944, 4, 16384, 512, 778, 441, 11, 0, 1232, 4837342, 208, 18446744073709551506, 3, 951, 0, 1)
+TIMEOUT timeout elapsed 8.0839 status 0xd0 result -110 polls 4837342
+swtpm: Data client disconnected
+PASS timeout write fault latched at 951, prior catalog and TPM at 3

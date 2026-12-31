@@ -1,0 +1,45 @@
+R43-D inflight tcg
+swtpm: Data client disconnected
+boot catalog36 1 ccb3c32e0fe261e2579356e8ab1dea3b2822fc69ec953733a23f52e923e41a2b
+Physical frame map exact, active/taken/returned/peak/refused/resizes 0 0 0 0 0 0
+PASS supervisor leaves 1631 44 guard gaps, NX, no writable executable aliases
+CPU switches/preemptions/heap requests/remote root checks/slot mask [(214, 0, 0, 0, '0x3')]
+Epoch, tickets, queued tickets, peak simultaneous dispatch 0 112 0 1
+CPU loads, placements, transfers, cleared contexts, FX saves [2] 1 0 0 214
+swtpm: Data client disconnected
+PASS catalog36 1 5 881ce9c272872503f03aa6d22c46151cc7f0462d17eddae38d0dda1a80473aea 10.211s
+swtpm: Data client disconnected
+SEED 1370624 d7f63115f983e775644555091fe171d07f8dea9b81268ac40925cd9b85b71269 selector 8704 fe78f63e7fa90ca89fed570b9adbb8e003f9a3fc9936189fb50c09170ffb6568 anchor b99a5b0f3a2da151769bd37b2ec4b5bdfa8c8f319c1fe690f48a75cc0f246f29
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xd633000 state 0xd783000 frames 2
+DECODE gen 0 app 0x0 references 6154 noncanonical displacements 0 slot a16a80731ee6d04f4f10c35c57234f337b4fad0b1d30d8cccf0c08ba166d8a33 anchor b99a5b0f3a2da151769bd37b2ec4b5bdfa8c8f319c1fe690f48a75cc0f246f29
+DECODE gen 1 app 0x5601 references 6154 noncanonical displacements 19 slot 007ca719321bdd3791af5146c0cc7d019aa562703430110d694b7e7c646dd192 anchor 10dc13fd879168b4d6d96ec04c9b6ffdb32a1a65d0a277fbd04a0e929b810bd5
+PASS guest image 1 changed bytes 7029 normalized 129519ce25f49f361f7fb6f466fc39549e9fda3b9a55cd66def80f78fe0569d1
+PREVIEW ms 2349.51
+WAIT archive role 1 status 0xc0 ticks 366174 primary (0, 0, 0) mirror (1572864, 0, 1572864)
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+PASS cut during archive flush, generation 0, both TPM indices intact
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xd653000 state 0xd7a3000 frames 2
+DECODE gen 0 app 0x0 references 6154 noncanonical displacements 0 slot a16a80731ee6d04f4f10c35c57234f337b4fad0b1d30d8cccf0c08ba166d8a33 anchor b99a5b0f3a2da151769bd37b2ec4b5bdfa8c8f319c1fe690f48a75cc0f246f29
+DECODE gen 1 app 0x5601 references 6154 noncanonical displacements 19 slot 007ca719321bdd3791af5146c0cc7d019aa562703430110d694b7e7c646dd192 anchor 10dc13fd879168b4d6d96ec04c9b6ffdb32a1a65d0a277fbd04a0e929b810bd5
+PASS guest image 1 changed bytes 7029 normalized 129519ce25f49f361f7fb6f466fc39549e9fda3b9a55cd66def80f78fe0569d1
+PREVIEW ms 2681.3
+WAIT primary role 0 status 0xc0 ticks 389245 primary (1572864, 0, 1572864) mirror (1572864, 1, 0)
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+PASS cut during primary flush, generation 0, both TPM indices intact
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xd653000 state 0xd7a3000 frames 2
+DECODE gen 0 app 0x0 references 6154 noncanonical displacements 0 slot a16a80731ee6d04f4f10c35c57234f337b4fad0b1d30d8cccf0c08ba166d8a33 anchor b99a5b0f3a2da151769bd37b2ec4b5bdfa8c8f319c1fe690f48a75cc0f246f29
+DECODE gen 1 app 0x5601 references 6154 noncanonical displacements 19 slot 007ca719321bdd3791af5146c0cc7d019aa562703430110d694b7e7c646dd192 anchor 10dc13fd879168b4d6d96ec04c9b6ffdb32a1a65d0a277fbd04a0e929b810bd5
+PASS guest image 1 changed bytes 7029 normalized 129519ce25f49f361f7fb6f466fc39549e9fda3b9a55cd66def80f78fe0569d1
+PREVIEW ms 1851.39
+PZLIVE02 boot 1 base 0xd653000 state 0xd7a3000 frames 2
+PASS private RW/NX pages 392 user roots 3 no W+X
+PASS F8 activated goals036
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+PASS identical retry committed once, generation 1, both full media and TPM verified
+COMPLETE inflight tcg

@@ -1,0 +1,33 @@
+swtpm: Data client disconnected
+boot catalog36 2 b811f925e7606780bfa5a6b4aa75edbb30015c7c225eb25eebc2db8aa24bd175
+manager fault vector, error, PC (6, 0, 549755814029)
+registry state, last request result, catalog generation 2 -5 3
+block status (3544385963885156944, 4, 16384, 512, 778, 441, 11, 0, 1232, 5065917, 208, 18446744073709551506, 3, 951, 0, 1)
+RECORD failed 1 0 0 a884ae3eca55c3322f20e4e519f83cbcc428172eb9903325f0cd529f6261094c
+Traceback (most recent call last):
+  File "<repo>/os43d/endurance43d.py", line 167, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "<repo>/os43d/endurance43d.py", line 163, in main
+    exercise(Path(td),opts.cpus,opts.accel,opts.seconds,journal)
+  File "<repo>/os43d/endurance43d.py", line 121, in exercise
+    raw,img,l=lab.init(path,n,mod,ps,srv)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/os43/lab43.py", line 7, in init
+    state,raw=install(path,n,mod,ps)
+              ^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/os39/lab39.py", line 13, in install
+    installed=t.run(n,mod,ps,medium('catalog36',ps),'catalog36',{},state)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/os34/verify.py", line 196, in run
+    if not complete() and time.monotonic()<end:continue
+           ^^^^^^^^^^
+  File "<repo>/os34/verify.py", line 187, in complete
+    if b.q(g,p,0x380000+72)!=1 or b.hb(g,p,0)<4:return False
+       ^^^^^^^^^^^^^^^^^^^^
+  File "<repo>/os36/lab36.py", line 29, in observed
+    if i==0x380048 and not value:check_manager(g,p)
+                                 ^^^^^^^^^^^^^^^^^^
+  File "<repo>/os36/lab36.py", line 47, in check_manager
+    raise RuntimeError('manager stopped before completion')
+RuntimeError: manager stopped before completion

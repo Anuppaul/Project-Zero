@@ -87,6 +87,8 @@ For R31-O, validate signed policy slots and the independent counter. Keep the cu
 
 **R43-C implementation decision** — [Boot timeout evidence](../research/R43-C.md). Use elapsed device time for storage waits. Retain a bounded refusal for a stopped clock and stop immediately on a reported device error. Keep diagnostic state in supervisor memory. Require tests for delayed completion, rollover, timeout and loss of power during the flush on each drive. Use fresh PC fixtures to pick up the new resident page. Existing TPM-bound media keep their installed image.
 
+**R43-D implementation decision** — [Shared ATA retry and VM evidence](../research/R43-D.md). Use the same admitted, elapsed-time work-disk driver for PC catalog provisioning and the resident desktop. On Q35 validate ICH9 and its own timer base before using that same wait algorithm. Latch uncertain I/O as a fault. Both PC release drives share a channel. After a timeout or a stalled clock, sample alternate status before selecting either role. Refuse a busy retry in supervisor memory, retain the first diagnostic and require fresh identity and bank checks once ready. Only the existing TPM commit publishes an update. Keep endurance monitoring outside the guest. Track a continuous KVM day and physical qualification [separately](../os43d/QUALIFICATION.md).
+
 ## Delivery sequence and acceptance
 
 | Stage | Deliverable | Evidence required before acceptance |

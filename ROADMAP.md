@@ -2,6 +2,8 @@
 
 **[OS target architecture and R31-O through R43 roadmap](os31/TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
 
+**[R43-D · Native ATA retry and endurance testing](research/R43-D.md)** · The PC catalog uses elapsed time for disk waits. A busy release channel preserves the first timeout on retry. QEMU TCG with vTPM 2.0 passed the storage, power-cut and short desktop tests. [Run the lab](os43d/README.md) · [24-hour KVM harness and open qualification](os43d/QUALIFICATION.md).
+
 **[R43-C · Boot recovery under storage latency](research/R43-C.md)** · The native PC driver now measures elapsed time while waiting for both ATA drives. QEMU with vTPM 2.0 verified delayed flushes, cold repair and interrupted publication. [Run the desktop and tests](os43c/README.md).
 
 **[R43-B · QEMU vTPM 2.0](research/R43-B.md)** · The firmware counter passed cold boots with TIS and CRB. A signed manager enforced rotation and revocation across two interrupted transactions. The R43 desktop also exercised the same socket transport. QEMU used TCG. KVM and physical qualification remain unverified. [Reproduce](os43b/README.md).

@@ -1,0 +1,20 @@
+R43-D barrier tcg
+swtpm: Data client disconnected
+boot catalog36 1 ccb3c32e0fe261e2579356e8ab1dea3b2822fc69ec953733a23f52e923e41a2b
+Physical frame map exact, active/taken/returned/peak/refused/resizes 0 0 0 0 0 0
+PASS supervisor leaves 1631 44 guard gaps, NX, no writable executable aliases
+CPU switches/preemptions/heap requests/remote root checks/slot mask [(19, 0, 0, 0, '0x3')]
+Epoch, tickets, queued tickets, peak simultaneous dispatch 0 15 0 1
+CPU loads, placements, transfers, cleared contexts, FX saves [2] 1 0 0 19
+swtpm: Data client disconnected
+PASS catalog36 1 5 881ce9c272872503f03aa6d22c46151cc7f0462d17eddae38d0dda1a80473aea 8.672s
+swtpm: Data client disconnected
+SEED 1370624 81ac72c89af7cf284f26603f4c151630ef343f7aa1b280af601e4aa8c5fec62c selector 8704 4cca0229bff436b06d396b850d9d117b20923295a567b593e91ef5150e4f539b anchor 5a11542bd00ab0aaf2612bde1e16343c5594f1dcce48dfc86b8210c1963093ba
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+swtpm: Data client disconnected
+PASS failed ATA flush after firmware readback, stopped before desktop, unchanged archive and TPM
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xd653000 state 0xd7a3000 frames 2
+swtpm: Data client disconnected
+PASS fresh boot retried and persisted the identical OS
+COMPLETE barrier tcg
