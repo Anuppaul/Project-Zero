@@ -2,6 +2,8 @@
 
 **[OS target architecture and R31-O through R43 roadmap](os31/TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
 
+**[R43-O · Automatic primary failover in Files](research/R43-O.md)** · The running desktop kept serving files from the mirror after a primary NVMe removal, read error or failed flush in the managed Q35 profile. Returning media require an explicit verified rebuild. [Run the lab](os43o/README.md) to exercise 32 concurrent file operations and automatic quota changes within the signed volume.
+
 **[R43-N · Live NVMe replacement and recovery](research/R43-N.md)** · Files kept accepting writes on the primary during a managed mirror swap. The guest rebuilt a blank spare and recovered a stale mirror on restart. Separate tests held 16 file operations in flight and repaired the last of 41 file extents. [Try it](os43n/README.md) · [Desktop capture](os43n/rebuilt.png) · [VM results](os43n/verified.log) · [Replacement trace](os43n/replacement.log).
 
 **[R43-M · Eight file jobs across two NVMe controllers](research/R43-M.md)** · Files now assigns workers on demand and uses gaps between existing files. Eight resizes advanced while Search accepted input. A cold boot recovered all eight sizes. [Try it](os43m/README.md) · [Desktop capture](os43m/eight.png) · [VM results](os43m/verified.log) · [Fragment recovery](os43m/fragment.log).

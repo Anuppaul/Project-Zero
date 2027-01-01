@@ -109,6 +109,8 @@ For R31-O, validate signed policy slots and the independent counter. Keep the cu
 
 **R43-N implementation decision** — [Keep one publication authority during mirror replacement](../research/R43-N.md). Bound the worker pool by the resident memory budget and queue grants. Dispatch one shared native routine against private records. Lease unused directory rows for long extent lists under the existing volume root. A managed mirror can leave after a primary scrub with no outstanding jobs. The primary continues publishing through the same TPM index. Admit the replacement only after copying and verifying the live file streams and publishing the current directory last. Controller membership alone leaves the root unchanged. This supersedes the R43-M limits of eight jobs and 36 shared continuation entries in the new resident.
 
+**R43-O implementation decision** — [Move file service to the current mirror](../research/R43-O.md). Keep the TPM directory root as the single publication authority. In the managed primary profile, fence the controller before transferring work, admit jobs against the surviving queue grant and recheck the root before restoring redundancy. Require explicit confirmation before writing returning media. Bound automatic quota changes by live physical extents and signed geometry. The current arena and scheduler bitmap cover 32 active operations.
+
 ## Delivery sequence and acceptance
 
 | Stage | Deliverable | Evidence required before acceptance |

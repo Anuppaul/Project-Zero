@@ -1,0 +1,97 @@
+ACTION prepare
+boot catalog36 1 ccb3c32e0fe261e2579356e8ab1dea3b2822fc69ec953733a23f52e923e41a2b
+Physical frame map exact, active/taken/returned/peak/refused/resizes 0 0 0 0 0 0
+PASS supervisor leaves 1631 44 guard gaps, NX, no writable executable aliases
+CPU switches/preemptions/heap requests/remote root checks/slot mask [(113, 0, 0, 0, '0x3')]
+Epoch, tickets, queued tickets, peak simultaneous dispatch 0 62 0 1
+CPU loads, placements, transfers, cleared contexts, FX saves [2] 1 0 0 113
+PASS catalog36 1 5 881ce9c272872503f03aa6d22c46151cc7f0462d17eddae38d0dda1a80473aea 7.923s
+DESKTOP 385024 49152 7f38e84435a8edb7aaa27fb0740a795f969b26da481815aeb14f03fa8bed6d8d
+RESIDENT 196613 1416192 29635 e589ee1c7732ec93ee7afbc935d81568f123be62d9c607877e80c95f9a4e3ca5
+SEED 1417736 0c12da2cb3d4ece59a4f971ded66ee1428707422b3a83c8a32dbb4654a856c05 selector 10248 bc2d79832236da45a64cf3b9dccc8d728828e7471415b6021aa7fc3cdc9bca14 anchor 5fbcf78a09397ceb5860dfbdbe4d0916d4582a170f6cccdd736b58b42afa87b7
+SERVICE 196613 14410 5a49ac247b2e311a6b22bd6482295f407af1e9382b4179d626be9f888d579651 14
+SIGNATURES 8388608 62472 731d7c4ec6e1744b11f5f28090f5d858a944810e0355f9521b5698986c2b08ab four verified, key removed
+BASE 37d8ea9a80c4b0919c0946ac9a62928037a72b95d31f5d02c3786503a955582c 0afd829b18e66ba1e4d89de779292d11043a288fb78fdc8f7205cf901a28c0b5 5fbcf78a09397ceb5860dfbdbe4d0916d4582a170f6cccdd736b58b42afa87b7 646621d935182dcc287da63cf535d35f5aaab29828fd016d72ef1a2d03444a06
+PROFILE 196613 5932367648052162180 143c95f5bc91d2a54e4a5afec58f51b5 1289fc65895d8518380a8cb20eb8bd78e991bf31f8b982ad52bffac2065b1c78 bc2d79832236da45a64cf3b9dccc8d728828e7471415b6021aa7fc3cdc9bca14 5fbcf78a09397ceb5860dfbdbe4d0916d4582a170f6cccdd736b58b42afa87b7 646621d935182dcc287da63cf535d35f5aaab29828fd016d72ef1a2d03444a06 0afd829b18e66ba1e4d89de779292d11043a288fb78fdc8f7205cf901a28c0b5 534eaae0c35cbcd3ef76ec098b020188f91f14a6a03be884b984706f09bc699e
+POLICY 628cceb3c7b87e8d822ce375f89442f82a28f99e4a88d769b60bd5b9d05c6748 eabf3edcbb72be46144df913ffd9e09cf1f822037f696ed8ecdcd3e2c0f785b6 4ce53fd0b7e2ce10c9fac87abb173eabc93c1c9e2f20a64c4fa7cb550bb95b55 2ed48d18e9e2a676841e7bf079ea24bb00641d031045f8fafc5726e777d8ca7e
+BLANK 196613 088c6ca37a7f7bf3670ce143a0bcd934d1538d2bacb0952e4cb7e458df061323
+SELECT BootNext 43A7 existing variables verified
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xc195000 state 0xc2f0000 frames 2
+BOOT 1 seconds 7.8823 release (1623552, 13, 0, 0) events ['TRUSTED', 'BLANK', 'STAGE', 'BOUND', 'BANK', 'FILES', 'FAT2', 'FAT1', 'BACKUP', 'VOLUME', 'REAR', 'FRONT', 'PMBR', 'COMPARED', 'SPENT', 'PUBLISH', 'VERIFIED']
+PASS private RW/NX pages 648 user roots 2 no W+X
+GPT 196613 196580 196612 2452894356 2394962453 51274439
+AUDIT 1b3f8dce48606cd28e08f1bd4e267b7ad187d6d937fd5b6eafa5965aa7b8deb5 0afd829b18e66ba1e4d89de779292d11043a288fb78fdc8f7205cf901a28c0b5 5fbcf78a09397ceb5860dfbdbe4d0916d4582a170f6cccdd736b58b42afa87b7 646621d935182dcc287da63cf535d35f5aaab29828fd016d72ef1a2d03444a06
+FRAME 7c971196bd5e45ea8ddc74096220565523ad7d26c2628984102847f6a0684b73
+SERIAL b':0\r\nPZREL:TARGET\r\nPZ43:SECURE\r\nPZ43H:TRUSTED\r\nPZ43H:BLANK\r\nPZ43H:STAGE\r\nPZ43H:BOUND\r\nPZ43H:BANK\r\nPZ43H:FILES\r\nPZ43H:FAT2\r\nPZ43H:FAT1\r\nPZ43H:BACKUP\r\nPZ43H:VOLUME\r\nPZ43H:REAR\r\nPZ43H:FRONT\r\nPZ43H:PMBR\r\nPZ43H:COMPARED\r\nPZ43H:SPENT\r\nPZ43H:PUBLISH\r\nPZ43H:VERIFIED\r\nPZREL:SUCCESS\r\nPZREL:VERSION:1\r\nApps 0/2\r\nProject Zero R31-K | resident ready | COM1 115200 8N1\r\n'
+PASS matching full disk and spent authorization
+NV spent 2ed48d18e9e2a676841e7bf079ea24bb00641d031045f8fafc5726e777d8ca7e
+VOLUME 860119afa101c0c3dfa4b2b753e2e103da8f8174fba1b2a4e188358cb54920ca 21b2d1431693c444ce1c8f930b13a5bd974ce32a83ef7266c30ee6015dd31c16 10426
+SELECT BootNext 43A7 existing variables verified
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+GUEST format 0 ['AUTHORIZED', 'DEVICES', 'LAYOUT', 'BLANK', 'REAR', 'FRONT', 'REPLICATED', 'STAGED', 'COMMITTED', 'DONE']
+PZLIVE02 boot 0 base 0xb8fa000 state 0xba55000 frames 2
+PASS private RW/NX pages 648 user roots 2 no W+X
+RESULT format 0 ok 165376 131584 0 0 a97e6212494f5886bb466a3328305c0414fc9109b85d3cf78ef78700de0362ee 8.9714
+PARTITION 112640 196579 1138086143
+COMMIT 1 16 0 f06a6415140dcef633c90337484dd4d48b328a4b0626e843ac6fa4ea5c5ebf73
+DISKS 1 4f5a5899c39369d64f24f98951b7ce2c47524dd59d03b4f32cebc40b6bf63d44 d553bfaa6a6e8c49bcd8b8f274c7fcd0a090f1edc829dfb5f047110d6b0eda32 a97e6212494f5886bb466a3328305c0414fc9109b85d3cf78ef78700de0362ee
+PREPARED 196613 7c971196bd5e45ea8ddc74096220565523ad7d26c2628984102847f6a0684b73
+ACTION prepare
+REFUSED FileExistsError
+ACTION session
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xc1bf000 state 0xc31a000 frames 2
+ORDINARY 1 0
+PASS private RW/NX pages 648 user roots 2 no W+X
+CONTROLLERS [(11, 'replacement', 824633737216), (12, 'copyctl', 824633720832)]
+DESK f9 2 (0, 0, 0, 0, 0, 0, 0, 0, 0) b'Session ready' b'' 0 0 0 0 0 0
+DESK v 12 (1, 0, 0, 16, 0, 3, 0, 0, 0) b'Mounted / TPM verified' b'' 0 0 0 0 0 0
+DESK n 13 (1, 0, 0, 16, 0, 3, 0, 0, 0) b'Mounted / TPM verified' b'' 0 0 0 0 0 0
+DESK t 13 (1, 0, 0, 16, 0, 3, 0, 0, 0) b'Mounted / TPM verified' b't' 0 0 0 0 0 0
+DESK e 13 (1, 0, 0, 16, 0, 3, 0, 0, 0) b'Mounted / TPM verified' b'te' 0 0 0 0 0 0
+DESK s 13 (1, 0, 0, 16, 0, 3, 0, 0, 0) b'Mounted / TPM verified' b'tes' 0 0 0 0 0 0
+DESK t 13 (1, 0, 0, 16, 0, 3, 0, 0, 0) b'Mounted / TPM verified' b'test' 0 0 0 0 0 0
+DESK ret 12 (2, 0, 0, 16, 1, 3, 1, 0, 0) b'File created' b'' 0 0 0 1 0 0
+DESK ret 14 (2, 0, 0, 0, 0, 0, 0, 0, 0) b'Verified / Enter saves window' b'' 0 0 0 1 0 0
+DESK s 14 (2, 0, 0, 0, 0, 0, 0, 0, 0) b'Verified / Enter saves window' b's' 0 0 0 1 0 0
+DESK a 14 (2, 0, 0, 0, 0, 0, 0, 0, 0) b'Verified / Enter saves window' b'sa' 0 0 0 1 0 0
+DESK v 14 (2, 0, 0, 0, 0, 0, 0, 0, 0) b'Verified / Enter saves window' b'sav' 0 0 0 1 0 0
+DESK e 14 (2, 0, 0, 0, 0, 0, 0, 0, 0) b'Verified / Enter saves window' b'save' 0 0 0 1 0 0
+DESK d 14 (2, 0, 0, 0, 0, 0, 0, 0, 0) b'Verified / Enter saves window' b'saved' 0 0 0 1 0 0
+DESK +ret 21 (2, 0, 0, 0, 0, 0, 0, 0, 0) b'Verified / Enter saves window' b'saved' 0 0 3 1 0 0
+DESK wait 12 (3, 0, 0, 16, 1, 3, 1, 5, 0) b'File saved / committed' b'' 5 0 0 1 0 0
+SCREEN session 2 1 cc5c46b9db59c8ca59ebe51082dceb0b5a2ff7f71a372736c02aa5eda5f8e804 damage 0 0 640 480
+ROOT a5d3e5bc95449d8060bbd5380259118c32268266d680f73908c258679c2d479a
+ACTION session
+REFUSED FileExistsError
+ACTION session
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xc1be000 state 0xc319000 frames 2
+ORDINARY 1 0
+PASS private RW/NX pages 648 user roots 2 no W+X
+CONTROLLERS [(11, 'replacement', 825170591744), (12, 'dock', 2166427648)]
+DESK f9 2 (0, 0, 0, 0, 0, 0, 0, 0, 0) b'Session ready' b'' 0 0 0 0 0 0
+DESK v 12 (3, 0, 0, 16, 1, 3, 1, 5, 0) b'Mounted / TPM verified' b'' 5 0 0 0 0 0
+BAY before copyctl 2164260864 3 16 3 1645
+FILES d 12 (3, 0, 0, 16, 1, 1, 1, 5, 0) b'Degraded / primary active' b''
+BAY eject empty 0 1 16 1 1645
+DESK bay-eject 12 (3, 0, 0, 16, 1, 1, 1, 5, 0) b'Degraded / primary active' b'' 5 0 0 1 0 0
+BAY insert newctl -1 1 16 1 1645
+DESK bay-insert 12 (3, 0, 0, 16, 1, 1, 1, 5, 0) b'Degraded / primary active' b'' 5 0 0 1 0 0
+DESK j 12 (3, 0, 0, 16, 1, 3, 1, 5, 0) b'Mirror rebuilt / verified' b'' 5 0 0 1 0 0
+DESK ret 14 (3, 0, 5, 0, 0, 0, 0, 5, 0) b'Verified / Enter saves window' b'saved' 5 0 0 1 0 0
+SCREEN session 2 1 6c72298d854680c7d41c6f4d2797b9949ae743a243d30804b8c3293124f94314 damage 0 0 640 480
+ROOT a5d3e5bc95449d8060bbd5380259118c32268266d680f73908c258679c2d479a
+ACTION session
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xc1be000 state 0xc319000 frames 2
+ORDINARY 1 0
+PASS private RW/NX pages 648 user roots 2 no W+X
+CONTROLLERS [(11, 'replacement', 825170591744), (12, 'dock', 2166427648)]
+DESK f9 2 (0, 0, 0, 0, 0, 0, 0, 0, 0) b'Session ready' b'' 0 0 0 0 0 0
+DESK v 12 (3, 0, 0, 16, 1, 3, 1, 5, 0) b'Mounted / TPM verified' b'' 5 0 0 0 0 0
+DESK ret 14 (3, 0, 5, 0, 0, 0, 0, 5, 0) b'Verified / Enter saves window' b'saved' 5 0 0 1 0 0
+SCREEN session 2 1 6c72298d854680c7d41c6f4d2797b9949ae743a243d30804b8c3293124f94314 damage 0 0 640 480
+ROOT a5d3e5bc95449d8060bbd5380259118c32268266d680f73908c258679c2d479a
+PASS persistent private lab, restart in a fresh process and no overwrite
