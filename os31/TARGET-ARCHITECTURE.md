@@ -101,6 +101,8 @@ For R31-O, validate signed policy slots and the independent counter. Keep the cu
 
 **R43-J implementation decision** — [Resident storage evidence](../research/R43-J.md). Keep the Files panel in the pinned desktop task. Route its generation-bound volume requests through the existing task and capability checks. Reserve DMA buffers, extents, device identity and the TPM root for the supervisor. Attach the mirror as a second namespace during ordinary boot. Admit the signed layout before mounting, stream whole-file integrity checks and preserve the old allocation until both new copies are durable and the TPM acknowledges publication. Quarantine a failed queue until controller reinitialization. Retain a separate work disk and signed provisioning path. This profile supports one mounted writer and files up to 64 MiB.
 
+**R43-K implementation decision** — [Background file operations](../research/R43-K.md). Keep the paired volume under one supervisor owner. Snapshot the request at the desktop capability boundary and release the task immediately. Resume storage work on a private stack after the application slice, yielding during long NVMe waits and between groups of pages. Keep the completion until Files regains focus. Allow cancellation before publishing directory changes. Preserve the existing unsigned length field and use wider arithmetic for page counts. This supersedes the R43-J size policy. The worker shares the resident privilege domain. Separate driver address spaces and physical qualification remain open.
+
 ## Delivery sequence and acceptance
 
 | Stage | Deliverable | Evidence required before acceptance |
