@@ -113,6 +113,8 @@ For R31-O, validate signed policy slots and the independent counter. Keep the cu
 
 **R43-P implementation decision** — [Rebuild returning members and grow through an extra mirrored range](../research/R43-P.md). Derive admission from the supervisor arena, bitmap width and negotiated queue grants. A managed presence change or degraded mount starts a single repair job once other work drains. Restore and verify data before publishing the directory to the returning member. Keep the same TPM root for repair. For physical expansion verify both disks and their deployment claims before committing the larger address range under a new TPM root. The original signed partition layout stays fixed.
 
+**R43-Q through R43-U implementation decision** — [Scale the worker pool and recover expansion members](../research/R43-U.md). Keep the TPM directory root and one supervisor publication owner. Size worker admission from private RAM and controller grants. Separate worker readiness from pending hardware commands. Authenticate the number and size of mirrored ranges in the committed directory. Drain pending operations before a managed expansion ejection, keep reads available and block file mutations until redundancy returns. Bind an interrupted replacement to its role, deployment, geometry and current directory root. Verify the surviving file streams before copying pages. Write, flush and read back the final member label last. A repair preserves the logical generation.
+
 ## Delivery sequence and acceptance
 
 | Stage | Deliverable | Evidence required before acceptance |
