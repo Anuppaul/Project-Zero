@@ -1,0 +1,74 @@
+"""External deployment for the signed browser and guest-issued volume records."""
+from contextlib import contextmanager
+from unittest.mock import patch
+import struct
+import core44c
+import sign44c as issue44
+from core44c import rig, profile
+import vm44 as v
+from vm44 import (catalog, close, page_state, frame, keypress,
+                  audit, IDENT, TITLE, lab, sha)
+
+
+@contextmanager
+def machine(files):
+    with profile(),patch.object(v,'release',issue44.release),v.machine() as (m,pkg,medium):
+        o=rig.Model(m)
+        o.gen=1
+        o.nv=rig.user_nv(m)
+        used=sum(max(1,(len(content)+4095)//4096) for content in files.values())
+        if used>16:
+            o.execute('grow',size=used+8)
+        for name,content in files.items():
+            o.execute('put',name.encode(),content)
+        yield m,pkg,medium,o
+
+
+def install(x, oracle, pkg):
+    catalog(x, oracle)
+    x.key('f1')
+    x.key('f4')
+    for i in range(2):
+        assert rig.ui(x)[0] == 11 and x.u(rig.U+232) == 0xffffffb6
+        if i == 0:
+            x.key('ret')
+    catalog(x, oracle)
+    print('PASS bad signature rejected at preview and confirmation, disk unchanged')
+    x.key('down')
+    assert not x.u(rig.U+232)
+    info = struct.unpack('<8I12s', x.g.memory(x.p+rig.U+0xb40, 44))
+    assert info[:5] == (1, IDENT, 3, 2, 8) and info[-1] == TITLE, info
+    x.key('ret')
+    assert rig.ui(x)[2] == b'Application installed'
+    oracle.commit(pkg)
+    catalog(x, oracle)
+    print('PASS installation', oracle.gen, len(oracle.raw), sha(oracle.raw), sha(pkg))
+
+
+def launch(x, pkg, cold=False):
+    if cold:
+        x.key('f1')
+    assert rig.ui(x)[0] == 1 and not x.u(rig.U+132)
+    for key in ('down','down','ret'):
+        x.key(key)
+    x.wait(lambda: x.u(lab.LIVE) == 2 and not x.u(rig.U+128), 'slot 2')
+    pa = [e & 0xfffff000 for e in audit.m.arena(x.g,x.p)[64:96]]
+    x.wait(lambda: x.g.memory(pa[4]+120,8) == struct.pack('<Q',1), 'first paint')
+    x.stop()
+    assert all(pa[:11]) and not any(pa[11:]) and len(set(pa[:11])) == 11
+    length = struct.unpack_from('<I',pkg,20)[0]
+    assert b"".join(x.g.memory(t,4096) for t in pa[8:11]) == pkg[256:256+length].ljust(12288,b'\xcc')
+    assert x.g.memory(pa[6],4096) == pkg[65792:69888]
+    assert struct.unpack('<4Q', x.g.memory(x.p+audit.b.C+128,32)) == (1,8,length,IDENT)
+    gen = audit.b.row(x.g,x.p,2)[0]
+    assert struct.unpack('<Q8xQQ', x.g.memory(pa[4],32)) == (gen,2,IDENT)
+    assert audit.b.cap(x.g,x.p,2)[:3] == (2,2,gen)
+    for i, slot, flags in [(1,4,7),(3,5,7),(4,8,5),(5,9,5),(6,10,5),(20,6,5),(21,7,7)]:
+        entry, = struct.unpack('<Q',x.g.memory(pa[3]+8*i,8))
+        assert (entry & ~0x60) == (pa[slot] | flags | (int(i not in (4,5,6))<<63))
+    print('PASS live RX and RO, private RW/NX, UI right 8, slot 2 generation',gen)
+    x.start()
+    lab.private(x,True)
+    return pa
+
+

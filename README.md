@@ -10,6 +10,8 @@
 
 **[OS target architecture and R31-O through R43 roadmap](os31/TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
 
+**[R44-C · Zero Browser gets tabs and a local address bar](research/R44-C.md)** · Read English and Bengali pages in an 11-row window. Switch between three tabs, follow links and scroll by keyboard or USB mouse. The QEMU and vTPM 2.0 checks cover file access, revocation and cold boot. [Run it](os44c/README.md) · [Guest screenshot](os44c/browser.png) · [বাংলা](os44c/bengali.png)
+
 **[R44-B · Open a local file in Zero Browser](research/R44-B.md)** · Select one HTML file in Files and grant read access to the running browser. In QEMU with a vTPM 2.0, the browser streamed a 1 MiB document with 37,448 lines, handled revocation and recovered from a damaged primary copy. Each new 32 KiB window still requires a full-file integrity check. [Run it](os44b/README.md) · [Guest screenshot](os44b/browser.png)
 
 **[R44-A · Zero Browser opens signed local HTML](research/R44-A.md)** · The first Zero Browser package runs as an isolated Ring 3 app on R43-U. It displays English and Bengali text, follows local links, scrolls and restores navigation history. The QEMU Secure Boot and vTPM test compared 133 rendered controls and relaunched the installed app after a cold boot. [Run the reader](os44a/README.md) · [Bengali screen](os44a/bangla.png)
@@ -1114,7 +1116,7 @@ Same Debian 13 Xvfb session with Ubuntu 26.04 binaries and a mixed library envir
 
 ## Applications
 
-[Zero Browser](os44b/README.md) runs on Zero OS. Version 2 opens a selected PZFS document and retains the original signed book. The 74,240-byte package contains 7,279 bytes of executable payload and constants. [Evidence](research/R44-B.md) · [File view](os44b/browser.png) · [Original book](os44a/index.png)
+[Zero Browser](os44c/README.md) runs on Zero OS. Version 3 reads local HTML with tab history, bilingual text and a built-in illustration. The 74,240-byte package includes 10,072 bytes of app code and constants. Network browsing remains open. [Tests](research/R44-C.md) · [File view](os44c/file.png) · [Earlier reader](os44b/README.md)
 
 ![ELF sizes in KiB for PZ-001, PZ-002, PZ3 and PZ-004 are 2.5, 6, 32 and 24](research/figures/apps.svg)
 

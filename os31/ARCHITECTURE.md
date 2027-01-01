@@ -1,6 +1,8 @@
-# Project Zero OS — record-native architecture through R44-B VM work
+# Project Zero OS — record-native architecture through R44-C VM work
 
 **[OS target architecture and R31-O through R43 roadmap](TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
+
+**[R44-C · Zero Browser gets tabs and a local address bar](../research/R44-C.md)** · Read English and Bengali pages in an 11-row window. Switch between three tabs, follow links and scroll by keyboard or USB mouse. The QEMU and vTPM 2.0 checks cover file access, revocation and cold boot. [Run it](../os44c/README.md) · [Guest screenshot](../os44c/browser.png) · [বাংলা](../os44c/bengali.png)
 
 **[R44-B · Open a local file in Zero Browser](../research/R44-B.md)** · Select one HTML file in Files and grant read access to the running browser. In QEMU with a vTPM 2.0, the browser streamed a 1 MiB document with 37,448 lines, handled revocation and recovered from a damaged primary copy. Each new 32 KiB window still requires a full-file integrity check. [Run it](../os44b/README.md) · [Guest screenshot](../os44b/browser.png)
 
