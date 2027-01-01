@@ -1,0 +1,38 @@
+PASS signed app 32511 document function including decoder 19179
+PASS source 32816 b7eeb2e0538da06267f9baa6d7aef84322a590bd3c493b91297352a36eeb535f BGRA 6b943a0f291eaee1b121c87b889f2fa95cfaf5f363c521ea793ba8f1465785ed
+PASS supervisor leaves 1640 44 guard gaps, NX, no writable executable aliases
+PASS catalog36 1 5 398ffa818798523c8767d7bd151a0324b12733a04d01fdcaac692eebd0a322ce 5.424s
+RESIDENT 131072 1465856 40130 120f1d65350273a09e4dbd092faa704aa0a1b825ed81a9ae0fff64524a02c4f6
+SELECT BootNext 43A7 existing variables verified
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xb46b000 state 0xb5d2000 frames 2
+PASS private RW/NX pages 2482 user roots 2 no W+X
+SERIAL b':0\r\nPZREL:TARGET\r\nPZ43:SECURE\r\nPZ43H:TRUSTED\r\nPZ43H:BLANK\r\nPZ43H:STAGE\r\nPZ43H:BOUND\r\nPZ43H:BANK\r\nPZ43H:FILES\r\nPZ43H:FAT2\r\nPZ43H:FAT1\r\nPZ43H:BACKUP\r\nPZ43H:VOLUME\r\nPZ43H:REAR\r\nPZ43H:FRONT\r\nPZ43H:PMBR\r\nPZ43H:COMPARED\r\nPZ43H:SPENT\r\nPZ43H:PUBLISH\r\nPZ43H:VERIFIED\r\nPZREL:SUCCESS\r\nPZREL:VERSION:1\r\nApps 0/2\r\nProject Zero R31-K | resident ready | COM1 115200 8N1\r\n'
+PASS matching full disk and spent authorization
+SELECT BootNext 43A7 existing variables verified
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xabd0000 state 0xad37000 frames 2
+PASS private RW/NX pages 2482 user roots 2 no W+X
+SELECT BootNext 43A7 existing variables verified
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xabc7000 state 0xad2e000 frames 2
+PASS private RW/NX pages 2482 user roots 2 no W+X
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xb495000 state 0xb5fc000 frames 2
+ORDINARY 1 0
+PASS private RW/NX pages 2482 user roots 2 no W+X
+CONTROLLERS [(11, 'replacement', 824633737216), (12, 'copyctl', 824633720832)]
+PASS bad signature rejected at preview and confirmation, disk unchanged
+PASS installation 6 8388608 d8766cd0a2544d7d88f1e5f5dbd7bf95732fdc12daf5abd54c2142d3a40bbdfb bcd1c102684d45ee9e8bf9424871a84c5bb1f58ccb56c4bfead14c9620f7ef96
+PASS live RX and RO, private RW/NX, UI and network eligibility 24, slot 2 generation 1
+PASS private RW/NX pages 2482 user roots 3 no W+X
+SCREEN gallery 2 1 56f290752ff4de294d5552be5d7961b736497b06fe623561a3671f1034815573 damage 6 34 634 446
+VIEW gallery 0 1 0 0 0 0 0 12 1 100 1 0 0 0 0 8
+PASS JPEG and WebP, private and RO copies, interior samples gallery 79648
+SCREEN compact 2 1 970b58d19a3f412c6b178bec0f8e0190fd8829ad07528f3977aeed2916ad90ae damage 40 42 560 428
+VIEW compact 0 1 0 0 0 0 0 11 1 100 1 0 0 0 0 8
+PASS JPEG and WebP, private and RO copies, interior samples compact 58050
+SCREEN revoked 2 1 811dcdb5caa0d7f3dde6e618396553d6b2073e11a2d509174d1c55682aced148 damage 0 0 640 480
+VIEW revoked 0 1 1 4 0 0 0 18 0 0 0 0 1 0 0 21
+PASS closed, frames and capability released
+PASS image grant revoked, pixels cleared, PZFS, catalog and TPM

@@ -1,0 +1,45 @@
+PASS supervisor leaves 1640 44 guard gaps, NX, no writable executable aliases
+PASS catalog36 1 5 398ffa818798523c8767d7bd151a0324b12733a04d01fdcaac692eebd0a322ce 5.982s
+RESIDENT 131072 1465856 40130 ccde9c42dfd0ca0d223ea037083dbc022a4dd953981da2b6acb1fd40a8c1931b
+SELECT BootNext 43A7 existing variables verified
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xb46b000 state 0xb5d2000 frames 2
+PASS private RW/NX pages 2482 user roots 2 no W+X
+SERIAL b':0\r\nPZREL:TARGET\r\nPZ43:SECURE\r\nPZ43H:TRUSTED\r\nPZ43H:BLANK\r\nPZ43H:STAGE\r\nPZ43H:BOUND\r\nPZ43H:BANK\r\nPZ43H:FILES\r\nPZ43H:FAT2\r\nPZ43H:FAT1\r\nPZ43H:BACKUP\r\nPZ43H:VOLUME\r\nPZ43H:REAR\r\nPZ43H:FRONT\r\nPZ43H:PMBR\r\nPZ43H:COMPARED\r\nPZ43H:SPENT\r\nPZ43H:PUBLISH\r\nPZ43H:VERIFIED\r\nPZREL:SUCCESS\r\nPZREL:VERSION:1\r\nApps 0/2\r\nProject Zero R31-K | resident ready | COM1 115200 8N1\r\n'
+PASS matching full disk and spent authorization
+SELECT BootNext 43A7 existing variables verified
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xabd0000 state 0xad37000 frames 2
+PASS private RW/NX pages 2482 user roots 2 no W+X
+SELECT BootNext 43A7 existing variables verified
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xabc7000 state 0xad2e000 frames 2
+PASS private RW/NX pages 2482 user roots 2 no W+X
+SELECT BootNext 43A7 existing variables verified
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xabc7000 state 0xad2e000 frames 2
+PASS private RW/NX pages 2482 user roots 2 no W+X
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xb495000 state 0xb5fc000 frames 2
+ORDINARY 1 0
+PASS private RW/NX pages 2482 user roots 2 no W+X
+CONTROLLERS [(11, 'replacement', 824633737216), (12, 'copyctl', 824633720832)]
+PASS bad signature rejected at preview and confirmation, disk unchanged
+PASS installation 6 8388608 d8766cd0a2544d7d88f1e5f5dbd7bf95732fdc12daf5abd54c2142d3a40bbdfb bcd1c102684d45ee9e8bf9424871a84c5bb1f58ccb56c4bfead14c9620f7ef96
+PASS live RX and RO, private RW/NX, UI and network eligibility 24, slot 2 generation 1
+PASS private RW/NX pages 2482 user roots 3 no W+X
+SCREEN start 2 1 78c6bdeb68f335f6ca795109b3f641283d6f8f6aa7ecca61b35ddc17dfdae1b2 damage 0 0 640 480
+VIEW start 0 1 1 0 0 0 0 18 0 0 0 0 1 0 0 21
+PASS private browser 896 RW/NX leaves and guarded 176 RO/NX display leaves
+SCREEN file 2 1 7bee0cb7825f420b8e9ad8ac92ab33d61ca02207b8a5cc06c5b9156e1b49fd50 damage 6 34 634 446
+VIEW file 0 1 0 0 0 0 0 48 1 2 1 0 0 0 0 0
+SCREEN end 2 1 a72e76ba41d1c7d73aeb5325842d0a5e5950b714eddb393ce2fcc76319a92db2 damage 6 34 634 446
+VIEW end 0 1 0 0 0 0 3927 3938 1 100 1 0 0 0 0 0
+SCREEN rewind 2 1 7bee0cb7825f420b8e9ad8ac92ab33d61ca02207b8a5cc06c5b9156e1b49fd50 damage 6 34 634 446
+VIEW rewind 0 1 0 0 0 0 0 48 1 2 1 0 0 0 0 0
+PASS 3938 rows, all eleven visible records, 49 packets, rewind, file release
+SCREEN revoked 2 1 0040e4ef937b3a9e3a8f9f0be1115a17bdba3c465426c59fa981a5fa8df42a57 damage 0 0 640 480
+VIEW revoked 0 1 1 4 0 0 0 18 0 0 0 0 1 0 0 21
+PASS Files revoke, input cleared and no authority carried into book
+PASS closed, frames and capability released
+PASS disk PZFS, catalog and TPM checks

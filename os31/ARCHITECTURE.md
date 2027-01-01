@@ -1,6 +1,8 @@
-# Project Zero OS — record-native architecture through R44-D VM work
+# Project Zero OS — record-native architecture through R44-E VM work
 
 **[OS target architecture and R31-O through R43 roadmap](TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
+
+**[R44-E · URL entry and search on a test origin](../research/R44-E.md)** · The signed browser can request a page, search a three-entry test catalog and follow results over guest TCP. Layout adds more grid and flex options. Baseline JPEG and lossless WebP run inside the browser. Public Internet browsing and full CSS support remain open. [Run it](../os44e/README.md) · [Search](../os44e/search.png) · [Images](../os44e/gallery.png)
 
 **[R44-D · CSS and embedded images in Zero Browser](../research/R44-D.md)** · The signed browser now lays out local English and Bengali HTML, applies a CSS subset and decodes PNG and BMP images. QEMU and vTPM 2.0 tests exercised column reflow, alpha blending, file revocation and cold boot. [Run it](../os44d/README.md) · [Guest screenshot](../os44d/compact.png) · [বাংলা](../os44d/bengali.png)
 

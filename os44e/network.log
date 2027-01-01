@@ -1,0 +1,56 @@
+PASS supervisor leaves 1640 44 guard gaps, NX, no writable executable aliases
+PASS catalog36 1 5 398ffa818798523c8767d7bd151a0324b12733a04d01fdcaac692eebd0a322ce 5.193s
+RESIDENT 131072 1465856 40130 8160298acab2f3a6fd875c202e65d3034b93d6c55a7d7f3c5147de58950604f5
+SELECT BootNext 43A7 existing variables verified
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xb46b000 state 0xb5d2000 frames 2
+PASS private RW/NX pages 2482 user roots 2 no W+X
+SERIAL b':0\r\nPZREL:TARGET\r\nPZ43:SECURE\r\nPZ43H:TRUSTED\r\nPZ43H:BLANK\r\nPZ43H:STAGE\r\nPZ43H:BOUND\r\nPZ43H:BANK\r\nPZ43H:FILES\r\nPZ43H:FAT2\r\nPZ43H:FAT1\r\nPZ43H:BACKUP\r\nPZ43H:VOLUME\r\nPZ43H:REAR\r\nPZ43H:FRONT\r\nPZ43H:PMBR\r\nPZ43H:COMPARED\r\nPZ43H:SPENT\r\nPZ43H:PUBLISH\r\nPZ43H:VERIFIED\r\nPZREL:SUCCESS\r\nPZREL:VERSION:1\r\nApps 0/2\r\nProject Zero R31-K | resident ready | COM1 115200 8N1\r\n'
+PASS matching full disk and spent authorization
+SELECT BootNext 43A7 existing variables verified
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xabd0000 state 0xad37000 frames 2
+PASS private RW/NX pages 2482 user roots 2 no W+X
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xb495000 state 0xb5fc000 frames 2
+ORDINARY 1 0
+PASS private RW/NX pages 2482 user roots 2 no W+X
+CONTROLLERS [(11, 'replacement', 824633737216), (12, 'copyctl', 824633720832)]
+PASS bad signature rejected at preview and confirmation, disk unchanged
+PASS installation 6 8388608 d8766cd0a2544d7d88f1e5f5dbd7bf95732fdc12daf5abd54c2142d3a40bbdfb bcd1c102684d45ee9e8bf9424871a84c5bb1f58ccb56c4bfead14c9620f7ef96
+PASS live RX and RO, private RW/NX, UI and network eligibility 24, slot 2 generation 1
+PASS private RW/NX pages 2482 user roots 3 no W+X
+SCREEN start 2 1 78c6bdeb68f335f6ca795109b3f641283d6f8f6aa7ecca61b35ddc17dfdae1b2 damage 0 0 640 480
+VIEW start 0 1 1 0 0 0 0 18 0 0 0 0 1 0 0 21
+PASS private browser 896 RW/NX leaves and guarded 176 RO/NX display leaves
+PASS denied before grant
+GRANT (1, (0, 0, 0, 0, 0, 0, 0, 0, 0), b'Network allowed / F6 send', b'')
+GET /search?q=sky peer.test 80888549
+SCREEN search 2 1 a05a903b5ab4c3f34b99ca76187c1217485d3c3b7f3d463eeb24c7ecbf0bea2b damage 6 34 634 446
+VIEW search 0 1 1 10 0 0 0 11 0 0 1 0 4 0 0 18
+PASS matching origin, target, address bar and fresh server text /search?q=sky 80888549
+GET /search?q=sky peer.test 04d6fd9c
+PASS matching origin, target, address bar and fresh server text /search?q=sky 04d6fd9c
+SCREEN narrow 2 1 96ea4223b804a9d0a138729ba232cec88cc9e31831a6434f391526884d7af890 damage 40 42 560 428
+VIEW narrow 0 1 1 10 0 0 0 11 0 0 1 0 4 0 0 18
+GET /story/01 peer.test ed377296
+PASS matching origin, target, address bar and fresh server text /story/01 ed377296
+SCREEN story 2 1 f9816550185a808ec82b9c389b17215d0ce109936d8d5db11c315a54d42e4716 damage 6 34 634 446
+VIEW story 0 1 1 10 0 0 0 6 0 0 1 0 4 0 0 4
+GET /search?q=sky peer.test e67cec55
+PASS matching origin, target, address bar and fresh server text /search?q=sky e67cec55
+GET /search?q=blue%20sky peer.test 4b9ee1ff
+PASS matching origin, target, address bar and fresh server text /search?q=blue%20sky 4b9ee1ff
+SCREEN phrase 2 1 581b4b357c095a6101986a4c8a86b41d2c8d94c9817d060ba7bb5b1d24f449c9 damage 6 34 634 446
+VIEW phrase 0 1 1 10 0 0 0 11 0 0 1 0 4 0 0 10
+GET /atlas peer.test d5aa9ec8
+PASS matching origin, target, address bar and fresh server text /atlas d5aa9ec8
+SCREEN atlas 2 1 8c5c036cca094903fafe59d3c18ef22224a0c7a9a281af2d8fdc8a455c207e00 damage 6 34 634 446
+VIEW atlas 0 1 1 10 0 0 0 11 0 0 1 0 4 0 0 18
+GET /missing peer.test 82713d00
+GET /short peer.test ac1c67d7
+GET /twice peer.test c10887df
+GET /large peer.test 23b39016
+PASS reload, reflow without request, Back, 404, short body, duplicate length, over budget, unknown origin, no HTTPS downgrade, revoke
+PASS closed, frames and capability released
+PASS network session left PZFS, catalog, media and TPM intact
