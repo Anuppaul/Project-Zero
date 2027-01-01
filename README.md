@@ -10,6 +10,8 @@
 
 **[OS target architecture and R31-O through R43 roadmap](os31/TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
 
+**[R44-A · Zero Browser opens signed local HTML](research/R44-A.md)** · The first Zero Browser package runs as an isolated Ring 3 app on R43-U. It displays English and Bengali text, follows local links, scrolls and restores navigation history. The QEMU Secure Boot and vTPM test compared 133 rendered controls and relaunched the installed app after a cold boot. [Run the reader](os44a/README.md) · [Bengali screen](os44a/bangla.png)
+
 **[R43-Q through R43-U · Storage expansion and interrupted rebuilds](research/R43-U.md)** · Files ran 96 simultaneous operations in the two-controller test. In a separate six-controller VM, two extra mirrored pairs expanded the volume. The guest kept files readable after one expansion member left and recovered a replacement across a power cut. [Reproduce the tests](os43u/README.md).
 
 **[R43-P · More file workers, automatic rebuild and disk expansion](research/R43-P.md)** · Files can run 63 background operations alongside one interactive operation. A returning controller can rebuild automatically in a managed bay. The running guest can enroll one extra mirrored NVMe pair and use the added pages without repartitioning. [Try the Q35 lab](os43p/README.md).
@@ -1109,6 +1111,8 @@ Same Debian 13 Xvfb session with Ubuntu 26.04 binaries and a mixed library envir
 </details>
 
 ## Applications
+
+[Zero Browser](os44a/README.md) runs on Zero OS. Its signed PZAPP006 package is 74,240 bytes, including 3,422 bytes of executable payload and constants. [Source and verification](research/R44-A.md) · [Home screen](os44a/index.png)
 
 ![ELF sizes in KiB for PZ-001, PZ-002, PZ3 and PZ-004 are 2.5, 6, 32 and 24](research/figures/apps.svg)
 

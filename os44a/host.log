@@ -1,0 +1,10 @@
+PASS signed RX 3422 parser 2071 408ec442a31be368e47fc6e103e377422d3e6ffee20c5072d02b0e603dc5d789 3 altered signatures rejected
+PASS markup, entities, links, bounded page, 48 rows, UTF-8 and capacity cases 37
+PASS 1000 deterministic bilingual word-wrap comparisons
+PASS all byte cuts bangla.html 205 rows 6
+PASS all byte cuts guide.html 319 rows 12
+PASS all byte cuts index.html 252 rows 6
+PASS 1816 calls with RX code, read-only input and inaccessible guard pages
+HOST index.html 11 batches x 5000 calls, median ns/call with ctypes 1593
+HOST bangla.html 11 batches x 5000 calls, median ns/call with ctypes 1398
+HOST guide.html 11 batches x 5000 calls, median ns/call with ctypes 3833

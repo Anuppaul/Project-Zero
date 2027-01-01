@@ -115,6 +115,8 @@ For R31-O, validate signed policy slots and the independent counter. Keep the cu
 
 **R43-Q through R43-U implementation decision** — [Scale the worker pool and recover expansion members](../research/R43-U.md). Keep the TPM directory root and one supervisor publication owner. Size worker admission from private RAM and controller grants. Separate worker readiness from pending hardware commands. Authenticate the number and size of mirrored ranges in the committed directory. Drain pending operations before a managed expansion ejection, keep reads available and block file mutations until redundancy returns. Bind an interrupted replacement to its role, deployment, geometry and current directory root. Verify the surviving file streams before copying pages. Write, flush and read back the final member label last. A repair preserves the logical generation.
 
+**R44-A application boundary** — [Zero Browser](../research/R44-A.md) starts on the R43-U lab profile while R43 qualification remains open. Keep parsing and navigation in an independently installed user task. Supply immutable signed documents and private writable row records. Submit captions to the existing compositor under UI authority. Any future filesystem or network access needs an explicit grant. No additional shared service is required for this step.
+
 ## Delivery sequence and acceptance
 
 | Stage | Deliverable | Evidence required before acceptance |
@@ -132,5 +134,6 @@ For R31-O, validate signed policy slots and the independent counter. Keep the cu
 | R41 | GPU acceleration | Measured frame latency, isolation, reset, display scaling and software fallback |
 | R42 | Self-hosted DBES | Build, verify, install and boot a successor on Project Zero without a host OS, Python, compiler or assembler in the build path |
 | R43 | Physical qualification | Documented hardware matrix, extended soak, power loss, performance, security review and release recovery |
+| R44 | Zero Browser, in progress | R44-A covers signed local documents, keyboard navigation and bilingual rendering. File access, network browsing and wider web compatibility need their own evidence. |
 
 Dependencies may be prototyped earlier. Record deviations explicitly. Keep the original release and a recovery path available. Publish reproducible inputs, hashes, VM profiles, negative tests and measured regressions. A successful component test alone cannot close an integration gate.
