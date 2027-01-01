@@ -121,6 +121,8 @@ For R31-O, validate signed policy slots and the independent counter. Keep the cu
 
 **R44-C application boundary** — [Zero Browser v3](../research/R44-C.md) keeps navigation, hit testing and per-tab history in the isolated app. The resident binds a frozen 1,024-byte display record to the caller’s window. Only the compositor maps the guarded drawing surface. Opening a disk document still requires the Files picker. Switching away from the document releases its read grant.
 
+**R44-D application boundary** — [Styled local documents](../research/R44-D.md) keep the CSS cascade, layout and image decoding inside the signed browser. The resident copies display commands and pixels at scene acquisition. The compositor sees a read-only snapshot. Embedded images do not grant access to another file.
+
 ## Delivery sequence and acceptance
 
 | Stage | Deliverable | Evidence required before acceptance |
@@ -138,6 +140,6 @@ For R31-O, validate signed policy slots and the independent counter. Keep the cu
 | R41 | GPU acceleration | Measured frame latency, isolation, reset, display scaling and software fallback |
 | R42 | Self-hosted DBES | Build, verify, install and boot a successor on Project Zero without a host OS, Python, compiler or assembler in the build path |
 | R43 | Physical qualification | Documented hardware matrix, extended soak, power loss, performance, security review and release recovery |
-| R44 | Zero Browser, in progress | R44-A covers signed local HTML. R44-B adds revocable PZFS streaming. R44-C adds three tabs, an editable local address, USB input and bilingual display checks in QEMU. Network browsing and wider web compatibility remain open. |
+| R44 | Zero Browser, in progress | R44-A through C cover signed pages, PZFS grants, tabs and native input. R44-D adds a local CSS subset, two-column reflow and embedded PNG and BMP in QEMU. Wider web compatibility and network browsing remain open. |
 
 Dependencies may be prototyped earlier. Record deviations explicitly. Keep the original release and a recovery path available. Publish reproducible inputs, hashes, VM profiles, negative tests and measured regressions. A successful component test alone cannot close an integration gate.

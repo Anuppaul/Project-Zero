@@ -1,6 +1,8 @@
-# Project Zero OS — record-native architecture through R44-C VM work
+# Project Zero OS — record-native architecture through R44-D VM work
 
 **[OS target architecture and R31-O through R43 roadmap](TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
+
+**[R44-D · CSS and embedded images in Zero Browser](../research/R44-D.md)** · The signed browser now lays out local English and Bengali HTML, applies a CSS subset and decodes PNG and BMP images. QEMU and vTPM 2.0 tests exercised column reflow, alpha blending, file revocation and cold boot. [Run it](../os44d/README.md) · [Guest screenshot](../os44d/compact.png) · [বাংলা](../os44d/bengali.png)
 
 **[R44-C · Zero Browser gets tabs and a local address bar](../research/R44-C.md)** · Read English and Bengali pages in an 11-row window. Switch between three tabs, follow links and scroll by keyboard or USB mouse. The QEMU and vTPM 2.0 checks cover file access, revocation and cold boot. [Run it](../os44c/README.md) · [Guest screenshot](../os44c/browser.png) · [বাংলা](../os44c/bengali.png)
 

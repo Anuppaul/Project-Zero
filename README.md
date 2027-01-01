@@ -10,6 +10,8 @@
 
 **[OS target architecture and R31-O through R43 roadmap](os31/TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
 
+**[R44-D · CSS and embedded images in Zero Browser](research/R44-D.md)** · The signed browser now lays out local English and Bengali HTML, applies a CSS subset and decodes PNG and BMP images. QEMU and vTPM 2.0 tests exercised column reflow, alpha blending, file revocation and cold boot. [Run it](os44d/README.md) · [Guest screenshot](os44d/compact.png) · [বাংলা](os44d/bengali.png)
+
 **[R44-C · Zero Browser gets tabs and a local address bar](research/R44-C.md)** · Read English and Bengali pages in an 11-row window. Switch between three tabs, follow links and scroll by keyboard or USB mouse. The QEMU and vTPM 2.0 checks cover file access, revocation and cold boot. [Run it](os44c/README.md) · [Guest screenshot](os44c/browser.png) · [বাংলা](os44c/bengali.png)
 
 **[R44-B · Open a local file in Zero Browser](research/R44-B.md)** · Select one HTML file in Files and grant read access to the running browser. In QEMU with a vTPM 2.0, the browser streamed a 1 MiB document with 37,448 lines, handled revocation and recovered from a damaged primary copy. Each new 32 KiB window still requires a full-file integrity check. [Run it](os44b/README.md) · [Guest screenshot](os44b/browser.png)
@@ -1116,7 +1118,7 @@ Same Debian 13 Xvfb session with Ubuntu 26.04 binaries and a mixed library envir
 
 ## Applications
 
-[Zero Browser](os44c/README.md) runs on Zero OS. Version 3 reads local HTML with tab history, bilingual text and a built-in illustration. The 74,240-byte package includes 10,072 bytes of app code and constants. Network browsing remains open. [Tests](research/R44-C.md) · [File view](os44c/file.png) · [Earlier reader](os44b/README.md)
+[Zero Browser](os44d/README.md) v4 reads local HTML, applies embedded styles and renders PNG and BMP data. The 74,240-byte package contains 21,941 bytes of application code and constants. [Evidence and memory cost](research/R44-D.md) · [Guest capture](os44d/compact.png) · [Previous version](os44c/README.md)
 
 ![ELF sizes in KiB for PZ-001, PZ-002, PZ3 and PZ-004 are 2.5, 6, 32 and 24](research/figures/apps.svg)
 

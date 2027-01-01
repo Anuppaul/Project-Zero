@@ -2,13 +2,15 @@
 
 **[OS target architecture and R31-O through R43 roadmap](os31/TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
 
+**[R44-D · CSS and embedded images in Zero Browser](research/R44-D.md)** · The signed browser now lays out local English and Bengali HTML, applies a CSS subset and decodes PNG and BMP images. QEMU and vTPM 2.0 tests exercised column reflow, alpha blending, file revocation and cold boot. [Run it](os44d/README.md) · [Guest screenshot](os44d/compact.png) · [বাংলা](os44d/bengali.png)
+
 **[R44-C · Zero Browser gets tabs and a local address bar](research/R44-C.md)** · Read English and Bengali pages in an 11-row window. Switch between three tabs, follow links and scroll by keyboard or USB mouse. The QEMU and vTPM 2.0 checks cover file access, revocation and cold boot. [Run it](os44c/README.md) · [Guest screenshot](os44c/browser.png) · [বাংলা](os44c/bengali.png)
 
 **[R44-B · Open a local file in Zero Browser](research/R44-B.md)** · Select one HTML file in Files and grant read access to the running browser. In QEMU with a vTPM 2.0, the browser streamed a 1 MiB document with 37,448 lines, handled revocation and recovered from a damaged primary copy. Each new 32 KiB window still requires a full-file integrity check. [Run it](os44b/README.md) · [Guest screenshot](os44b/browser.png)
 
 **[R44-A · Zero Browser opens signed local HTML](research/R44-A.md)** · The first Zero Browser package runs as an isolated Ring 3 app on R43-U. It displays English and Bengali text, follows local links, scrolls and restores navigation history. The QEMU Secure Boot and vTPM test compared 133 rendered controls and relaunched the installed app after a cold boot. [Run the reader](os44a/README.md) · [Bengali screen](os44a/bangla.png)
 
-**Next R44 work** · Generalize document layout and image decoding, then reduce repeated disk reads while retaining integrity checks. Network navigation still needs separate permissions and verification. KVM, hardware and endurance testing remain on the R43 qualification track.
+**Next R44 work** · Extend inline layout and CSS compatibility, add further image formats and reduce the fixed memory reservation and repeated disk checks. Network access needs separate permissions and tests. KVM, hardware and endurance qualification remain on the R43 track.
 
 **[R43-Q through R43-U · Storage expansion and interrupted rebuilds](research/R43-U.md)** · Files ran 96 simultaneous operations in the two-controller test. In a separate six-controller VM, two extra mirrored pairs expanded the volume. The guest kept files readable after one expansion member left and recovered a replacement across a power cut. [Reproduce the tests](os43u/README.md).
 
