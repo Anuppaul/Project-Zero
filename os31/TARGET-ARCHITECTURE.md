@@ -111,6 +111,8 @@ For R31-O, validate signed policy slots and the independent counter. Keep the cu
 
 **R43-O implementation decision** — [Move file service to the current mirror](../research/R43-O.md). Keep the TPM directory root as the single publication authority. In the managed primary profile, fence the controller before transferring work, admit jobs against the surviving queue grant and recheck the root before restoring redundancy. Require explicit confirmation before writing returning media. Bound automatic quota changes by live physical extents and signed geometry. The current arena and scheduler bitmap cover 32 active operations.
 
+**R43-P implementation decision** — [Rebuild returning members and grow through an extra mirrored range](../research/R43-P.md). Derive admission from the supervisor arena, bitmap width and negotiated queue grants. A managed presence change or degraded mount starts a single repair job once other work drains. Restore and verify data before publishing the directory to the returning member. Keep the same TPM root for repair. For physical expansion verify both disks and their deployment claims before committing the larger address range under a new TPM root. The original signed partition layout stays fixed.
+
 ## Delivery sequence and acceptance
 
 | Stage | Deliverable | Evidence required before acceptance |
