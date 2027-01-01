@@ -117,6 +117,8 @@ For R31-O, validate signed policy slots and the independent counter. Keep the cu
 
 **R44-A application boundary** — [Zero Browser](../research/R44-A.md) starts on the R43-U lab profile while R43 qualification remains open. Keep parsing and navigation in an independently installed user task. Supply immutable signed documents and private writable row records. Submit captions to the existing compositor under UI authority. Any future filesystem or network access needs an explicit grant. No additional shared service is required for this step.
 
+**R44-B application boundary** — [Files and Zero Browser](../research/R44-B.md) share one revocable read grant. The trusted desktop selects the PZFS record. The resident checks the running identity, task generation and volume generation, then delivers verified packets into a fixed private buffer. The browser owns parsing, scrolling and window contents. A filename or a link confers no authority.
+
 ## Delivery sequence and acceptance
 
 | Stage | Deliverable | Evidence required before acceptance |
@@ -134,6 +136,6 @@ For R31-O, validate signed policy slots and the independent counter. Keep the cu
 | R41 | GPU acceleration | Measured frame latency, isolation, reset, display scaling and software fallback |
 | R42 | Self-hosted DBES | Build, verify, install and boot a successor on Project Zero without a host OS, Python, compiler or assembler in the build path |
 | R43 | Physical qualification | Documented hardware matrix, extended soak, power loss, performance, security review and release recovery |
-| R44 | Zero Browser, in progress | R44-A covers signed local documents, keyboard navigation and bilingual rendering. File access, network browsing and wider web compatibility need their own evidence. |
+| R44 | Zero Browser, in progress | R44-A covers signed local documents. R44-B adds selected PZFS files, bilingual streaming, cancellation and revocation in QEMU. Network browsing and wider web compatibility remain open. |
 
 Dependencies may be prototyped earlier. Record deviations explicitly. Keep the original release and a recovery path available. Publish reproducible inputs, hashes, VM profiles, negative tests and measured regressions. A successful component test alone cannot close an integration gate.
