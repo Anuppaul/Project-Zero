@@ -2,6 +2,8 @@
 
 **[OS target architecture and R31-O through R43 roadmap](os31/TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
 
+**[R44-H · Zero Browser v8](research/R44-H.md)** · The VM laid out the complete CERN home page through managed HTTPS. A private HTTPS test site exercised external CSS, PNG, JPEG, WebP and a JavaScript subset. A separate 1 MiB document scrolled to its final heading. [Run it](os44h/README.md) · [CERN](os44h/cern.png) · [Atlas](os44h/atlas.png) · [End](os44h/stream.png)
+
 **[R44-G · TLS 1.3 and larger web responses](research/R44-G.md)** · The guest read a 1,086,144-byte Wikipedia body via managed HTTPS. A direct private HTTPS origin exercised CSS grid, Bengali text and an embedded PNG. ISRG Root X1 verified two public intermediate certificates in a separate VM test. Direct public-site authentication remains unverified. [Run it](os44g/README.md) · [Atlas](os44g/atlas.png) · [Wikipedia](os44g/wiki.png)
 
 **[R44-F · Live HTTPS search in Zero Browser](research/R44-F.md)** · In QEMU with a vTPM, the signed guest searched Brave for saturn and followed a result to NASA. The guest validates the managed proxy certificate and displays a bounded text view. Direct public Web PKI remains open. [Run it](os44f/README.md) · [Search](os44f/search.png) · [NASA](os44f/nasa.png)
@@ -16,7 +18,7 @@
 
 **[R44-A · Zero Browser opens signed local HTML](research/R44-A.md)** · The first Zero Browser package runs as an isolated Ring 3 app on R43-U. It displays English and Bengali text, follows local links, scrolls and restores navigation history. The QEMU Secure Boot and vTPM test compared 133 rendered controls and relaunched the installed app after a cold boot. [Run the reader](os44a/README.md) · [Bengali screen](os44a/bangla.png)
 
-**Next R44 work** · Qualify public origin TLS outside the managed proxy, expand trust paths, add incremental document layout, external resources, navigation, JavaScript and wider CSS support. KVM, hardware and endurance qualification remain on the R43 track.
+**Next R44 work** · Expand HTML and CSS compatibility, general navigation, incremental layout, DOM events, JavaScript coverage and direct public trust paths. KVM, hardware and endurance qualification remain on the R43 track.
 
 **[R43-Q through R43-U · Storage expansion and interrupted rebuilds](research/R43-U.md)** · Files ran 96 simultaneous operations in the two-controller test. In a separate six-controller VM, two extra mirrored pairs expanded the volume. The guest kept files readable after one expansion member left and recovered a replacement across a power cut. [Reproduce the tests](os43u/README.md).
 

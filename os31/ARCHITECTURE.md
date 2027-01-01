@@ -1,6 +1,8 @@
-# Project Zero OS — record-native architecture through R44-G VM work
+# Project Zero OS — record-native architecture through R44-H VM work
 
 **[OS target architecture and R31-O through R43 roadmap](TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
+
+**[R44-H · Zero Browser v8](../research/R44-H.md)** · The VM laid out the complete CERN home page through managed HTTPS. A private HTTPS test site exercised external CSS, PNG, JPEG, WebP and a JavaScript subset. A separate 1 MiB document scrolled to its final heading. [Run it](../os44h/README.md) · [CERN](../os44h/cern.png) · [Atlas](../os44h/atlas.png) · [End](../os44h/stream.png)
 
 **[R44-G · TLS 1.3 and larger web responses](../research/R44-G.md)** · The guest read a 1,086,144-byte Wikipedia body via managed HTTPS. A direct private HTTPS origin exercised CSS grid, Bengali text and an embedded PNG. ISRG Root X1 verified two public intermediate certificates in a separate VM test. Direct public-site authentication remains unverified. [Run it](../os44g/README.md) · [Atlas](../os44g/atlas.png) · [Wikipedia](../os44g/wiki.png)
 

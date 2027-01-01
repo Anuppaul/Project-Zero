@@ -129,6 +129,8 @@ For R31-O, validate signed policy slots and the independent counter. Keep the cu
 
 **R44-G application boundary** — [TLS 1.3 and streaming evidence](../research/R44-G.md). The resident selects a managed proxy or one assigned direct IPv4 endpoint. The app owns handshake and path checks, incremental HTTP framing and presentation. The direct trust set is limited to two ISRG Root X1 intermediates. An independent public-origin handshake remains unverified. Supported remote documents use the shared native layout engine. Complex public pages use a separate reader.
 
+**R44-H application boundary** — [Authored layout and resource loading](../research/R44-H.md). The browser processes same-origin resources and a limited JavaScript text API inside its private arena. The resident checks the stream grant. The compositor reads a bounded snapshot. The generic reader is retired in v8. Broader web compatibility and direct public-origin qualification remain open.
+
 ## Delivery sequence and acceptance
 
 | Stage | Deliverable | Evidence required before acceptance |
@@ -146,6 +148,6 @@ For R31-O, validate signed policy slots and the independent counter. Keep the cu
 | R41 | GPU acceleration | Measured frame latency, isolation, reset, display scaling and software fallback |
 | R42 | Self-hosted DBES | Build, verify, install and boot a successor on Project Zero without a host OS, Python, compiler or assembler in the build path |
 | R43 | Physical qualification | Documented hardware matrix, extended soak, power loss, performance, security review and release recovery |
-| R44 | Zero Browser, in progress | R44-A through G include TLS 1.3, constrained issuer checks, streamed responses, granted Files, local and network layout and live search. Public-origin qualification and general browser compatibility remain open. |
+| R44 | Zero Browser, in progress | R44-A through H include granted Files, TLS 1.3, live search, scrolling, external styles, same-origin images and a limited JavaScript interpreter. Full web compatibility remains open. |
 
 Dependencies may be prototyped earlier. Record deviations explicitly. Keep the original release and a recovery path available. Publish reproducible inputs, hashes, VM profiles, negative tests and measured regressions. A successful component test alone cannot close an integration gate.
