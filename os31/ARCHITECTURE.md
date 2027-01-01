@@ -1,6 +1,8 @@
-# Project Zero OS — record-native architecture through R43-I VM work
+# Project Zero OS — record-native architecture through R43-J VM work
 
 **[OS target architecture and R31-O through R43 roadmap](TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
+
+**[R43-J · Mount user storage from Files](../research/R43-J.md)** · Press F9, then V to mount the paired volume on the running desktop. The native file manager can edit files up to 64 MiB, commit changes through the TPM and repair damaged copies. [Run the desktop](../os43j/README.md) · [47 verified QEMU sessions](../os43j/verified.log) · [Power cuts](../os43j/power.log) · [Screen capture](../os43j/middle.png).
 
 **[R43-I · Expand and recover user storage](../research/R43-I.md)** · The signed guest adds a third partition, allocates file extents on demand and commits a mirrored directory through TPM 2.0. A recovery drill restored the live files and the desktop after the entire user partition and both desktop slots were erased. [Run the owner commands](../os43i/README.md) · [Verified sessions](../os43i/verified.log) · [Recovery evidence](../os43i/loss.log).
 

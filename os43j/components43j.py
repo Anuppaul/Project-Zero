@@ -1,0 +1,83 @@
+"""Recreate public linked regions with fixture constants. No deployment keys."""
+import contextlib,io,json,sys,struct,hashlib
+from lab43j import j,lab
+from components43h import sections,text,dest
+HERE=j.HERE
+B=bytes.fromhex
+def sha(v):return hashlib.sha256(v).hexdigest()
+def build(n=196613,eui=0x5254000000000004,pair=bytes([2])*16):
+    with contextlib.redirect_stdout(io.StringIO()),j.resident(n,eui):
+        # Only the PE layout uses placeholder network inputs.
+        img,l=lab.native.image(lab.packages()[0],bytes(24),bytes([3])*16,pair,True)
+    return img,l,j.abi.w.Loader.pages*4096
+
+def inspect(img,l,size):
+    sec=sections(img)
+    assert sec['.data'][1]==l['report'] and sec['.data'][0]>=j.abi.LIMIT
+    assert sec['.text'][1]<=l['j_dispatch']<l['j_limit']<l['desktop_code']
+    assert l['desktop_code']+size<=sum(sec['.text'][:2]) and size<=12*4096
+    edges=[]
+    def edge(at,op,target):
+        assert dest(img,at,op)==l[target],(at,target)
+        edges.append(at+len(B(op)))
+    def references(lo,hi,target,count=1,op='e8'):
+        hits=[p for p in range(l[lo],l[hi]) if text(img,p,len(B(op)))==B(op) and dest(img,p,op)==l[target]]
+        assert len(hits)==count,(lo,hi,target,hits)
+        for p in hits:edge(p,op,target)
+        return hits
+    edge(l['db_request'],'e9','ui_denied')
+    references('desktop_request','app_notification','j_dispatch',op='0f84')
+    edge(l['j_dispatch']+7,'0f82','desktop_file')
+    references('j_mount','j_root_check','j_nv_init')
+    references('j_mount','j_root_check','j_spent')
+    references('j_serve','j_unmount','j_root_check')
+    for k in ['read','spent','extend']:edge(l['j_wire_'+k]-5,'e9','tis_submit')
+    references('j_batch','j_advance','j_request',3)
+    edge(l['j_submit'],'e9','j_nv_submit')
+    references('j_feed','j_fetch','nc_sha_block',2)
+    references('j_write_page','j_project','j_io',2)
+    refs=references('j_commit','j_before_publish','j_io',2)
+    assert refs[-1]<references('j_commit','j_before_publish','j_root_check')[0]
+    edge(l['j_before_publish'],'e8','j_extend')
+    references('j_published','j_slot','j_read')
+    references('j_scrub','j_end','j_stream',3)
+    patterns={'j_finish_hash':'48c1e00f480fc8','j_nv_err':'c785c000000009000080',
+              'j_dispatch':'83bdd800000020','j_bad':'6afb58c3','j_io_ready':'4181bf'+j.d(j.D+192)+'09000000'}
+    for k,seq in patterns.items():
+        assert text(img,l[k],len(B(seq)))==B(seq)
+        edges.append(l[k])
+    assert text(img,l['j_resize']+7,5)==B('3d00000004')
+    edges.append(l['j_resize']+8)
+    for pos,key in [(75,0x149),(78,0x151)]:
+        at=l['usage38']+pos*2
+        assert text(img,at,2)==struct.pack('<H',key)
+        edges.append(at)
+    volume=text(img,l['j_dispatch'],l['j_limit']-l['j_dispatch'])
+    shell=text(img,l['desktop_code'],size)
+    assert b'PZNV0038' not in volume
+    for op in range(32,44):
+        assert B('c785d8000000'+j.d(op)+'6a10596a015a6a3e58cd80') in shell
+    return volume,shell,edges
+
+def export(write):
+    img,l,size=build()
+    volume,shell,points=inspect(img,l,size)
+    for p in points:
+        changed=bytearray(img)
+        changed[p-3072]^=1
+        try:inspect(changed,l,size)
+        except AssertionError:continue
+        raise AssertionError(p)
+    meta=dict(sectors=196613,eui=0x5254000000000004,pair=(bytes([2])*16).hex(),unsigned_bytes=len(img),
+              volume_sha256=sha(volume),shell_sha256=sha(shell),changed_bytes_rejected=points,
+              symbols={k:v for k,v in l.items() if k.startswith('j_') or k in
+                       ('desktop_code','desktop_request','nc_sha_block','tis_submit','report','usage38')})
+    for name,data in [('volume.bin',volume),('shell.bin',shell),('components.json',(json.dumps(meta,sort_keys=True,indent=2)+'\n').encode())]:
+        if write:(HERE/name).write_bytes(data)
+        assert (HERE/name).read_bytes()==data
+        print('PASS',name,len(data),sha(data))
+    print('PASS altered instructions and edges',len(points))
+
+if __name__=='__main__':
+    if not __debug__ or sys.argv[1:] not in ([],['--export']):raise SystemExit('use assertions and optional --export')
+    export(bool(sys.argv[1:]))
