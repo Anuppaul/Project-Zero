@@ -95,6 +95,8 @@ For R31-O, validate signed policy slots and the independent counter. Keep the cu
 
 **R43-G implementation decision** — [Replacement evidence](../research/R43-G.md). Preserve the normal selector’s requirement for a paired live claim. Give a separate signed maintenance image authority to initialize one blank namespace. Bind it to the archive identity, release, catalog, target path, namespace identifier, EUI and geometry. Require the same enrolled platform. Flush and verify a pending identity before binding the TPM grant. Validate already written extents in publication order and check every unused sector. Verify the entire payload and spend the grant before publishing the live claim. Boot the ordinary image only after that claim is durable. The lab issuer, emulator state and storage identity form the trust boundary for this profile.
 
+**R43-H implementation decision** — [Capacity and recovery evidence](../research/R43-H.md). Keep the paired archive at 64 MiB. Authorize one measured 64-bit sector count in the replacement grant and live claim. Let the maintenance guest construct and checksum the two GPT headers and locate the rear entries from the device’s final block. Require full blank or resumable content checks through the last sector before writing. Keep the EFI and release extents fixed. Extra space remains unallocated until another authority explicitly assigns it. The ordinary selector also enforces the signed capacity. Existing R43-G media retain their fixed-size contract.
+
 ## Delivery sequence and acceptance
 
 | Stage | Deliverable | Evidence required before acceptance |

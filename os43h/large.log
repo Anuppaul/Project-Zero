@@ -1,0 +1,61 @@
+swtpm: Data client disconnected
+boot catalog36 1 ccb3c32e0fe261e2579356e8ab1dea3b2822fc69ec953733a23f52e923e41a2b
+Physical frame map exact, active/taken/returned/peak/refused/resizes 0 0 0 0 0 0
+PASS supervisor leaves 1631 44 guard gaps, NX, no writable executable aliases
+CPU switches/preemptions/heap requests/remote root checks/slot mask [(53, 0, 0, 0, '0x3')]
+Epoch, tickets, queued tickets, peak simultaneous dispatch 0 32 0 1
+CPU loads, placements, transfers, cleared contexts, FX saves [2] 1 0 0 53
+swtpm: Data client disconnected
+PASS catalog36 1 5 881ce9c272872503f03aa6d22c46151cc7f0462d17eddae38d0dda1a80473aea 5.142s
+swtpm: Data client disconnected
+SEED 1372168 d36f81020ce3208704ca31fe1a23ab2629267d4d26c5997b4ce08d4d5be14a84 selector 10248 72a37e6ab8e85177a5c0e714f928ea8f08c8b7f63d28a9788baf30d20ff2c5e8 anchor 67209deaa40bc505f5a16cd9127f78739c6e6b2fa3a3420e91047d782ea43c52
+SIGNED 10248 72a37e6ab8e85177a5c0e714f928ea8f08c8b7f63d28a9788baf30d20ff2c5e8 69128 1e1946283cbb23a1f74a0c434bc28560e35716445f6ecdd5dd7a92e45d2def05 key removed
+BASE 276245e63fb244b0ee292ecfcce9c19f7e41a9c7e4e02b0b33328d396636d7bc dd91c19bdd354a38993ad8b156aacd2de0ebb4cf130addb5c057395aa151a808 67209deaa40bc505f5a16cd9127f78739c6e6b2fa3a3420e91047d782ea43c52 646621d935182dcc287da63cf535d35f5aaab29828fd016d72ef1a2d03444a06
+PROFILE 2097152 5932367048039314223 ff9011684e52447b05ec180ec02515af 1019d7303939fcc45c45f72bc6731f6dcbe5fe0b8ac6a8f3fecf482b1643a666 72a37e6ab8e85177a5c0e714f928ea8f08c8b7f63d28a9788baf30d20ff2c5e8 67209deaa40bc505f5a16cd9127f78739c6e6b2fa3a3420e91047d782ea43c52 646621d935182dcc287da63cf535d35f5aaab29828fd016d72ef1a2d03444a06 dd91c19bdd354a38993ad8b156aacd2de0ebb4cf130addb5c057395aa151a808 dd67500a448cedf5801ecd79dd25c97fa11244444cb66c078eb2af4f15ef0325
+POLICY bd317202f0f8536847fa8033b827cca2b009d7a9ac256332ef541e47f3b54425 f823c261ce00ffcfe67669aed8eeac5ffe17066a80f4c83a49666f806e42a747 29c6a236c409d933c6859e852abb41679270f88a320daba8ab979d15d462a7f2 1a4b4d478e4da104f5be71a1fab575adf3d980307ecbebc38f427ccf702c3e90
+swtpm: Data client disconnected
+BLANK 2097152 49bc20df15e412a64472421e13fe86ff1c5165e18b2afccf160d4dc19fe68a14
+SELECT BootNext 43A7 existing variables verified
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xc2a0000 state 0xc3f0000 frames 2
+BOOT 1 seconds 8.6722 release (1623552, 13, 0, 0) events ['TRUSTED', 'BLANK', 'STAGE', 'BOUND', 'BANK', 'FILES', 'FAT2', 'FAT1', 'BACKUP', 'VOLUME', 'REAR', 'FRONT', 'PMBR', 'COMPARED', 'SPENT', 'PUBLISH', 'VERIFIED']
+PASS private RW/NX pages 392 user roots 2 no W+X
+GPT 2097152 2097119 2097151 484600237 2216171633 51274439
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+AUDIT 44cba6812bce24339eb03e71e180ff1774bcda5aa833c0ff3c18714d6425d764 dd91c19bdd354a38993ad8b156aacd2de0ebb4cf130addb5c057395aa151a808 67209deaa40bc505f5a16cd9127f78739c6e6b2fa3a3420e91047d782ea43c52 646621d935182dcc287da63cf535d35f5aaab29828fd016d72ef1a2d03444a06
+FRAME 7c971196bd5e45ea8ddc74096220565523ad7d26c2628984102847f6a0684b73
+SERIAL b':0\r\nPZREL:TARGET\r\nPZ43:SECURE\r\nPZ43H:TRUSTED\r\nPZ43H:BLANK\r\nPZ43H:STAGE\r\nPZ43H:BOUND\r\nPZ43H:BANK\r\nPZ43H:FILES\r\nPZ43H:FAT2\r\nPZ43H:FAT1\r\nPZ43H:BACKUP\r\nPZ43H:VOLUME\r\nPZ43H:REAR\r\nPZ43H:FRONT\r\nPZ43H:PMBR\r\nPZ43H:COMPARED\r\nPZ43H:SPENT\r\nPZ43H:PUBLISH\r\nPZ43H:VERIFIED\r\nPZREL:SUCCESS\r\nPZREL:VERSION:1\r\nApps 0/2\r\nProject Zero R31-K | resident ready | COM1 115200 8N1\r\n'
+swtpm: Data client disconnected
+PASS matching full disk and spent authorization
+NV spent 1a4b4d478e4da104f5be71a1fab575adf3d980307ecbebc38f427ccf702c3e90
+SELECT BootNext 43A7 existing variables verified
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xbe28000 state 0xbf78000 frames 2
+BOOT 1 seconds 7.718 release (0, 0, 0, 0) events ['TRUSTED', 'SEALED', 'VERIFIED']
+PASS private RW/NX pages 392 user roots 2 no W+X
+GPT 2097152 2097119 2097151 484600237 2216171633 51274439
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+AUDIT 44cba6812bce24339eb03e71e180ff1774bcda5aa833c0ff3c18714d6425d764 dd91c19bdd354a38993ad8b156aacd2de0ebb4cf130addb5c057395aa151a808 67209deaa40bc505f5a16cd9127f78739c6e6b2fa3a3420e91047d782ea43c52 646621d935182dcc287da63cf535d35f5aaab29828fd016d72ef1a2d03444a06
+FRAME 7c971196bd5e45ea8ddc74096220565523ad7d26c2628984102847f6a0684b73
+SERIAL b':0\r\nPZREL:TARGET\r\nPZ43:SECURE\r\nPZ43H:TRUSTED\r\nPZ43H:SEALED\r\nPZ43H:VERIFIED\r\nPZREL:SUCCESS\r\nPZREL:VERSION:1\r\nApps 0/2\r\nProject Zero R31-K | resident ready | COM1 115200 8N1\r\n'
+swtpm: Data client disconnected
+PASS matching full disk and spent authorization
+NV spent 1a4b4d478e4da104f5be71a1fab575adf3d980307ecbebc38f427ccf702c3e90
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xc2ea000 state 0xc43a000 frames 2
+BOOT 0 seconds 5.4209 release (0, 0, 0, 0) events []
+PASS private RW/NX pages 392 user roots 2 no W+X
+PASS private RW/NX pages 392 user roots 3 no W+X
+PASS signed install refused and Goals live
+GPT 2097152 2097119 2097151 484600237 2216171633 51274439
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+AUDIT 44cba6812bce24339eb03e71e180ff1774bcda5aa833c0ff3c18714d6425d764 dd91c19bdd354a38993ad8b156aacd2de0ebb4cf130addb5c057395aa151a808 67209deaa40bc505f5a16cd9127f78739c6e6b2fa3a3420e91047d782ea43c52 646621d935182dcc287da63cf535d35f5aaab29828fd016d72ef1a2d03444a06
+FRAME 7c971196bd5e45ea8ddc74096220565523ad7d26c2628984102847f6a0684b73
+SERIAL b':0\r\nPZREL:TARGET\r\nPZ43:SECURE\r\nPZ43:DEGRADED\r\nPZREL:SUCCESS\r\nPZREL:VERSION:1\r\nApps 0/2\r\nProject Zero R31-K | resident ready | COM1 115200 8N1\r\n'
+swtpm: Data client disconnected
+PASS matching full disk and spent authorization
+NV spent 1a4b4d478e4da104f5be71a1fab575adf3d980307ecbebc38f427ccf702c3e90
+PASS independent NVMe cold boot 2097152

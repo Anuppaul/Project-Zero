@@ -1,0 +1,61 @@
+swtpm: Data client disconnected
+boot catalog36 1 ccb3c32e0fe261e2579356e8ab1dea3b2822fc69ec953733a23f52e923e41a2b
+Physical frame map exact, active/taken/returned/peak/refused/resizes 0 0 0 0 0 0
+PASS supervisor leaves 1631 44 guard gaps, NX, no writable executable aliases
+CPU switches/preemptions/heap requests/remote root checks/slot mask [(104, 0, 0, 0, '0x3')]
+Epoch, tickets, queued tickets, peak simultaneous dispatch 0 57 0 1
+CPU loads, placements, transfers, cleared contexts, FX saves [2] 1 0 0 104
+swtpm: Data client disconnected
+PASS catalog36 1 5 881ce9c272872503f03aa6d22c46151cc7f0462d17eddae38d0dda1a80473aea 5.721s
+swtpm: Data client disconnected
+SEED 1372168 98c11b84f8ad4610aa5898bf28facb064ef7152613aa5d1358f652aa401c81c3 selector 10248 fbed98326b42f2f5400c2635f09219864c53f32e90231ff7b76d1e2a6d5d8132 anchor 3e6de4f4b7ab1ddc23a25de182c5c5a90910c18aec348b2433b03a22075e9783
+SIGNED 10248 fbed98326b42f2f5400c2635f09219864c53f32e90231ff7b76d1e2a6d5d8132 69128 f114a6c6f4e8ad7578d0f7a39da12ddef0973a2b355e8798ae91907a279d7a5e key removed
+BASE b1617a71bb9a533da5e500fc6db887d613ef313506d39185a3cb3b360e757996 aa5fb5323722c51e470b3ed178fa99a7beca3feefbe1ead0ddd144dfdc4221cb 3e6de4f4b7ab1ddc23a25de182c5c5a90910c18aec348b2433b03a22075e9783 646621d935182dcc287da63cf535d35f5aaab29828fd016d72ef1a2d03444a06
+PROFILE 393216 5932366919644348147 53d450dd30b7c0035c84268bef3ddde0 a6a499916d1c0584ab7e24eff411090bc73c1692f9e0b7b65d36375e20bc81aa fbed98326b42f2f5400c2635f09219864c53f32e90231ff7b76d1e2a6d5d8132 3e6de4f4b7ab1ddc23a25de182c5c5a90910c18aec348b2433b03a22075e9783 646621d935182dcc287da63cf535d35f5aaab29828fd016d72ef1a2d03444a06 aa5fb5323722c51e470b3ed178fa99a7beca3feefbe1ead0ddd144dfdc4221cb 82ed3c93db40dc2de51120f3ce59473f13c29cc5cd2b34034e9839fe3596c4f0
+POLICY 8c21be0f5fec4b926c5a60ad2930f332b038593f80233f86446106ec9ff86db2 c37d771c3a406d7ca6a5229abe77ad2aa41478e6be723191477e481a6e4bbae4 cf29fbe60e2d7c916618d167d29e339892eba0677e505d717e300511489e2bbd 4d7056cbc7a6fc4aafb37d883062781f3bbc2af6db76bc39356d87680a4faa9b
+swtpm: Data client disconnected
+BLANK 393216 46b23b74b0d431993099b9ccef75ac4e30dc48305089aa236b6ff1de97fed713
+SELECT BootNext 43A7 existing variables verified
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xc2a0000 state 0xc3f0000 frames 2
+BOOT 1 seconds 6.542 release (1623552, 13, 0, 0) events ['TRUSTED', 'BLANK', 'STAGE', 'BOUND', 'BANK', 'FILES', 'FAT2', 'FAT1', 'BACKUP', 'VOLUME', 'REAR', 'FRONT', 'PMBR', 'COMPARED', 'SPENT', 'PUBLISH', 'VERIFIED']
+PASS private RW/NX pages 392 user roots 2 no W+X
+GPT 393216 393183 393215 1178517026 3474993105 51274439
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+AUDIT 41f3cfab24718de3444a044c9fbb84ef19854af7c29da2f1a9184ce6a17f3f15 aa5fb5323722c51e470b3ed178fa99a7beca3feefbe1ead0ddd144dfdc4221cb 3e6de4f4b7ab1ddc23a25de182c5c5a90910c18aec348b2433b03a22075e9783 646621d935182dcc287da63cf535d35f5aaab29828fd016d72ef1a2d03444a06
+FRAME 7c971196bd5e45ea8ddc74096220565523ad7d26c2628984102847f6a0684b73
+SERIAL b':0\r\nPZREL:TARGET\r\nPZ43:SECURE\r\nPZ43H:TRUSTED\r\nPZ43H:BLANK\r\nPZ43H:STAGE\r\nPZ43H:BOUND\r\nPZ43H:BANK\r\nPZ43H:FILES\r\nPZ43H:FAT2\r\nPZ43H:FAT1\r\nPZ43H:BACKUP\r\nPZ43H:VOLUME\r\nPZ43H:REAR\r\nPZ43H:FRONT\r\nPZ43H:PMBR\r\nPZ43H:COMPARED\r\nPZ43H:SPENT\r\nPZ43H:PUBLISH\r\nPZ43H:VERIFIED\r\nPZREL:SUCCESS\r\nPZREL:VERSION:1\r\nApps 0/2\r\nProject Zero R31-K | resident ready | COM1 115200 8N1\r\n'
+swtpm: Data client disconnected
+PASS matching full disk and spent authorization
+NV spent 4d7056cbc7a6fc4aafb37d883062781f3bbc2af6db76bc39356d87680a4faa9b
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+ORDINARY grown 393217 (0, 0, 0, 0)
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+AUDIT d5958aadd504ea0b77c6b7ad970e2aa53d31aef55cb1df3922c9a181a79e6f63 aa5fb5323722c51e470b3ed178fa99a7beca3feefbe1ead0ddd144dfdc4221cb 3e6de4f4b7ab1ddc23a25de182c5c5a90910c18aec348b2433b03a22075e9783 646621d935182dcc287da63cf535d35f5aaab29828fd016d72ef1a2d03444a06
+swtpm: Data client disconnected
+NV spent 4d7056cbc7a6fc4aafb37d883062781f3bbc2af6db76bc39356d87680a4faa9b
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+ORDINARY stale-size-claim 393216 (0, 0, 0, 0)
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+AUDIT fb79f0157c9e83f6f2c8a52c9eb3dd68d4ff05599a249f2fa10d9a0fb2d474f7 aa5fb5323722c51e470b3ed178fa99a7beca3feefbe1ead0ddd144dfdc4221cb 3e6de4f4b7ab1ddc23a25de182c5c5a90910c18aec348b2433b03a22075e9783 646621d935182dcc287da63cf535d35f5aaab29828fd016d72ef1a2d03444a06
+swtpm: Data client disconnected
+NV spent 4d7056cbc7a6fc4aafb37d883062781f3bbc2af6db76bc39356d87680a4faa9b
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xc2ea000 state 0xc43a000 frames 2
+BOOT 0 seconds 5.1202 release (0, 0, 0, 0) events []
+PASS private RW/NX pages 392 user roots 2 no W+X
+PASS private RW/NX pages 392 user roots 3 no W+X
+PASS signed install refused and Goals live
+GPT 393216 393183 393215 1178517026 3474993105 51274439
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+AUDIT 41f3cfab24718de3444a044c9fbb84ef19854af7c29da2f1a9184ce6a17f3f15 aa5fb5323722c51e470b3ed178fa99a7beca3feefbe1ead0ddd144dfdc4221cb 3e6de4f4b7ab1ddc23a25de182c5c5a90910c18aec348b2433b03a22075e9783 646621d935182dcc287da63cf535d35f5aaab29828fd016d72ef1a2d03444a06
+FRAME 7c971196bd5e45ea8ddc74096220565523ad7d26c2628984102847f6a0684b73
+SERIAL b':0\r\nPZREL:TARGET\r\nPZ43:SECURE\r\nPZ43:DEGRADED\r\nPZREL:SUCCESS\r\nPZREL:VERSION:1\r\nApps 0/2\r\nProject Zero R31-K | resident ready | COM1 115200 8N1\r\n'
+swtpm: Data client disconnected
+PASS matching full disk and spent authorization
+NV spent 4d7056cbc7a6fc4aafb37d883062781f3bbc2af6db76bc39356d87680a4faa9b
+PASS ordinary selector refused a larger device and an obsolete size claim

@@ -1,0 +1,138 @@
+{
+  "bytes": 8389,
+  "first": 9072,
+  "ordinary_checks": [
+    4578,
+    5120,
+    5369
+  ],
+  "ordinary_scan": 4430,
+  "ordinary_sha256": "974bb2a98eb1a4d7f71437a5e52f2a32f2a4f912dd73dda193fa1726cccf3ad9",
+  "sha256": "532a207937a5570b49100e75aa6cc96cce6526f38e5ba237693ea8c0d533e947",
+  "spans": [
+    {
+      "barrier": 16451,
+      "lba": 100000,
+      "name": "stage",
+      "pointer": 16427,
+      "read": 16494,
+      "request": 16407,
+      "sectors": 1
+    },
+    {
+      "barrier": 14058,
+      "lba": 100016,
+      "name": "bank",
+      "pointer": 14034,
+      "read": 14101,
+      "request": 14014,
+      "sectors": 3072
+    },
+    {
+      "barrier": 14300,
+      "lba": 3588,
+      "name": "files",
+      "pointer": 14276,
+      "read": 14343,
+      "request": 14256,
+      "sectors": 24
+    },
+    {
+      "barrier": 14542,
+      "lba": 2834,
+      "name": "fat2",
+      "pointer": 14518,
+      "read": 14585,
+      "request": 14498,
+      "sectors": 1
+    },
+    {
+      "barrier": 14784,
+      "lba": 2080,
+      "name": "fat1",
+      "pointer": 14760,
+      "read": 14827,
+      "request": 14740,
+      "sectors": 1
+    },
+    {
+      "barrier": 15026,
+      "lba": 2054,
+      "name": "backup",
+      "pointer": 15002,
+      "read": 15069,
+      "request": 14982,
+      "sectors": 2
+    },
+    {
+      "barrier": 15268,
+      "lba": 2048,
+      "name": "volume",
+      "pointer": 15244,
+      "read": 15311,
+      "request": 15224,
+      "sectors": 2
+    },
+    {
+      "barrier": 15552,
+      "lba": "LastBlock - 32",
+      "name": "rear",
+      "pointer": 15528,
+      "read": 15616,
+      "request": 15487,
+      "sectors": 33
+    },
+    {
+      "barrier": 15815,
+      "lba": 1,
+      "name": "front",
+      "pointer": 15791,
+      "read": 15858,
+      "request": 15771,
+      "sectors": 33
+    },
+    {
+      "barrier": 16057,
+      "lba": 0,
+      "name": "pmbr",
+      "pointer": 16033,
+      "read": 16100,
+      "request": 16013,
+      "sectors": 1
+    },
+    {
+      "barrier": 16863,
+      "lba": 100000,
+      "name": "publish",
+      "pointer": 16839,
+      "read": 16906,
+      "request": 16819,
+      "sectors": 1
+    }
+  ],
+  "symbols": {
+    "h_bit": 17429,
+    "h_candidate": 4602,
+    "h_chunk": 11812,
+    "h_crc": 17414,
+    "h_end": 17461,
+    "h_last": 5208,
+    "h_octet": 17419,
+    "h_plan": 17069,
+    "h_plan_site": 16230,
+    "h_read_bounds": 9873,
+    "h_rear_0": 13364,
+    "h_rear_1": 15367,
+    "h_rear_2": 15495,
+    "h_rear_3": 15583,
+    "h_recheck": 9555,
+    "h_scan": 4577,
+    "h_shift": 17442,
+    "h_tail": 11801,
+    "h_tail_ok": 11927,
+    "template_part_front": 38384,
+    "template_part_pmbr": 37872,
+    "template_part_rear": 55280
+  },
+  "unsigned_efi": 67584
+}

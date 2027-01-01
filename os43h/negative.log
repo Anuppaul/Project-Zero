@@ -1,0 +1,35 @@
+PASS minimum 131072 sectors 3 QMP sessions
+PASS plusone 131073 sectors 3 QMP sessions
+PASS odd 196613 sectors 3 QMP sessions
+PASS large 2097152 sectors 3 QMP sessions
+PASS eight 16777217 sectors 3 QMP sessions
+PASS power 262151 sectors 13 QMP sessions
+PASS deny 196613 sectors 15 QMP sessions
+PASS storage 163847 sectors 6 QMP sessions
+PASS drill 524288 sectors 3 QMP sessions
+PASS binding 393216 sectors 4 QMP sessions
+PASS 56 TCG + vTPM sessions, 9 capacities, 26 desktop checks, 10 cold launches, 16 zero-write refusals
+REJECT minimum TPM [
+REJECT plusone GPT 131073 131040
+REJECT odd 2452894356
+REJECT large PZ43:SECURE
+REJECT large PZ43:DEGRADED
+REJECT large PASS signed install refused and Goal
+REJECT eight PROFILE 16777217
+REJECT eight 1623552, 13, 0, 0
+REJECT eight 7c971196bd5e45ea8ddc74096220565523ad
+REJECT power 262118, 16896
+REJECT power CUT publish (1024, 1, 512)
+REJECT power NV bound
+REJECT power ee42b802683cb93fca194d5d987a9151a175
+REJECT storage covered 163847
+REJECT storage success (1623552, 11, 0)
+REJECT storage readback (16896, 1, 0)
+REJECT deny high-alias ready 4295163909 [] 0
+REJECT deny OTHER 196614
+REJECT deny spent-blank spent 196613 ['TRUSTED']
+REJECT deny c982b96afd170505f95d883d1e3439c3
+REJECT drill ACTION prepare reject
+REJECT drill REFUSED incorrect replacement size
+REJECT drill SELECT BootNext 43A7
+REJECT binding stale-size-claim 393216 (0,

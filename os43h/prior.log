@@ -1,0 +1,42 @@
+PASS replace.bin 7825 d0e2243a0e2f52dfd33008b1c89b3b51240c5d9d71d5f3fdf1bd73521dcf2589
+PASS components.json 4727 a2e43e8ea0f33d804e6e03d9822b22991596cff91129f076984054fd8db35508
+PASS two independent profiles, PE permissions, 131072 sectors, eleven writes, 66 altered operands per build
+PASS main 2 QMP sessions
+PASS durable 2 QMP sessions
+PASS power 13 QMP sessions
+PASS deny 17 QMP sessions
+PASS fault 10 QMP sessions
+PASS drill 3 QMP sessions
+PASS authority 5 QMP sessions
+PASS boundary 7 QMP sessions
+PASS 59 sessions, 58 with vTPM, one intentional absence, 26 zero-write refusals and 15 desktop checks
+PASS main 2 QMP sessions
+PASS durable 2 QMP sessions
+PASS power 13 QMP sessions
+PASS deny 17 QMP sessions
+PASS fault 10 QMP sessions
+PASS drill 3 QMP sessions
+PASS authority 5 QMP sessions
+PASS boundary 7 QMP sessions
+PASS 59 sessions, 58 with vTPM, one intentional absence, 26 zero-write refusals and 15 desktop checks
+REJECT main 1623552, 13, 0, 0
+REJECT main PZ43:SECURE
+REJECT main PZ43:DEGRADED
+REJECT main PZLIVE02
+REJECT main cd622d10fd6e54265ba0f0cfd5ee45
+REJECT main 7c971196bd5e45ea8ddc7409622056
+REJECT durable 1623552, 11, 0
+REJECT durable (131039, 16896)
+REJECT power CUT publish (1024, 1, 512)
+REJECT power NV spent
+REJECT deny TPM []
+REJECT deny spent-blank spent ['TRUSTED'] 
+REJECT fault ERROR flush (512, 0, 512)
+REJECT fault RESTAGE (524800, 1, 524288)
+REJECT drill ACTION prepare reject
+REJECT drill PASS complete replacement
+REJECT boundary SELECT BootNext 43A7
+REJECT boundary DENY unpublished spent
+REJECT boundary WINDOW ready (512, 1, 0)
+REJECT authority 79ce95063ce2d7e42b748439966273
+REJECT authority different-ticket foreign [] 0
