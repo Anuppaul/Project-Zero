@@ -97,6 +97,8 @@ For R31-O, validate signed policy slots and the independent counter. Keep the cu
 
 **R43-H implementation decision** — [Capacity and recovery evidence](../research/R43-H.md). Keep the paired archive at 64 MiB. Authorize one measured 64-bit sector count in the replacement grant and live claim. Let the maintenance guest construct and checksum the two GPT headers and locate the rear entries from the device’s final block. Require full blank or resumable content checks through the last sector before writing. Keep the EFI and release extents fixed. Extra space remains unallocated until another authority explicitly assigns it. The ordinary selector also enforces the signed capacity. Existing R43-G media retain their fixed-size contract.
 
+**R43-I implementation decision** — [User volume evidence](../research/R43-I.md). Assign spare space to a separate user partition only after checking its signed geometry and unused contents. Keep release, catalog and user-data authority separate. Allow the signed maintenance service to allocate immutable file extents, publish a mirrored directory through a dedicated TPM index and repair current records from either copy. Keep the desktop work disk and its two protected application records outside ordinary file requests. Transfer user content through explicit generation-checked operations. Restore a missing desktop snapshot in firmware before handing control to the resident. A continuously mounted expanded desktop volume remains a separate integration target.
+
 ## Delivery sequence and acceptance
 
 | Stage | Deliverable | Evidence required before acceptance |

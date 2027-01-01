@@ -1,0 +1,227 @@
+swtpm: Data client disconnected
+boot catalog36 1 ccb3c32e0fe261e2579356e8ab1dea3b2822fc69ec953733a23f52e923e41a2b
+Physical frame map exact, active/taken/returned/peak/refused/resizes 0 0 0 0 0 0
+PASS supervisor leaves 1631 44 guard gaps, NX, no writable executable aliases
+CPU switches/preemptions/heap requests/remote root checks/slot mask [(61, 0, 0, 0, '0x3')]
+Epoch, tickets, queued tickets, peak simultaneous dispatch 0 36 0 1
+CPU loads, placements, transfers, cleared contexts, FX saves [2] 1 0 0 61
+swtpm: Data client disconnected
+PASS catalog36 1 5 881ce9c272872503f03aa6d22c46151cc7f0462d17eddae38d0dda1a80473aea 5.085s
+swtpm: Data client disconnected
+SEED 1372168 a1eb1c5cee3832d1d00c7c4591c6561bd9286c2e9045258a052d894d078e54d9 selector 10248 b9975e2aa6098e0480d06fcf54128b1175914751958471c5bfa11deca2e04d89 anchor 40dd8773c86301639f5dcb77377a6dd34489f8483b9edd4a9c48e7f819f997d7
+SERVICE 196613 14410 5a49ac247b2e311a6b22bd6482295f407af1e9382b4179d626be9f888d579651 14
+SIGNATURES 8388608 62472 1aa6a4f21d49aae405f8e8f4096872f8f6dd9d12db1eedaad3bb979b7862b93e four verified, key removed
+BASE c1611c953579906f11e96efde45e74d73f596542777201ed88801021afe97d5f f0e4baba41f09ae1d09ee5f1771f10d69f6ecb210d7b5db2765216748a7b8cb5 40dd8773c86301639f5dcb77377a6dd34489f8483b9edd4a9c48e7f819f997d7 646621d935182dcc287da63cf535d35f5aaab29828fd016d72ef1a2d03444a06
+PROFILE 196613 5932367575774045739 58680c33c4c214347a3e25551ab7d696 e8fc0ec4563239753e824ee65560fbc8d88266975c1df921787123e3ec9bb640 b9975e2aa6098e0480d06fcf54128b1175914751958471c5bfa11deca2e04d89 40dd8773c86301639f5dcb77377a6dd34489f8483b9edd4a9c48e7f819f997d7 646621d935182dcc287da63cf535d35f5aaab29828fd016d72ef1a2d03444a06 f0e4baba41f09ae1d09ee5f1771f10d69f6ecb210d7b5db2765216748a7b8cb5 e484cf22b1c098ca208be0992c7279ece87b01117848162f2d7e9f7b19e32d7c
+POLICY ea572929424b2131eecc584e426888c0e91300d0238174b8cce4c3709c98aa4c 747f13a948f8e6a9b6aee86698caba2055c4e21bfe7956cbdb22575bd04fd654 bd0fc804aaec305fe3096f2177066dde1bdf3d745ef180699a2caa31f58ee958 4ceb91c4c5a731d8c21c477c7257f0fbf6355d24dd07e468222bd23899b23783
+swtpm: Data client disconnected
+BLANK 196613 088c6ca37a7f7bf3670ce143a0bcd934d1538d2bacb0952e4cb7e458df061323
+SELECT BootNext 43A7 existing variables verified
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xc2a0000 state 0xc3f0000 frames 2
+BOOT 1 seconds 6.3606 release (1623552, 13, 0, 0) events ['TRUSTED', 'BLANK', 'STAGE', 'BOUND', 'BANK', 'FILES', 'FAT2', 'FAT1', 'BACKUP', 'VOLUME', 'REAR', 'FRONT', 'PMBR', 'COMPARED', 'SPENT', 'PUBLISH', 'VERIFIED']
+PASS private RW/NX pages 392 user roots 2 no W+X
+GPT 196613 196580 196612 2452894356 2394962453 51274439
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+AUDIT 3ba964a9cb812ef218fc7421db4e5c816fad51d4533eaede192a5f886e0c770f f0e4baba41f09ae1d09ee5f1771f10d69f6ecb210d7b5db2765216748a7b8cb5 40dd8773c86301639f5dcb77377a6dd34489f8483b9edd4a9c48e7f819f997d7 646621d935182dcc287da63cf535d35f5aaab29828fd016d72ef1a2d03444a06
+FRAME 7c971196bd5e45ea8ddc74096220565523ad7d26c2628984102847f6a0684b73
+SERIAL b':0\r\nPZREL:TARGET\r\nPZ43:SECURE\r\nPZ43H:TRUSTED\r\nPZ43H:BLANK\r\nPZ43H:STAGE\r\nPZ43H:BOUND\r\nPZ43H:BANK\r\nPZ43H:FILES\r\nPZ43H:FAT2\r\nPZ43H:FAT1\r\nPZ43H:BACKUP\r\nPZ43H:VOLUME\r\nPZ43H:REAR\r\nPZ43H:FRONT\r\nPZ43H:PMBR\r\nPZ43H:COMPARED\r\nPZ43H:SPENT\r\nPZ43H:PUBLISH\r\nPZ43H:VERIFIED\r\nPZREL:SUCCESS\r\nPZREL:VERSION:1\r\nApps 0/2\r\nProject Zero R31-K | resident ready | COM1 115200 8N1\r\n'
+swtpm: Data client disconnected
+PASS matching full disk and spent authorization
+NV spent 4ceb91c4c5a731d8c21c477c7257f0fbf6355d24dd07e468222bd23899b23783
+swtpm: Data client disconnected
+VOLUME 7ba373c948f7088fbbe2e0da325c499c11fd86671f5d9b41c8fb5f859c0d628b 67ddcddca29c8c719257b57c40ad38d7701c573e9a3001de89da4f86b6a50a60 10426
+swtpm: Data client disconnected
+SELECT BootNext 43A7 existing variables verified
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+GUEST format 0 ['AUTHORIZED', 'DEVICES', 'LAYOUT', 'BLANK', 'REAR', 'FRONT', 'REPLICATED', 'STAGED', 'COMMITTED', 'DONE']
+PZLIVE02 boot 0 base 0xba05000 state 0xbb55000 frames 2
+PASS private RW/NX pages 392 user roots 2 no W+X
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+RESULT format 0 ok 165376 131584 0 0 c597f4cba6451edd39d7bb7f7d2b4e3cda479d07fbd5fab678d71df7c71e4ef1 5.9726
+PARTITION 112640 196579 2710362182
+COMMIT 1 16 0 5759963d604d8057b9b82ab7623babea9e9f34c10abf447e5c64d724a0fa0315
+swtpm: Data client disconnected
+DISKS 1 1867bc55d41b07b55e4a31dad443b547db0980a95b0b52ed19baa0bcdb671c77 71462db197af0ae7fbc11ac764ebb7ea6e70f53aa216e220f5193b622dc52d1f c597f4cba6451edd39d7bb7f7d2b4e3cda479d07fbd5fab678d71df7c71e4ef1
+swtpm: Data client disconnected
+SELECT BootNext 43A7 existing variables verified
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+GUEST put 1 ['AUTHORIZED', 'DEVICES', 'LAYOUT', 'MOUNTED', 'DATA_COPY', 'DATA', 'REPLICATED', 'STAGED', 'COMMITTED', 'DONE']
+PZLIVE02 boot 0 base 0xb9fc000 state 0xbb4c000 frames 2
+PASS private RW/NX pages 392 user roots 2 no W+X
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+RESULT put 1 ok 143872 143872 0 0 c4ead8c71452569e5dc1679b13f064df73dbdbbce3349e23341843a2ea130763 6.2192
+ALLOC 2 0 0 3 8500 8e8e414ec30311c340ef8b7bc5cdde699d5ce651748acc764352ab21c7d3b85d
+COMMIT 2 16 3 7292a6e918c6000f4a00ff5ca80345ad4d5464c3b1d13104d44e1ec86c085e49
+swtpm: Data client disconnected
+DISKS 2 b366775572a4816fd36e4e9c425ef6faa681dcc5b441b269fd9fd03c11a2f8e9 41ad5f547a56c25a72f6c50ced81fb4dce04582f16c20b785664de4559ca6d35 c4ead8c71452569e5dc1679b13f064df73dbdbbce3349e23341843a2ea130763
+swtpm: Data client disconnected
+SELECT BootNext 43A7 existing variables verified
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+GUEST put 2 ['AUTHORIZED', 'DEVICES', 'LAYOUT', 'MOUNTED', 'DATA_COPY', 'DATA', 'REPLICATED', 'STAGED', 'COMMITTED', 'DONE']
+PZLIVE02 boot 0 base 0xb9fc000 state 0xbb4c000 frames 2
+PASS private RW/NX pages 392 user roots 2 no W+X
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+RESULT put 2 ok 135680 135680 0 0 b7e4fc2a2b2eb580975679eaed2f34d17bdae35269cd14b6c0540ddc18029c3e 5.9657
+ALLOC 3 1 3 1 2048 e8282219ca773ea3bd7e376492776321dcb34ebf4e2e3ed259d964fc8aa1f993
+COMMIT 3 16 4 ce9e97e22cabc84894384777b6020852335e6599c57a6d127ed10d212e5dcff6
+swtpm: Data client disconnected
+DISKS 3 fbdc890852e8d2d5181ee39070c9c7471beccbc1534e92c19e38125429f4636c 2c2819ea2164b900eea291d280a26cac912733acf05d964f427f937e39ae9da4 b7e4fc2a2b2eb580975679eaed2f34d17bdae35269cd14b6c0540ddc18029c3e
+swtpm: Data client disconnected
+SELECT BootNext 43A7 existing variables verified
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+GUEST grow 3 ['AUTHORIZED', 'DEVICES', 'LAYOUT', 'MOUNTED', 'GROW', 'REPLICATED', 'STAGED', 'COMMITTED', 'DONE']
+PZLIVE02 boot 0 base 0xb9fc000 state 0xbb4c000 frames 2
+PASS private RW/NX pages 392 user roots 2 no W+X
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+RESULT grow 3 ok 131584 131584 0 0 619da70b3ae9e8e76e3b2583f08dbf39dc7b7d017be6975feb1b377defe14387 6.0425
+COMMIT 4 10426 4 cbd458dd9202dee7c45bec891da816a954f88b7406233c022725a5515fff45d8
+swtpm: Data client disconnected
+DISKS 4 1431dce65ca5f8da304b437d9ac0de99dbdbd79fc34470d32c35d77607259ca2 6e908f646bc56e2aa3460e1b3dc823ba7119f078ce2d87318b3b112040e52828 619da70b3ae9e8e76e3b2583f08dbf39dc7b7d017be6975feb1b377defe14387
+swtpm: Data client disconnected
+SELECT BootNext 43A7 existing variables verified
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+GUEST put 4 ['AUTHORIZED', 'DEVICES', 'LAYOUT', 'MOUNTED', 'DATA_COPY', 'DATA', 'REPLICATED', 'STAGED', 'COMMITTED', 'DONE']
+PZLIVE02 boot 0 base 0xb9fc000 state 0xbb4c000 frames 2
+PASS private RW/NX pages 392 user roots 2 no W+X
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+RESULT put 4 ok 1180160 1180160 0 0 01ecebcf29f0d6a302d5984b743cbcc6fc766f23d679653818ba357d602e8ae1 6.0213
+ALLOC 5 0 4 256 1048576 fbbab289f7f94b25736c58be46a994c441fd02552cc6022352e3d86d2fab7c83
+COMMIT 5 10426 257 2acf85949b1c90417325e3fbd5ef098727ec95d44b1fc452a01edf79529ef396
+swtpm: Data client disconnected
+DISKS 5 f0c8e708fdac406e64a418537a29be51b286de212e81e98649af78c6b6437f3b 9a8054ceef8cb604f1f2530f83b866abc558324fbcac09f08865886d9ddf7e5c 01ecebcf29f0d6a302d5984b743cbcc6fc766f23d679653818ba357d602e8ae1
+swtpm: Data client disconnected
+SELECT BootNext 43A7 existing variables verified
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+GUEST rename 5 ['AUTHORIZED', 'DEVICES', 'LAYOUT', 'MOUNTED', 'RENAME', 'REPLICATED', 'STAGED', 'COMMITTED', 'DONE']
+PZLIVE02 boot 0 base 0xb9fc000 state 0xbb4c000 frames 2
+PASS private RW/NX pages 392 user roots 2 no W+X
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+RESULT rename 5 ok 131584 131584 0 0 34b2e5134fa1b9c3a336568ad94aa56048e434dae09d8b1f76a02089336b6f09 5.9162
+COMMIT 6 10426 257 8c8cf5b037ff613763db7b8f129a869eecdcb972cc91a70fdeb602e1ae9d8b95
+swtpm: Data client disconnected
+DISKS 6 8d7de61dd9db545d5bc6d8104ae084ce189f943afa86c438045f8456cea45e51 66ff80d79633b2a80b05ea22db6bb7ea3adfd4038fad8a4a09898a28f729892e 34b2e5134fa1b9c3a336568ad94aa56048e434dae09d8b1f76a02089336b6f09
+swtpm: Data client disconnected
+SELECT BootNext 43A7 existing variables verified
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+GUEST delete 6 ['AUTHORIZED', 'DEVICES', 'LAYOUT', 'MOUNTED', 'DELETE', 'REPLICATED', 'STAGED', 'COMMITTED', 'DONE']
+PZLIVE02 boot 0 base 0xb9fc000 state 0xbb4c000 frames 2
+PASS private RW/NX pages 392 user roots 2 no W+X
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+RESULT delete 6 ok 131584 131584 0 0 e9953bdc16f56ce5d1cdb2abc5193256d515a09bdd23e2d7f719f9e406d62e40 6.0933
+COMMIT 7 10426 256 5673eeaee1452ae6df088df6a61466a3d9481eec48f81be5bb38015ec9136024
+swtpm: Data client disconnected
+DISKS 7 4e6476c2592494071c41087c112e392ec6a54e9bde79d45668dc846da8572ada ffd2ecfc56f1839f1c73cf6b1b80b47af34002ae22efa642c3ccdd799805aa6f e9953bdc16f56ce5d1cdb2abc5193256d515a09bdd23e2d7f719f9e406d62e40
+swtpm: Data client disconnected
+SELECT BootNext 43A7 existing variables verified
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+GUEST put 7 ['AUTHORIZED', 'DEVICES', 'LAYOUT', 'MOUNTED', 'DATA_COPY', 'DATA', 'REPLICATED', 'STAGED', 'COMMITTED', 'DONE']
+PZLIVE02 boot 0 base 0xb9fc000 state 0xbb4c000 frames 2
+PASS private RW/NX pages 392 user roots 2 no W+X
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+RESULT put 7 ok 135680 135680 0 0 92b68f692c59be3b18fa8ee62fe9fbcdc950a29bb645b488795266e07dc44c23 5.924
+ALLOC 8 1 0 1 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+COMMIT 8 10426 257 9aec4ed32c6822e62d9750a29d78035076e68fa20d1064f2d2ffb56829db8691
+swtpm: Data client disconnected
+DISKS 8 5615a35605c458cf0826560c49dc5bce85b4f89032108ddfe0eac36e623c9a4b 4c5ec90b351b0cca494c898455cb47f7f392576b246a8d7857e9b7a19c2690e8 92b68f692c59be3b18fa8ee62fe9fbcdc950a29bb645b488795266e07dc44c23
+swtpm: Data client disconnected
+SELECT BootNext 43A7 existing variables verified
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+GUEST put 8 ['AUTHORIZED', 'DEVICES', 'LAYOUT', 'MOUNTED', 'DATA_COPY', 'DATA', 'REPLICATED', 'STAGED', 'COMMITTED', 'DONE']
+PZLIVE02 boot 0 base 0xb9fc000 state 0xbb4c000 frames 2
+PASS private RW/NX pages 392 user roots 2 no W+X
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+RESULT put 8 ok 143872 143872 0 0 8a125bdb956f45f68ba0600a1183b570960715f96591567ee1bc33358781e554 6.0078
+ALLOC 9 2 1 3 12287 d50e42440ff02849865761fe4925eda0dce37896db6363d0990331f24655c7e9
+COMMIT 9 10426 260 3b544fadbb79e6b692a44292339b3d44562899ab9d017eb92db2531213cfffcf
+swtpm: Data client disconnected
+DISKS 9 25045d29483941b2586b2ae5693bb6c46b1895b3caa3bb089df495c0ebe0cfa2 99ec3906f0160ef3873056d04c5dbef518c38183744ade82e459d255700d585e 8a125bdb956f45f68ba0600a1183b570960715f96591567ee1bc33358781e554
+swtpm: Data client disconnected
+SELECT BootNext 43A7 existing variables verified
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+GUEST list 9 ['AUTHORIZED', 'DEVICES', 'LAYOUT', 'MOUNTED', 'LIST', 'DONE']
+PZLIVE02 boot 0 base 0xb9fc000 state 0xbb4c000 frames 2
+PASS private RW/NX pages 392 user roots 2 no W+X
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+RESULT list 9 ok 0 0 131584 0 8a125bdb956f45f68ba0600a1183b570960715f96591567ee1bc33358781e554 5.8796
+swtpm: Data client disconnected
+DISKS 9 25045d29483941b2586b2ae5693bb6c46b1895b3caa3bb089df495c0ebe0cfa2 99ec3906f0160ef3873056d04c5dbef518c38183744ade82e459d255700d585e 8a125bdb956f45f68ba0600a1183b570960715f96591567ee1bc33358781e554
+swtpm: Data client disconnected
+SELECT BootNext 43A7 existing variables verified
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+GUEST get 9 ['AUTHORIZED', 'DEVICES', 'LAYOUT', 'MOUNTED', 'GET', 'DONE']
+PZLIVE02 boot 0 base 0xb9fc000 state 0xbb4c000 frames 2
+PASS private RW/NX pages 392 user roots 2 no W+X
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+RESULT get 9 ok 0 0 1049088 0 8a125bdb956f45f68ba0600a1183b570960715f96591567ee1bc33358781e554 6.0274
+CONTENT 1048576 fbbab289f7f94b25736c58be46a994c441fd02552cc6022352e3d86d2fab7c83
+swtpm: Data client disconnected
+DISKS 9 25045d29483941b2586b2ae5693bb6c46b1895b3caa3bb089df495c0ebe0cfa2 99ec3906f0160ef3873056d04c5dbef518c38183744ade82e459d255700d585e 8a125bdb956f45f68ba0600a1183b570960715f96591567ee1bc33358781e554
+swtpm: Data client disconnected
+SELECT BootNext 43A7 existing variables verified
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+GUEST get 9 ['AUTHORIZED', 'DEVICES', 'LAYOUT', 'MOUNTED', 'GET', 'DONE']
+PZLIVE02 boot 0 base 0xb9fc000 state 0xbb4c000 frames 2
+PASS private RW/NX pages 392 user roots 2 no W+X
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+RESULT get 9 ok 0 0 4608 0 8a125bdb956f45f68ba0600a1183b570960715f96591567ee1bc33358781e554 6.0431
+CONTENT 0 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+swtpm: Data client disconnected
+DISKS 9 25045d29483941b2586b2ae5693bb6c46b1895b3caa3bb089df495c0ebe0cfa2 99ec3906f0160ef3873056d04c5dbef518c38183744ade82e459d255700d585e 8a125bdb956f45f68ba0600a1183b570960715f96591567ee1bc33358781e554
+swtpm: Data client disconnected
+SELECT BootNext 43A7 existing variables verified
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+GUEST scrub 9 ['AUTHORIZED', 'DEVICES', 'LAYOUT', 'MOUNTED', 'SCRUB', 'DONE']
+PZLIVE02 boot 0 base 0xb9fc000 state 0xbb4c000 frames 2
+PASS private RW/NX pages 392 user roots 2 no W+X
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+RESULT scrub 9 ok 0 0 0 0 8a125bdb956f45f68ba0600a1183b570960715f96591567ee1bc33358781e554 6.2291
+swtpm: Data client disconnected
+DISKS 9 25045d29483941b2586b2ae5693bb6c46b1895b3caa3bb089df495c0ebe0cfa2 99ec3906f0160ef3873056d04c5dbef518c38183744ade82e459d255700d585e 8a125bdb956f45f68ba0600a1183b570960715f96591567ee1bc33358781e554
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xc2e1000 state 0xc431000 frames 2
+PASS private RW/NX pages 392 user roots 2 no W+X
+DESKTOP 0 f46101266638b07b3a4efa5420f1a1391f72b687a0b3abcccc8fba51f6fb4b3d
+swtpm: Data client disconnected
+DISKS 9 25045d29483941b2586b2ae5693bb6c46b1895b3caa3bb089df495c0ebe0cfa2 99ec3906f0160ef3873056d04c5dbef518c38183744ade82e459d255700d585e 8a125bdb956f45f68ba0600a1183b570960715f96591567ee1bc33358781e554
+PASS growth, allocation, reuse, rename, exact reads and independent boot

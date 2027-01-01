@@ -2,6 +2,8 @@
 
 **[OS target architecture and R31-O through R43 roadmap](os31/TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
 
+**[R43-I · Expand and recover user storage](research/R43-I.md)** · The signed guest adds a third partition, allocates file extents on demand and commits a mirrored directory through TPM 2.0. A recovery drill restored the live files and the desktop after the entire user partition and both desktop slots were erased. [Run the owner commands](os43i/README.md) · [Verified sessions](os43i/verified.log) · [Recovery evidence](os43i/loss.log).
+
 **[R43-H · Recover onto a larger NVMe disk](research/R43-H.md)** · A 64 MiB archive restored Zero OS onto nine tested disk sizes through 8 GiB plus one sector. The guest binds the exact capacity to a TPM grant, builds both GPT headers and leaves spare space unallocated. [Repeat the test](os43h/README.md) · [VM checks](os43h/verified.log) · [Largest run](os43h/eight.log).
 
 **[R43-G · Replace a lost OS disk](research/R43-G.md)** · A signed recovery image and a single-use TPM grant provision a blank NVMe namespace from a paired archive. The Q35 guest recovered across 11 consecutive interrupted writes and cold-booted without the two recovery drives. [Repeat the drill](os43g/README.md) · [Power cuts](os43g/power.log) · [TPM transitions](os43g/boundary.log).
