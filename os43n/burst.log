@@ -1,0 +1,225 @@
+swtpm: Data client disconnected
+boot catalog36 1 ccb3c32e0fe261e2579356e8ab1dea3b2822fc69ec953733a23f52e923e41a2b
+Physical frame map exact, active/taken/returned/peak/refused/resizes 0 0 0 0 0 0
+PASS supervisor leaves 1631 44 guard gaps, NX, no writable executable aliases
+CPU switches/preemptions/heap requests/remote root checks/slot mask [(56, 0, 0, 0, '0x3')]
+Epoch, tickets, queued tickets, peak simultaneous dispatch 0 33 0 1
+CPU loads, placements, transfers, cleared contexts, FX saves [2] 1 0 0 56
+swtpm: Data client disconnected
+PASS catalog36 1 5 881ce9c272872503f03aa6d22c46151cc7f0462d17eddae38d0dda1a80473aea 6.438s
+DESKTOP 376832 49152 196fc68fd23c0be86a43b4f9904c3f5bc6773a15ef7c4a095d9dd364a722995a
+RESIDENT 131072 1408000 22335 b9b0d71a4be99d47a58f22daa51cc7153ac110ef8266e90d69eecb4b5209682c
+swtpm: Data client disconnected
+SEED 1409544 3b76443f91d4e0e3e5662fd1973261dd977c0d8ab5b5b5a3f3654498c684ea04 selector 10248 2aab2f29cc005f4d042d813b0b66c0e1bc657b35b1c2720cf3f89fb6dde90415 anchor e939e50144023f5b4dadf386bb16c5066a21fbfae13e98c52d0b6e2ed4eb82eb
+SERVICE 131072 14410 0af23d517ef33affb300a328c18c1966691e7b389934dfc9cc144dc2e6e96b58 14
+SIGNATURES 8388608 62472 01b46b0cff03a659d441ebb1291ecc64371cd4f9ac57f78aaa11dbe451240e5f four verified, key removed
+BASE 2645fbd03476e4b8e62ae668823da3dece76c91d62cfe70f650a468fdf224298 d1dd63459741cb452208040ea0af53c508af9eee13438fad054425828fa3b784 e939e50144023f5b4dadf386bb16c5066a21fbfae13e98c52d0b6e2ed4eb82eb 646621d935182dcc287da63cf535d35f5aaab29828fd016d72ef1a2d03444a06
+PROFILE 131072 5932366625316111344 45eec23b79a9eab2304dfbeee60a1418 860b85f084cfdc7f1ca34d2938e0ba33e126cd5a53ac18bdbdc29e9773da5343 2aab2f29cc005f4d042d813b0b66c0e1bc657b35b1c2720cf3f89fb6dde90415 e939e50144023f5b4dadf386bb16c5066a21fbfae13e98c52d0b6e2ed4eb82eb 646621d935182dcc287da63cf535d35f5aaab29828fd016d72ef1a2d03444a06 d1dd63459741cb452208040ea0af53c508af9eee13438fad054425828fa3b784 7c5730683864e737685646c97c069ecd051d2789ae031475de793187154469bc
+POLICY 73f84d6695791f378a50cea38e1b796952e86d06f8bee23284717655d166db40 f68572964d0c203130481f16ff086ab54166c26d0a5a71c6ab47c9993edda3d6 b1a8edbe5d8aec0d62c55d526d67de3776601816b24943b51750ef4b717ebb92 af69f83fc1414647c451bf8b2e0b6c2715c7a51ad36c931b8303e97c5a14d64f
+swtpm: Data client disconnected
+BLANK 131072 3b6a07d0d404fab4e23b6d34bc6696a6a312dd92821332385e5af7c01c421351
+SELECT BootNext 43A7 existing variables verified
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xc297000 state 0xc3f0000 frames 2
+BOOT 1 seconds 9.7773 release (1623552, 13, 0, 0) events ['TRUSTED', 'BLANK', 'STAGE', 'BOUND', 'BANK', 'FILES', 'FAT2', 'FAT1', 'BACKUP', 'VOLUME', 'REAR', 'FRONT', 'PMBR', 'COMPARED', 'SPENT', 'PUBLISH', 'VERIFIED']
+PASS private RW/NX pages 392 user roots 2 no W+X
+GPT 131072 131039 131071 1596366676 3509212049 51274439
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+AUDIT 2645fbd03476e4b8e62ae668823da3dece76c91d62cfe70f650a468fdf224298 d1dd63459741cb452208040ea0af53c508af9eee13438fad054425828fa3b784 e939e50144023f5b4dadf386bb16c5066a21fbfae13e98c52d0b6e2ed4eb82eb 646621d935182dcc287da63cf535d35f5aaab29828fd016d72ef1a2d03444a06
+FRAME 7c971196bd5e45ea8ddc74096220565523ad7d26c2628984102847f6a0684b73
+SERIAL b':0\r\nPZREL:TARGET\r\nPZ43:SECURE\r\nPZ43H:TRUSTED\r\nPZ43H:BLANK\r\nPZ43H:STAGE\r\nPZ43H:BOUND\r\nPZ43H:BANK\r\nPZ43H:FILES\r\nPZ43H:FAT2\r\nPZ43H:FAT1\r\nPZ43H:BACKUP\r\nPZ43H:VOLUME\r\nPZ43H:REAR\r\nPZ43H:FRONT\r\nPZ43H:PMBR\r\nPZ43H:COMPARED\r\nPZ43H:SPENT\r\nPZ43H:PUBLISH\r\nPZ43H:VERIFIED\r\nPZREL:SUCCESS\r\nPZREL:VERSION:1\r\nApps 0/2\r\nProject Zero R31-K | resident ready | COM1 115200 8N1\r\n'
+swtpm: Data client disconnected
+PASS matching full disk and spent authorization
+NV spent af69f83fc1414647c451bf8b2e0b6c2715c7a51ad36c931b8303e97c5a14d64f
+swtpm: Data client disconnected
+VOLUME 524e02d1c66339b0c1d9206cd26f480b49f38400596a83f6bce54bdead16dcf4 1569f887e14a8d98f2a9fb4fbf74e087beacee94bb5da588eecad8a32383e5c7 2233
+swtpm: Data client disconnected
+SELECT BootNext 43A7 existing variables verified
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+GUEST format 0 ['AUTHORIZED', 'DEVICES', 'LAYOUT', 'BLANK', 'REAR', 'FRONT', 'REPLICATED', 'STAGED', 'COMMITTED', 'DONE']
+PZLIVE02 boot 0 base 0xb9fc000 state 0xbb55000 frames 2
+PASS private RW/NX pages 392 user roots 2 no W+X
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+RESULT format 0 ok 165376 131584 0 0 52817f93454c716317f395451046a2c38c57800e4c2b8ea2f1d10c5ff03afae8 7.2483
+PARTITION 112640 131038 1370380180
+COMMIT 1 16 0 3c44ccb544f3df8ea41c68d84f3c74478aa175647f0fad0b2e9107559332f2db
+swtpm: Data client disconnected
+DISKS 1 8fcb4a363647c2bb452979a4f7773f297a4bd8a630fe6a070e8c1a7b80420c08 d8db94c8f2a850e6c1e804edbf97034eca5753d246f2df5c6adbb944b2903ee4 52817f93454c716317f395451046a2c38c57800e4c2b8ea2f1d10c5ff03afae8
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xc2c1000 state 0xc41a000 frames 2
+ORDINARY 1 0
+PASS private RW/NX pages 392 user roots 2 no W+X
+CONTROLLERS [(11, 'replacement', 824633737216), (12, 'copyctl', 824633720832)]
+FILES f9,v 12 (1, 0, 0, 16, 0, 3, 0, 0, 0) b'Mounted / TPM verified' b''
+FILES g,3,2,ret 12 (2, 0, 0, 32, 0, 3, 0, 0, 0) b'Volume expanded' b''
+COMMIT 2 32 0 3ff822223878b9631e167f7310c92c15cc5365f6786e2955ee94a1aafc8fedfd
+DISKS 2 dbc0ea51eedc895b9c3f6411e40b6205d1550198075f67a3aafcec70dd18ca76 aa75976688acefc11f5b4922f4069de3ace8133fd6d3431974ab46d8501bae47 8c5b564332a6074263ccf7710e112544587df1385aa6365ef714812823e1b4c9
+FILES n,a,ret 12 (3, 0, 0, 32, 1, 3, 1, 0, 0) b'File created' b''
+COMMIT 3 32 1 2dee8f8e5bec8a113b1846d2b9fa4067fdb37759ed4452271892cb1a12f3bf63
+DISKS 3 bc3a3a8205364631b129b10755385ebe9d2b3e58a17235555e56f332382c025a e829df4c301ee317aa38c294d62afd1a99310645f9a3fdfc51b311b0dd9c88f5 38c8cbffa440ce6aebc31384540d0b2a55447ab0983b65244fe96d5d2a3e048d
+FILES n,b,ret 12 (4, 1, 0, 32, 2, 3, 2, 0, 0) b'File created' b''
+COMMIT 4 32 2 2ee3e0f292e9a9edaf8eb1a92bfa2f056a885fb140bdde42a7b90925087f1949
+DISKS 4 d0bdc4fde85526c00eabf8653ee2561e089609d4078d49aee02cb431e764f046 2bf29040efcda554def371ea9d45b8599d125641f322d1bf58091bd7a95b0637 294ffc12b12cb73402f12844f215703a4e5139c95c5c9a07bc5574455da39d81
+FILES n,c,ret 12 (5, 2, 0, 32, 3, 3, 3, 0, 0) b'File created' b''
+COMMIT 5 32 3 be4071fc2b18275bac2f37fe61cb1f79664ce7428fa040cffe463ac2ecb02f10
+DISKS 5 d03fd1d47c7c7ea2b880b0ac044ed3013d60cfe1b9e30e78daa8d9682d969faf fe44d78425d6fafc59ddf6c1b1db73f7aa8bbbba9c59efe16191cf5d8e516835 355b85608b22a1285b9bd25a1a9ee3e19bfb5d72eae2fb96785a3802586d984c
+FILES n,d,ret 12 (6, 3, 0, 32, 4, 3, 4, 0, 0) b'File created' b''
+COMMIT 6 32 4 a8b669dbfd800f6fddd7a547a17586c70b88e77414c7c9485ca58f1d42df95cb
+DISKS 6 a27020e036a0e7dde1e5d0243f17ae65023bed90f66957c3d2dc50364e2e92cd a80846778df541be6f75cb0023b245c5d86df4b74828041491a526553855fb32 20e93dc61750061d6f53ad79bc6bbd352f818ad56daf91db070ba977c76f3196
+FILES n,e,ret 12 (7, 4, 0, 32, 5, 3, 5, 0, 0) b'File created' b''
+COMMIT 7 32 5 ee0b0cc3e7ef6dfa49890a3478758eafef5960ff90c241aa6a09b88343b57931
+DISKS 7 70082ee2a1db87ae8044c69e2c4f372f7e3961642738a0934b5b4414a15a3ff9 eda43fc1634018cc1f16edbc6f6fe96dd35ba10a73c7809e5f4ae01ee8d9bfa7 cc5e6c8f63815d9cd621a4ef6560dba4652aeb1047312eb60fc1640289c018c5
+FILES n,f,ret 12 (8, 5, 0, 32, 6, 3, 6, 0, 0) b'File created' b''
+COMMIT 8 32 6 9f6f904d5a25f807a174442bdc94796f40159aa67b15d16260e4fd9f2f811820
+DISKS 8 c5164b2a0fa0a35ff9f62c458476c303877c71d081c0a317fcfd647df497dd8d 2b89648a48f3901e45750e04f387072fcfd9b9039594e6b53db9b1b16bca91a1 6dc107ae9efc0201e811d21b2250520bb834ae73ac8866611999e954efb32631
+FILES n,g,ret 12 (9, 6, 0, 32, 7, 3, 7, 0, 0) b'File created' b''
+COMMIT 9 32 7 5c6d08afc6fc244d64aa89ae6544931ab4b66b757482be2d620440e92cb370eb
+DISKS 9 a7b3e7b001b441614e86b0dd4b29cbbf681dc06cc824c3c1d07bdcc390ff45b1 9c215fd698ba20e9609eb223766312e2052b99434e7198b430d5cf64c281ff9d 1ad08c6547f85d722ec12c1aeb663d9254081996b2d6d8b33fdd0f05eb49950a
+FILES n,h,ret 12 (10, 7, 0, 32, 8, 3, 8, 0, 0) b'File created' b''
+COMMIT 10 32 8 961428ba0d22b8f5ed96bb6fd903d877f64e553da5b8bbd828f65212f1d9b603
+DISKS 10 c6519d42b1e6751d94eeecf4a9b29213d9a59a64ce3367619f8ac01496164092 a5f82865c8d2880c20700cccb02c09cd7efca53990e8191dcfa674f8ffe153a5 e888a0385a0a2367281f77b7bfbe0af4e70d8fa110a3f26141ad4bf7cae481c3
+FILES n,i,ret 12 (11, 8, 0, 32, 9, 3, 9, 0, 0) b'File created' b''
+COMMIT 11 32 9 d970c5c23ec6344f8307ca4e181fc61cbcc9d5fa2ec99acd87ac255189402101
+DISKS 11 dbed87f642fff4ad21f846f5994b6a8c015c431da687dc76499e72b94e5cd938 548e38024609ee2dbf4056f88365267c4fe7aca2e09e12259f1e6b7a7b22d13f f937d852b348d4d382d962a6439a1136ea79dfccf95729eef9f40ce38cf4858a
+FILES n,j,ret 12 (12, 9, 0, 32, 10, 3, 10, 0, 0) b'File created' b''
+COMMIT 12 32 10 a950be3760ef8a96918c25fa11cfdee56d04869fce0089a9b4eaa75626e4ad87
+DISKS 12 548946dbe6503e77ccfc939dfbefa85a117ea82da3e9c0f5e916cb770db612b5 75c43e83a9e9f119cc27267c2d9c65ea8f88e6054b480d9aed58d38dd35a3ea7 065448682f67c5997fec7f284ab0eb43b97eef97ee1a55ad26d5caec6cf4aa00
+FILES n,k,ret 12 (13, 10, 0, 32, 11, 3, 11, 0, 0) b'File created' b''
+COMMIT 13 32 11 caf7013b716009e88899e99cc61c3a4f7122a2835dd77ff78d766a03349bbcc6
+DISKS 13 47af644ab373303182b626d0a6760e2638d83fbe9d2fb2eeeb4c32f8e16319fc 2ffb8d408926cc37570418d9d18d14787f08e5b4dd2c65576005a0bcc8089cc6 59796a94108ab57330cb9ac9c0f58bb5d51cbb2d581f37bd6ade63b200d68dfd
+FILES n,l,ret 12 (14, 11, 0, 32, 12, 3, 12, 0, 0) b'File created' b''
+COMMIT 14 32 12 dcb736b0949e86e9d37a91015093bedbc404b16dd11c1fd594630fd1c0c12fee
+DISKS 14 19e98b57b0d813fc790eca609d3edf092ea8033dcabfc19f99b280674c4bd019 d2f0688bfbc3f72fa0f5f2f1dafcb14ae4ec9ab88b233c5f6337457bc5137399 da7d9529c991f5c7e7b1b1da020d151d7b64f1900534e71a1cb360db5bd0b240
+FILES n,m,ret 12 (15, 12, 0, 32, 13, 3, 13, 0, 0) b'File created' b''
+COMMIT 15 32 13 08c6ef285ab60f63f96c96d08a25194efe77c2a1908d3fc4b4ac3a63f310186f
+DISKS 15 3d1d9e49b5b68b5bb73b6763e787cee9a4e092513c920df5ad86ddb287548dc2 7b869ddbfe97f9517f6b5d095a0cf439ef1d00f6362dda3cc91f317978d4ff5e 2c03399b5f23d119ad2947b25e1d28cf7b4bcd525a4dc272cdba0d61883ca492
+FILES n,n,ret 12 (16, 13, 0, 32, 14, 3, 14, 0, 0) b'File created' b''
+COMMIT 16 32 14 9285c93b6b06c788a9f5aa955ec4f9129acd8b1a9f4a8bb69159a99be5e38ddc
+DISKS 16 0d1eb9ff234c97036c661bfcf02eebb6176f4fe6de8d8557361a8d252818a7a6 b5a6fc535e4f0a9274a9c23dbed3b298839648644acafd68cf4c62410a985de9 55b08b44618def5017fb3253a9531953329f91293cf088786499d9f8baf1fb3e
+FILES n,o,ret 12 (17, 14, 0, 32, 15, 3, 15, 0, 0) b'File created' b''
+COMMIT 17 32 15 630e9caf2ded2fcd40c7995b49b969dc13f141a18068b8c7893c7b91b43dcb22
+DISKS 17 624736012efc52063c22b79a42ccb86a5c0691d6b84f10a5e8523b83844e372c 49a55a2460a857645f964a73590f3e458c3041c5285b4a7a862a1b9aa45aad65 36158793f81875b64f4cf8fd3aae7b7f9ca006eaad62bfe485b249da61436c12
+FILES n,p,ret 12 (18, 15, 0, 32, 16, 3, 16, 0, 0) b'File created' b''
+COMMIT 18 32 16 42544c0ac4d030e2625ec4177112fe3741cf638a777d01a25f6a0676487ba74a
+DISKS 18 93a459ddba6ca2adb91f808d6c0e93ff95635b2b6c2f8faccac2e541bb7862a4 4c1d6f7cafb199b1bcff53eaf72656007ff5191715e864422e5aa02047c03a0e ce10a1b1a8996b518f1696c59f88ba9d5cfbbc7aef2e93fb24b1e1cf5037c580
+swtpm: Data client disconnected
+DISKS 18 93a459ddba6ca2adb91f808d6c0e93ff95635b2b6c2f8faccac2e541bb7862a4 4c1d6f7cafb199b1bcff53eaf72656007ff5191715e864422e5aa02047c03a0e ce10a1b1a8996b518f1696c59f88ba9d5cfbbc7aef2e93fb24b1e1cf5037c580
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xc2c1000 state 0xc41a000 frames 2
+ORDINARY 1 0
+PASS private RW/NX pages 392 user roots 2 no W+X
+CONTROLLERS [(11, 'replacement', 824633737216), (12, 'copyctl', 824633720832)]
+FILES f9,v 12 (18, 0, 0, 32, 16, 3, 16, 0, 0) b'Mounted / TPM verified' b''
+DISKS 18 93a459ddba6ca2adb91f808d6c0e93ff95635b2b6c2f8faccac2e541bb7862a4 4c1d6f7cafb199b1bcff53eaf72656007ff5191715e864422e5aa02047c03a0e ce10a1b1a8996b518f1696c59f88ba9d5cfbbc7aef2e93fb24b1e1cf5037c580
+LEASE 1 1 1 2 2 1
+LEASE 2 2 2 6 6 42
+LEASE 3 3 3 14 14 84
+LEASE 4 4 4 30 30 124
+LEASE 5 5 5 62 62 166
+LEASE 6 6 6 126 126 206
+LEASE 7 7 7 254 254 247
+LEASE 8 8 8 510 510 288
+LEASE 9 9 9 1022 1022 328
+LEASE 10 10 10 2046 2046 378
+LEASE 11 11 11 4094 4094 425
+LEASE 12 12 12 8190 8190 473
+LEASE 13 13 13 16382 16382 520
+LEASE 14 14 14 32766 32766 568
+LEASE 15 15 15 65534 65534 616
+PENDING 1 1 1 784 4558848 3 4 118 1 0
+PENDING 2 1 1 664 5066752 0 1 103 1 0
+PENDING 3 1 1 672 5115904 0 1 104 1 0
+PENDING 4 1 1 680 5165056 0 1 105 1 0
+PENDING 5 1 1 688 5214208 0 1 106 1 0
+PENDING 6 1 1 696 5263360 0 1 107 1 0
+PENDING 7 1 1 704 5312512 0 1 108 1 0
+PENDING 8 1 1 712 5361664 0 1 109 1 0
+PENDING 9 1 1 720 5410816 0 1 110 1 0
+PENDING 10 1 1 728 5459968 0 1 111 1 0
+PENDING 11 1 1 736 5509120 0 1 112 1 0
+PENDING 12 1 1 744 5558272 0 1 113 1 0
+PENDING 13 1 1 752 5607424 0 1 114 1 0
+PENDING 14 1 1 760 5656576 0 1 115 1 0
+PENDING 15 1 1 768 5705728 0 1 116 1 0
+PENDING 16 1 1 776 5754880 0 1 117 1 0
+SATURATED 65535 65535 65535 16 1 96 98
+DRAIN 16 0 34 34
+PUBLISH 19 10 26 e3c542f3ca3d4b378a1c03f119593d758d1275ddfe215e6c67c3b3f569f8d3f2 53c7bbf301196ecf4cf61c31e3be66920cc6423a49a35cb11266c2fd5dbccd02
+PUBLISH 20 3 19 a1489f088c5726f131ffbfe604f8e96f8e08fb455daca390dccd1e1da7c5a717 dde241d1867a367119a92823e2aab17c79151be2b70be49c78fe8aa1da5bf94c
+PUBLISH 21 4 20 a17a4f409fa1617352d2ad8eae262976d049a041e33c0b05d46e1ca852d00aff dfb11fb8da3f2ac352eca36e997cf9dc2fdf88d0ca263371ec85e29b6151b99c
+PUBLISH 22 8 24 c86bd6786828b3a18feeb01f01b2a4de68ff6dc1e4b1123f9bfbc24a2ac90d90 3e93503222dae0f9541d78b4fe0494b249ec259ec2b4a6960037d87317bccc5e
+PUBLISH 23 9 25 910d93206f22e0767e7c6f57aeceaa6facd8d72e3427e677bca9cfcdaa087fca e786d875defbd1e1481fb6c56a07e5de09f1e5e3270df85e05b9bc70467d8020
+PUBLISH 24 12 28 3bff9a26c920c64e5de0fcbbeb2fffc3d6556b4587f068b5183c29bce897c8a3 cd87bb59a5c2fcc9ab4b919f89cd71ed1daf1ea7d1cb5aa7cd1816e886206600
+PUBLISH 25 13 29 7b13db85d993cb0a5c3ca730d9e95f082dd94881208876ccfbe5ddb73a987dee 2c9481e0633bcbdb378d098715efcd89a96b8ace4bfd29bda8b7192da20e5e4c
+PUBLISH 26 14 30 49c80823487dd2d9c5d81bb9ac80fdccf8344d94f4ac13292237a6f73fac8b8b ac1080e49eec8dfd9733752af2be06cd864dd4621d3f4d10849078ecec03f4ff
+PUBLISH 27 15 31 819944adf8758fb1a301479bab6b687b94156b9c2d9043974d09e4dbf2fdfe10 baa59e6af01adeabc61d260d4119bb8f690f3dbacb26b449ea9930d56a3bfd95
+PUBLISH 28 0 16 02c6854c514527297863a293d95c4146610b71d5e5cbdcc7977d780a985c5bba 471ceaabdaffd26689fc409b4168c618818c8925debe49732831ad42a505cf8f
+PUBLISH 29 1 17 b3f8b8bc92a34480e05349c1268f06f12f548d2bfee8ab15941151ba29433173 15c07a6210e893a6238e634f6451fc14bfed659ad7e5d94a8c6af626e9d590d7
+PUBLISH 30 2 18 bc732d8aaa460e201ce3f1f68ddb628618f8ce33b3919f793e42991b94b5ba1b 7e80b48c3d6cf410452e564793a42b8455d40b2d9537a0444e93db8154a397d8
+PUBLISH 31 5 21 6ca7e04ca665cd1407084b3f141513bb884bb1e42c3db0f481acff2d4d0b11e0 57b3ede445c7dd991913e8f16449d00442996159b86966ee065b48306942afbc
+PUBLISH 32 6 22 aea778f93b9d8158600992e85d0da86337e0225ae4516bac6df97141a9d1c590 996c48a8cfdb64f2266acf5d8a30eade69a702acd5c3e75b2120f6ab4ed282e9
+PUBLISH 33 7 23 6272fee2b98ecdeeb2b55d9f16ff5396bdac69ecfd1d61da0341c0783e9ce577 9870fb1e3c83e79a35a5b629d25818e93f887f19d13bb41323dbfbfaf9c65f4d
+PUBLISH 34 11 27 dea9104c580c7034137a7ad19e205c73fe84265c75964ef82208b8cc690bb270 cc73e56ec139c7e8aee770e5d3e07066c62be41e4053f74668e7578540e4699c
+swtpm: Data client disconnected
+DISKS 34 96b3e1df5f7b7aa7b250681182686b75ca9a59282b570525bf237842ae09d82d 202c8b7ff9e913018abda28bafc056ac229827c590d4a78747e35f90393e1a8e cc73e56ec139c7e8aee770e5d3e07066c62be41e4053f74668e7578540e4699c
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xc2c1000 state 0xc41a000 frames 1
+ORDINARY 1 0
+PASS private RW/NX pages 392 user roots 2 no W+X
+CONTROLLERS [(11, 'replacement', 824633737216), (12, 'copyctl', 824633720832)]
+FILES f9,v 12 (34, 0, 0, 32, 16, 3, 16, 1, 0) b'Mounted / TPM verified' b''
+DISKS 34 96b3e1df5f7b7aa7b250681182686b75ca9a59282b570525bf237842ae09d82d 202c8b7ff9e913018abda28bafc056ac229827c590d4a78747e35f90393e1a8e cc73e56ec139c7e8aee770e5d3e07066c62be41e4053f74668e7578540e4699c
+FILES ret 14 (34, 0, 1, 0, 0, 0, 0, 1, 0) b'Verified / Enter saves window' b'00'
+FILES esc 12 (34, 0, 0, 32, 16, 3, 16, 1, 0) b'Verified / Enter saves window' b''
+FILES down 12 (34, 1, 0, 32, 16, 3, 16, 2, 0) b'Verified / Enter saves window' b''
+FILES ret 14 (34, 1, 2, 0, 0, 0, 0, 2, 0) b'Verified / Enter saves window' b'0000'
+FILES esc 12 (34, 1, 0, 32, 16, 3, 16, 2, 0) b'Verified / Enter saves window' b''
+FILES down 12 (34, 2, 0, 32, 16, 3, 16, 3, 0) b'Verified / Enter saves window' b''
+FILES ret 14 (34, 2, 3, 0, 0, 0, 0, 3, 0) b'Verified / Enter saves window' b'000000'
+FILES esc 12 (34, 2, 0, 32, 16, 3, 16, 3, 0) b'Verified / Enter saves window' b''
+FILES down 12 (34, 3, 0, 32, 16, 3, 16, 4, 0) b'Verified / Enter saves window' b''
+FILES ret 14 (34, 3, 4, 0, 0, 0, 0, 4, 0) b'Verified / Enter saves window' b'00000000'
+FILES esc 12 (34, 3, 0, 32, 16, 3, 16, 4, 0) b'Verified / Enter saves window' b''
+FILES down 12 (34, 4, 0, 32, 16, 3, 16, 5, 0) b'Verified / Enter saves window' b''
+FILES ret 14 (34, 4, 5, 0, 0, 0, 0, 5, 0) b'Verified / Enter saves window' b'0000000000'
+FILES esc 12 (34, 4, 0, 32, 16, 3, 16, 5, 0) b'Verified / Enter saves window' b''
+FILES down 12 (34, 5, 0, 32, 16, 3, 16, 6, 0) b'Verified / Enter saves window' b''
+FILES ret 14 (34, 5, 6, 0, 0, 0, 0, 6, 0) b'Verified / Enter saves window' b'000000000000'
+FILES esc 12 (34, 5, 0, 32, 16, 3, 16, 6, 0) b'Verified / Enter saves window' b''
+FILES down 12 (34, 6, 0, 32, 16, 3, 16, 7, 0) b'Verified / Enter saves window' b''
+FILES ret 14 (34, 6, 7, 0, 0, 0, 0, 7, 0) b'Verified / Enter saves window' b'00000000000000'
+FILES esc 12 (34, 6, 0, 32, 16, 3, 16, 7, 0) b'Verified / Enter saves window' b''
+FILES down 12 (34, 7, 0, 32, 16, 3, 16, 8, 0) b'Verified / Enter saves window' b''
+FILES ret 14 (34, 7, 8, 0, 0, 0, 0, 8, 0) b'Verified / Enter saves window' b'0000000000000000'
+FILES esc 12 (34, 7, 0, 32, 16, 3, 16, 8, 0) b'Verified / Enter saves window' b''
+FILES down 12 (34, 8, 0, 32, 16, 3, 16, 9, 0) b'Verified / Enter saves window' b''
+FILES ret 14 (34, 8, 9, 0, 0, 0, 0, 9, 0) b'Verified / Enter saves window' b'000000000000000000'
+FILES esc 12 (34, 8, 0, 32, 16, 3, 16, 9, 0) b'Verified / Enter saves window' b''
+FILES down 12 (34, 9, 0, 32, 16, 3, 16, 10, 0) b'Verified / Enter saves window' b''
+FILES ret 14 (34, 9, 10, 0, 0, 0, 0, 10, 0) b'Verified / Enter saves window' b'00000000000000000000'
+FILES esc 12 (34, 9, 0, 32, 16, 3, 16, 10, 0) b'Verified / Enter saves window' b''
+FILES down 12 (34, 10, 0, 32, 16, 3, 16, 11, 0) b'Verified / Enter saves window' b''
+FILES ret 14 (34, 10, 11, 0, 0, 0, 0, 11, 0) b'Verified / Enter saves window' b'0000000000000000000000'
+FILES esc 12 (34, 10, 0, 32, 16, 3, 16, 11, 0) b'Verified / Enter saves window' b''
+FILES down 12 (34, 11, 0, 32, 16, 3, 16, 12, 0) b'Verified / Enter saves window' b''
+FILES ret 14 (34, 11, 12, 0, 0, 0, 0, 12, 0) b'Verified / Enter saves window' b'000000000000000000000000'
+FILES esc 12 (34, 11, 0, 32, 16, 3, 16, 12, 0) b'Verified / Enter saves window' b''
+FILES down 12 (34, 12, 0, 32, 16, 3, 16, 13, 0) b'Verified / Enter saves window' b''
+FILES ret 14 (34, 12, 13, 0, 0, 0, 0, 13, 0) b'Verified / Enter saves window' b'00000000000000000000000000'
+FILES esc 12 (34, 12, 0, 32, 16, 3, 16, 13, 0) b'Verified / Enter saves window' b''
+FILES down 12 (34, 13, 0, 32, 16, 3, 16, 14, 0) b'Verified / Enter saves window' b''
+FILES ret 14 (34, 13, 14, 0, 0, 0, 0, 14, 0) b'Verified / Enter saves window' b'0000000000000000000000000000'
+FILES esc 12 (34, 13, 0, 32, 16, 3, 16, 14, 0) b'Verified / Enter saves window' b''
+FILES down 12 (34, 14, 0, 32, 16, 3, 16, 15, 0) b'Verified / Enter saves window' b''
+FILES ret 14 (34, 14, 15, 0, 0, 0, 0, 15, 0) b'Verified / Enter saves window' b'0000000000000000000000000000'
+FILES esc 12 (34, 14, 0, 32, 16, 3, 16, 15, 0) b'Verified / Enter saves window' b''
+FILES down 12 (34, 15, 0, 32, 16, 3, 16, 16, 0) b'Verified / Enter saves window' b''
+FILES ret 14 (34, 15, 16, 0, 0, 0, 0, 16, 0) b'Verified / Enter saves window' b'0000000000000000000000000000'
+FILES esc 12 (34, 15, 0, 32, 16, 3, 16, 16, 0) b'Verified / Enter saves window' b''
+swtpm: Data client disconnected
+DISKS 34 96b3e1df5f7b7aa7b250681182686b75ca9a59282b570525bf237842ae09d82d 202c8b7ff9e913018abda28bafc056ac229827c590d4a78747e35f90393e1a8e cc73e56ec139c7e8aee770e5d3e07066c62be41e4053f74668e7578540e4699c
+PASS sixteen simultaneous file operations, distinct queues and cold reads
