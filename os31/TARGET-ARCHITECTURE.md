@@ -125,6 +125,8 @@ For R31-O, validate signed policy slots and the independent counter. Keep the cu
 
 **R44-E application boundary** — [Browser network and layout evidence](../research/R44-E.md). The resident owns the device, DNS pin, TCP sequence state and stream budget. The browser owns the URL, HTTP validation, document and decoders. Network eligibility in the signed manifest still requires the manager's foreground grant. Public Internet access is outside this profile.
 
+**R44-F application boundary** — [Managed HTTPS evidence](../research/R44-F.md). The resident owns the granted TCP stream, provisioned issuer record and lab clock. The browser owns TLS, exact hostname verification, HTTP framing, live search and the text reader. The configured proxy terminates guest TLS and handles public resolution and upstream connections. Independent public Web PKI remains open.
+
 ## Delivery sequence and acceptance
 
 | Stage | Deliverable | Evidence required before acceptance |
@@ -142,6 +144,6 @@ For R31-O, validate signed policy slots and the independent counter. Keep the cu
 | R41 | GPU acceleration | Measured frame latency, isolation, reset, display scaling and software fallback |
 | R42 | Self-hosted DBES | Build, verify, install and boot a successor on Project Zero without a host OS, Python, compiler or assembler in the build path |
 | R43 | Physical qualification | Documented hardware matrix, extended soak, power loss, performance, security review and release recovery |
-| R44 | Zero Browser, in progress | R44-A through E cover signed documents, PZFS grants, tabs, native layout, PNG/BMP, baseline JPEG, lossless WebP and HTTP to a granted test origin. Public search, HTTPS, general CSS and codec compatibility are open. |
+| R44 | Zero Browser, in progress | R44-A through F cover signed documents, PZFS grants, tabs, native layout, local image codecs, managed HTTPS, live Brave search and public text reading. General Web PKI and browser compatibility remain open. |
 
 Dependencies may be prototyped earlier. Record deviations explicitly. Keep the original release and a recovery path available. Publish reproducible inputs, hashes, VM profiles, negative tests and measured regressions. A successful component test alone cannot close an integration gate.

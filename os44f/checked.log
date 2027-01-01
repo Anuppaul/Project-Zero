@@ -1,0 +1,5 @@
+PASS P-256 ECDH and ECDSA against independent library, 12 exchanges, 12 signatures, 12 altered messages and invalid point
+PASS eight AES-GCM sizes through 16384, send, receive and refusal of changed tags
+PASS HTTP Content-Length, multi-chunk, script omission, all 314 truncated prefixes and 9 framing/status/type negatives
+PASS request targets and Host, encoded phrase, bare host, absolute HTTPS and 9 refused inputs
+PASS managed leaf agrees with verified host TLS. Rejected 4 wrong names, 2 dates, wrong anchor and issuer, altered body and signature, 3 length errors
