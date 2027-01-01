@@ -105,6 +105,8 @@ For R31-O, validate signed policy slots and the independent counter. Keep the cu
 
 **R43-L implementation decision** — [Wide files and parallel I/O](../research/R43-L.md). Keep the existing Files capability and one volume authority. Admit two independent requests with private buffers, stacks and NVMe queue pairs. Reserve names, records and candidate extents before streaming. Serialize publication against the latest directory and TPM root. Keep unsigned 64-bit logical lengths separate from physical allocation and authenticate the offsets and contents of materialized pages. Retain dense records and upgrade the directory when a wide record is first committed. This supersedes the single-job and length limits of R43-K. Both workers still share one supervisor address space.
 
+**R43-M implementation decision** — [Scale file operations within one volume authority](../research/R43-M.md). Negotiate queues at mount and assign up to eight workers on demand, keeping one available for the interactive path. Give each active job separate buffers, a continuation and a queue pair per controller. Reserve the source, destination, name and all output ranges before streaming. Prefer a single extent and carry up to 36 additional ranges in the authenticated directory. Publish one generation at a time through the existing TPM root. This replaces the two-job bound and contiguous allocation policy of R43-L. The Q35 profile uses two named NVMe functions or the earlier single function with two namespaces. Worker CPU time remains cooperative in one supervisor address space.
+
 ## Delivery sequence and acceptance
 
 | Stage | Deliverable | Evidence required before acceptance |

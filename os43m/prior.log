@@ -1,0 +1,46 @@
+PASS volume.bin 25037 24f02d5c8c9a213f41d96b5f30102ba2dddf0f190a686dc4bf18eaf516b3abc1
+PASS shell.bin 49152 0d952af19f18948afe7212a7d27f96edd269ee7b860b36bff2f3baf72b6b8549
+PASS components.json 11438 13241ada67775d20eb96589cb6f6724bd848257a2b751e01d5a56bdd70b7effd
+PASS altered instructions and edges 69
+PASS flow VMs 4 ordinary 2 timed commits 9
+PASS latency VMs 4 ordinary 2 timed commits 3
+PASS background VMs 4 ordinary 2 timed commits 4
+PASS cancel VMs 5 ordinary 2 timed commits 4
+PASS edges VMs 5 ordinary 1 timed commits 11
+PASS repair VMs 14 ordinary 9 timed commits 1
+PASS power VMs 11 ordinary 8 timed commits 0
+PASS timeout VMs 4 ordinary 1 timed commits 0
+PASS drill VMs 4 ordinary 2 timed commits 0
+PASS wide VMs 4 ordinary 2 timed commits 0
+PASS parallel VMs 4 ordinary 2 timed commits 0
+PASS queues VMs 6 ordinary 2 timed commits 0
+PASS rebind VMs 4 ordinary 2 timed commits 9
+PASS recovery VMs 5 ordinary 3 timed commits 0
+PASS copies VMs 4 ordinary 2 timed commits 0
+PASS compat VMs 7 ordinary 2 timed commits 0
+PASS demo VMs 6 ordinary 4 timed commits 0
+TOTAL 95 ordinary 48 timed 41 median_s 0.3587 max_s 24.9811
+REJECTED flow 19
+REJECTED latency 23
+REJECTED background 24
+REJECTED cancel 20
+REJECTED edges 19
+REJECTED repair 19
+REJECTED power 21
+REJECTED timeout 19
+REJECTED drill 19
+REJECTED wide 20
+REJECTED parallel 22
+REJECTED queues 20
+REJECTED rebind 20
+REJECTED recovery 21
+REJECTED copies 19
+REJECTED compat 20
+REJECTED demo 20
+PASS 345 altered observations
+PASS progress bar products 42
+PASS native lengths 4108 wide end-window cases 24600
+PASS streaming 17716 pages, 64 MiB host MiB/s 216.68
+PASS host padded stream 4294967295 1048576 0a3d7603e297e1f54d4986d4968972459d1c1dfd549d21a7b49352d76b9c1526
+PASS host wide extent 4303224832 4303355904 887dc326672a3aa249d2f707872a79cd8063f794fd277f699388b888bd8fc4b7
+PASS 15 name checks, 1024 occupied rows with protected home, 1023 selections and index refusal

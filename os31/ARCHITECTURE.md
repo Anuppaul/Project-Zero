@@ -1,6 +1,8 @@
-# Project Zero OS — record-native architecture through R43-L VM work
+# Project Zero OS — record-native architecture through R43-M VM work
 
 **[OS target architecture and R31-O through R43 roadmap](TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
+
+**[R43-M · Eight file jobs across two NVMe controllers](../research/R43-M.md)** · Files now assigns workers on demand and uses gaps between existing files. Eight resizes advanced while Search accepted input. A cold boot recovered all eight sizes. [Try it](../os43m/README.md) · [Desktop capture](../os43m/eight.png) · [VM results](../os43m/verified.log) · [Fragment recovery](../os43m/fragment.log).
 
 **[R43-L · 64-bit files and two concurrent jobs](../research/R43-L.md)** · Files can copy or resize two files while you use the desktop. QEMU held a read and a write on separate NVMe queues and completed the read first. A cold boot recovered edits beyond 4 GiB and at the last byte of a maximum-length sparse file. [Try it](../os43l/README.md) · [VM results](../os43l/verified.log) · [Queue evidence](../os43l/queues.log) · [Desktop capture](../os43l/parallel.png).
 

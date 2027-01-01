@@ -2,6 +2,8 @@
 
 **[OS target architecture and R31-O through R43 roadmap](os31/TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
 
+**[R43-M · Eight file jobs across two NVMe controllers](research/R43-M.md)** · Files now assigns workers on demand and uses gaps between existing files. Eight resizes advanced while Search accepted input. A cold boot recovered all eight sizes. [Try it](os43m/README.md) · [Desktop capture](os43m/eight.png) · [VM results](os43m/verified.log) · [Fragment recovery](os43m/fragment.log).
+
 **[R43-L · 64-bit files and two concurrent jobs](research/R43-L.md)** · Files can copy or resize two files while you use the desktop. QEMU held a read and a write on separate NVMe queues and completed the read first. A cold boot recovered edits beyond 4 GiB and at the last byte of a maximum-length sparse file. [Try it](os43l/README.md) · [VM results](os43l/verified.log) · [Queue evidence](os43l/queues.log) · [Desktop capture](os43l/parallel.png).
 
 **[R43-K · Use the desktop during file operations](research/R43-K.md)** · Files now streams past 64 MiB in the background. A 128 MiB + 1 byte file survived a cold boot. Search and app input worked during a large resize. Search also responded during a stalled NVMe read. [Run it](os43k/README.md) · [61 QEMU sessions](os43k/verified.log) · [Input timing](os43k/latency.log) · [Progress view](os43k/background.png).
