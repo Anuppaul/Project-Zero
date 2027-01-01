@@ -1,0 +1,30 @@
+PASS volume.bin 10510 8a20764da9d0ec0d829a39750b064196340681a539595093b97b1f4991080b1d
+PASS shell.bin 49152 864f19bb5b8be502afb2a2ebca5082f757a62f17aec322d3938145a0d8f5c8c3
+PASS components.json 4641 4e48f9a971247c631efaca2257f85f0a48529d224b0648daa7069d9c110da035
+PASS altered instructions and edges 44
+PASS flow VMs 4 ordinary 2 timed commits 9
+PASS latency VMs 4 ordinary 2 timed commits 3
+PASS background VMs 4 ordinary 2 timed commits 4
+PASS cancel VMs 5 ordinary 2 timed commits 4
+PASS edges VMs 5 ordinary 1 timed commits 11
+PASS repair VMs 14 ordinary 9 timed commits 1
+PASS power VMs 11 ordinary 8 timed commits 0
+PASS timeout VMs 4 ordinary 1 timed commits 0
+PASS drill VMs 4 ordinary 2 timed commits 0
+PASS demo VMs 6 ordinary 4 timed commits 0
+TOTAL 61 ordinary 33 timed 32 median_s 0.38125 max_s 21.2451
+REJECTED flow 19
+REJECTED latency 23
+REJECTED background 24
+REJECTED cancel 20
+REJECTED edges 19
+REJECTED repair 19
+REJECTED power 21
+REJECTED timeout 19
+REJECTED drill 19
+REJECTED demo 20
+PASS 203 altered observations
+PASS native lengths 4108 last-window cases 6 maximum pages 1048576
+PASS streaming 17716 pages, 64 MiB host MiB/s 226.38
+PASS host padded stream 4294967295 1048576 0a3d7603e297e1f54d4986d4968972459d1c1dfd549d21a7b49352d76b9c1526
+PASS 15 name checks, 1024 occupied rows with protected home, 1023 selections and index refusal

@@ -103,6 +103,8 @@ For R31-O, validate signed policy slots and the independent counter. Keep the cu
 
 **R43-K implementation decision** — [Background file operations](../research/R43-K.md). Keep the paired volume under one supervisor owner. Snapshot the request at the desktop capability boundary and release the task immediately. Resume storage work on a private stack after the application slice, yielding during long NVMe waits and between groups of pages. Keep the completion until Files regains focus. Allow cancellation before publishing directory changes. Preserve the existing unsigned length field and use wider arithmetic for page counts. This supersedes the R43-J size policy. The worker shares the resident privilege domain. Separate driver address spaces and physical qualification remain open.
 
+**R43-L implementation decision** — [Wide files and parallel I/O](../research/R43-L.md). Keep the existing Files capability and one volume authority. Admit two independent requests with private buffers, stacks and NVMe queue pairs. Reserve names, records and candidate extents before streaming. Serialize publication against the latest directory and TPM root. Keep unsigned 64-bit logical lengths separate from physical allocation and authenticate the offsets and contents of materialized pages. Retain dense records and upgrade the directory when a wide record is first committed. This supersedes the single-job and length limits of R43-K. Both workers still share one supervisor address space.
+
 ## Delivery sequence and acceptance
 
 | Stage | Deliverable | Evidence required before acceptance |
