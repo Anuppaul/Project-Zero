@@ -1,6 +1,8 @@
-# Project Zero OS — record-native architecture through R44-V VM work
+# Project Zero OS — record-native architecture through R44-W VM work
 
 **[OS target architecture and R31-O through R43 roadmap](TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
+
+**[R44-W · Zero Browser v23](../research/R44-W.md)** · A web form can request a file through Zero OS Files. The guest sent a 98,307-byte file between text and hidden fields, displayed progress and sent a separate JavaScript FormData request. [Guest screen](../os44w/progress.png) · [Reproduce](../os44w/README.md)
 
 **[R44-V · Zero Browser v22](../research/R44-V.md)** · Files can send several selections in one HTTPS request. In the VM, the page handled a click during delivery and completed a second request before the upload reply. [Selection](../os44v/selected.png) · [During upload](../os44v/working.png) · [Reproduce](../os44v/README.md)
 
