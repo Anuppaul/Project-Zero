@@ -10,6 +10,8 @@
 
 **[OS target architecture and R31-O through R43 roadmap](os31/TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
 
+**[R44-I · Zero Browser v9](research/R44-I.md)** · In QEMU with a vTPM, the browser edited text, ran button scripts, followed same-origin links and submitted GET forms on a private HTTPS site. The signed release separately rendered CERN and searched Brave through managed HTTPS. [Guest screenshot](os44i/preview.png) · [Run and limits](os44i/README.md)
+
 **[R44-H · Zero Browser v8](research/R44-H.md)** · The VM laid out the complete CERN home page through managed HTTPS. A private HTTPS test site exercised external CSS, PNG, JPEG, WebP and a JavaScript subset. A separate 1 MiB document scrolled to its final heading. [Run it](os44h/README.md) · [CERN](os44h/cern.png) · [Atlas](os44h/atlas.png) · [End](os44h/stream.png)
 
 **[R44-G · TLS 1.3 and larger web responses](research/R44-G.md)** · The guest read a 1,086,144-byte Wikipedia body via managed HTTPS. A direct private HTTPS origin exercised CSS grid, Bengali text and an embedded PNG. ISRG Root X1 verified two public intermediate certificates in a separate VM test. Direct public-site authentication remains unverified. [Run it](os44g/README.md) · [Atlas](os44g/atlas.png) · [Wikipedia](os44g/wiki.png)
@@ -1126,7 +1128,7 @@ Same Debian 13 Xvfb session with Ubuntu 26.04 binaries and a mixed library envir
 
 ## Applications
 
-[Zero Browser](os44h/README.md) v8 renders supported page markup, fetches same-origin dependencies and interprets a limited JavaScript subset. The signed 74,240-byte package contains 60,797 bytes of application code and constants. [Evidence](research/R44-H.md) · [Guest capture](os44h/atlas.png) · [Previous version](os44g/README.md)
+[Zero Browser](os44i/README.md) v9 adds focused text controls, button handlers, same-origin links and GET submission. The signed 74,240-byte package contains 64,032 bytes of code and constants. [Evidence](research/R44-I.md) · [Guest capture](os44i/preview.png) · [Previous version](os44h/README.md)
 
 ![ELF sizes in KiB for PZ-001, PZ-002, PZ3 and PZ-004 are 2.5, 6, 32 and 24](research/figures/apps.svg)
 

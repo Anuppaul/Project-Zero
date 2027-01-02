@@ -131,6 +131,8 @@ For R31-O, validate signed policy slots and the independent counter. Keep the cu
 
 **R44-H application boundary** — [Authored layout and resource loading](../research/R44-H.md). The browser processes same-origin resources and a limited JavaScript text API inside its private arena. The resident checks the stream grant. The compositor reads a bounded snapshot. The generic reader is retired in v8. Broader web compatibility and direct public-origin qualification remain open.
 
+**R44-I application boundary** — [Interactive documents](../research/R44-I.md) keep field buffers, button handlers, bindings and destination spans inside the isolated browser. The compositor receives action IDs. The existing network grant covers same-origin HTTPS GET requests. The resident scheduler retains its timeout policy.
+
 ## Delivery sequence and acceptance
 
 | Stage | Deliverable | Evidence required before acceptance |
@@ -148,6 +150,6 @@ For R31-O, validate signed policy slots and the independent counter. Keep the cu
 | R41 | GPU acceleration | Measured frame latency, isolation, reset, display scaling and software fallback |
 | R42 | Self-hosted DBES | Build, verify, install and boot a successor on Project Zero without a host OS, Python, compiler or assembler in the build path |
 | R43 | Physical qualification | Documented hardware matrix, extended soak, power loss, performance, security review and release recovery |
-| R44 | Zero Browser, in progress | R44-A through H include granted Files, TLS 1.3, live search, scrolling, external styles, same-origin images and a limited JavaScript interpreter. Full web compatibility remains open. |
+| R44 | Zero Browser, in progress | R44-A through I cover granted Files, TLS 1.3, managed live search, scrolling, external styles, same-origin images and links, button scripts and GET forms. General web compatibility remains open. |
 
 Dependencies may be prototyped earlier. Record deviations explicitly. Keep the original release and a recovery path available. Publish reproducible inputs, hashes, VM profiles, negative tests and measured regressions. A successful component test alone cannot close an integration gate.
