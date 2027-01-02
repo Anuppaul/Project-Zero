@@ -1,0 +1,66 @@
+swtpm: Data client disconnected
+boot catalog36 1 41c97c8a52a06ee5556e14ac48bf1dcf8200930059dd001b4dd530cc80967776
+Physical frame map exact, active/taken/returned/peak/refused/resizes 0 0 0 0 0 0
+PASS supervisor leaves 1640 44 guard gaps, NX, no writable executable aliases
+CPU switches/preemptions/heap requests/remote root checks/slot mask [(37, 0, 0, 0, '0x3')]
+Epoch, tickets, queued tickets, peak simultaneous dispatch 0 24 0 1
+CPU loads, placements, transfers, cleared contexts, FX saves [2] 1 0 0 37
+swtpm: Data client disconnected
+PASS catalog36 1 5 afc8980fe0170182bbd939fc21fdb195742aa2f222dfc3a415ecc1c5d93b78af 20.417s
+DESKTOP 438272 49152 623e3f9480f171bd6407a5a52edcde1acf410e49be7a6aa4418b7e179df2a2e2
+RESIDENT 131072 1472000 40130 27239486b033f71d7e131e761aed8a55f3fd2413543e49b92b8a27f54f643a31
+swtpm: Data client disconnected
+SEED 1473544 2b7444bedb92b8c4861226beab20881c68d66e808a19d12fdeaff4fe688376c0 selector 10248 e6d2f8cbff1e2890f1e1d2cf8ffe75fc49e27a8d7735144c16f8f0b61879dec3 anchor e7578927b81909b12c44ab346396555affa8b7ebe62862ceb93793f5c6978b63
+SERVICE 131072 14410 0af23d517ef33affb300a328c18c1966691e7b389934dfc9cc144dc2e6e96b58 14
+SIGNATURES 8388608 62472 b4b6c738f158c71735a961a60c3081628a59ff38c31f0af46afcca7c9377fc1a four verified, key removed
+BASE f7ba92c6a785fa600728ccce3668d586605a63090ef2a6817b520b4f9264b4dc 4269dc600f8653b7fb64c1ddcafad60b757781073e6e9559735493cc93237a19 e7578927b81909b12c44ab346396555affa8b7ebe62862ceb93793f5c6978b63 0e4e8f894a52378e7269d428ed5dbedec37a5816b19ae78e528f2b5ce73f03ed
+PROFILE 131072 5932366655298343526 2bd608f8322fb54f2fc19460bf3534a2 b7a39c1d4f2231a18473407ebbb534e6637b8628434fd1863dbe019a65cb791e e6d2f8cbff1e2890f1e1d2cf8ffe75fc49e27a8d7735144c16f8f0b61879dec3 e7578927b81909b12c44ab346396555affa8b7ebe62862ceb93793f5c6978b63 0e4e8f894a52378e7269d428ed5dbedec37a5816b19ae78e528f2b5ce73f03ed 4269dc600f8653b7fb64c1ddcafad60b757781073e6e9559735493cc93237a19 3f87d4d7317a1b9bff3abecb655e2f47d3893f4291c3f241affb3574c0b6735b
+POLICY a6507fc694af96b5556669c95ebb4d347b7b6e5f51b4773e0d7ede14b762c9f4 ed73e5cdf41e2646316359327f397350338a7a4ac77959ab89f55f6473d3d8c4 f12433703e92df0a188a900761a7db291ea14e5d86e573ac18557ca108fa9df4 21aff2f49b642a5a39c6e1463b5bc8dda7b954b18e5bdb8496ed5751ec8f0ec3
+swtpm: Data client disconnected
+BLANK 131072 3b6a07d0d404fab4e23b6d34bc6696a6a312dd92821332385e5af7c01c421351
+SELECT BootNext 43A7 existing variables verified
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xb320000 state 0xb488000 frames 1
+BOOT 1 seconds 23.1279 release (1623552, 13, 0, 0) events ['TRUSTED', 'BLANK', 'STAGE', 'BOUND', 'BANK', 'FILES', 'FAT2', 'FAT1', 'BACKUP', 'VOLUME', 'REAR', 'FRONT', 'PMBR', 'COMPARED', 'SPENT', 'PUBLISH', 'VERIFIED']
+PASS private RW/NX pages 2482 user roots 2 no W+X
+GPT 131072 131039 131071 1596366676 3509212049 51274439
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+AUDIT f7ba92c6a785fa600728ccce3668d586605a63090ef2a6817b520b4f9264b4dc 4269dc600f8653b7fb64c1ddcafad60b757781073e6e9559735493cc93237a19 e7578927b81909b12c44ab346396555affa8b7ebe62862ceb93793f5c6978b63 0e4e8f894a52378e7269d428ed5dbedec37a5816b19ae78e528f2b5ce73f03ed
+FRAME 7c971196bd5e45ea8ddc74096220565523ad7d26c2628984102847f6a0684b73
+SERIAL b':0\r\nPZREL:TARGET\r\nPZ43:SECURE\r\nPZ43H:TRUSTED\r\nPZ43H:BLANK\r\nPZ43H:STAGE\r\nPZ43H:BOUND\r\nPZ43H:BANK\r\nPZ43H:FILES\r\nPZ43H:FAT2\r\nPZ43H:FAT1\r\nPZ43H:BACKUP\r\nPZ43H:VOLUME\r\nPZ43H:REAR\r\nPZ43H:FRONT\r\nPZ43H:PMBR\r\nPZ43H:COMPARED\r\nPZ43H:SPENT\r\nPZ43H:PUBLISH\r\nPZ43H:VERIFIED\r\nPZREL:SUCCESS\r\nPZREL:VERSION:1\r\nApps 0/2\r\nProject Zero R31-K | resident ready | COM1 115200 8N1\r\n'
+swtpm: Data client disconnected
+PASS matching full disk and spent authorization
+NV spent 21aff2f49b642a5a39c6e1463b5bc8dda7b954b18e5bdb8496ed5751ec8f0ec3
+swtpm: Data client disconnected
+VOLUME 99d67a447b2ba6e220aecfb6b8df36b1515ae1213d015c0f6568450501c060ce ddbf37e4514152b88ad98ecc6183d308304e1d4c4af0ff32fcfd9a9bac10e7c1 2233
+swtpm: Data client disconnected
+SELECT BootNext 43A7 existing variables verified
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+GUEST format 0 ['AUTHORIZED', 'DEVICES', 'LAYOUT', 'BLANK', 'REAR', 'FRONT', 'REPLICATED', 'STAGED', 'COMMITTED', 'DONE']
+PZLIVE02 boot 0 base 0x9218000 state 0x9380000 frames 1
+PASS private RW/NX pages 2482 user roots 2 no W+X
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+RESULT format 0 ok 165376 131584 0 0 6b6d500aa16864fc4b04563099c9ea66491e91ca512c9469279efb7bb51483d3 20.2712
+PARTITION 112640 131038 389645776
+COMMIT 1 16 0 2a0e6f286206add4f881b5e6a483f23c82ea02f78d199ee5b21b17bf28a13c2a
+swtpm: Data client disconnected
+DISKS 1 52865329726e1aedcb8ef243edf0047c21c5283a23991896eb4d49ef5725b9fe 3955d80fef2a211270f2e297caafca17db4168ed28dc024d6661cbe6bdfbef1e 6b6d500aa16864fc4b04563099c9ea66491e91ca512c9469279efb7bb51483d3
+swtpm: Data client disconnected
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xb34a000 state 0xb4b2000 frames 2
+ORDINARY 1 0
+PASS private RW/NX pages 2482 user roots 2 no W+X
+CONTROLLERS [(11, 'replacement', 824633737216), (12, 'copyctl', 824633720832)]
+PASS bad signature rejected at preview and confirmation, disk unchanged
+PASS installation 6 8388608 c764fc82f8ca25f2063e9562347cbea99cafdd08b15cb7fc42a16101122dad74 2ae37dcfae9f4ecc123dc4bf5ffb51b83a6cb0dc3955df07b3fdf6ba9d558b4c
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xb34a000 state 0xb4b2000 frames 1
+PASS private RW/NX pages 2482 user roots 2 no W+X
+SCREEN installed_desktop 2 2 58e1b2d3de5dd211b35c71f0e65e798bd0908a92db543b94c8f7ce6eab173046 damage 0 0 640 480
+Launch outcome (1, (0, 0, 0, 0, 0, 0, 0, 0, 0), b'Request failed', b'') 4294967222
+swtpm: Data client disconnected
+PASS altered installed extension, no executable pages and unchanged TPM

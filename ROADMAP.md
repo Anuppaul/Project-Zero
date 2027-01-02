@@ -2,6 +2,8 @@
 
 **[OS target architecture and R31-O through R43 roadmap](os31/TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
 
+**[R44-S · Zero Browser v19](research/R44-S.md)** · Eight HTTPS requests reached a test server before it released any response. The guest reclaimed all 768 network pages, sent JSON and form POSTs, and recovered a saved destination after the newest disk record was damaged. [Guest screen](os44s/booking.png) · [Limits and reproduction](os44s/README.md)
+
 **[R44-R · Zero Browser v18](research/R44-R.md)** · Two HTTPS transfers can overlap under one network grant. The guest displayed 1,024 bytes from a paused stream, read a second response with async/await, and painted the fare from nested JSON. The stream finished at 263,168 bytes. [During transfer](os44r/partial.png) · [After transfer](os44r/finished.png) · [Run and limits](os44r/README.md)
 
 **[R44-Q · Zero Browser v17](research/R44-Q.md)** · The browser queues promise reactions, timers and same-origin GETs. In QEMU, a timer repainted the page while a test origin withheld its response. The signed interpreter matched Chromium on 70 asynchronous examples. [Guest capture](os44q/timetable.png) · [Reproduce the tests](os44q/README.md)
