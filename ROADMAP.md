@@ -2,6 +2,8 @@
 
 **[OS target architecture and R31-O through R43 roadmap](os31/TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
 
+**[R44-AA · Zero Browser v27](research/R44-AA.md)** · Fetch and XHR now expose server status, reason phrases and selected headers. A page can read a 422 JSON reply, distinguish a 503 from a transport error and keep response metadata after reading the body. [Guest screen](os44aa/status.png) · [Reproduce](os44aa/README.md)
+
 **[R44-Z · Zero Browser v26](research/R44-Z.md)** · Review longer form destinations, share files with a page before submission and receive changes through a retained FileList. XHR and Fetch support explicit cross-origin credentials on the tested HTTPS paths. [Guest screen](os44z/readlist.png) · [Reproduce](os44z/README.md)
 
 **[R44-Y · Zero Browser v25](research/R44-Y.md)** · Native FileList snapshots, ArrayBuffer and Uint8Array views, all six XHR response type values and anonymous HTTPS CORS. The guest issued two preflights and sent only the authorized body. [Guest screen](os44y/preflight.png) · [Reproduce](os44y/README.md)

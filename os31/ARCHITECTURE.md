@@ -1,6 +1,8 @@
-# Project Zero OS — record-native architecture through R44-Z VM work
+# Project Zero OS — record-native architecture through R44-AA VM work
 
 **[OS target architecture and R31-O through R43 roadmap](TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
+
+**[R44-AA · Zero Browser v27](../research/R44-AA.md)** · Fetch and XHR now expose server status, reason phrases and selected headers. A page can read a 422 JSON reply, distinguish a 503 from a transport error and keep response metadata after reading the body. [Guest screen](../os44aa/status.png) · [Reproduce](../os44aa/README.md)
 
 **[R44-Z · Zero Browser v26](../research/R44-Z.md)** · Review longer form destinations, share files with a page before submission and receive changes through a retained FileList. XHR and Fetch support explicit cross-origin credentials on the tested HTTPS paths. [Guest screen](../os44z/readlist.png) · [Reproduce](../os44z/README.md)
 
