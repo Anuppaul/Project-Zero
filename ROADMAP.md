@@ -2,6 +2,8 @@
 
 **[OS target architecture and R31-O through R43 roadmap](os31/TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
 
+**[R44-Y · Zero Browser v25](research/R44-Y.md)** · Native FileList snapshots, ArrayBuffer and Uint8Array views, all six XHR response type values and anonymous HTTPS CORS. The guest issued two preflights and sent only the authorized body. [Guest screen](os44y/preflight.png) · [Reproduce](os44y/README.md)
+
 **[R44-X · Zero Browser v24](research/R44-X.md)** · JavaScript can assemble a File, preview a Blob slice and send it through XMLHttpRequest. The guest reported seven upload events before receiving the response. [Guest screen](os44x/sending.png) · [Reproduce](os44x/README.md)
 
 **[R44-W · Zero Browser v23](research/R44-W.md)** · A web form can request a file through Zero OS Files. The guest sent a 98,307-byte file between text and hidden fields, displayed progress and sent a separate JavaScript FormData request. [Guest screen](os44w/progress.png) · [Reproduce](os44w/README.md)
