@@ -1,6 +1,8 @@
-# Project Zero OS — record-native architecture through R44-AE3 VM work
+# Project Zero OS — record-native architecture through R44-AE4 VM work
 
 **[OS target architecture and R31-O through R43 roadmap](TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
+
+**[R44-AE4 · Zero Browser v34](../research/R44-AE4.md)** · Script policy checks and a shared fare module drive the [private HTTPS test](../os44ae4/quay-added.png). Google displayed a [redirect notice](../os44ae4/google-query.png). Full search results remain open. [Reproduce](../os44ae4/README.md)
 
 **[R44-AE3 · Zero Browser v33](../research/R44-AE3.md)** · Deferred scripts, microtasks and separate document events drive the [Riverline HTTPS test](../os44ae3/pier-reserved.png). Google returned a [redirect notice](../os44ae3/google-query.png) in passive mode. Google results remain open. [Reproduce](../os44ae3/README.md)
 
