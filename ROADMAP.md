@@ -2,6 +2,8 @@
 
 **[OS target architecture and R31-O through R43 roadmap](os31/TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
 
+**[R44-AF1 · Zero Browser v37](research/R44-AF1.md)** · The [ZNBEE architecture](research/ZNBEE.md) now has a DBES-linked integer function component. Two captured multipliers drive the [guest fare calculator](os44af1/metro-added.png). Full ECMAScript and Google results remain open. [Reproduce](os44af1/README.md)
+
 **[R44-AE6 · Zero Browser v36](research/R44-AE6.md)** · The [guest](os44ae6/signal-departure.png) ran a 100,715-byte script with nested lexical blocks. Google displayed a [redirect notice](os44ae6/google-query.png). Full Google results remain open. [Reproduce](os44ae6/README.md)
 
 **[R44-AE5 · Zero Browser v35](research/R44-AE5.md)** · Dynamic classic scripts update [CityPass](os44ae5/metro-added.png) in a private HTTPS trial. Google returned a [redirect notice](os44ae5/google-query.png) in both public trials. Full search results remain open. [Reproduce](os44ae5/README.md)

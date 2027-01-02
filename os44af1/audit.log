@@ -1,0 +1,14 @@
+PASS signed app 177258 document function including decoder 20299
+PASS 12 selector chains and groups, 3 specificity and importance cases
+PASS inline text, link boundaries, decorated links, wrapping and separate paragraphs at two widths
+PASS layout accepts 512, 513 and 1024 commands
+PASS cascade, importance, class, ID, inline, hidden, alignment, width, grid reflow, wrapping and 7 rejections
+PASS 17 placement checks including repeat, unequal tracks, separate gaps, grow, shrink, wrap, reverse, column and distribution
+PASS 51 PNG/BMP reference comparisons and truncated inputs, delta artwork, rejected CRC error
+PASS JPEG {'quality': 84, 'subsampling': 0} 8 reference comparisons plus truncations
+PASS JPEG {'quality': 84, 'subsampling': 1} 8 reference comparisons plus truncations
+PASS JPEG {'quality': 84, 'subsampling': 2} 8 reference comparisons plus truncations
+PASS WEBP {'lossless': True} 20 reference comparisons plus truncations
+PASS progressive JPEG and lossy WebP refused. Worst channel mean absolute error for JPEG 3.7429
+Host native layout ms river median 0.0162 max 0.7507
+Host native layout ms delta median 6.8342 max 8.4893

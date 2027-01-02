@@ -1,6 +1,8 @@
-# Project Zero OS — record-native architecture through R44-AE6 VM work
+# Project Zero OS — record-native architecture through R44-AF1 VM work
 
 **[OS target architecture and R31-O through R43 roadmap](TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
+
+**[R44-AF1 · Zero Browser v37](../research/R44-AF1.md)** · The [ZNBEE architecture](../research/ZNBEE.md) now has a DBES-linked integer function component. Two captured multipliers drive the [guest fare calculator](../os44af1/metro-added.png). Full ECMAScript and Google results remain open. [Reproduce](../os44af1/README.md)
 
 **[R44-AE6 · Zero Browser v36](../research/R44-AE6.md)** · The [guest](../os44ae6/signal-departure.png) ran a 100,715-byte script with nested lexical blocks. Google displayed a [redirect notice](../os44ae6/google-query.png). Full Google results remain open. [Reproduce](../os44ae6/README.md)
 
