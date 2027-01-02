@@ -2,6 +2,8 @@
 
 **[OS target architecture and R31-O through R43 roadmap](os31/TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
 
+**[R44-V · Zero Browser v22](research/R44-V.md)** · Files can send several selections in one HTTPS request. In the VM, the page handled a click during delivery and completed a second request before the upload reply. [Selection](os44v/selected.png) · [During upload](os44v/working.png) · [Reproduce](os44v/README.md)
+
 **[R44-U · Zero Browser v21](research/R44-U.md)** · Zero OS Files now offers an explicit upload action. The guest cancelled without reading the selected file, then delivered all 65,539 bytes on confirmation. The browser supports 16 simultaneous HTTPS requests and 90,076 bytes per storage area. [Confirmation](os44u/permission.png) · [Result](os44u/delivered.png) · [Reproduce](os44u/README.md)
 
 **[R44-T · Zero Browser v20](research/R44-T.md)** · A private HTTPS server received 14 concurrent requests and verified every byte of a 1 MiB POST in a separate test. Two persistent cookies and 18 localStorage keys survived a reboot. The guest imported v19 data and recovered an older valid profile after disk damage. [Upload screen](os44t/upload.png) · [Bounds and reproduction](os44t/README.md)

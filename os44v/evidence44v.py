@@ -1,0 +1,210 @@
+"""Recheck release identity, VM receipts, navigation evidence and RGB screenshots."""
+from hashlib import sha256
+from PIL import Image
+from sign44v import release,NAME
+from application44v import HERE,program,scheduled_transport,Bytes,compact
+
+def check():
+    package=release()[1][NAME]
+    digest=sha256(package).hexdigest()
+    code=program()
+    from extent44v import unpack
+    assert unpack(package)==code
+    from extent44v import SPLIT,packet,LIMIT,HEAD
+    extra=len(code)-SPLIT
+    assert len(code[:SPLIT].rstrip(b'\xcc'))+extra>SPLIT
+    assert extra>5 and code[-5]==233
+    report=(HERE/'packet.log').read_text()
+    assert 'PASS native decoder matches signed image' in report and sha256(code).hexdigest() in report
+    assert 'PASS eight expansion sizes' in report and 'PASS seven bad tokens' in report
+    a=Bytes()
+    with compact():
+        scheduled_transport(a)
+        client=a.finish()
+    assert code.count(client)==1
+    assert client.count(bytes.fromhex('50 6a0158cd80 58 9d'))==4
+    for name,label in [('actions','four same-origin'),('audit','signed app '+str(len(code))),('js','488 comparison'),('checked','native X1'),('visits','41 visits')]:
+        log=(HERE/(name+'.log')).read_text()
+        assert 'PASS '+label in log and 'Traceback' not in log,name
+    js=(HERE/'js.log').read_text()
+    from js44v import interpreter
+    body=interpreter()
+    assert code.count(body)==1 and 'PASS identical signed interpreter '+str(len(body)) in js
+    for label in ('HTML cases','100 ordered','reachable cycle','live parsed tree','childNodes and children','43 object','27 calls','append, prepend','object and array arguments','100 combined','dynamic fields','nested objects','element and text creation'):
+        assert 'PASS '+label in js,label
+    assert 'PASS 12 selector chains' in (HERE/'audit.log').read_text()
+    assert 'PASS inline text' in (HERE/'audit.log').read_text()
+    assert 'plus object fields and array length' in (HERE/'guard.log').read_text()
+    for token in ['PASS 154 NodeList positions','PASS 120 array comparisons','PASS processing instruction','2048 live cells and rejection at 2049']:
+        assert token in js
+    assert 'PASS live views after detach' in js
+    for file,marker in [('stylecheck','PASS 288 native paint colors'),('eventcheck','PASS 38 event comparisons')]:
+        log=(HERE/(file+'.log')).read_text()
+        assert marker in log and 'Traceback' not in log and 'Chromium ' in log
+    print('Verified 288 paint colors and 38 event dispatch comparisons')
+    scripts=(HERE/'interop.log').read_text()
+    assert 'PASS 224 matching script results' in scripts and 'Traceback' not in scripts
+    assert 'PASS aborted event released growth' in (HERE/'guard.log').read_text()
+    assert 'PASS static NodeList of 1100' in (HERE/'ceiling.log').read_text()
+    assert 'PASS in-document trim to 64 slots' in (HERE/'ceiling.log').read_text()
+    assert 'PASS growth from empty to 2048 slots with 512 fresh RW/NX pages' in (HERE/'ceiling.log').read_text()
+    for name,fragments,crossed in [('matrix',51,303),('chromium',52,324)]:
+        result=(HERE/(name+'.log')).read_text()
+        assert 'PASS named 2231 of 2231' in result and 'PASS numeric 110 of 110' in result
+        assert 'Combined fragment matches '+str(fragments)+' of 52' in result
+        assert result.splitlines()[-1]=='Crossed tags '+str(crossed)+' of 324'
+        assert result.count('DIFFERENCE ')==52-fragments+324-crossed
+    print('Verified 224 browser script results and both tree reports including html5lib differences')
+    assert 'PASS 40 signed fetch framing' in (HERE/'checked.log').read_text()
+    jobs=(HERE/'jobcheck.log').read_text()
+    for label in ['70 Chromium','11 timeout boundaries','interval self-cancel','17 simultaneous slots']:
+        assert 'PASS '+label in jobs
+    assert 'Traceback' not in jobs
+    print('Verified 70 asynchronous Chromium comparisons, timer and queue probes')
+    values=(HERE/'valuecheck.log').read_text()
+    assert 'Traceback' not in values and 'Chromium' in values
+    for label in ['186 Chromium results','cyclic serialization refused','7 Unicode','33 malformed']:
+        assert 'PASS '+label in values
+    assert 'PASS 192 multi-buffer length' in (HERE/'checked.log').read_text()
+    print('Verified 186 JSON and await comparisons, callback refusals and sixteen receive windows')
+    site=(HERE/'sitecheck.log').read_text()
+    assert 'Traceback' not in site and 'External Chromium' in site
+    for label in ('203 Chromium string','const reassignment refusals','exact 90076 byte quota','origin separation, 96 records','leap day','persistent cookie expiry boundary','eleven POST snapshot'):
+        assert 'PASS '+label in site
+    wire=(HERE/'wire.log').read_text()
+    assert 'PASS 138 body lengths' in wire and 'PASS saturated pool' in wire and 'Traceback' not in wire
+    frames={}
+    private_receipts=set()
+    runs={'multi':['page handled click and string reassignment during file delivery','independent Fetch completed before the upload reply','two multipart files in picker order','multi-file guest, media and TPM'],
+          'cancel':['interrupted upload, partial file read, no complete POST','picker usable after cancellation','cancellation, media and TPM'],
+          'diskpost':['cancellation with no file reads and no POST','exact multipart body, 3 PZFS windows','disk upload, media and TPM'],
+          'upgrade':['R44-T cookie and newest local record imported, both original banks intact and new packed disk exact'],
+          'parallel':['two POSTs held, right painted first','parallel uploads, media and TPM'],
+          'transfer':['multi-record TLS upload 1048576','upload guest'],
+          'migration':['R44-S newest local record imported, both original banks intact and new packed disk exact'],
+          'surge':['seventeenth request admitted after the sixteenth response while fifteen remained held','held 15 unique RW NX pages 1440','held 0 unique RW NX pages 0','scaled guest'],
+          'profile':['POST exact JSON','same-window storage','QMP form POST','two exact SHA256 storage generations','18 localStorage keys and two persistent cookies survived','older valid bank after damage'],
+          'scale':['held 16 unique RW NX pages 1536','held 15 unique RW NX pages 1440','held 0 unique RW NX pages 0','sixteen simultaneous HTTPS replies','scaled guest'],
+          'live':['chained result','timer repainted during held HTTP response','click triggered','cross-origin rejection','async guest'],
+          'recovery':['revoked two pending responses before release, both lanes free and secondary ring cleared','regranted two requests, failed sink rolled back, sibling JSON completed','recovery guest'],
+          'pair':['partial stream visible before EOF','second response painted before release of first body','chunked body 263168 bytes, 33 indexed first bytes, JSON round trip','concurrent guest'],
+          'requests':['five queued GETs','failed timer rolled back','denied after network revocation','same document after network regrant','queue guest'],
+          'ceiling':['growth from empty','replacement shrank','omitted LI ends','live document links','interpreter via the final five bytes','maximum slot'],
+          'verify':['inline CERN link','live same-host upgrade','public article','CERN entire original','search address','confirm address','local reflow'],
+          'interactive':['nested route','new text node','scrolled to footer','remove, prepend','object and array state','local bindings','DOMContentLoaded','registered click','registered input','three history','new branch','script-backed click','form GET','root and same-origin','fresh navigation','back to typed'],
+          'direct':['mismatched DNS','compact','atlas','full document','last two nodes','remote JPEG','remote WEBP','off-origin','CSS response'],
+          'large':['streamed delivery, exact 1 MiB source'],
+          'guard':['capture target bubble','failed handler rolled back','PUT refused','two-field GET'],
+          'disk':['3938 rows'],'book':['cold boot'],'images':['PNG and BMP'],'bad':['malformed image']}
+    private={'cancel','multi','diskpost','upgrade','parallel','transfer','migration','surge','profile','scale','recovery','pair','live','requests','ceiling','interactive','direct','guard','large'}
+    for name,labels in runs.items():
+        log=(HERE/(name+'.log')).read_text()
+        lines=log.splitlines()
+        assert lines[-1].startswith('PASS') and 'Traceback' not in log,name
+        assert any(s.startswith('QMP tcg') and 'tpm-tis' in s for s in lines)
+        hashes=[s.split()[-1] for s in lines if s.startswith('PASS installation ')]
+        assert len(hashes)==1
+        if name in private:
+            assert hashes[0]!=digest and 'Disposable' in log
+            private_receipts.add(hashes[0])
+        else:
+            assert hashes==[digest]
+        size=LIMIT if name=='ceiling' else len(code)
+        assert 'PASS expanded signed RX '+str(size)+' bytes' in log
+        if name not in private:assert 'bytes from '+str(SPLIT+len(packet(code[SPLIT:])))+' in '+str((len(code)+4095)//4096)+' pages' in log
+        assert 'PASS live RX and RO' in log and 'PASS closed' in log
+        assert 'PASS network pages released, bank scratch and value pages scrubbed 160' in log
+        assert 'PASS extra frame leases released' in log
+        if name=='ceiling':
+            packed=int(next(s for s in lines if s.startswith('Packed extension ')).split()[2])
+            assert packed>164*1024 and 'bytes from '+str(SPLIT+packed)+' in 78 pages' in log
+            graph=next(s for s in lines if s.startswith('PASS live document links ')).split()
+            assert int(graph[4])>1024 and int(graph[7])>=19 and int(graph[-1])>=600
+        for label in labels:assert 'PASS '+label in log,(name,label)
+        if name=='verify':
+            row=next(s for s in lines if s.startswith('VIEW project ')).split()[2:]
+            assert int(row[7])==24 and int(row[15])==58
+        if name=='live':
+            trace=next(s for s in lines if s.startswith('PASS timer repainted')).split()
+            assert int(trace[-1])>int(trace[-2])
+            assert log.count('Origin TLSv1.3')==3 and 'Host: other.test' not in log
+            for path in ['/trip/start','/trip/board','/service']:
+                assert log.count('GET '+path+' HTTP/1.1')==1
+        if name=='multi':
+            from multi44v import ITEMS
+            assert 'Y send a.bin, b.bin to atlas.test/in' in log
+            content=b''.join(ITEMS.values())
+            assert len(content)==77884 and 'PASS two multipart files in picker order 78160 '+sha256(content).hexdigest() in log
+            click=next(s for s in lines if s.startswith('PASS page handled click'))
+            assert 0<int(click.split()[-1])<len(content)
+            assert log.index('SCREEN selected')<log.index(click)<log.index('GET /health HTTP/1.1')<log.index('SCREEN working')<log.index('SCREEN sent')
+        if name=='cancel':
+            row=next(s for s in lines if s.startswith('PASS interrupted upload'))
+            assert 0<int(row.split()[-1])<65539
+        if name=='diskpost':
+            from diskpost44v import DATA
+            assert len(DATA)==65539 and sha256(DATA).hexdigest() in log
+            assert log.index('SCREEN permission')<log.index('PASS cancellation')<log.index('PASS exact multipart')<log.index('SCREEN delivered')
+        if name=='parallel':
+            from parallel44v import BLOCK
+            assert log.count('PASS exact upload ')==2
+            for key,body in [(b'/left',b'L'+BLOCK*13+b'end'),(b'/right',BLOCK+b'R'+BLOCK*13)]:
+                line=next(r for r in lines if r.startswith('PASS exact upload '+repr(key)+' '))
+                assert int(line.split()[4])>416
+                assert line.endswith(str(len(body))+' '+sha256(body).hexdigest())
+        if name=='transfer':
+            from transfer44v import CONTENT
+            assert len(CONTENT)==1048576 and sha256(CONTENT).hexdigest() in log
+            assert 'POST /store HTTP/1.1' in log and 'GET /health HTTP/1.1' in log
+        if name=='profile':
+            from profile44v import bank
+            assert sha256(bank(21,b'Belur')+bank(20,b'Howrah')).hexdigest() in log
+            assert 'POST /book HTTP/1.1' in log and 'POST /order HTTP/1.1' in log
+            assert log.count('GET /saved HTTP/1.1')==3
+            assert log.count('PASS expanded signed RX ')==3
+            assert log.count('PASS network pages released')==3
+        if name=='surge':
+            assert log.count('PASS held 16 unique RW NX pages 1536')==2
+            assert log.index('PASS seventeenth request')<log.index('PASS held 15')<log.index('PASS held 0')
+        if name=='scale':
+            assert log.index('PASS held 16')<log.index('PASS held 15')<log.index('PASS held 0')
+        if name=='recovery':
+            assert 'GET /error HTTP/1.1' in log and 'GET /ok HTTP/1.1' in log
+        if name=='pair':
+            assert log.count('Origin TLSv1.3')==2
+            assert 'GET /fast HTTP/1.1' in log and 'GET / HTTP/1.1' in log
+            assert log.index('PASS partial stream visible')<log.index('SCREEN partial ')<log.index('PASS second response painted')<log.index('SCREEN finished ')<log.index('PASS chunked body 263168')
+        if name=='requests':
+            assert log.count('Origin TLSv1.3')==7
+            assert '65536-byte text, status 200 and malformed JSON recovery' in log
+            assert log.count('GET /restricted HTTP/1.1')==1
+        if name=='interactive':
+            assert log.count('GET /find?q=river+walk HTTP/1.1')==4
+            assert 'Host: other.test' not in log
+        for s in lines:
+            if name not in ('multi','diskpost','transfer','profile','pair','live','verify','direct','large','interactive') or not s.startswith('SCREEN '):continue
+            if name=='profile' and s.split()[1]=='installed_desktop':continue  # QMP boot reference, outside the browser
+            file=HERE/(s.split()[1]+'.png')
+            im=Image.open(file).convert('RGB')
+            checksum=sha256(im.tobytes()).hexdigest()
+            assert im.size==(1280,960) and checksum==s.split()[4],file
+            frames[file.stem]=checksum
+    assert len(private_receipts)==19
+    for name,success in [('integrity','PASS unchanged catalog'),('readback','PASS altered installed extension')]:
+        log=(HERE/(name+'.log')).read_text()
+        assert digest in log and 'tpm-tis' in log and 'Traceback' not in log
+        assert log.splitlines()[-1].startswith(success)
+    print('PASS two media error runs, signed extension, live heap, page 78 and collector')
+    steps=['planner','added','budget','typed','preview','results']
+    assert len({frames[k] for k in steps})==6
+    assert set(frames)==set(steps)|{'selected','working','sent','permission','delivered','upload','booking','persisted','recovered','partial','finished','atlas','compact','end','home','cern','project','project_end','novel','confirm','search','stream','timetable','boarding'}=={p.stem for p in HERE.glob('*.png')}
+    assert frames['compact']==frames['home']!=frames['end']
+    assert frames['timetable']!=frames['boarding']
+    assert len({frames[n] for n in ('booking','persisted','recovered')})==3
+    assert len({frames[k] for k in ('selected','working','sent')})==3
+    assert frames['partial']!=frames['finished']
+    print('PASS 5 release receipts, 19 separate private packages and 30 RGB frame digests',digest)
+
+if __name__=='__main__':
+    if not __debug__:raise SystemExit('enable assertions')
+    check()
