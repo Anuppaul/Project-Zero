@@ -147,6 +147,8 @@ For R31-O, validate signed policy slots and the independent counter. Keep the cu
 
 **R44-P application boundary** — [Live collections and event dispatch](../research/R44-P.md) keep node references and the frozen event path in the browser’s private record space. The layout pass identifies controls by source offset. The compositor only returns numeric action IDs. Listener dispatch runs in the existing handler transaction. The resident continues to own mapping rights and frame reclamation. The v16 profile reserves 58 metadata and rollback pages. Control events do not grant network authority.
 
+**R44-AE2 application boundary** — [Zero Browser v32](../research/R44-AE2.md) keeps document globals, prototype links, method receivers and caught values inside private guest memory. Script exceptions cannot override native quota or permission checks. Public Google Search still uses passive HTML.
+
 **R44-AE application boundary** — [Zero Browser v31](../research/R44-AE.md) evaluates dense array callbacks in bounded guest frames. Interpolated values use private non-executable memory. Network permissions, the stored profile and the passive HTML boundary are unchanged. Google results remain unverified.
 
 **R44-AD application boundary** — [Zero Browser v30](../research/R44-AD.md) can process selected responses with scripts and dependencies disabled. A user click may open an HTTPS destination. A top-level redirect may prepend the exact www label. API redirects retain the earlier same-host policy. Existing guest grants and storage boundaries remain in effect.

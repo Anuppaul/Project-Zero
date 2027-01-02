@@ -10,6 +10,8 @@
 
 **[OS target architecture and R31-O through R43 roadmap](os31/TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
 
+**[R44-AE2 · Zero Browser v32](research/R44-AE2.md)** · Document globals, constructor prototypes and explicit exceptions drive a [ticket counter](os44ae2/atlas-updated.png) and its [error state](os44ae2/atlas-error.png). Google showed a [redirect notice](os44ae2/google-query.png). Search results remain open. [Reproduce](os44ae2/README.md)
+
 **[R44-AE · Zero Browser v31](research/R44-AE.md)** · Array callbacks, for-of loops and template text drive an [interactive HTTPS test page](os44ae/tideway-available.png). Google returned a [JavaScript prompt](os44ae/google-query.png). Google results remain open. [Reproduce](os44ae/README.md)
 
 **[R44-AD · Zero Browser v30](research/R44-AD.md)** · The guest displays Google’s [search form](os44ad/google-entry.png) in HTML mode. Google returned a [JavaScript prompt](os44ad/google-query.png). A separate Brave search reached [IANA](os44ad/follow-opened.png). [Reproduce](os44ad/README.md)
@@ -1172,7 +1174,7 @@ Same Debian 13 Xvfb session with Ubuntu 26.04 binaries and a mixed library envir
 
 ## Applications
 
-[Zero Browser](os44ae/README.md) v31 is a signed 150,157-byte application. Its guest JavaScript engine can filter data and update a page in response to clicks. [Public compatibility](research/R44-AE.md) · [Previous version](os44ad/README.md)
+[Zero Browser](os44ae2/README.md) v32 is a signed 153,677-byte application. Its guest interpreter executes a bounded JavaScript subset. [Public compatibility](research/R44-AE2.md) · [Previous version](os44ae/README.md)
 
 ![ELF sizes in KiB for PZ-001, PZ-002, PZ3 and PZ-004 are 2.5, 6, 32 and 24](research/figures/apps.svg)
 

@@ -1,6 +1,8 @@
-# Project Zero OS — record-native architecture through R44-AE VM work
+# Project Zero OS — record-native architecture through R44-AE2 VM work
 
 **[OS target architecture and R31-O through R43 roadmap](TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
+
+**[R44-AE2 · Zero Browser v32](../research/R44-AE2.md)** · Document globals, constructor prototypes and explicit exceptions drive a [ticket counter](../os44ae2/atlas-updated.png) and its [error state](../os44ae2/atlas-error.png). Google showed a [redirect notice](../os44ae2/google-query.png). Search results remain open. [Reproduce](../os44ae2/README.md)
 
 **[R44-AE · Zero Browser v31](../research/R44-AE.md)** · Array callbacks, for-of loops and template text drive an [interactive HTTPS test page](../os44ae/tideway-available.png). Google returned a [JavaScript prompt](../os44ae/google-query.png). Google results remain open. [Reproduce](../os44ae/README.md)
 
