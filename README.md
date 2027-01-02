@@ -10,6 +10,8 @@
 
 **[OS target architecture and R31-O through R43 roadmap](os31/TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
 
+**[R44-U · Zero Browser v21](research/R44-U.md)** · Zero OS Files now offers an explicit upload action. The guest cancelled without reading the selected file, then delivered all 65,539 bytes on confirmation. The browser supports 16 simultaneous HTTPS requests and 90,076 bytes per storage area. [Confirmation](os44u/permission.png) · [Result](os44u/delivered.png) · [Reproduce](os44u/README.md)
+
 **[R44-T · Zero Browser v20](research/R44-T.md)** · A private HTTPS server received 14 concurrent requests and verified every byte of a 1 MiB POST in a separate test. Two persistent cookies and 18 localStorage keys survived a reboot. The guest imported v19 data and recovered an older valid profile after disk damage. [Upload screen](os44t/upload.png) · [Bounds and reproduction](os44t/README.md)
 
 **[R44-S · Zero Browser v19](research/R44-S.md)** · Eight HTTPS requests reached a test server before it released any response. The guest reclaimed all 768 network pages, sent JSON and form POSTs, and recovered a saved destination after the newest disk record was damaged. [Guest screen](os44s/booking.png) · [Limits and reproduction](os44s/README.md)
@@ -1150,7 +1152,7 @@ Same Debian 13 Xvfb session with Ubuntu 26.04 binaries and a mixed library envir
 
 ## Applications
 
-[Zero Browser](os44t/README.md) v20 ships as a signed 128,686-byte package. It supports up to 14 concurrent HTTPS transfers, POST bodies spanning multiple TLS records, persistent host cookies and variable-length Web Storage. [VM evidence](research/R44-T.md) · [Guest capture](os44t/upload.png) · [Previous version](os44s/README.md)
+[Zero Browser](os44u/README.md) v21 ships as a signed 128,763-byte package. It streams selected PZFS files to the current HTTPS page as multipart POSTs and imports older browser profiles. [VM evidence](research/R44-U.md) · [File confirmation](os44u/permission.png) · [Previous version](os44t/README.md)
 
 ![ELF sizes in KiB for PZ-001, PZ-002, PZ3 and PZ-004 are 2.5, 6, 32 and 24](research/figures/apps.svg)
 
