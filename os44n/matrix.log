@@ -1,0 +1,64 @@
+html5lib 1.1 element names, child order and text under the probe root
+PASS uppercase
+PASS omitted paragraphs
+PASS block closes paragraph
+PASS optional list items
+PASS nested list
+PASS definition list
+PASS option siblings
+PASS line break
+PASS quoted bracket
+PASS inline formatting
+PASS unicode text
+PASS explicit sections
+PASS implied table body
+PASS foster parenting
+PASS formatting reconstruction
+PASS character references
+PASS foreign content
+PASS comment nodes
+PASS stray end tag
+PASS void siblings
+PASS mixed case
+PASS ignored slash on nonvoid
+PASS formatting attributes
+PASS numeric and named
+PASS invalid scalar
+PASS embedded comments
+PASS math tokens
+PASS nested rows
+PASS formatting across block
+PASS implied column group
+PASS textarea markup
+PASS implied list end in paragraph
+PASS broken heading
+PASS image alias
+PASS implicit row
+PASS textarea newline
+Matched 36 of 36 fragment checks. No general conformance verdict.
+PASS named 2231 of 2231
+PASS numeric 110 of 110
+PASS extended empty block
+PASS extended outer paragraph
+PASS extended sibling forms
+PASS extended nested form
+PASS extended foreign name adjustment
+PASS extended nested formatting
+PASS extended legacy reference
+PASS extended legacy numeric
+PASS extended raw text
+PASS extended omitted option
+PASS extended bogus comment
+PASS extended multi-column table
+PASS extended table text
+PASS extended embedded list
+PASS extended normalized line endings
+PASS extended attribute case
+Extended matches 16 of 16
+Combined fragment matches 52 of 52
+DIFFERENCE b main expected ('div', (('b', ('X', ('main', ('Y',)))), 'Z')) actual ('div', (('b', ('X',)), ('main', (('b', ('Y',)), 'Z'))))
+DIFFERENCE span main expected ('div', (('span', ('X', ('main', ('Y',)))), 'Z')) actual ('div', (('span', ('X', ('main', ('YZ',)))),))
+DIFFERENCE em main expected ('div', (('em', ('X', ('main', ('Y',)))), 'Z')) actual ('div', (('em', ('X',)), ('main', (('em', ('Y',)), 'Z'))))
+DIFFERENCE a main expected ('div', (('a', ('X', ('main', ('Y',)))), 'Z')) actual ('div', (('a', ('X',)), ('main', (('a', ('Y',)), 'Z'))))
+DIFFERENCE option main expected ('div', (('option', ('X', ('main', ('Y',)))), 'Z')) actual ('div', (('option', ('X', ('main', ('YZ',)))),))
+Crossed tags 319 of 324

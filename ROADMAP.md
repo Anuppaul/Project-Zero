@@ -2,6 +2,8 @@
 
 **[OS target architecture and R31-O through R43 roadmap](os31/TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
 
+**[R44-N · Zero Browser v14](research/R44-N.md)** · A signed QEMU boundary build runs on page 78. The document heap grows from zero to 1,024 records on demand. HTML tree recovery and DOM access improved. Full HTML5 compatibility remains open. [Guest capture](os44n/budget.png) · [Reproduce the tests](os44n/README.md)
+
 **[R44-M · Zero Browser v13](research/R44-M.md)** · A signed boundary build executed on page 41 in QEMU with a vTPM. The browser now tracks parent, child and sibling links, collects unreachable cycles and compacts strings. [Guest capture](os44m/budget.png) · [Reproduction and limits](os44m/README.md)
 
 **[R44-L · Zero Browser v12](research/R44-L.md)** · The signed release contains 67,389 bytes of application code and constants before alignment. A QEMU test executed a branch in the last five bytes of a 92 KiB mapping. The guest built route cards from nested records and mixed arrays. [Screenshot](os44l/budget.png) · [Reproduction and limits](os44l/README.md)

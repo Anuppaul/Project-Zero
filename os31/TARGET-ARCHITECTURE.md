@@ -141,6 +141,8 @@ For R31-O, validate signed policy slots and the independent counter. Keep the cu
 
 **R44-M application boundary** — [Browser memory and document records](../research/R44-M.md) separate signed code extents from mutable, private, non-executable allocations. The catalog binds the selected extension through the signed manifest. The resident verifies it before use, seals executable pages and clears data on close. Managed records stay within one browser instance. The current VM profile reserves a bounded heap and allows one browser extension on the distribution medium.
 
+**R44-N application boundary** — [Demand allocation and HTML tree handling](../research/R44-N.md) extend the signed browser slot through a second page table. The browser requests capacity under its existing identity and generation. The resident owns physical frame selection, zeroing and mapping permissions. Paired non-executable pages hold current records and their rollback copy. Each document releases its allocation on replacement. The signed extension and the managed heap have separate quotas.
+
 ## Delivery sequence and acceptance
 
 | Stage | Deliverable | Evidence required before acceptance |

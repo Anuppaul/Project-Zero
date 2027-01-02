@@ -1,0 +1,76 @@
+External Chromium 158.0.8127.0 offline, generated documents only
+Chromium snapshot element names, child order and text under the probe root
+PASS uppercase
+PASS omitted paragraphs
+PASS block closes paragraph
+PASS optional list items
+PASS nested list
+PASS definition list
+PASS option siblings
+PASS line break
+PASS quoted bracket
+PASS inline formatting
+PASS unicode text
+PASS explicit sections
+PASS implied table body
+PASS foster parenting
+PASS formatting reconstruction
+PASS character references
+PASS foreign content
+PASS comment nodes
+PASS stray end tag
+PASS void siblings
+PASS mixed case
+PASS ignored slash on nonvoid
+PASS formatting attributes
+PASS numeric and named
+PASS invalid scalar
+PASS embedded comments
+PASS math tokens
+PASS nested rows
+PASS formatting across block
+PASS implied column group
+PASS textarea markup
+PASS implied list end in paragraph
+PASS broken heading
+PASS image alias
+PASS implicit row
+PASS textarea newline
+Matched 36 of 36 fragment checks. No general conformance verdict.
+PASS named 2231 of 2231
+PASS numeric 110 of 110
+PASS extended empty block
+PASS extended outer paragraph
+PASS extended sibling forms
+PASS extended nested form
+PASS extended foreign name adjustment
+PASS extended nested formatting
+PASS extended legacy reference
+PASS extended legacy numeric
+PASS extended raw text
+PASS extended omitted option
+DIFFERENCE extended bogus comment expected ('div', (('a', ()),)) actual ('div', (('#comment', ('?a?',)),))
+PASS extended multi-column table
+PASS extended table text
+PASS extended embedded list
+PASS extended normalized line endings
+PASS extended attribute case
+Extended matches 15 of 16
+Combined fragment matches 51 of 52
+DIFFERENCE p select expected ('div', (('p', ('X', ('select', ('Y', ('p', ()), 'Z')))),)) actual ('div', (('p', ('X', ('select', ('YZ',)))),))
+DIFFERENCE table table expected ('div', ('X', ('table', ()), 'Y', ('table', ()), 'Z')) actual ('div', ('X', ('table', ()), 'YZ'))
+DIFFERENCE select p expected ('div', (('select', ('X', ('p', ('Y',)))), 'Z', ('p', ()))) actual ('div', (('select', ('XY',)), 'Z', ('p', ())))
+DIFFERENCE select b expected ('div', (('select', ('X', ('b', ('Y',)))), ('b', ('Z',)))) actual ('div', (('select', ('XY',)), 'Z'))
+DIFFERENCE select span expected ('div', (('select', ('X', ('span', ('Y',)))), 'Z')) actual ('div', (('select', ('XY',)), 'Z'))
+DIFFERENCE select em expected ('div', (('select', ('X', ('em', ('Y',)))), ('em', ('Z',)))) actual ('div', (('select', ('XY',)), 'Z'))
+DIFFERENCE select div expected ('div', (('select', ('X', ('div', ('Y',)))), 'Z')) actual ('div', (('select', ('XY',)), 'Z'))
+DIFFERENCE select ul expected ('div', (('select', ('X', ('ul', ('Y',)))), 'Z')) actual ('div', (('select', ('XY',)), 'Z'))
+DIFFERENCE select li expected ('div', (('select', ('X', ('li', ('Y',)))), 'Z')) actual ('div', (('select', ('XY',)), 'Z'))
+DIFFERENCE select a expected ('div', (('select', ('X', ('a', ('Y',)))), ('a', ('Z',)))) actual ('div', (('select', ('XY',)), 'Z'))
+DIFFERENCE select table expected ('div', (('select', ('XYZ', ('table', ()))),)) actual ('div', (('select', ('XY',)), 'Z'))
+DIFFERENCE select h1 expected ('div', (('select', ('X', ('h1', ('Y',)))), 'Z')) actual ('div', (('select', ('XY',)), 'Z'))
+DIFFERENCE select button expected ('div', (('select', ('X', ('button', ('Y',)))), 'Z')) actual ('div', (('select', ('XY',)), 'Z'))
+DIFFERENCE select form expected ('div', (('select', ('X', ('form', ('Y',)))), 'Z')) actual ('div', (('select', ('XY',)), 'Z'))
+DIFFERENCE select textarea expected ('div', (('select', ('X', ('textarea', ('Y</select>Z',)))),)) actual ('div', (('select', ('X',)), ('textarea', ('Y</select>Z',))))
+DIFFERENCE select main expected ('div', (('select', ('X', ('main', ('Y',)))), 'Z')) actual ('div', (('select', ('XY',)), 'Z'))
+Crossed tags 308 of 324
