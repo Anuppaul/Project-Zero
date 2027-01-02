@@ -2,6 +2,8 @@
 
 **[OS target architecture and R31-O through R43 roadmap](os31/TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
 
+**[R44-P · Zero Browser v16](research/R44-P.md)** · The browser supports live DOM collections, selector chains and click and input propagation. Twelve QEMU runs with vTPM 2.0 passed. Chromium matched 224 script results, 38 event traces and 288 text colors in host comparisons. [Guest capture](os44p/budget.png) · [Reproduce the tests](os44p/README.md)
+
 **[R44-O · Zero Browser v15](research/R44-O.md)** · The guest releases unused heap pages during collection. Scoped selectors and static node lists share the 2,048-record heap. The native interpreter matched Chromium in 120 script comparisons. Full HTML5 compatibility remains open. [Guest capture](os44o/budget.png) · [Reproduce the tests](os44o/README.md)
 
 **[R44-N · Zero Browser v14](research/R44-N.md)** · A signed QEMU boundary build runs on page 78. The document heap grows from zero to 1,024 records on demand. HTML tree recovery and DOM access improved. Full HTML5 compatibility remains open. [Guest capture](os44n/budget.png) · [Reproduce the tests](os44n/README.md)
