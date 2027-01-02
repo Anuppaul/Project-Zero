@@ -1,0 +1,79 @@
+Disposable signed build for a private direct TLS origin
+swtpm: Data client disconnected
+boot catalog36 1 9c3cb827d0b4f8867a04d96d9887a93230a9a05f7f7def51c0fdef803ca44f53
+Physical frame map exact, active/taken/returned/peak/refused/resizes 0 0 0 0 0 0
+PASS supervisor leaves 1640 44 guard gaps, NX, no writable executable aliases
+CPU switches/preemptions/heap requests/remote root checks/slot mask [(47, 2, 0, 0, '0x3')]
+Epoch, tickets, queued tickets, peak simultaneous dispatch 0 27 0 1
+CPU loads, placements, transfers, cleared contexts, FX saves [2] 1 0 0 47
+swtpm: Data client disconnected
+PASS catalog36 1 5 d6583059043962a290354b65604da9da6285c97f42a8defadb940586604de8d4 8.903s
+DESKTOP 434176 49152 623e3f9480f171bd6407a5a52edcde1acf410e49be7a6aa4418b7e179df2a2e2
+RESIDENT 131072 1466368 40130 25113ca6082c59819342b7f644506fb80e68af04c9bc4987b5b6b1ede45d29a7
+swtpm: Data client disconnected
+SEED 1467912 9e39b99e242cc3cf2393377c9f1b160b63b0e7bba4704d831e8f8ff05b0a91e1 selector 10248 d1f57fdc345162f7fa1219cd42fd0bc0ee5850419add8321833fa4951cb244c3 anchor 3a25eece3d41e954af2db4de40f487ab3c5d4424237c9424764b63abf73fe07d
+SERVICE 131072 14410 0af23d517ef33affb300a328c18c1966691e7b389934dfc9cc144dc2e6e96b58 14
+SIGNATURES 8388608 62472 c7c177e2360be790408998d722dacbebd68caf859494194863b9a55e50f5ff29 four verified, key removed
+BASE 0e9c2f6096915c7273d3d97dabbb790446c85e58ea8f944c8c89258921e11ef9 e26762ecf05cc4d16f655c76b13875edaee56bbab6c899dca9a7ac0a0bc98563 3a25eece3d41e954af2db4de40f487ab3c5d4424237c9424764b63abf73fe07d bcd498c9b6967d5ae2f9ccf42b54f76cdc3472c20c5a8eaa8a3710c7c1408dd9
+PROFILE 131072 5932367442408740739 7449e9c7e6b967f6b13a29e221b66d9b d85569705cd0433757be57b619cdca7cc41563e91f74c85e8c1a14145671d639 d1f57fdc345162f7fa1219cd42fd0bc0ee5850419add8321833fa4951cb244c3 3a25eece3d41e954af2db4de40f487ab3c5d4424237c9424764b63abf73fe07d bcd498c9b6967d5ae2f9ccf42b54f76cdc3472c20c5a8eaa8a3710c7c1408dd9 e26762ecf05cc4d16f655c76b13875edaee56bbab6c899dca9a7ac0a0bc98563 8659f2326d74f0e59ad6ceac31e8857743b3e43019f5d675cccbb80e8873ba2a
+POLICY 04cfb0effff13f8bb728e5c6e3ce6f939ffb0ec50777b42f7ff3c6c36964fa9c 0f7bd9035cc670d9c3e17ed494ddc8086e3359184143810807c4edead2f4d7f9 dd67081e7dbdde70e614c2167b7db5fe069c12e2738acb9f1bfc8241dffd5373 9527e454454ef1f731d5fa4bd0e35cba2e1024549afce0b2afc04f50392d5965
+swtpm: Data client disconnected
+BLANK 131072 3b6a07d0d404fab4e23b6d34bc6696a6a312dd92821332385e5af7c01c421351
+SELECT BootNext 43A7 existing variables verified
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xb46b000 state 0xb5d2000 frames 2
+BOOT 1 seconds 7.3065 release (1623552, 13, 0, 0) events ['TRUSTED', 'BLANK', 'STAGE', 'BOUND', 'BANK', 'FILES', 'FAT2', 'FAT1', 'BACKUP', 'VOLUME', 'REAR', 'FRONT', 'PMBR', 'COMPARED', 'SPENT', 'PUBLISH', 'VERIFIED']
+PASS private RW/NX pages 2482 user roots 2 no W+X
+GPT 131072 131039 131071 1596366676 3509212049 51274439
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+AUDIT 0e9c2f6096915c7273d3d97dabbb790446c85e58ea8f944c8c89258921e11ef9 e26762ecf05cc4d16f655c76b13875edaee56bbab6c899dca9a7ac0a0bc98563 3a25eece3d41e954af2db4de40f487ab3c5d4424237c9424764b63abf73fe07d bcd498c9b6967d5ae2f9ccf42b54f76cdc3472c20c5a8eaa8a3710c7c1408dd9
+FRAME 7c971196bd5e45ea8ddc74096220565523ad7d26c2628984102847f6a0684b73
+SERIAL b':0\r\nPZREL:TARGET\r\nPZ43:SECURE\r\nPZ43H:TRUSTED\r\nPZ43H:BLANK\r\nPZ43H:STAGE\r\nPZ43H:BOUND\r\nPZ43H:BANK\r\nPZ43H:FILES\r\nPZ43H:FAT2\r\nPZ43H:FAT1\r\nPZ43H:BACKUP\r\nPZ43H:VOLUME\r\nPZ43H:REAR\r\nPZ43H:FRONT\r\nPZ43H:PMBR\r\nPZ43H:COMPARED\r\nPZ43H:SPENT\r\nPZ43H:PUBLISH\r\nPZ43H:VERIFIED\r\nPZREL:SUCCESS\r\nPZREL:VERSION:1\r\nApps 0/2\r\nProject Zero R31-K | resident ready | COM1 115200 8N1\r\n'
+swtpm: Data client disconnected
+PASS matching full disk and spent authorization
+NV spent 9527e454454ef1f731d5fa4bd0e35cba2e1024549afce0b2afc04f50392d5965
+swtpm: Data client disconnected
+VOLUME 025760f13be8a1968a885c75c33bdc44def9330ba80224260c5d458137c9418b 27a9da6c0f57daad0db653cc8e4803eed1cfe6669f89d76e683f58565a5eddaf 2233
+swtpm: Data client disconnected
+SELECT BootNext 43A7 existing variables verified
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+GUEST format 0 ['AUTHORIZED', 'DEVICES', 'LAYOUT', 'BLANK', 'REAR', 'FRONT', 'REPLICATED', 'STAGED', 'COMMITTED', 'DONE']
+PZLIVE02 boot 0 base 0xabd0000 state 0xad37000 frames 2
+PASS private RW/NX pages 2482 user roots 2 no W+X
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+RESULT format 0 ok 165376 131584 0 0 59a020be084cebf7d3068f222e822021a60d28e915367ddca0d09f0451340ba6 10.4756
+PARTITION 112640 131038 399547482
+COMMIT 1 16 0 2d29bf8794871f927c8488f09a043cbf4567e6366e595cef10d7db2218cc59a8
+swtpm: Data client disconnected
+DISKS 1 77c3ad3ed565211cf60a12ecf02f160d03a895d1cf21100937000001fc5abd8d 3eacf669f965d8abf80195ee896c24e02a529e572ac7b51b5303410008fee15a 59a020be084cebf7d3068f222e822021a60d28e915367ddca0d09f0451340ba6
+swtpm: Data client disconnected
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xb495000 state 0xb5fc000 frames 2
+ORDINARY 1 0
+PASS private RW/NX pages 2482 user roots 2 no W+X
+CONTROLLERS [(11, 'replacement', 824633737216), (12, 'copyctl', 824633720832)]
+PASS bad signature rejected at preview and confirmation, disk unchanged
+PASS installation 6 8388608 646434717bbda1e599cdb249a93cf68f5256c929f1d0d6bc9c842fae9039c5ec 8940dc50f5899635628456b9cf8b338067baa31ffb78ff45654147f57275ac4f
+PASS expanded signed RX 73653 bytes from 51877 in 18 pages, split after 16
+PASS live RX and RO, private RW/NX, UI and network eligibility 24, slot 2 generation 1
+PASS private RW/NX pages 2482 user roots 3 no W+X
+Origin TLSv1.3 TLS_AES_128_GCM_SHA256 [b'GET / HTTP/1.1', b'Host: atlas.test'] 741
+Click b'Invalid update'
+Click b'Increment'
+PASS failed handler rolled back both text and integer binding plus object fields and array length, new element and nested record
+Click b'Unsupported method'
+Click b'Start'
+Click b'Finish'
+PASS POST refused, Esc ended edit without losing value
+Click b'Submit'
+Origin TLSv1.3 TLS_AES_128_GCM_SHA256 [b'GET /route?first=a%2Fb&last=two+words HTTP/1.1', b'Host: atlas.test'] 34
+PASS two-field GET, slash and space encoding, exact request target
+PASS closed, frames and capability released
+swtpm: Data client disconnected
+DISKS 1 77c3ad3ed565211cf60a12ecf02f160d03a895d1cf21100937000001fc5abd8d 3eacf669f965d8abf80195ee896c24e02a529e572ac7b51b5303410008fee15a 59a020be084cebf7d3068f222e822021a60d28e915367ddca0d09f0451340ba6
+swtpm: Data client disconnected
+PASS guard VM, disk and TPM

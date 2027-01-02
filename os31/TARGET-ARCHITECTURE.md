@@ -137,6 +137,8 @@ For R31-O, validate signed policy slots and the independent counter. Keep the cu
 
 **R44-K application boundary** — [Document values and layout](../research/R44-K.md) keep aggregate records, literal text, call frames and rollback data in the browser's private non-executable pages. Record arguments are document-relative offsets. The existing action, network and paint interfaces retain their authority boundaries. The compositor receives measured runs and numeric action IDs.
 
+**R44-L application boundary** — [Extended browser code and DOM nodes](../research/R44-L.md) use a signed packed extent. After authentication the native loader decodes into newly allocated pages, then seals the supervisor aliases before publishing user RX mappings. The two data pages keep their previous addresses and NX permissions. A browser with extended code uses the optional heap frames for that code. Its document data still lives in the private browser arena. DOM operations create inert records and update the existing paint list.
+
 ## Delivery sequence and acceptance
 
 | Stage | Deliverable | Evidence required before acceptance |
@@ -154,6 +156,6 @@ For R31-O, validate signed policy slots and the independent counter. Keep the cu
 | R41 | GPU acceleration | Measured frame latency, isolation, reset, display scaling and software fallback |
 | R42 | Self-hosted DBES | Build, verify, install and boot a successor on Project Zero without a host OS, Python, compiler or assembler in the build path |
 | R43 | Physical qualification | Documented hardware matrix, extended soak, power loss, performance, security review and release recovery |
-| R44 | Zero Browser, in progress | R44-A through K cover granted Files, TLS 1.3, managed live search, external resources, forms, online history, a bounded interpreter with object and array data, text and class updates and selected inline links. General website compatibility remains open. |
+| R44 | Zero Browser, in progress | R44-A through L cover granted Files, managed HTTPS and search, external resources, navigation, bounded nested values, mixed arrays, selected DOM element and text creation and an extended executable mapping. General website compatibility remains open. |
 
 Dependencies may be prototyped earlier. Record deviations explicitly. Keep the original release and a recovery path available. Publish reproducible inputs, hashes, VM profiles, negative tests and measured regressions. A successful component test alone cannot close an integration gate.

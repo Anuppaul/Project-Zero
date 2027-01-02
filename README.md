@@ -10,6 +10,8 @@
 
 **[OS target architecture and R31-O through R43 roadmap](os31/TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
 
+**[R44-L · Zero Browser v12](research/R44-L.md)** · The signed release contains 67,389 bytes of application code and constants before alignment. A QEMU test executed a branch in the last five bytes of a 92 KiB mapping. The guest built route cards from nested records and mixed arrays. [Screenshot](os44l/budget.png) · [Reproduction and limits](os44l/README.md)
+
 **[R44-K · Zero Browser v11](research/R44-K.md)** · The guest passed an object and an array to a price function, updated text and changed a CSS class on click. The live CERN project page now uses 24 scroll rows instead of 48 with all 58 paint commands. [Interactive test](os44k/budget.png) · [CERN](os44k/project.png) · [Run and limits](os44k/README.md)
 
 **[R44-J · Zero Browser v10](research/R44-J.md)** · In QEMU with a vTPM, the signed browser followed a CERN link over managed HTTPS and restored the scroll position after Back and Forward. A private site exercised named functions, loops and three DOM events. [Live page](os44j/project.png) · [Typing](os44j/typed.png) · [Run and limits](os44j/README.md)
@@ -1132,7 +1134,7 @@ Same Debian 13 Xvfb session with Ubuntu 26.04 binaries and a mixed library envir
 
 ## Applications
 
-[Zero Browser](os44k/README.md) v11 adds numeric arrays, object fields, function arguments, locals, integer returns, DOM text and class changes and inline link layout. The signed 74,240-byte package contains 64,772 bytes of code and constants. [Evidence](research/R44-K.md) · [Guest capture](os44k/budget.png) · [Previous version](os44j/README.md)
+[Zero Browser](os44l/README.md) v12 runs beyond the original 64 KiB code boundary using the R44-L loader. It adds nested objects, mixed arrays, createElement, createTextNode and child insertion. The signed disk package remains 74,240 bytes. [Evidence](research/R44-L.md) · [Guest capture](os44l/budget.png) · [Previous version](os44k/README.md)
 
 ![ELF sizes in KiB for PZ-001, PZ-002, PZ3 and PZ-004 are 2.5, 6, 32 and 24](research/figures/apps.svg)
 

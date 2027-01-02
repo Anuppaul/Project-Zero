@@ -1,6 +1,8 @@
-# Project Zero OS — record-native architecture through R44-K VM work
+# Project Zero OS — record-native architecture through R44-L VM work
 
 **[OS target architecture and R31-O through R43 roadmap](TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
+
+**[R44-L · Zero Browser v12](../research/R44-L.md)** · The signed release contains 67,389 bytes of application code and constants before alignment. A QEMU test executed a branch in the last five bytes of a 92 KiB mapping. The guest built route cards from nested records and mixed arrays. [Screenshot](../os44l/budget.png) · [Reproduction and limits](../os44l/README.md)
 
 **[R44-K · Zero Browser v11](../research/R44-K.md)** · The guest passed an object and an array to a price function, updated text and changed a CSS class on click. The live CERN project page now uses 24 scroll rows instead of 48 with all 58 paint commands. [Interactive test](../os44k/budget.png) · [CERN](../os44k/project.png) · [Run and limits](../os44k/README.md)
 

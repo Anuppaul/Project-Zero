@@ -2,6 +2,8 @@
 
 **[OS target architecture and R31-O through R43 roadmap](os31/TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
 
+**[R44-L · Zero Browser v12](research/R44-L.md)** · The signed release contains 67,389 bytes of application code and constants before alignment. A QEMU test executed a branch in the last five bytes of a 92 KiB mapping. The guest built route cards from nested records and mixed arrays. [Screenshot](os44l/budget.png) · [Reproduction and limits](os44l/README.md)
+
 **[R44-K · Zero Browser v11](research/R44-K.md)** · The guest passed an object and an array to a price function, updated text and changed a CSS class on click. The live CERN project page now uses 24 scroll rows instead of 48 with all 58 paint commands. [Interactive test](os44k/budget.png) · [CERN](os44k/project.png) · [Run and limits](os44k/README.md)
 
 **[R44-J · Zero Browser v10](research/R44-J.md)** · In QEMU with a vTPM, the signed browser followed a CERN link over managed HTTPS and restored the scroll position after Back and Forward. A private site exercised named functions, loops and three DOM events. [Live page](os44j/project.png) · [Typing](os44j/typed.png) · [Run and limits](os44j/README.md)
@@ -24,7 +26,7 @@
 
 **[R44-A · Zero Browser opens signed local HTML](research/R44-A.md)** · The first Zero Browser package runs as an isolated Ring 3 app on R43-U. It displays English and Bengali text, follows local links, scrolls and restores navigation history. The QEMU Secure Boot and vTPM test compared 133 rendered controls and relaunched the installed app after a cold boot. [Run the reader](os44a/README.md) · [Bengali screen](os44a/bangla.png)
 
-**Next R44 work** · Extend the interpreter beyond flat records and integer arrays. Add node creation, general inline layout, URL resolution, per-tab state, keyboard focus, international form input and independent public trust paths. KVM, hardware and endurance qualification remain on the R43 track.
+**Next R44 work** · Grow beyond a single packed disk record. Extend strings, array operations, node identity and reparenting, inline layout, per-tab state, international form input and independent public trust. KVM, hardware and endurance qualification remain on the R43 track.
 
 **[R43-Q through R43-U · Storage expansion and interrupted rebuilds](research/R43-U.md)** · Files ran 96 simultaneous operations in the two-controller test. In a separate six-controller VM, two extra mirrored pairs expanded the volume. The guest kept files readable after one expansion member left and recovered a replacement across a power cut. [Reproduce the tests](os43u/README.md).
 
