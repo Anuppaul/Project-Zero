@@ -2,6 +2,8 @@
 
 **[OS target architecture and R31-O through R43 roadmap](os31/TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
 
+**[R44-AE · Zero Browser v31](research/R44-AE.md)** · Array callbacks, for-of loops and template text drive an [interactive HTTPS test page](os44ae/tideway-available.png). Google returned a [JavaScript prompt](os44ae/google-query.png). Google results remain open. [Reproduce](os44ae/README.md)
+
 **[R44-AD · Zero Browser v30](research/R44-AD.md)** · The guest displays Google’s [search form](os44ad/google-entry.png) in HTML mode. Google returned a [JavaScript prompt](os44ad/google-query.png). A separate Brave search reached [IANA](os44ad/follow-opened.png). [Reproduce](os44ad/README.md)
 
 **[R44-AC · Zero Browser v29](research/R44-AC.md)** · Same-host page redirects, a saved Fetch response revalidated across reboot and a 1,049,600-byte streaming trial. Google failed to display on both tested addresses. [Reboot screen](os44ac/revalidated.png) · [Reproduce](os44ac/README.md)

@@ -147,6 +147,8 @@ For R31-O, validate signed policy slots and the independent counter. Keep the cu
 
 **R44-P application boundary** — [Live collections and event dispatch](../research/R44-P.md) keep node references and the frozen event path in the browser’s private record space. The layout pass identifies controls by source offset. The compositor only returns numeric action IDs. Listener dispatch runs in the existing handler transaction. The resident continues to own mapping rights and frame reclamation. The v16 profile reserves 58 metadata and rollback pages. Control events do not grant network authority.
 
+**R44-AE application boundary** — [Zero Browser v31](../research/R44-AE.md) evaluates dense array callbacks in bounded guest frames. Interpolated values use private non-executable memory. Network permissions, the stored profile and the passive HTML boundary are unchanged. Google results remain unverified.
+
 **R44-AD application boundary** — [Zero Browser v30](../research/R44-AD.md) can process selected responses with scripts and dependencies disabled. A user click may open an HTTPS destination. A top-level redirect may prepend the exact www label. API redirects retain the earlier same-host policy. Existing guest grants and storage boundaries remain in effect.
 
 **R44-AC application boundary** — [Zero Browser v29](../research/R44-AC.md) stores one compact representation in unused profile bytes covered by the existing bank checksum. Every disk hit needs network revalidation. The guest retains the existing origin grant across a bounded same-host redirect chain. No new device, memory or storage authority is granted.
