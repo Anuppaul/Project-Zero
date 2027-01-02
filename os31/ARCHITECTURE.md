@@ -1,6 +1,8 @@
-# Project Zero OS — record-native architecture through R44-AB VM work
+# Project Zero OS — record-native architecture through R44-AC VM work
 
 **[OS target architecture and R31-O through R43 roadmap](TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
+
+**[R44-AC · Zero Browser v29](../research/R44-AC.md)** · Same-host page redirects, a saved Fetch response revalidated across reboot and a 1,049,600-byte streaming trial. Google failed to display on both tested addresses. [Reboot screen](../os44ac/revalidated.png) · [Reproduce](../os44ac/README.md)
 
 **[R44-AB · Zero Browser v28](../research/R44-AB.md)** · Buffered Fetch and XHR follow same-origin redirects and revalidate page-local responses. Seven Fetch calls produced five API requests, including a 304 with both validators. [Guest screen](../os44ab/reuse.png) · [Reproduce](../os44ab/README.md)
 

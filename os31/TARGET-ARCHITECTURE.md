@@ -147,6 +147,8 @@ For R31-O, validate signed policy slots and the independent counter. Keep the cu
 
 **R44-P application boundary** — [Live collections and event dispatch](../research/R44-P.md) keep node references and the frozen event path in the browser’s private record space. The layout pass identifies controls by source offset. The compositor only returns numeric action IDs. Listener dispatch runs in the existing handler transaction. The resident continues to own mapping rights and frame reclamation. The v16 profile reserves 58 metadata and rollback pages. Control events do not grant network authority.
 
+**R44-AC application boundary** — [Zero Browser v29](../research/R44-AC.md) stores one compact representation in unused profile bytes covered by the existing bank checksum. Every disk hit needs network revalidation. The guest retains the existing origin grant across a bounded same-host redirect chain. No new device, memory or storage authority is granted.
+
 **R44-AB application boundary** — [Zero Browser v28](../research/R44-AB.md) keeps eight cache keys in the page arena and a separate redirect counter in each active network lane. The page may reuse its own response bytes. Following a redirect requires an unchanged HTTPS authority and a new transport request. A file submission cannot redirect its approval to another path. No operating system capability was added.
 
 **R44-AA application boundary** — [Zero Browser v27](../research/R44-AA.md) owns response metadata in document memory. Jobs release their network pages after completion. Cross-origin policy controls which fields the page can inspect. The native file picker publishes a submit-and-share selection only on a successful server response. The supervisor and file authority interfaces remain unchanged.
