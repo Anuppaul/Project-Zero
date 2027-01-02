@@ -10,6 +10,8 @@
 
 **[OS target architecture and R31-O through R43 roadmap](os31/TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
 
+**[R44-AD · Zero Browser v30](research/R44-AD.md)** · The guest displays Google’s [search form](os44ad/google-entry.png) in HTML mode. Google returned a [JavaScript prompt](os44ad/google-query.png). A separate Brave search reached [IANA](os44ad/follow-opened.png). [Reproduce](os44ad/README.md)
+
 **[R44-AC · Zero Browser v29](research/R44-AC.md)** · Same-host page redirects, a saved Fetch response revalidated across reboot and a 1,049,600-byte streaming trial. Google failed to display on both tested addresses. [Reboot screen](os44ac/revalidated.png) · [Reproduce](os44ac/README.md)
 
 **[R44-AB · Zero Browser v28](research/R44-AB.md)** · Buffered Fetch and XHR follow same-origin redirects and revalidate page-local responses. Seven Fetch calls produced five API requests, including a 304 with both validators. [Guest screen](os44ab/reuse.png) · [Reproduce](os44ab/README.md)
@@ -1168,7 +1170,7 @@ Same Debian 13 Xvfb session with Ubuntu 26.04 binaries and a mixed library envir
 
 ## Applications
 
-[Zero Browser](os44ac/README.md) v29 is a signed 143,005-byte application. It follows same-host page redirects and revalidates one saved Fetch response after reboot. [Public compatibility](research/R44-AC.md) · [Previous version](os44ab/README.md)
+[Zero Browser](os44ad/README.md) v30 is a signed 148,293-byte application. Selected pages can show links and GET forms with scripts and remote assets disabled. [Public compatibility](research/R44-AD.md) · [Previous version](os44ac/README.md)
 
 ![ELF sizes in KiB for PZ-001, PZ-002, PZ3 and PZ-004 are 2.5, 6, 32 and 24](research/figures/apps.svg)
 

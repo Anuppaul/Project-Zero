@@ -1,0 +1,76 @@
+"""Native character reference reader. Pack the public HTML name data as
+read-only length-prefixed UTF-8 pairs. No host parser executes in the guest.
+"""
+from layout44ad import *
+from html.entities import html5
+
+def characters(a):
+    h,L,j=a.h,a.l,a.r
+    def br(c,n='failed'):j('0f'+c,n)
+    def go(n):j('e9',n)
+    # RBX points to a completed source text node. Decode to a staging area
+    # so that expansion cannot overwrite the unread part of the input.
+    L('decode_n')
+    h('56 57 4154 4155 4156 4157 488db39c000000 448ba398000000 4901f4')
+    h('488dbd'+d(SCRATCH)+'4c8daf64010000')
+    L('character_n');h('4c39e6');br('83','decoded_n')
+    h('4c39ef');br('83')
+    h('ac 3c26');br('84','reference_n')
+    h('3c0d');br('85','copy_n')
+    h('b00a 4c39e6');br('83','copy_n')
+    h('803e0a');br('85','copy_n')
+    h('48ffc6')
+    L('copy_n');h('aa');go('character_n')
+    L('reference_n');h('4989f6 4c39e6');br('83','literal_amp_n')
+    h('803e23');br('84','numeric_n')
+    j('e8','dataset_n')
+    for name,value in sorted(html5.items(),reverse=True):
+        k,v=name.encode('ascii'),value.encode('utf8')
+        a.raw.extend(bytes([len(k),len(v)])+k+v)
+    h('00')
+    L('dataset_n');h('415f')
+    L('candidate_n');h('410fb60f 85c9');br('84','literal_amp_n')
+    h('410fb65701 4983c702 498d040e 4c39e0');br('87','another_n')
+    h('57 4c89ff f3a6 5f');br('84','named_n')
+    h('4c89f6 410fb64ffe')
+    L('another_n');h('4901cf 4901d7');go('candidate_n')
+    L('named_n');h('488d0417 4c39e8');br('87')
+    h('56 410fb64ffe 498d340f 89d1 f3a4 5e');go('character_n')
+    L('literal_amp_n');h('4c89f6 b026');go('copy_n')
+    L('numeric_n');h('48ffc6 4c39e6');br('83','literal_amp_n')
+    h('6a0a59 8a06 0c20 3c78');br('85','digits_n')
+    h('6a1059 48ffc6')
+    L('digits_n');h('4531c0 4989f7')
+    L('digit_n');h('4c39e6');br('83','number_end_n')
+    h('0fb606 8d50d0 83fa09');br('86','accumulate_n')
+    h('0c20 8d509f 83fa05');br('87','number_end_n')
+    h('83c20a 83f910');br('85','number_end_n')
+    L('accumulate_n');h('48ffc6 4181f8ffff1000');br('87','digit_n')
+    h('440fafc1 4101d0');go('digit_n')
+    L('number_end_n');h('4c39fe');br('84','literal_amp_n')
+    h('4c39e6');br('83','scalar_n')
+    h('803e3b');br('85','scalar_n')
+    h('48ffc6')
+    L('scalar_n');h('4489c0 85c0');br('84','replacement_n')
+    h('3dffff1000');br('87','replacement_n')
+    h('8d900028ffff 81faff070000');br('87','encode_n')
+    L('replacement_n');h('b8fdff0000')
+    L('encode_n');h('3d80000000');br('82','copy_n')
+    h('3da0000000');br('83','wide_n')
+    j('e8','control_table_n')
+    for scalar in (0x20ac,129,0x201a,0x192,0x201e,0x2026,0x2020,0x2021,0x2c6,0x2030,0x160,0x2039,0x152,141,0x17d,143,
+                   144,0x2018,0x2019,0x201c,0x201d,0x2022,0x2013,0x2014,0x2dc,0x2122,0x161,0x203a,0x153,157,0x17e,0x178):
+        a.raw.extend(struct.pack('<H',scalar))
+    L('control_table_n');h('5a 0fb7844200ffffff')
+    L('wide_n')
+    h('89c2 83e23f 80ca80 c1e806 6a0159')
+    for i,limit,prefix in [(1,32,192),(2,16,224),(3,8,240)]:
+        h('83f8%02x'%limit);br('83','longer_n'+str(i))
+        h('0c%02x'%prefix);go('encoded_n')
+        L('longer_n'+str(i));h('c1e208 4189c0 4183e03f 4409c2 80ca80 c1e806 ffc1')
+    go('failed')
+    L('encoded_n');h('4c8d040f 4d39e8');br('83')
+    h('aa 89d0')
+    L('trailing_n');h('aa c1e808 ffc9');br('85','trailing_n');go('character_n')
+    L('decoded_n');h('488db5'+d(SCRATCH)+'4889f9 4829f1 898b98000000 488dbb9c000000 f3a4')
+    h('415f415e415d415c 5f5e c3')

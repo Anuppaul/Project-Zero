@@ -1,6 +1,8 @@
-# Project Zero OS — record-native architecture through R44-AC VM work
+# Project Zero OS — record-native architecture through R44-AD VM work
 
 **[OS target architecture and R31-O through R43 roadmap](TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
+
+**[R44-AD · Zero Browser v30](../research/R44-AD.md)** · The guest displays Google’s [search form](../os44ad/google-entry.png) in HTML mode. Google returned a [JavaScript prompt](../os44ad/google-query.png). A separate Brave search reached [IANA](../os44ad/follow-opened.png). [Reproduce](../os44ad/README.md)
 
 **[R44-AC · Zero Browser v29](../research/R44-AC.md)** · Same-host page redirects, a saved Fetch response revalidated across reboot and a 1,049,600-byte streaming trial. Google failed to display on both tested addresses. [Reboot screen](../os44ac/revalidated.png) · [Reproduce](../os44ac/README.md)
 
