@@ -147,6 +147,8 @@ For R31-O, validate signed policy slots and the independent counter. Keep the cu
 
 **R44-P application boundary** — [Live collections and event dispatch](../research/R44-P.md) keep node references and the frozen event path in the browser’s private record space. The layout pass identifies controls by source offset. The compositor only returns numeric action IDs. Listener dispatch runs in the existing handler transaction. The resident continues to own mapping rights and frame reclamation. The v16 profile reserves 58 metadata and rollback pages. Control events do not grant network authority.
 
+**R44-Q application boundary** — [Browser tasks](../research/R44-Q.md) keep copied callback bodies and primitive values in private, non-executable memory. A document owns its queue. The resident supplies a monotonic tick through an authenticated operation and retains network authority. A suspended request records its receive state and resumes from signed code. The v17 profile uses 74 metadata pages including rollback. Running a deferred callback does not grant new access.
+
 ## Delivery sequence and acceptance
 
 | Stage | Deliverable | Evidence required before acceptance |
@@ -164,6 +166,6 @@ For R31-O, validate signed policy slots and the independent counter. Keep the cu
 | R41 | GPU acceleration | Measured frame latency, isolation, reset, display scaling and software fallback |
 | R42 | Self-hosted DBES | Build, verify, install and boot a successor on Project Zero without a host OS, Python, compiler or assembler in the build path |
 | R43 | Physical qualification | Documented hardware matrix, extended soak, power loss, performance, security review and release recovery |
-| R44 | Zero Browser, in progress | R44-A through L cover granted Files, managed HTTPS and search, external resources, navigation, bounded nested values, mixed arrays, selected DOM element and text creation and an extended executable mapping. General website compatibility remains open. |
+| R44 | Zero Browser, in progress | R44-A through Q cover granted Files, managed HTTPS and search, external resources, navigation, an extended executable mapping, a growing DOM heap with garbage collection, live collections, event propagation, promise reactions, timers and bounded same-origin fetch. General website compatibility remains open. |
 
 Dependencies may be prototyped earlier. Record deviations explicitly. Keep the original release and a recovery path available. Publish reproducible inputs, hashes, VM profiles, negative tests and measured regressions. A successful component test alone cannot close an integration gate.
