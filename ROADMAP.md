@@ -2,6 +2,8 @@
 
 **[OS target architecture and R31-O through R43 roadmap](os31/TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
 
+**[R44-AE6 · Zero Browser v36](research/R44-AE6.md)** · The [guest](os44ae6/signal-departure.png) ran a 100,715-byte script with nested lexical blocks. Google displayed a [redirect notice](os44ae6/google-query.png). Full Google results remain open. [Reproduce](os44ae6/README.md)
+
 **[R44-AE5 · Zero Browser v35](research/R44-AE5.md)** · Dynamic classic scripts update [CityPass](os44ae5/metro-added.png) in a private HTTPS trial. Google returned a [redirect notice](os44ae5/google-query.png) in both public trials. Full search results remain open. [Reproduce](os44ae5/README.md)
 
 **[R44-AE4 · Zero Browser v34](research/R44-AE4.md)** · Script policy checks and a shared fare module drive the [private HTTPS test](os44ae4/quay-added.png). Google displayed a [redirect notice](os44ae4/google-query.png). Full search results remain open. [Reproduce](os44ae4/README.md)

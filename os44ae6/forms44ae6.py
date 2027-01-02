@@ -1,0 +1,107 @@
+"""Exercise both multipart paths with guest mouse/keyboard input and a private TLS peer."""
+from pair44ae6 import *
+from core44c import files
+from extent44ae6 import NET_COUNT
+import re,hashlib,random
+BINARY=random.Random(448).randbytes(98307)
+PAGE_W=PAGE[:PAGE.index(b'<section>')]+b'''<section><h1>Send documents</h1><p>Attach your ticket to a travel request</p></section>
+<form method="POST" action="/upload" enctype="multipart/form-data">
+<article><input name="trip" placeholder="Trip code"><input name="ticket" type="file"></article>
+<input type="hidden" name="region" value="East">
+<button>Submit ticket</button></form>
+<article><button id="note" type="button">Send note</button><p id="reply">Not sent</p></article>
+<script>
+document.getElementById("note").addEventListener("click",()=>{
+ const data=new FormData();
+ data.append("trip","A1");data.append("city","East");data.append("trip","B2");
+ data.set("city","Kolkata");
+ fetch("/note",{method:"POST",body:data}).then(r=>r.text()).then(t=>{document.getElementById("reply").textContent=t;});
+ data.delete("trip");
+});
+</script></body>'''
+def check(raw,path,pairs):
+    head,body=raw.split(b'\r\n\r\n',1)
+    assert head.startswith(b'POST '+path+b' HTTP/1.1\r\n')
+    token=re.search(rb'Content-Type: multipart/form-data; boundary=([0-9A-F]{16})\r\n',head)[1]
+    expected=b''
+    for name,value in pairs:
+        expected+=b'--'+token+b'\r\nContent-Disposition: form-data; name="'+name+b'"'
+        if name==b'ticket':expected+=b'; filename="pass.bin"\r\nContent-Type: application/octet-stream'
+        expected+=b'\r\n\r\n'+value+b'\r\n'
+    expected+=b'--'+token+b'--\r\n'
+    assert body==expected and b'Content-Length: %d'%len(body) in head.split(b'\r\n'),(len(body),len(expected),body[:210],body[-120:])
+    print('PASS exact multipart',path,len(body),[n for n,_ in pairs])
+    return token
+def run(out):
+    out.mkdir()
+    print('Disposable signed build for a private direct TLS origin')
+    hold=threading.Event()
+    def receive(peer):
+        assert hold.wait(100)
+        peer.sendall(b'HTTP/1.1 200 OK\r\nContent-Type: text/plain\r\nContent-Length: 2\r\nConnection: close\r\n\r\nOK')
+    with twin({b'/desk':(b'text/html',PAGE_W),b'/upload':receive,b'/note':(b'text/plain',b'Note saved')}) as (_,requests):
+        signed=sign44ae6.verify(sign44ae6.issue())
+        with patch.object(sign44ae6,'release',lambda:signed),machine({'pass.bin':BINARY}) as (m,pkg,medium,o):
+            oracle=lab.Oracle(m.raw)
+            with rig.live(m) as x:
+                install(x,oracle,pkg)
+                b=Session(x,launch(x,pkg),out)
+                x.key('f1');x.key('f2');x.key('esc')
+                print('Desk',type_in(b,'atlas.test/desk'))
+                def url():return b.fields(0x540,'56s')[0].split(b'\0')[0]
+                def text():return x.g.memory(x.p+previous.FROZEN,b.web()[15]*128)
+                def click(label):
+                    rows=text()
+                    print('Page',[rows[k+40:k+75].split(bytes(1))[0] for k in range(0,len(rows),128)])
+                    i=next(k for k in range(0,len(rows),128) if rows[k+40:].startswith(label))
+                    left,top=struct.unpack_from('<II',rows,i+4)
+                    b.click(left+9,top+74,False)
+                b.capture('form')
+                click(b'Trip code')
+                x.wait(lambda:b'|' in text(),'cursor',10)
+                for key in ['a','1','esc']:b.key(key)
+                click(b'Choose file')
+                x.wait(lambda:rig.ui(x)[0]==2,'picker',15)
+                x.key('v');x.key('a')
+                x.wait(lambda:not rig.ui(x)[0],'picked',10)
+                print('Confirm',url())
+                x.wait(lambda:url()==b'Y send pass.bin to atlas.test/upload','target',10)
+                assert not x.u(files.DELIVERED) and len(requests)==1
+                b.capture('review')
+                x.key('y',True)
+                observed=[]
+                try:
+                    for _ in range(700):
+                        s=url()
+                        assert not s.startswith(b'Upload stopped')
+                        match=re.search(rb'Uploading files (\d+)%',s)
+                        if match:
+                            pct=int(match[1])
+                            if not observed or observed[-1]!=pct:
+                                assert not observed or observed[-1]<pct<=100
+                                observed.append(pct)
+                                print('Progress',pct,x.u(files.DELIVERED))
+                                if 5<=pct<95 and not (out/'progress.png').exists():b.capture('progress')
+                        if len(requests)==2 and observed and observed[-1]==100:break
+                        time.sleep(.12)
+                    else:raise TimeoutError((url(),len(requests)))
+                    assert len(observed)>=3 and (out/'progress.png').exists()
+                    print('PASS monotone progress to 100 before reply',observed)
+                    boundary=check(requests[1][2],b'/upload',[(b'trip',b'a1'),(b'ticket',BINARY),(b'region',b'East')])
+                    print('PASS file payload',len(BINARY),hashlib.sha256(BINARY).hexdigest())
+                finally:hold.set()
+                x.wait(lambda:url()==b'Upload complete','upload',30)
+                assert not x.u(files.SLOT) and x.u(files.DELIVERED)==len(BINARY) and x.u(files.READS)==4
+                click(b'Send note')
+                x.wait(lambda:b'Note saved' in text(),'script response',65)
+                assert len(requests)==3 and not x.u(NET_COUNT)
+                assert check(requests[2][2],b'/note',[(b'trip',b'A1'),(b'city',b'Kolkata'),(b'trip',b'B2')])!=boundary
+                b.capture('note')
+                print('PASS FormData snapshot preserved duplicate order across post-queue delete')
+                close(x);catalog(x,oracle);m.raw=x.g.disk.read_bytes()
+            o.check()
+            assert lab.m.nv(m.state)==oracle.digest() and (m.path/'nv.img').read_bytes()==medium
+            print('PASS form guest, media and TPM')
+if __name__=='__main__':
+    if not __debug__:raise SystemExit('enable assertions')
+    run(Path(sys.argv[1]))
