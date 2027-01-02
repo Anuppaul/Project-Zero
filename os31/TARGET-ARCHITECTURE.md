@@ -139,6 +139,8 @@ For R31-O, validate signed policy slots and the independent counter. Keep the cu
 
 **R44-L application boundary** — [Extended browser code and DOM nodes](../research/R44-L.md) use a signed packed extent. After authentication the native loader decodes into newly allocated pages, then seals the supervisor aliases before publishing user RX mappings. The two data pages keep their previous addresses and NX permissions. A browser with extended code uses the optional heap frames for that code. Its document data still lives in the private browser arena. DOM operations create inert records and update the existing paint list.
 
+**R44-M application boundary** — [Browser memory and document records](../research/R44-M.md) separate signed code extents from mutable, private, non-executable allocations. The catalog binds the selected extension through the signed manifest. The resident verifies it before use, seals executable pages and clears data on close. Managed records stay within one browser instance. The current VM profile reserves a bounded heap and allows one browser extension on the distribution medium.
+
 ## Delivery sequence and acceptance
 
 | Stage | Deliverable | Evidence required before acceptance |

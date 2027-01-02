@@ -1,0 +1,21 @@
+PASS identical signed interpreter 11902
+PASS append, prepend, replaceChildren, textContent +=, remove, className and rejected unsafe text
+PASS 43 object and array evaluations, updates, indexing, push, pop, length and 9 refusal cases
+PASS 27 calls with arguments, parameter shadowing, recursion, return, mutations and 7 rejections
+PASS object and array arguments, shared mutations, string fields and 7 invalid operations
+PASS 100 combined argument and mutation checks plus array, object and string pool boundaries
+PASS dynamic fields, local bindings, recursive scopes, innerText and class-only setAttribute
+PASS nested objects, mixed arrays, 60 nested updates, aliases, typed push/pop, arguments and 6 refusals
+PASS reachable cycle preserved, unreachable cycles reclaimed 638 cells across 20 collections
+PASS element and text creation, nested parents, handle edit, inline body, 6 tags, 356-byte limit, reinsertion and 8 refusals
+PASS childNodes and children lengths, indexing, nodeType, attribute insertion, prepend and replaceChild
+PASS live parsed tree, reordering, move across parents, detached handle, cycle and foreign-child refusal, compacted string aliases
+PASS 100 ordered child projections against list oracle, 256 live cells and rejection at 257
+PASS ++, --, +=, -=, *= on a mutable binding
+PASS 256 independent arithmetic and text checks, growth and shrink, operator precedence and negative results
+PASS querySelector ID, two updates, Bengali UTF-8, cross-script state and comments
+PASS 25 loop sums, empty infinite loop stopped, unsupported block declaration refused
+PASS 488 comparison and named function cases, nested blocks, signed remainder, recursion and malformed input refusal
+PASS deferred DOMContentLoaded resolves a target after the registering script
+PASS copied named, anonymous and arrow callbacks plus registration limit
+PASS 19 rejections including missing targets, invalid declarations, overflow, excessive nesting and string bounds

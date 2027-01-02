@@ -10,6 +10,8 @@
 
 **[OS target architecture and R31-O through R43 roadmap](os31/TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
 
+**[R44-M · Zero Browser v13](research/R44-M.md)** · A signed boundary build executed on page 41 in QEMU with a vTPM. The browser now tracks parent, child and sibling links, collects unreachable cycles and compacts strings. [Guest capture](os44m/budget.png) · [Reproduction and limits](os44m/README.md)
+
 **[R44-L · Zero Browser v12](research/R44-L.md)** · The signed release contains 67,389 bytes of application code and constants before alignment. A QEMU test executed a branch in the last five bytes of a 92 KiB mapping. The guest built route cards from nested records and mixed arrays. [Screenshot](os44l/budget.png) · [Reproduction and limits](os44l/README.md)
 
 **[R44-K · Zero Browser v11](research/R44-K.md)** · The guest passed an object and an array to a price function, updated text and changed a CSS class on click. The live CERN project page now uses 24 scroll rows instead of 48 with all 58 paint commands. [Interactive test](os44k/budget.png) · [CERN](os44k/project.png) · [Run and limits](os44k/README.md)
@@ -1134,7 +1136,7 @@ Same Debian 13 Xvfb session with Ubuntu 26.04 binaries and a mixed library envir
 
 ## Applications
 
-[Zero Browser](os44l/README.md) v12 runs beyond the original 64 KiB code boundary using the R44-L loader. It adds nested objects, mixed arrays, createElement, createTextNode and child insertion. The signed disk package remains 74,240 bytes. [Evidence](research/R44-L.md) · [Guest capture](os44l/budget.png) · [Previous version](os44k/README.md)
+[Zero Browser](os44m/README.md) v13 uses a signed 84,500-byte package, separate code and data pages, a 256-cell managed heap and a linked document tree. The VM profile supports up to 164 KiB of executable mapping. [Evidence](research/R44-M.md) · [Guest capture](os44m/budget.png) · [Previous version](os44l/README.md)
 
 ![ELF sizes in KiB for PZ-001, PZ-002, PZ3 and PZ-004 are 2.5, 6, 32 and 24](research/figures/apps.svg)
 
