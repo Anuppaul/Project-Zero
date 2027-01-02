@@ -10,6 +10,8 @@
 
 **[OS target architecture and R31-O through R43 roadmap](os31/TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
 
+**[R44-Z · Zero Browser v26](research/R44-Z.md)** · Review longer form destinations, share files with a page before submission and receive changes through a retained FileList. XHR and Fetch support explicit cross-origin credentials on the tested HTTPS paths. [Guest screen](os44z/readlist.png) · [Reproduce](os44z/README.md)
+
 **[R44-Y · Zero Browser v25](research/R44-Y.md)** · Native FileList snapshots, ArrayBuffer and Uint8Array views, all six XHR response type values and anonymous HTTPS CORS. The guest issued two preflights and sent only the authorized body. [Guest screen](os44y/preflight.png) · [Reproduce](os44y/README.md)
 
 **[R44-X · Zero Browser v24](research/R44-X.md)** · JavaScript can assemble a File, preview a Blob slice and send it through XMLHttpRequest. The guest reported seven upload events before receiving the response. [Guest screen](os44x/sending.png) · [Reproduce](os44x/README.md)
@@ -1160,7 +1162,7 @@ Same Debian 13 Xvfb session with Ubuntu 26.04 binaries and a mixed library envir
 
 ## Applications
 
-[Zero Browser](os44y/README.md) v25 ships as a signed 137,630-byte package with user-approved file snapshots, binary JavaScript data, typed XHR and a bounded CORS implementation. [VM evidence](research/R44-Y.md) · [Guest screen](os44y/typed.png) · [Previous version](os44x/README.md)
+[Zero Browser](os44z/README.md) v26 is a signed 138,966-byte application. A file selection can be shared locally, uploaded, or both. The credentialed HTTPS tests check the response policy and the cookies actually transmitted. [VM evidence](research/R44-Z.md) · [Guest screen](os44z/credentials.png) · [Previous version](os44y/README.md)
 
 ![ELF sizes in KiB for PZ-001, PZ-002, PZ3 and PZ-004 are 2.5, 6, 32 and 24](research/figures/apps.svg)
 
