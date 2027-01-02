@@ -1,0 +1,87 @@
+swtpm: Data client disconnected
+boot catalog36 1 0588aae29db55e9328cb8e0deadb07f55906cdeb49c03d497d7cd25a686ce938
+Physical frame map exact, active/taken/returned/peak/refused/resizes 0 0 0 0 0 0
+PASS supervisor leaves 1640 44 guard gaps, NX, no writable executable aliases
+CPU switches/preemptions/heap requests/remote root checks/slot mask [(39, 1, 0, 0, '0x3')]
+Epoch, tickets, queued tickets, peak simultaneous dispatch 0 24 0 1
+CPU loads, placements, transfers, cleared contexts, FX saves [2] 1 0 0 39
+swtpm: Data client disconnected
+PASS catalog36 1 5 37979b6673153cec8f0511ea7edb01361a15f1cfb0b790c91b84f2cbd299af5b 14.010s
+DESKTOP 438272 49152 6adb3143d6b6ad6e2cc57071eac93222360d600509580b4e80c0c893f9ec11e6
+RESIDENT 131072 1472512 40656 24209a5586c4b1766e5961dd5f9e13639837f13e4f52e941e876f52aa4bf0ffc
+swtpm: Data client disconnected
+SEED 1474056 7de08db1883b0cd855f80a9ec830a85eea70260661a3dc35e10f0acbd83265f6 selector 10248 b896dbc1c51d28282341b94b4b25b119f420c3a3338c5d0f35c09cc39db62a16 anchor abd20fe2df3c1e7399be48d031777f397ffa805f3e45838e2b847d86692d9f34
+SERVICE 131072 14410 0af23d517ef33affb300a328c18c1966691e7b389934dfc9cc144dc2e6e96b58 14
+SIGNATURES 8388608 62472 a756df71a54ac4f011cc3f682a97d07ecc29042b10cceaad426a82afc9ccc253 four verified, key removed
+BASE dffbb1bd2638db724a065cce2ea9a954586033b03817a9540be7810e0d127387 9c7a35d964ae05e90308a35a938ac7076d5cdfe13b0d6a434c4d77fb5cdd6368 abd20fe2df3c1e7399be48d031777f397ffa805f3e45838e2b847d86692d9f34 915813df790442c8b0cd8b45c67a6ed347c18abc0b4bc600bbb37e4fcd34e6b7
+PROFILE 131072 5932367480258229889 c520d9b17bb8cc185e53144b60328284 70499ea104538e3fb21fb6f10f713ec4f5e792da7f97c065457a6a16a22a2c81 b896dbc1c51d28282341b94b4b25b119f420c3a3338c5d0f35c09cc39db62a16 abd20fe2df3c1e7399be48d031777f397ffa805f3e45838e2b847d86692d9f34 915813df790442c8b0cd8b45c67a6ed347c18abc0b4bc600bbb37e4fcd34e6b7 9c7a35d964ae05e90308a35a938ac7076d5cdfe13b0d6a434c4d77fb5cdd6368 67a8ee4c7cf90140c47da23dab6848ffc888cf8c0ba3b216be22af2abfebbf8f
+POLICY c66144b93022679f3e69718b70b1efa29e580263af6ede76b010b2030a0be682 2fe2389746fc019627db2e8d7a99c2b8d93bb091defea77c41dcb432176e4ca4 26dff3dd2c3dc305c37f276c75ec16c927e34dc079ec34791136aef6da34bdfa fa83c26584286cff32d4f8e1a9069e42e339de04c169a236eae0d94431e997e2
+swtpm: Data client disconnected
+BLANK 131072 3b6a07d0d404fab4e23b6d34bc6696a6a312dd92821332385e5af7c01c421351
+SELECT BootNext 43A7 existing variables verified
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xb30c000 state 0xb474000 frames 2
+BOOT 1 seconds 20.1083 release (1623552, 13, 0, 0) events ['TRUSTED', 'BLANK', 'STAGE', 'BOUND', 'BANK', 'FILES', 'FAT2', 'FAT1', 'BACKUP', 'VOLUME', 'REAR', 'FRONT', 'PMBR', 'COMPARED', 'SPENT', 'PUBLISH', 'VERIFIED']
+PASS private RW/NX pages 2482 user roots 2 no W+X
+GPT 131072 131039 131071 1596366676 3509212049 51274439
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+AUDIT dffbb1bd2638db724a065cce2ea9a954586033b03817a9540be7810e0d127387 9c7a35d964ae05e90308a35a938ac7076d5cdfe13b0d6a434c4d77fb5cdd6368 abd20fe2df3c1e7399be48d031777f397ffa805f3e45838e2b847d86692d9f34 915813df790442c8b0cd8b45c67a6ed347c18abc0b4bc600bbb37e4fcd34e6b7
+FRAME 7c971196bd5e45ea8ddc74096220565523ad7d26c2628984102847f6a0684b73
+SERIAL b':0\r\nPZREL:TARGET\r\nPZ43:SECURE\r\nPZ43H:TRUSTED\r\nPZ43H:BLANK\r\nPZ43H:STAGE\r\nPZ43H:BOUND\r\nPZ43H:BANK\r\nPZ43H:FILES\r\nPZ43H:FAT2\r\nPZ43H:FAT1\r\nPZ43H:BACKUP\r\nPZ43H:VOLUME\r\nPZ43H:REAR\r\nPZ43H:FRONT\r\nPZ43H:PMBR\r\nPZ43H:COMPARED\r\nPZ43H:SPENT\r\nPZ43H:PUBLISH\r\nPZ43H:VERIFIED\r\nPZREL:SUCCESS\r\nPZREL:VERSION:1\r\nApps 0/2\r\nProject Zero R31-K | resident ready | COM1 115200 8N1\r\n'
+swtpm: Data client disconnected
+PASS matching full disk and spent authorization
+NV spent fa83c26584286cff32d4f8e1a9069e42e339de04c169a236eae0d94431e997e2
+swtpm: Data client disconnected
+VOLUME 7bd6bad73699cf9b34ba32855a0dadface7b978c63a2c184f8d996e773780745 445c85836304bb37bcf3d6ebea470161397fd17845490812c24cf366e5c2f0f9 2233
+swtpm: Data client disconnected
+SELECT BootNext 43A7 existing variables verified
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+GUEST format 0 ['AUTHORIZED', 'DEVICES', 'LAYOUT', 'BLANK', 'REAR', 'FRONT', 'REPLICATED', 'STAGED', 'COMMITTED', 'DONE']
+PZLIVE02 boot 0 base 0x9204000 state 0x936c000 frames 2
+PASS private RW/NX pages 2482 user roots 2 no W+X
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+RESULT format 0 ok 165376 131584 0 0 279823666ba05b8909363a9b8863704c7f8bbae14fe99d631519058e7dd50ba3 16.1548
+PARTITION 112640 131038 3413075594
+COMMIT 1 16 0 0a11f2cd1d7d5f43faf69f9fcaffc89cf04482a0ff5faf58a520f073ab110e52
+swtpm: Data client disconnected
+DISKS 1 99aa5f77c03b20d853d999725a955e062a53d3b5552aa9e9f6c5b5a0e4b62c7c 2d38bfb638367a1b3d806bd4392fd3a307a313ffe39d05cef64f0e65ec5df795 279823666ba05b8909363a9b8863704c7f8bbae14fe99d631519058e7dd50ba3
+swtpm: Data client disconnected
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xb336000 state 0xb49e000 frames 2
+ORDINARY 1 0
+PASS private RW/NX pages 2482 user roots 2 no W+X
+CONTROLLERS [(11, 'replacement', 824633737216), (12, 'copyctl', 824633720832)]
+PASS bad signature rejected at preview and confirmation, disk unchanged
+PASS installation 6 8388608 30889283c1b9e5979f483af591818eafaa73c9359f23bb83d3116081eb972830 e93600fee15aeff4fd57227cda1b0988d2249c9e311047d155c6af438112308f
+PASS expanded signed RX 173958 bytes from 151113 in 43 pages, split after 16
+PASS live RX and RO, private RW/NX, UI and network eligibility 24, slot 2 generation 1
+PASS private RW/NX pages 2482 user roots 3 no W+X
+VIEWPORT results b'https://search.brave.com/search?q=e' (0, 1, 1, 10, 0, 0, 0, 26, 0, 0, 0, 0, 4, 0, 0, 28) 1 0 383147
+SCREEN results 2 1 6ea13e93aa8b134bd049d5c8c4d4a2452cc521c57e53a522001c0027ad4b7ffd damage 6 34 634 446
+VIEW results 0 1 1 10 0 0 0 26 0 0 0 0 4 0 0 28
+Transfer results stage 0 wire 383147 payload 380665 used 0 passive 0
+Visible [(b'BRAVE SEARCH', 18, 18, 0), (b'example domain', 18, 50, 0), (b'iana.org', 28, 111, 0), (b'Example Domains', 28, 135, 16), (b'developers.google.com', 28, 190, 0), (b'Example domains and names | Google developer document', 28, 214, 17), (b'documentation', 28, 241, 17), (b'en.wikipedia.org', 28, 296, 0), (b'example.com - Wikipedia', 28, 320, 18), (b'freecodecamp.org', 28, 375, 0), (b'What is a Domain Name? Example Domains', 28, 399, 19), (b'wix.com', 28, 454, 0)]
+PASS results HTTP 200, visible b'Example Domains' bytes 383147
+VIEWPORT destination b'https://search.brave.com/go/v1/AcwH' (0, 1, 1, 10, 0, 0, 0, 9, 0, 0, 1, 0, 4, 0, 0, 8) 2 0 24236
+SCREEN destination 2 1 13ffe361b90a89f5a2b1d9f30d91f4844a04c200cafa8c68aca1673ce33c183a damage 6 34 634 446
+VIEW destination 0 1 1 10 0 0 0 9 0 0 1 0 4 0 0 8
+Transfer destination stage 0 wire 24236 payload 21909 used 0 passive 0
+Visible [(b'BRAVE SEARCH', 18, 18, 0), (b'Check this link', 18, 50, 0), (b'This link opens another site. Check the address before conti', 28, 119, 0), (b'continuing.', 28, 143, 0), (b'https://www.iana.org/help/example-domains', 28, 171, 16), (b'Click the address to continue or go back to results.', 18, 224, 0)]
+PASS destination HTTP 200, visible b'https://www.iana.org/help/example-domains' bytes 24236
+VIEWPORT opened b'https://www.iana.org/help/example-d' (0, 1, 1, 10, 0, 0, 0, 52, 0, 0, 2, 0, 4, 0, 0, 52) 0 0 6284
+SCREEN opened 2 1 2bc7592348363c713e2ac2281e42e1e9b2bf127a206ad52779b53b8d9def42f5 damage 6 34 634 446
+VIEW opened 0 1 1 10 0 0 0 52 0 0 2 0 4 0 0 52
+Transfer opened stage 0 wire 6297 payload 5091 used 0 passive 1
+Visible [(b'HTML / Scripts and remote assets off', 17, 17, 0), (b'Example Domains', 17, 45, 0), (b'Domains', 17, 110, 65), (b'Protocols', 17, 144, 66), (b'Numbers', 17, 178, 67), (b'About', 17, 212, 68), (b'Instructions and Guides', 17, 246, 69), (b'Example Domains', 17, 283, 0), (b'A number of domains such as example.com and example.or', 17, 316, 0), (b'example.org are maintained for documentation purposes. T', 17, 339, 0), (b'These domains may be used as illustrative examples in doc', 17, 362, 0), (b'documents without prior coordination with us. They are not ', 17, 385, 0)]
+PASS opened HTTP 200, visible b'Example Domains' bytes 6284
+PASS closed, frames and capability released
+PASS network pages released, bank scratch and value pages scrubbed 160
+PASS extra frame leases released and 74 metadata pages scrubbed
+swtpm: Data client disconnected
+DISKS 1 99aa5f77c03b20d853d999725a955e062a53d3b5552aa9e9f6c5b5a0e4b62c7c 2d38bfb638367a1b3d806bd4392fd3a307a313ffe39d05cef64f0e65ec5df795 279823666ba05b8909363a9b8863704c7f8bbae14fe99d631519058e7dd50ba3
+swtpm: Data client disconnected
+PASS browser teardown, media and TPM

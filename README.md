@@ -10,6 +10,8 @@
 
 **[OS target architecture and R31-O through R43 roadmap](os31/TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
 
+**[R44-AE5 · Zero Browser v35](research/R44-AE5.md)** · Dynamic classic scripts update [CityPass](os44ae5/metro-added.png) in a private HTTPS trial. Google returned a [redirect notice](os44ae5/google-query.png) in both public trials. Full search results remain open. [Reproduce](os44ae5/README.md)
+
 **[R44-AE4 · Zero Browser v34](research/R44-AE4.md)** · Script policy checks and a shared fare module drive the [private HTTPS test](os44ae4/quay-added.png). Google displayed a [redirect notice](os44ae4/google-query.png). Full search results remain open. [Reproduce](os44ae4/README.md)
 
 **[R44-AE3 · Zero Browser v33](research/R44-AE3.md)** · Deferred scripts, microtasks and separate document events drive the [Riverline HTTPS test](os44ae3/pier-reserved.png). Google returned a [redirect notice](os44ae3/google-query.png) in passive mode. Google results remain open. [Reproduce](os44ae3/README.md)
@@ -1178,7 +1180,7 @@ Same Debian 13 Xvfb session with Ubuntu 26.04 binaries and a mixed library envir
 
 ## Applications
 
-[Zero Browser](os44ae4/README.md) v34 is a signed 157,973-byte application. It checks script nonces and evaluates a limited static module graph. [Public compatibility](research/R44-AE4.md) · [Previous version](os44ae3/README.md)
+[Zero Browser](os44ae5/README.md) v35 is a signed 159,817-byte application. Its interpreter supports guarded expressions and dynamic classic script insertion during loading. [Public compatibility](research/R44-AE5.md) · [Previous version](os44ae4/README.md)
 
 ![ELF sizes in KiB for PZ-001, PZ-002, PZ3 and PZ-004 are 2.5, 6, 32 and 24](research/figures/apps.svg)
 

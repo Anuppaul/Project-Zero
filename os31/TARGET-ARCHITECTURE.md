@@ -147,6 +147,8 @@ For R31-O, validate signed policy slots and the independent counter. Keep the cu
 
 **R44-P application boundary** — [Live collections and event dispatch](../research/R44-P.md) keep node references and the frozen event path in the browser’s private record space. The layout pass identifies controls by source offset. The compositor only returns numeric action IDs. Listener dispatch runs in the existing handler transaction. The resident continues to own mapping rights and frame reclamation. The v16 profile reserves 58 metadata and rollback pages. Control events do not grant network authority.
 
+**R44-AE5 application boundary** — [Zero Browser v35](../research/R44-AE5.md) stores dynamic classic scripts in document data and evaluates them with the existing interpreter. The script policy and network grant apply before external retrieval. [Limits and tests](../os44ae5/README.md)
+
 **R44-AE4 application boundary** — [Zero Browser v34](../research/R44-AE4.md) checks HTTP script policy before resource requests. Static modules use document-owned data and the existing interpreter and network authority. [Limits and tests](../os44ae4/README.md)
 
 **R44-AE3 application boundary** — [Zero Browser v33](../research/R44-AE3.md) retains deferred classic scripts as document-owned data. The interpreter runs them between the interactive transition and DOMContentLoaded. The existing origin, resource and execution limits still apply. Google pages with script nonces remain passive.
