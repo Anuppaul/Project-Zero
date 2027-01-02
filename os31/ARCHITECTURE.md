@@ -1,6 +1,8 @@
-# Project Zero OS — record-native architecture through R44-S VM work
+# Project Zero OS — record-native architecture through R44-T VM work
 
 **[OS target architecture and R31-O through R43 roadmap](TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
+
+**[R44-T · Zero Browser v20](../research/R44-T.md)** · A private HTTPS server received 14 concurrent requests and verified every byte of a 1 MiB POST in a separate test. Two persistent cookies and 18 localStorage keys survived a reboot. The guest imported v19 data and recovered an older valid profile after disk damage. [Upload screen](../os44t/upload.png) · [Bounds and reproduction](../os44t/README.md)
 
 **[R44-S · Zero Browser v19](../research/R44-S.md)** · Eight HTTPS requests reached a test server before it released any response. The guest reclaimed all 768 network pages, sent JSON and form POSTs, and recovered a saved destination after the newest disk record was damaged. [Guest screen](../os44s/booking.png) · [Limits and reproduction](../os44s/README.md)
 
