@@ -133,6 +133,8 @@ For R31-O, validate signed policy slots and the independent counter. Keep the cu
 
 **R44-I application boundary** — [Interactive documents](../research/R44-I.md) keep field buffers, button handlers, bindings and destination spans inside the isolated browser. The compositor receives action IDs. The existing network grant covers same-origin HTTPS GET requests. The resident scheduler retains its timeout policy.
 
+**R44-J application boundary** — [Web history and events](../research/R44-J.md) keep callback source, document bindings and online visits in the browser's private data. Navigation uses the existing revocable HTTPS grant. The resident compositor receives display commands and numeric action IDs. Interpreted code runs under a statement and nesting budget.
+
 ## Delivery sequence and acceptance
 
 | Stage | Deliverable | Evidence required before acceptance |
@@ -150,6 +152,6 @@ For R31-O, validate signed policy slots and the independent counter. Keep the cu
 | R41 | GPU acceleration | Measured frame latency, isolation, reset, display scaling and software fallback |
 | R42 | Self-hosted DBES | Build, verify, install and boot a successor on Project Zero without a host OS, Python, compiler or assembler in the build path |
 | R43 | Physical qualification | Documented hardware matrix, extended soak, power loss, performance, security review and release recovery |
-| R44 | Zero Browser, in progress | R44-A through I cover granted Files, TLS 1.3, managed live search, scrolling, external styles, same-origin images and links, button scripts and GET forms. General web compatibility remains open. |
+| R44 | Zero Browser, in progress | R44-A through J cover granted Files, TLS 1.3, managed live search, scrolling, external styles, images, same-origin navigation, GET forms, a small event interpreter and 16 online history entries. General web compatibility remains open. |
 
 Dependencies may be prototyped earlier. Record deviations explicitly. Keep the original release and a recovery path available. Publish reproducible inputs, hashes, VM profiles, negative tests and measured regressions. A successful component test alone cannot close an integration gate.

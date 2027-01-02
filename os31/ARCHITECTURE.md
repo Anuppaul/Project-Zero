@@ -1,6 +1,8 @@
-# Project Zero OS — record-native architecture through R44-I VM work
+# Project Zero OS — record-native architecture through R44-J VM work
 
 **[OS target architecture and R31-O through R43 roadmap](TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
+
+**[R44-J · Zero Browser v10](../research/R44-J.md)** · In QEMU with a vTPM, the signed browser followed a CERN link over managed HTTPS and restored the scroll position after Back and Forward. A private site exercised named functions, loops and three DOM events. [Live page](../os44j/project.png) · [Typing](../os44j/typed.png) · [Run and limits](../os44j/README.md)
 
 **[R44-I · Zero Browser v9](../research/R44-I.md)** · In QEMU with a vTPM, the browser edited text, ran button scripts, followed same-origin links and submitted GET forms on a private HTTPS site. The signed release separately rendered CERN and searched Brave through managed HTTPS. [Guest screenshot](../os44i/preview.png) · [Run and limits](../os44i/README.md)
 
