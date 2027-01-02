@@ -10,6 +10,8 @@
 
 **[OS target architecture and R31-O through R43 roadmap](os31/TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
 
+**[R44-X · Zero Browser v24](research/R44-X.md)** · JavaScript can assemble a File, preview a Blob slice and send it through XMLHttpRequest. The guest reported seven upload events before receiving the response. [Guest screen](os44x/sending.png) · [Reproduce](os44x/README.md)
+
 **[R44-W · Zero Browser v23](research/R44-W.md)** · A web form can request a file through Zero OS Files. The guest sent a 98,307-byte file between text and hidden fields, displayed progress and sent a separate JavaScript FormData request. [Guest screen](os44w/progress.png) · [Reproduce](os44w/README.md)
 
 **[R44-V · Zero Browser v22](research/R44-V.md)** · Files can send several selections in one HTTPS request. In the VM, the page handled a click during delivery and completed a second request before the upload reply. [Selection](os44v/selected.png) · [During upload](os44v/working.png) · [Reproduce](os44v/README.md)
@@ -1156,7 +1158,7 @@ Same Debian 13 Xvfb session with Ubuntu 26.04 binaries and a mixed library envir
 
 ## Applications
 
-[Zero Browser](os44w/README.md) v23 ships as a signed 130,915-byte package with a native HTML file picker, file upload progress and scalar FormData support. [VM evidence](research/R44-W.md) · [Guest screen](os44w/progress.png) · [Previous version](os44v/README.md)
+[Zero Browser](os44x/README.md) v24 ships as a signed 134,334-byte package with native File, Blob, FileReader, binary FormData and asynchronous XHR support for a bounded JavaScript subset. [VM evidence](research/R44-X.md) · [Guest screen](os44x/sending.png) · [Previous version](os44w/README.md)
 
 ![ELF sizes in KiB for PZ-001, PZ-002, PZ3 and PZ-004 are 2.5, 6, 32 and 24](research/figures/apps.svg)
 

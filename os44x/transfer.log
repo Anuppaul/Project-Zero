@@ -1,0 +1,92 @@
+Disposable signed build for a private direct TLS origin
+swtpm: Data client disconnected
+boot catalog36 1 18bcd63192d7d40f3a80da343c009a6e8244e147cd38762ac4440e355bd932ab
+Physical frame map exact, active/taken/returned/peak/refused/resizes 0 0 0 0 0 0
+PASS supervisor leaves 1640 44 guard gaps, NX, no writable executable aliases
+CPU switches/preemptions/heap requests/remote root checks/slot mask [(27, 0, 0, 0, '0x3')]
+Epoch, tickets, queued tickets, peak simultaneous dispatch 0 19 0 1
+CPU loads, placements, transfers, cleared contexts, FX saves [2] 1 0 0 27
+swtpm: Data client disconnected
+PASS catalog36 1 5 c38aaaedeb442bdc78674cf4bcec98b5a1f27eadacdefd57444c260430dfd45e 7.803s
+DESKTOP 438272 49152 6adb3143d6b6ad6e2cc57071eac93222360d600509580b4e80c0c893f9ec11e6
+RESIDENT 131072 1472512 40656 f5585fc0a8b66044fc8aa2e20ddaa567a60c77e1f5cbf12055d753ae3d3b0193
+swtpm: Data client disconnected
+SEED 1474056 62c17a1b27089809ceace0d1d9ad633900f66c087e950ecb6be1e84e3c99a62a selector 10248 e6f72c983128ce8fc0fc3b56c35742c081e8ea711a2d1e7b755ed05f94b3334a anchor 95b1110fa4077e944c9bda5d53032753b8d3ef573328dad1fc8bc05b5d65383b
+SERVICE 131072 14410 0af23d517ef33affb300a328c18c1966691e7b389934dfc9cc144dc2e6e96b58 14
+SIGNATURES 8388608 62472 a8f7444ad1033fe4921886e77f2ce7b9e7b21175d8708caf22e6a2a43dadf5fb four verified, key removed
+BASE d76bb806ee89cc216a2cf75388366ace45b219a5705e2354aeaae70fce99cdcf b8e265d9fefb23789cff25c285447fb1de04f6c879577b29a5ec9f66be502ce2 95b1110fa4077e944c9bda5d53032753b8d3ef573328dad1fc8bc05b5d65383b 1f4006376f0faf374c1612b1ca55efaf84cd40414061cde48530efde63f70305
+PROFILE 131072 5932367455956488500 7c7322865137d960f588820d544fbe34 fa3a8f727f240a9e2a20099af2dc5b52ebb4dc59146918df8f8d824c06f9969f e6f72c983128ce8fc0fc3b56c35742c081e8ea711a2d1e7b755ed05f94b3334a 95b1110fa4077e944c9bda5d53032753b8d3ef573328dad1fc8bc05b5d65383b 1f4006376f0faf374c1612b1ca55efaf84cd40414061cde48530efde63f70305 b8e265d9fefb23789cff25c285447fb1de04f6c879577b29a5ec9f66be502ce2 b7a23281c662adf8167a6977b75f00aa8caeceb06b9f93102f141575c821c2f6
+POLICY 01bac2a968a9290c4288baf20c6e23320d8b149278e98533d963197ffd92036c 202a23da868ac901abc49130ac4382e27b8e3f9895d3ad7c7065f4e1b774925a 45530b642013632e73126036363078e27346a5c6e0d8f565f66cc50fbe4362e2 331524d2c9b657960629116da32f513de2347747048413fcda2644e3d4257f2e
+swtpm: Data client disconnected
+BLANK 131072 3b6a07d0d404fab4e23b6d34bc6696a6a312dd92821332385e5af7c01c421351
+SELECT BootNext 43A7 existing variables verified
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xb30c000 state 0xb474000 frames 2
+BOOT 1 seconds 6.9121 release (1623552, 13, 0, 0) events ['TRUSTED', 'BLANK', 'STAGE', 'BOUND', 'BANK', 'FILES', 'FAT2', 'FAT1', 'BACKUP', 'VOLUME', 'REAR', 'FRONT', 'PMBR', 'COMPARED', 'SPENT', 'PUBLISH', 'VERIFIED']
+PASS private RW/NX pages 2482 user roots 2 no W+X
+GPT 131072 131039 131071 1596366676 3509212049 51274439
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+AUDIT d76bb806ee89cc216a2cf75388366ace45b219a5705e2354aeaae70fce99cdcf b8e265d9fefb23789cff25c285447fb1de04f6c879577b29a5ec9f66be502ce2 95b1110fa4077e944c9bda5d53032753b8d3ef573328dad1fc8bc05b5d65383b 1f4006376f0faf374c1612b1ca55efaf84cd40414061cde48530efde63f70305
+FRAME 7c971196bd5e45ea8ddc74096220565523ad7d26c2628984102847f6a0684b73
+SERIAL b':0\r\nPZREL:TARGET\r\nPZ43:SECURE\r\nPZ43H:TRUSTED\r\nPZ43H:BLANK\r\nPZ43H:STAGE\r\nPZ43H:BOUND\r\nPZ43H:BANK\r\nPZ43H:FILES\r\nPZ43H:FAT2\r\nPZ43H:FAT1\r\nPZ43H:BACKUP\r\nPZ43H:VOLUME\r\nPZ43H:REAR\r\nPZ43H:FRONT\r\nPZ43H:PMBR\r\nPZ43H:COMPARED\r\nPZ43H:SPENT\r\nPZ43H:PUBLISH\r\nPZ43H:VERIFIED\r\nPZREL:SUCCESS\r\nPZREL:VERSION:1\r\nApps 0/2\r\nProject Zero R31-K | resident ready | COM1 115200 8N1\r\n'
+swtpm: Data client disconnected
+PASS matching full disk and spent authorization
+NV spent 331524d2c9b657960629116da32f513de2347747048413fcda2644e3d4257f2e
+swtpm: Data client disconnected
+VOLUME 3298e64b1aafe689215b468dce24ecb92b2e3841f07f4835c915181e19a9c901 7826db769e31dc28cfff1afabc521fffdef05839bdd941e6d05cd22fdc11e6d9 2233
+swtpm: Data client disconnected
+SELECT BootNext 43A7 existing variables verified
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+GUEST format 0 ['AUTHORIZED', 'DEVICES', 'LAYOUT', 'BLANK', 'REAR', 'FRONT', 'REPLICATED', 'STAGED', 'COMMITTED', 'DONE']
+PZLIVE02 boot 0 base 0x9204000 state 0x936c000 frames 2
+PASS private RW/NX pages 2482 user roots 2 no W+X
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+swtpm: Data client disconnected
+RESULT format 0 ok 165376 131584 0 0 f4ee125070a64be1efbf8f9d217fe3a8aa8a6e7534b4900f344697472414cd65 10.5363
+PARTITION 112640 131038 1419473173
+COMMIT 1 16 0 8221a447b6f0c88a141d6be2f1f28071e6e5af72ad8e7b4c9ca017d3d78bec37
+swtpm: Data client disconnected
+DISKS 1 03ef09e3a5381d51c3016393cc3535f98881732b3406d41816489df2dea4ef3d 97cb163efc1791c3c4f691f9a3519bdd8963ba62ac082e91555270925fdb8086 f4ee125070a64be1efbf8f9d217fe3a8aa8a6e7534b4900f344697472414cd65
+swtpm: Data client disconnected
+QMP tcg KVM enabled False TPM [{'model': 'tpm-tis', 'options': {'type': 'emulator', 'data': {'chardev': 'chrtpm'}}, 'id': 'tpm0'}]
+PZLIVE02 boot 0 base 0xb336000 state 0xb49e000 frames 2
+ORDINARY 1 0
+PASS private RW/NX pages 2482 user roots 2 no W+X
+CONTROLLERS [(11, 'replacement', 824633737216), (12, 'copyctl', 824633720832)]
+PASS bad signature rejected at preview and confirmation, disk unchanged
+PASS installation 6 8388608 1b3406f92ee4c4f2442b8d4c4aa3801e91d8f59f5627e34352ee3303ef91bc24 10b57e7fd8c913ca2b44b3671eeeba71328163b916efb6991d4c7d583903fb94
+PASS expanded signed RX 141647 bytes from 125630 in 35 pages, split after 16
+PASS live RX and RO, private RW/NX, UI and network eligibility 24, slot 2 generation 1
+PASS private RW/NX pages 2482 user roots 3 no W+X
+Origin TLSv1.3 TLS_AES_128_GCM_SHA256 [b'GET / HTTP/1.1', b'Host: atlas.test'] 1546
+Home (0, 1, 1, 10, 0, 0, 0, 10, 0, 0, 0, 0, 4, 0, 0, 10)
+Transfer 0 [b'/'] 2 0 0 [b'', b'Delta Atlas', b'RIVER SERVICE', b'', b'Archive transfer', b'Reading', b'', b'Waiting', b'', b'Uploading']
+Origin TLSv1.3 TLS_AES_128_GCM_SHA256 [b'GET /source HTTP/1.1', b'Host: atlas.test'] 131071
+Transfer 8 [b'/', b'/source'] 2 192 0 [b'', b'Delta Atlas', b'RIVER SERVICE', b'', b'Archive transfer', b'Reading', b'', b'Waiting', b'', b'Uploading']
+Transfer 16 [b'/', b'/source'] 2 192 0 [b'', b'Delta Atlas', b'RIVER SERVICE', b'', b'Archive transfer', b'Sending 1 MiB', b'', b'Waiting', b'', b'Uploading']
+Origin TLSv1.3 TLS_AES_128_GCM_SHA256 [b'GET /health HTTP/1.1', b'Host: atlas.test'] 14
+Transfer 24 [b'/', b'/source', b'/health'] 1 96 0 [b'', b'Delta Atlas', b'RIVER SERVICE', b'', b'Archive transfer', b'Sending 1 MiB', b'', b'Service online', b'', b'Uploading']
+Transfer 32 [b'/', b'/source', b'/health'] 1 96 29641 [b'', b'Delta Atlas', b'RIVER SERVICE', b'', b'Archive transfer', b'Sending 1 MiB', b'', b'Service online', b'', b'Uploading']
+Transfer 40 [b'/', b'/source', b'/health'] 1 96 58551 [b'', b'Delta Atlas', b'RIVER SERVICE', b'', b'Archive transfer', b'Sending 1 MiB', b'', b'Service online', b'', b'Uploading']
+Transfer 48 [b'/', b'/source', b'/health'] 1 96 87461 [b'', b'Delta Atlas', b'RIVER SERVICE', b'', b'Archive transfer', b'Sending 1 MiB', b'', b'Service online', b'', b'Uploading']
+Transfer 56 [b'/', b'/source', b'/health'] 1 96 117351 [b'', b'Delta Atlas', b'RIVER SERVICE', b'', b'Archive transfer', b'Sending 1 MiB', b'', b'Service online', b'', b'Uploading']
+Transfer 64 [b'/', b'/source', b'/health'] 1 96 15431 [b'', b'Delta Atlas', b'RIVER SERVICE', b'', b'Archive transfer', b'Sending 1 MiB', b'', b'Service online', b'', b'Uploading']
+Transfer 72 [b'/', b'/source', b'/health'] 1 96 44831 [b'', b'Delta Atlas', b'RIVER SERVICE', b'', b'Archive transfer', b'Sending 1 MiB', b'', b'Service online', b'', b'Uploading']
+Transfer 80 [b'/', b'/source', b'/health'] 1 96 73251 [b'', b'Delta Atlas', b'RIVER SERVICE', b'', b'Archive transfer', b'Sending 1 MiB', b'', b'Service online', b'', b'Uploading']
+Transfer 88 [b'/', b'/source', b'/health'] 1 96 103631 [b'', b'Delta Atlas', b'RIVER SERVICE', b'', b'Archive transfer', b'Sending 1 MiB', b'', b'Service online', b'', b'Uploading']
+Transfer 96 [b'/', b'/source', b'/health'] 1 96 0 [b'', b'Delta Atlas', b'RIVER SERVICE', b'', b'Archive transfer', b'Sending 1 MiB', b'', b'Service online', b'', b'Uploading']
+Transfer 104 [b'/', b'/source', b'/health'] 1 96 28661 [b'', b'Delta Atlas', b'RIVER SERVICE', b'', b'Archive transfer', b'Sending 1 MiB', b'', b'Service online', b'', b'Uploading']
+Origin TLSv1.3 TLS_AES_128_GCM_SHA256 [b'POST /store HTTP/1.1', b'Host: atlas.test'] 16
+PASS multi-record TLS upload 1048576 bytes SHA256 ce9f1acd803fbe5724b3a01d6048fe3b2a2a2865c8097876bb928ca7aa52bb9c elapsed seconds 108.05
+SCREEN upload 2 1 bb415ab4cf841de536d3722e1e256fc0dfc671291fd20e8ba1d41df333110793 damage 6 34 634 446
+VIEW upload 0 1 1 10 0 0 0 10 0 0 0 0 4 0 0 10
+PASS closed, frames and capability released
+PASS network pages released, bank scratch and value pages scrubbed 160
+PASS extra frame leases released and 74 metadata pages scrubbed
+swtpm: Data client disconnected
+DISKS 1 03ef09e3a5381d51c3016393cc3535f98881732b3406d41816489df2dea4ef3d 97cb163efc1791c3c4f691f9a3519bdd8963ba62ac082e91555270925fdb8086 f4ee125070a64be1efbf8f9d217fe3a8aa8a6e7534b4900f344697472414cd65
+swtpm: Data client disconnected
+PASS upload guest, media and TPM
