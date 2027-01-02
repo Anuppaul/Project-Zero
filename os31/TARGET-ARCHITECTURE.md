@@ -143,6 +143,8 @@ For R31-O, validate signed policy slots and the independent counter. Keep the cu
 
 **R44-N application boundary** — [Demand allocation and HTML tree handling](../research/R44-N.md) extend the signed browser slot through a second page table. The browser requests capacity under its existing identity and generation. The resident owns physical frame selection, zeroing and mapping permissions. Paired non-executable pages hold current records and their rollback copy. Each document releases its allocation on replacement. The signed extension and the managed heap have separate quotas.
 
+**R44-O application boundary** — [Demand allocation and HTML tree handling](../research/R44-O.md) separate the live record table from a new rollback page table. The collector may return whole free chunks while retaining every live handle. Open event transactions defer this reduction until the rollback state is safe. The browser requests capacity under its existing identity and generation. The resident owns physical frame selection, zeroing and mapping permissions. Paired non-executable pages hold current records and their rollback copy. Each document releases its allocation on replacement. The signed extension and the managed heap have separate quotas.
+
 ## Delivery sequence and acceptance
 
 | Stage | Deliverable | Evidence required before acceptance |

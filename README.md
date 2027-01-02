@@ -10,6 +10,8 @@
 
 **[OS target architecture and R31-O through R43 roadmap](os31/TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
 
+**[R44-O · Zero Browser v15](research/R44-O.md)** · The guest releases unused heap pages during collection. Scoped selectors and static node lists share the 2,048-record heap. The native interpreter matched Chromium in 120 script comparisons. Full HTML5 compatibility remains open. [Guest capture](os44o/budget.png) · [Reproduce the tests](os44o/README.md)
+
 **[R44-N · Zero Browser v14](research/R44-N.md)** · A signed QEMU boundary build runs on page 78. The document heap grows from zero to 1,024 records on demand. HTML tree recovery and DOM access improved. Full HTML5 compatibility remains open. [Guest capture](os44n/budget.png) · [Reproduce the tests](os44n/README.md)
 
 **[R44-M · Zero Browser v13](research/R44-M.md)** · A signed boundary build executed on page 41 in QEMU with a vTPM. The browser now tracks parent, child and sibling links, collects unreachable cycles and compacts strings. [Guest capture](os44m/budget.png) · [Reproduction and limits](os44m/README.md)
@@ -1138,7 +1140,7 @@ Same Debian 13 Xvfb session with Ubuntu 26.04 binaries and a mixed library envir
 
 ## Applications
 
-[Zero Browser](os44n/README.md) v14 ships as a signed 115,257-byte package. Its VM profile admits up to 312 KiB of executable mapping and grows the live record heap in steps from 64 to 1,024 slots. [VM and DOM results](research/R44-N.md) · [Guest capture](os44n/budget.png) · [Previous version](os44m/README.md)
+[Zero Browser](os44o/README.md) v15 ships as a signed 117,320-byte package. Its VM profile admits up to 312 KiB of executable mapping and grows the live record heap in steps from 64 to 2,048 slots. [VM and DOM results](research/R44-O.md) · [Guest capture](os44o/budget.png) · [Previous version](os44n/README.md)
 
 ![ELF sizes in KiB for PZ-001, PZ-002, PZ3 and PZ-004 are 2.5, 6, 32 and 24](research/figures/apps.svg)
 

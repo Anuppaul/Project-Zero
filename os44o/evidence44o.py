@@ -1,0 +1,112 @@
+"""Recheck release identity, VM receipts, navigation evidence and RGB screenshots."""
+from hashlib import sha256
+from PIL import Image
+from sign44o import release,NAME
+from application44o import HERE,program,scheduled_transport,Bytes,compact
+
+def check():
+    package=release()[1][NAME]
+    digest=sha256(package).hexdigest()
+    code=program()
+    from extent44o import unpack
+    assert unpack(package)==code
+    from extent44o import SPLIT,packet,LIMIT,HEAD
+    extra=len(code)-SPLIT
+    assert len(code[:SPLIT].rstrip(b'\xcc'))+extra>SPLIT
+    assert extra>5 and code[-5]==233
+    report=(HERE/'packet.log').read_text()
+    assert 'PASS native decoder matches signed image' in report and sha256(code).hexdigest() in report
+    assert 'PASS eight expansion sizes' in report and 'PASS seven bad tokens' in report
+    a=Bytes()
+    with compact():
+        scheduled_transport(a)
+        client=a.finish()
+    assert code.count(client)==1
+    assert client.count(bytes.fromhex('50 6a0158cd80 58 9d'))==4
+    for name,label in [('actions','four same-origin'),('audit','signed app '+str(len(code))),('js','488 comparison'),('checked','native X1'),('visits','41 visits')]:
+        log=(HERE/(name+'.log')).read_text()
+        assert 'PASS '+label in log and 'Traceback' not in log,name
+    js=(HERE/'js.log').read_text()
+    from js44o import interpreter
+    body=interpreter()
+    assert code.count(body)==1 and 'PASS identical signed interpreter '+str(len(body)) in js
+    for label in ('HTML cases','100 ordered','reachable cycle','live parsed tree','childNodes and children','43 object','27 calls','append, prepend','object and array arguments','100 combined','dynamic fields','nested objects','element and text creation'):
+        assert 'PASS '+label in js,label
+    assert 'PASS inline text' in (HERE/'audit.log').read_text()
+    assert 'plus object fields and array length' in (HERE/'guard.log').read_text()
+    for token in ['PASS 154 NodeList positions','PASS 120 array comparisons','PASS processing instruction','2048 live cells and rejection at 2049']:
+        assert token in js
+    scripts=(HERE/'interop.log').read_text()
+    assert 'PASS 120 matching script results' in scripts and 'Traceback' not in scripts
+    assert 'PASS aborted event released growth' in (HERE/'guard.log').read_text()
+    assert 'PASS static NodeList of 1100' in (HERE/'ceiling.log').read_text()
+    assert 'PASS in-document trim to 64 slots' in (HERE/'ceiling.log').read_text()
+    assert 'PASS growth from empty to 2048 slots with 512 fresh RW/NX pages' in (HERE/'ceiling.log').read_text()
+    for name,fragments,crossed in [('matrix',51,303),('chromium',52,324)]:
+        result=(HERE/(name+'.log')).read_text()
+        assert 'PASS named 2231 of 2231' in result and 'PASS numeric 110 of 110' in result
+        assert 'Combined fragment matches '+str(fragments)+' of 52' in result
+        assert result.splitlines()[-1]=='Crossed tags '+str(crossed)+' of 324'
+        assert result.count('DIFFERENCE ')==52-fragments+324-crossed
+    print('Verified 120 browser script results and both tree reports including html5lib differences')
+    frames={}
+    private_receipts=set()
+    runs={'ceiling':['growth from empty','replacement shrank','omitted LI ends','live document links','interpreter via the final five bytes','maximum slot'],
+          'verify':['inline CERN link','live same-host upgrade','public article','CERN entire original','search address','confirm address','local reflow'],
+          'interactive':['nested route','new text node','scrolled to footer','remove, prepend','object and array state','local bindings','DOMContentLoaded','registered click','registered input','three history','new branch','script-backed click','form GET','root and same-origin','fresh navigation','back to typed'],
+          'direct':['mismatched DNS','compact','atlas','full document','last two nodes','remote JPEG','remote WEBP','off-origin','CSS response'],
+          'large':['streamed delivery, exact 1 MiB source'],
+          'guard':['failed handler rolled back','POST refused','two-field GET'],
+          'disk':['3938 rows'],'book':['cold boot'],'images':['PNG and BMP'],'bad':['malformed image']}
+    private={'ceiling','interactive','direct','guard','large'}
+    for name,labels in runs.items():
+        log=(HERE/(name+'.log')).read_text()
+        lines=log.splitlines()
+        assert lines[-1].startswith('PASS') and 'Traceback' not in log,name
+        assert any(s.startswith('QMP tcg') and 'tpm-tis' in s for s in lines)
+        hashes=[s.split()[-1] for s in lines if s.startswith('PASS installation ')]
+        assert len(hashes)==1
+        if name in private:
+            assert hashes[0]!=digest and 'Disposable' in log
+            private_receipts.add(hashes[0])
+        else:
+            assert hashes==[digest]
+        size=LIMIT if name=='ceiling' else len(code)
+        assert 'PASS expanded signed RX '+str(size)+' bytes' in log
+        if name not in private:assert 'bytes from '+str(SPLIT+len(packet(code[SPLIT:])))+' in '+str((len(code)+4095)//4096)+' pages' in log
+        assert 'PASS live RX and RO' in log and 'PASS closed' in log
+        assert 'PASS extra frame leases released' in log
+        if name=='ceiling':
+            packed=int(next(s for s in lines if s.startswith('Packed extension ')).split()[2])
+            assert packed>164*1024 and 'bytes from '+str(SPLIT+packed)+' in 78 pages' in log
+            graph=next(s for s in lines if s.startswith('PASS live document links ')).split()
+            assert int(graph[4])>1024 and int(graph[7])>=19 and int(graph[-1])>=600
+        for label in labels:assert 'PASS '+label in log,(name,label)
+        if name=='verify':
+            row=next(s for s in lines if s.startswith('VIEW project ')).split()[2:]
+            assert int(row[7])==24 and int(row[15])==58
+        if name=='interactive':
+            assert log.count('GET /find?q=river+walk HTTP/1.1')==4
+            assert 'Host: other.test' not in log
+        for s in lines:
+            if name not in ('verify','direct','large','interactive') or not s.startswith('SCREEN '):continue
+            file=HERE/(s.split()[1]+'.png')
+            im=Image.open(file).convert('RGB')
+            checksum=sha256(im.tobytes()).hexdigest()
+            assert im.size==(1280,960) and checksum==s.split()[4],file
+            frames[file.stem]=checksum
+    assert len(private_receipts)==5
+    for name,success in [('integrity','PASS unchanged catalog'),('readback','PASS altered installed extension')]:
+        log=(HERE/(name+'.log')).read_text()
+        assert digest in log and 'tpm-tis' in log and 'Traceback' not in log
+        assert log.splitlines()[-1].startswith(success)
+    print('PASS two media error runs, signed extension, live heap, page 78 and collector')
+    steps=['planner','added','budget','typed','preview','results']
+    assert len({frames[k] for k in steps})==6
+    assert set(frames)==set(steps)|{'atlas','compact','end','home','cern','project','project_end','novel','confirm','search','stream'}=={p.stem for p in HERE.glob('*.png')}
+    assert frames['compact']==frames['home']!=frames['end']
+    print('PASS 5 release receipts, 5 separate private packages and 17 RGB frame digests',digest)
+
+if __name__=='__main__':
+    if not __debug__:raise SystemExit('enable assertions')
+    check()
