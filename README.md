@@ -10,6 +10,8 @@
 
 **[OS target architecture and R31-O through R43 roadmap](os31/TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
 
+**[R44-AB · Zero Browser v28](research/R44-AB.md)** · Buffered Fetch and XHR follow same-origin redirects and revalidate page-local responses. Seven Fetch calls produced five API requests, including a 304 with both validators. [Guest screen](os44ab/reuse.png) · [Reproduce](os44ab/README.md)
+
 **[R44-AA · Zero Browser v27](research/R44-AA.md)** · Fetch and XHR now expose server status, reason phrases and selected headers. A page can read a 422 JSON reply, distinguish a 503 from a transport error and keep response metadata after reading the body. [Guest screen](os44aa/status.png) · [Reproduce](os44aa/README.md)
 
 **[R44-Z · Zero Browser v26](research/R44-Z.md)** · Review longer form destinations, share files with a page before submission and receive changes through a retained FileList. XHR and Fetch support explicit cross-origin credentials on the tested HTTPS paths. [Guest screen](os44z/readlist.png) · [Reproduce](os44z/README.md)
@@ -1164,7 +1166,7 @@ Same Debian 13 Xvfb session with Ubuntu 26.04 binaries and a mixed library envir
 
 ## Applications
 
-[Zero Browser](os44aa/README.md) v27 is a signed 140,595-byte application. Fetch retains response data across asynchronous operations. A native transfer rejected by the server leaves the new selection private. [VM evidence](research/R44-AA.md) · [Fetch screen](os44aa/outcome.png) · [Previous version](os44z/README.md)
+[Zero Browser](os44ab/README.md) v28 is a signed 142,296-byte application. Redirects preserve buffered POST data on 307 and 308. The page cache supports ETag and Last-Modified validators. [VM evidence](research/R44-AB.md) · [Redirect screen](os44ab/routing.png) · [Previous version](os44aa/README.md)
 
 ![ELF sizes in KiB for PZ-001, PZ-002, PZ3 and PZ-004 are 2.5, 6, 32 and 24](research/figures/apps.svg)
 

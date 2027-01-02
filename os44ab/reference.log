@@ -1,0 +1,7 @@
+Chromium 158.0.8127.0 loopback HTTP, Zero Browser private HTTPS
+reuse requests [(b'/desk', 'GET', b'', None, None), (b'/clock', 'GET', b'', None, None), (b'/dock', 'GET', b'', None, None), (b'/market', 'GET', b'', None, None), (b'/dock', 'GET', b'', '"Dock-A"', 'Tue, 02 Jan 2024 08:00:00 GMT'), (b'/market', 'GET', b'', None, None)] other loopback port []
+PASS reuse Chromium and Zero Browser agree on 4 values [b'Fresh', b'Jetty', b'200', b'New']
+routing requests [(b'/desk', 'GET', b'', None, None), (b'/river/start', 'GET', b'', None, None), (b'/submit', 'POST', b'Once', None, None), (b'/post', 'POST', b'Record', None, None), (b'/elsewhere', 'GET', b'', None, None), (b'/invalid', 'GET', b'', None, None), (b'/river/next', 'GET', b'', None, None), (b'/receipt', 'GET', b'', None, None), (b'/again', 'POST', b'Record', None, None), (b'/view', 'GET', b'', None, None), (b'/save', 'POST', b'Record', None, None)] other loopback port [b'/forbidden', b'/path']
+PASS routing Chromium and Zero Browser agree on 5 values [b'Arrival', b'Received', b'201 Saved', b'Denied', b'Denied']
+change requests [(b'/desk', 'GET', b'', None, None), (b'/board', 'GET', b'', None, None), (b'/board', 'POST', b'East', None, None), (b'/board', 'GET', b'', None, None)] other loopback port []
+PASS change Chromium and Zero Browser agree on 4 values [b'West', b'200 West', b'Updated', b'East']
