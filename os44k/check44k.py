@@ -1,0 +1,113 @@
+"""External interoperability tests. Public certificates are supplied as DER files."""
+from application44k import *
+from probe44g import Test,audit,check_record
+from fixture44g import hierarchy
+from trust44f import now
+from cryptography.hazmat.primitives import serialization,hashes
+from cryptography.hazmat.primitives.asymmetric import padding
+import authority44g,hashlib
+from check44f import live_certificate
+
+def paths(r12,r13):
+    t=Test(transport,['x1_chain'])
+    def issuer(der,dt):
+        t.put(CHAIN,der);t.put(CHAIN_N,struct.pack('<I',len(der)));t.put(TIME,dt)
+        return t.run('x1_chain')==0
+    for data in [r12,r13]:
+        assert issuer(data,b'270101000000')
+        assert not issuer(data,b'300101000000')
+        assert not issuer(data,b'200101000000')
+        assert not issuer(data[:-1],b'270101000000')
+        changed=bytearray(data);changed[-1]^=1
+        assert not issuer(changed,b'270101000000')
+    # Recompute the full DER pin for a corrupted test copy. RSA verification
+    # must still reject the signature independently of the policy digest.
+    import copy
+    modified=copy.deepcopy(ANCHORS)
+    modified['issuers'][1]['digest']=hashlib.sha256(changed).hexdigest()
+    with patch.object(authority44g,'ANCHORS',modified):t=Test(transport,['x1_chain'])
+    assert not issuer(changed,b'270101000000')
+    print('PASS native X1 RSA-4096 verification of R12 and R13 at 2027-01-01 UTC, validity, pins, length and independent signature refusal')
+    policy,ca,key,leaf=hierarchy()
+    with patch.object(authority44g,'ANCHORS',policy):
+        t=Test(transport,['public_leaf','pss'])
+    def valid(name=b'atlas.test',bad=False):
+        for c,offset,size in [(ca,CHAIN,CHAIN_N),(leaf,PLAIN,SIZE_SLOT)]:
+            data=bytearray(c.public_bytes(serialization.Encoding.DER))
+            if bad and c==leaf:data[-1]^=1
+            t.put(offset,data);t.put(size,struct.pack('<I',len(data)))
+        t.put(TIME,now());t.put(NAME,name+b'\x00')
+        return t.run('public_leaf')==0
+    assert valid() and valid(b'www.atlas.test')
+    assert not valid(b'atlas.tes') and not valid(b'wrong.test') and not valid(bad=True)
+    assert valid()
+    msg=b'TLS 1.3 CertificateVerify primitive test'
+    for salt in [32,20]:
+        sig=key.sign(msg,padding.PSS(mgf=padding.MGF1(hashes.SHA256()),salt_length=salt),hashes.SHA256())
+        t.put(RSIG,sig[::-1]);t.put(DIGEST,hashlib.sha256(msg).digest())
+        assert (t.run('pss')==0)==(salt==32)
+        t.mem[DIGEST]^=1;assert t.run('pss')!=0
+    print('PASS private test chain, multi-SAN, wrong names, altered leaf, RSA-PSS SHA256 salt length and altered message')
+
+def http():
+    def emit(a):
+        a.l('test_input');a.h('488db5'+d(RECORD)+'8b8d'+d(SIZE));a.r('e9','collect')
+        transport(a)
+    t=Test(emit,['test_input','response'])
+    sample=b'<html><title>Verifiable</title><body>Read <script>hidden</script>me</body></html>'
+    header=b'HTTP/1.1 200 OK\r\nContent-Type: text/html\r\n'
+    length=b'Content-Length: %d\r\n'%len(sample)
+    chunks=b'Transfer-Encoding: chunked\r\n'
+    body=b'4\r\n'+sample[:4]+b'\r\n%X\r\n'%(len(sample)-4)+sample[4:]+b'\r\n0\r\n\r\n'
+    def valid(data,frag=16384):
+        t.put(USED,bytes(4));t.put(TOTAL,bytes(40))
+        for i in range(0,len(data),frag):
+            part=data[i:i+frag];t.put(RECORD,part);t.put(SIZE,struct.pack('<I',len(part)))
+            if t.run('test_input')!=0:return False
+        return t.run('response')==0
+    plain=header+length+b'\r\n'+sample
+    chunk=header+chunks+b'\r\n'+body
+    for data in (plain,chunk):
+        for k in range(1,len(data)+1):assert valid(data,k),k
+        n=struct.unpack_from('<I',t.mem,END)[0]
+        ptr=struct.unpack_from("<Q",t.mem,HTML)[0]-t.base+0x200000
+        html=t.arena[ptr:ptr+n]
+        assert html==sample
+        for i in range(len(data)):assert not valid(data[:i])
+    for bad in [plain.replace(b'200',b'404'),plain.replace(b'text/html',b'image/png'),plain+b'!',chunk+b'!',
+                plain.replace(length,length*2),chunk.replace(chunks,chunks*2),chunk.replace(chunks,length+chunks),
+                chunk.replace(b'4\r\n',b'Z\r\n'),plain.replace(length,b'Content-Encoding: gzip\r\n'+length)]:
+        assert not valid(bad)
+    print('PASS HTTP length and chunks, full body retained,',len(plain)+len(chunk),'fragment widths and truncated prefixes, 9 other negatives')
+    huge=sample+b' '*(8*1024*1024)
+    for wire in [header+b'Content-Length: %d\r\n\r\n'%len(huge)+huge,header+chunks+b'\r\n%X\r\n'%len(huge)+huge+b'\r\n0\r\n\r\n']:
+        assert not valid(wire,16193) and t.mem[FRAME]==9
+        assert struct.unpack_from('<QQ',t.mem,TOTAL)==(len(wire),len(huge))
+        assert struct.unpack_from('<I',t.mem,USED)[0]==BUDGET and t.mem[CLIPPED]==1
+        assert not valid(wire[:-1])
+    print('PASS two streamed bodies of',len(huge),'bytes, retained prefix',BUDGET,'including headers, oversized and truncated rejected')
+def urls():
+    # Resolve unrelated entry points to traps for this one-function host check.
+    def emit(a):
+        client(a)
+        for _,label in a.fix:
+            if label not in a.labels:a.l(label);a.h('cc')
+    t=Test(emit,['build_request'])
+    def request(s):
+        t.put(JUMP,bytes.fromhex('ffffffff'));t.put(INPUT,s+bytes(1))
+        return t.run('build_request')
+    for value,host,path in [(b'red planet',b'search.brave.com',b'/search?q=red%20planet'),
+                            (b'example.com',b'example.com',b'/'),(b'https://Example.com/Abc',b'example.com',b'/Abc')]:
+        assert request(value)==0
+        n=struct.unpack_from('<I',t.mem,RLEN)[0]
+        assert bytes(t.mem[REQUEST:REQUEST+n]).startswith(b'GET '+path+b' HTTP/1.1\r\nHost: '+host+b'\r\n')
+        assert bytes(t.mem[CONNECT:CONNECT+70]).startswith(b'CONNECT '+host+b':443 HTTP/1.1\r\n')
+    for bad in (b'',b'http://example.com',b'bad..site',b'a.-b.com',b'a-.b.com',b'a.b:8080',b'u@example.com',b'example.com/a\r\nb',b'x.y/hi there'):
+        assert request(bad)!=0,bad
+    print('PASS request targets and Host, encoded phrase, bare host, absolute HTTPS and 9 refused inputs')
+
+if __name__=='__main__':
+    if not __debug__:raise SystemExit('enable assertions')
+    audit();check_record();urls();http()
+    paths(*(Path(n).read_bytes() for n in sys.argv[1:]))
+    live_certificate()

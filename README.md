@@ -10,6 +10,8 @@
 
 **[OS target architecture and R31-O through R43 roadmap](os31/TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
 
+**[R44-K · Zero Browser v11](research/R44-K.md)** · The guest passed an object and an array to a price function, updated text and changed a CSS class on click. The live CERN project page now uses 24 scroll rows instead of 48 with all 58 paint commands. [Interactive test](os44k/budget.png) · [CERN](os44k/project.png) · [Run and limits](os44k/README.md)
+
 **[R44-J · Zero Browser v10](research/R44-J.md)** · In QEMU with a vTPM, the signed browser followed a CERN link over managed HTTPS and restored the scroll position after Back and Forward. A private site exercised named functions, loops and three DOM events. [Live page](os44j/project.png) · [Typing](os44j/typed.png) · [Run and limits](os44j/README.md)
 
 **[R44-I · Zero Browser v9](research/R44-I.md)** · In QEMU with a vTPM, the browser edited text, ran button scripts, followed same-origin links and submitted GET forms on a private HTTPS site. The signed release separately rendered CERN and searched Brave through managed HTTPS. [Guest screenshot](os44i/preview.png) · [Run and limits](os44i/README.md)
@@ -1130,7 +1132,7 @@ Same Debian 13 Xvfb session with Ubuntu 26.04 binaries and a mixed library envir
 
 ## Applications
 
-[Zero Browser](os44j/README.md) v10 adds session history, selected legacy markup, bounded functions and loops, and document, click and input listeners. The signed 74,240-byte package contains 64,538 bytes of code and constants. [Evidence](research/R44-J.md) · [Guest capture](os44j/project.png) · [Previous version](os44i/README.md)
+[Zero Browser](os44k/README.md) v11 adds numeric arrays, object fields, function arguments, locals, integer returns, DOM text and class changes and inline link layout. The signed 74,240-byte package contains 64,772 bytes of code and constants. [Evidence](research/R44-K.md) · [Guest capture](os44k/budget.png) · [Previous version](os44j/README.md)
 
 ![ELF sizes in KiB for PZ-001, PZ-002, PZ3 and PZ-004 are 2.5, 6, 32 and 24](research/figures/apps.svg)
 

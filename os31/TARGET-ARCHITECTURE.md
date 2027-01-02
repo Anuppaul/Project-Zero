@@ -135,6 +135,8 @@ For R31-O, validate signed policy slots and the independent counter. Keep the cu
 
 **R44-J application boundary** — [Web history and events](../research/R44-J.md) keep callback source, document bindings and online visits in the browser's private data. Navigation uses the existing revocable HTTPS grant. The resident compositor receives display commands and numeric action IDs. Interpreted code runs under a statement and nesting budget.
 
+**R44-K application boundary** — [Document values and layout](../research/R44-K.md) keep aggregate records, literal text, call frames and rollback data in the browser's private non-executable pages. Record arguments are document-relative offsets. The existing action, network and paint interfaces retain their authority boundaries. The compositor receives measured runs and numeric action IDs.
+
 ## Delivery sequence and acceptance
 
 | Stage | Deliverable | Evidence required before acceptance |
@@ -152,6 +154,6 @@ For R31-O, validate signed policy slots and the independent counter. Keep the cu
 | R41 | GPU acceleration | Measured frame latency, isolation, reset, display scaling and software fallback |
 | R42 | Self-hosted DBES | Build, verify, install and boot a successor on Project Zero without a host OS, Python, compiler or assembler in the build path |
 | R43 | Physical qualification | Documented hardware matrix, extended soak, power loss, performance, security review and release recovery |
-| R44 | Zero Browser, in progress | R44-A through J cover granted Files, TLS 1.3, managed live search, scrolling, external styles, images, same-origin navigation, GET forms, a small event interpreter and 16 online history entries. General web compatibility remains open. |
+| R44 | Zero Browser, in progress | R44-A through K cover granted Files, TLS 1.3, managed live search, external resources, forms, online history, a bounded interpreter with object and array data, text and class updates and selected inline links. General website compatibility remains open. |
 
 Dependencies may be prototyped earlier. Record deviations explicitly. Keep the original release and a recovery path available. Publish reproducible inputs, hashes, VM profiles, negative tests and measured regressions. A successful component test alone cannot close an integration gate.

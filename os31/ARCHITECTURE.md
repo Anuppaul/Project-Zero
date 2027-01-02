@@ -1,6 +1,8 @@
-# Project Zero OS — record-native architecture through R44-J VM work
+# Project Zero OS — record-native architecture through R44-K VM work
 
 **[OS target architecture and R31-O through R43 roadmap](TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
+
+**[R44-K · Zero Browser v11](../research/R44-K.md)** · The guest passed an object and an array to a price function, updated text and changed a CSS class on click. The live CERN project page now uses 24 scroll rows instead of 48 with all 58 paint commands. [Interactive test](../os44k/budget.png) · [CERN](../os44k/project.png) · [Run and limits](../os44k/README.md)
 
 **[R44-J · Zero Browser v10](../research/R44-J.md)** · In QEMU with a vTPM, the signed browser followed a CERN link over managed HTTPS and restored the scroll position after Back and Forward. A private site exercised named functions, loops and three DOM events. [Live page](../os44j/project.png) · [Typing](../os44j/typed.png) · [Run and limits](../os44j/README.md)
 
