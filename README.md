@@ -10,6 +10,8 @@
 
 **[OS target architecture and R31-O through R43 roadmap](os31/TARGET-ARCHITECTURE.md)** · Native service boundaries, desktop, recovery, hardware and self-hosting acceptance criteria.
 
+**[R44-AE3 · Zero Browser v33](research/R44-AE3.md)** · Deferred scripts, microtasks and separate document events drive the [Riverline HTTPS test](os44ae3/pier-reserved.png). Google returned a [redirect notice](os44ae3/google-query.png) in passive mode. Google results remain open. [Reproduce](os44ae3/README.md)
+
 **[R44-AE2 · Zero Browser v32](research/R44-AE2.md)** · Document globals, constructor prototypes and explicit exceptions drive a [ticket counter](os44ae2/atlas-updated.png) and its [error state](os44ae2/atlas-error.png). Google showed a [redirect notice](os44ae2/google-query.png). Search results remain open. [Reproduce](os44ae2/README.md)
 
 **[R44-AE · Zero Browser v31](research/R44-AE.md)** · Array callbacks, for-of loops and template text drive an [interactive HTTPS test page](os44ae/tideway-available.png). Google returned a [JavaScript prompt](os44ae/google-query.png). Google results remain open. [Reproduce](os44ae/README.md)
@@ -1174,7 +1176,7 @@ Same Debian 13 Xvfb session with Ubuntu 26.04 binaries and a mixed library envir
 
 ## Applications
 
-[Zero Browser](os44ae2/README.md) v32 is a signed 153,677-byte application. Its guest interpreter executes a bounded JavaScript subset. [Public compatibility](research/R44-AE2.md) · [Previous version](os44ae/README.md)
+[Zero Browser](os44ae3/README.md) v33 is a signed 154,999-byte application. Its guest interpreter schedules classic scripts and document events within a bounded JavaScript subset. [Public compatibility](research/R44-AE3.md) · [Previous version](os44ae2/README.md)
 
 ![ELF sizes in KiB for PZ-001, PZ-002, PZ3 and PZ-004 are 2.5, 6, 32 and 24](research/figures/apps.svg)
 
